@@ -289,7 +289,7 @@ html:root[data-ci-appearance="editions"] {
   --shadow-warm: var(--shadow-warm);
   --shadow-elevated: var(--shadow-elevated);
 
-  /* Keak type ramp (kit tokens): Inter for sans and display; a monospace stack for code */
+  /* Kit type ramp: Inter for sans and display; a monospace stack for code */
   --font-sans: var(--ci-font-ui);
   --font-mono: var(--ci-font-code);
   --font-display: var(--ci-font-display);
