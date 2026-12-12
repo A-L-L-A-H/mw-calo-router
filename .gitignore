@@ -305,3 +305,8 @@ docker-compose.yml.bak
 
 # Scoped tsc incremental state written by the typecheck gates (typecheck:core / open-sse / api)
 .tsbuildinfo-*
+
+# tsx's compile cache. It resolves its cache root from TMPDIR, so a shell
+# without TMPDIR set makes it write into a literal "undefined/" directory in
+# the repo root.
+/undefined/
