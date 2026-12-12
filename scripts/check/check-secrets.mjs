@@ -174,31 +174,43 @@ export function readBaselineSecretsValue(baselinePath = BASELINE_PATH) {
  * Detecta se o binário `gitleaks` está disponível no PATH.
  * Usa `which` (Unix) sem interpolação de shell — Hard Rule #13.
  *
+ * O caminho devolvido por `which` precisa ser validado de verdade: no Git Bash
+ * ele devolve um caminho MSYS (`/c/Users/...`), que o Node não consegue
+ * executar (ENOENT). Sem esta validação a varredura de segredos era pulada em
+ * silêncio — o hook aceitava o código 2 como "aviso" e o gate passava sem
+ * escanear nada.
+ *
  * @returns {string|null} Caminho para o binário, ou null se ausente.
  */
 export function findGitleaks() {
+  const runs = (bin) => {
+    try {
+      return spawnSync(bin, ["version"], { encoding: "utf8", timeout: 5_000 });
+    } catch {
+      return null;
+    }
+  };
+
   try {
     const result = spawnSync("which", ["gitleaks"], {
       encoding: "utf8",
       timeout: 5_000,
     });
-    if (result.status === 0) {
-      return result.stdout.trim();
+    const found = result.status === 0 ? result.stdout.trim() : "";
+    if (found) {
+      // Só aceita o caminho se ele realmente executa. Um caminho MSYS falha
+      // aqui, então caímos no nome do PATH ("gitleaks"), que o Node resolve
+      // pelo próprio PATH do processo.
+      const probe = runs(found);
+      if (probe && probe.status === 0) return found;
     }
   } catch {
     // which não disponível
   }
 
-  // Fallback: tentar executar diretamente para verificar ENOENT
-  try {
-    const result = spawnSync("gitleaks", ["version"], {
-      encoding: "utf8",
-      timeout: 5_000,
-    });
-    if (result.error?.code !== "ENOENT") return "gitleaks";
-  } catch {
-    // noop
-  }
+  // Fallback: executar pelo nome, resolvido pelo PATH do processo.
+  const probe = runs("gitleaks");
+  if (probe && probe.error?.code !== "ENOENT" && probe.status === 0) return "gitleaks";
 
   return null;
 }
