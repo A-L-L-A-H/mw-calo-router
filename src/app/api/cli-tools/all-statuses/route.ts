@@ -112,7 +112,7 @@ async function extractEndpointFromConfig(
         return match ? match[1].trim() : null;
       }
       case "pi": {
-        // models.json: providers.<name>.baseUrl. Prefer the OmniRoute entry,
+        // models.json: providers.<name>.baseUrl. Prefer the Calo entry,
         // fall back to the first provider that looks like us.
         const piConfig = config as { providers?: Record<string, { baseUrl?: string }> };
         const providers = piConfig.providers || {};

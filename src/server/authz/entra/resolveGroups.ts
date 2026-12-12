@@ -1,5 +1,5 @@
 /**
- * Entra security group → OmniRoute key group resolution.
+ * Entra security group → Calo key group resolution.
  */
 
 import * as log from "@/sse/utils/logger";

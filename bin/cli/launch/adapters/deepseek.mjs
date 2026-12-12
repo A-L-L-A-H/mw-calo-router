@@ -1,7 +1,7 @@
 // bin/cli/launch/adapters/deepseek.mjs: DeepSeek Harness (`dsh`) launch adapter.
 //
 // `dsh web --patch ${TMP}/omniroute.cordis.yml`: the patch is a YAML list of {id, config} rows
-// (applied last, wins over bundle/profile/home layers) carrying the OmniRoute provider and the
+// (applied last, wins over bundle/profile/home layers) carrying the Calo provider and the
 // default model. The key travels only as the env var OMNIROUTER_DSH_API_KEY (apiKeyEnv).
 //
 // Deviations / open items:
@@ -96,7 +96,7 @@ function plan(ctx) {
       config: {
         providers: {
           [PROVIDER_ID]: {
-            displayName: "OmniRoute",
+            displayName: "Calo",
             api: "openai-completions",
             baseURL: ensureV1(ctx.gateway.rootUrl),
             apiKeyEnv: KEY_ENV,

@@ -809,9 +809,9 @@ async function handleAdmittedChat(
   // guards, token-budget checks, provider translation) treats it exactly
   // like an ordinary full-history request. This works regardless of
   // whether the eventually-selected upstream provider itself understands
-  // Responses-API state -- OmniRoute always forwards the full reconstructed
+  // Responses-API state -- Calo always forwards the full reconstructed
   // history upstream, exactly as it does today for a non-continued request.
-  // Client<->OmniRoute traffic shrinks to the new delta; OmniRoute<->
+  // Client<->Calo traffic shrinks to the new delta; Calo<->
   // provider traffic is unchanged. See src/lib/db/responsesContinuationStore.ts.
   //
   // Skipped entirely when the operator has set responsesPreviousResponseIdMode
@@ -2175,7 +2175,7 @@ async function handleSingleModelChat(
 
         const breakerFailureStatus = Number(lastStatus);
         // lastError is a string here — check for the proxy_unreachable tag embedded by
-        // tagProxyUnreachable (proxyFetch.ts) and OmniRoute's own queue timeouts. Both mean
+        // tagProxyUnreachable (proxyFetch.ts) and Calo's own queue timeouts. Both mean
         // we never reached the provider, so they must not trip the provider breaker.
         const isNetworkError =
           typeof lastError === "string" &&

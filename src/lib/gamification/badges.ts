@@ -1,5 +1,5 @@
 /**
- * Badge Definitions & Evaluation Engine for OmniRoute Gamification
+ * Badge Definitions & Evaluation Engine for Calo Gamification
  *
  * Defines 20+ built-in badges across 5 categories and evaluates unlock
  * criteria against user activity. All DB access goes through dynamic imports
@@ -164,7 +164,7 @@ export const BUILTIN_BADGES: Omit<BadgeDefinition, "createdAt">[] = [
   {
     id: "radar-supporter",
     name: "Radar Supporter",
-    description: "Verified a live OmniRoute Radar supporter feed",
+    description: "Verified a live Calo Radar supporter feed",
     icon: "radar",
     category: "contribution",
     rarity: "rare",

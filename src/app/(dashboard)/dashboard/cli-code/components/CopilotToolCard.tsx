@@ -160,7 +160,7 @@ export default function CopilotToolCard({
     }));
 
     const config = {
-      name: "OmniRoute",
+      name: "Calo",
       vendor: "azure",
       apiKey: `\${input:chat.lm.secret.omniroute}`,
       models,

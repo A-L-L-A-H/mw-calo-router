@@ -1,12 +1,12 @@
 /**
- * omniroute setup-whycodes — configure WhyCodes for OmniRoute.
+ * omniroute setup-whycodes — configure WhyCodes for Calo.
  *
  * WhyCodes is a broad-purpose autonomous CLI agent. Custom OpenAI-compatible
  * providers live in config.toml under `[providers.<name>]` with `base_url`
  * (bare `/v1` is accepted) and `api_key`. The Chat Completions client posts
  * to `{base}/chat/completions`.
  *
- * This writes the WhyCodes side (not OmniRoute):
+ * This writes the WhyCodes side (not Calo):
  *   [providers.omniroute] + optional [default_model]
  *
  * Remote-aware; `--dry-run` prints TOML without writing; the printed recipe
@@ -88,7 +88,7 @@ function tomlString(value) {
   return JSON.stringify(String(value));
 }
 
-/** Render the OmniRoute provider + optional default model as TOML (no merge). */
+/** Render the Calo provider + optional default model as TOML (no merge). */
 export function buildWhyCodesToml({ baseUrl, model }) {
   const lines = [
     `[providers.${PROVIDER_ID}]`,
@@ -149,7 +149,7 @@ export async function runSetupWhyCodesCommand(opts = {}) {
   });
   if (guard !== 0) return guard;
 
-  printHeading("OmniRoute → WhyCodes (openai-compatible)");
+  printHeading("Calo → WhyCodes (openai-compatible)");
   printInfo(`base_url: ${baseUrl}   (with /v1 — WhyCodes posts /chat/completions)`);
 
   let model = opts.model;
@@ -208,11 +208,11 @@ export function registerSetupWhyCodes(program) {
   program
     .command("setup-whycodes")
     .description(
-      "Configure WhyCodes for OmniRoute: write config.toml [providers.omniroute] + default model"
+      "Configure WhyCodes for Calo: write config.toml [providers.omniroute] + default model"
     )
-    .option("--port <port>", "Local OmniRoute port (ignored when --remote is set)", "20128")
-    .option("--remote <url>", "Remote OmniRoute URL, e.g. http://192.168.0.15:20128")
-    .option("--api-key <key>", "OmniRoute API key (defaults to OMNIROUTE_API_KEY env var)")
+    .option("--port <port>", "Local Calo port (ignored when --remote is set)", "20128")
+    .option("--remote <url>", "Remote Calo URL, e.g. http://192.168.0.15:20128")
+    .option("--api-key <key>", "Calo API key (defaults to OMNIROUTE_API_KEY env var)")
     .option("--model <id>", "Model id for WhyCodes (required unless picked interactively)")
     .option("--config-path <path>", "config.toml path (default: $WHYCODES_HOME or ~/.whycodes)")
     .option("--yes", "Non-interactive: do not prompt (requires --model)")

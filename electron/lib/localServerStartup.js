@@ -1,5 +1,5 @@
 /**
- * localServerStartup.js — start the embedded OmniRoute server on the next free port.
+ * localServerStartup.js — start the embedded Calo server on the next free port.
  *
  * The desktop shell asks the embedded server for its default port (20128). When that port is
  * taken, the opt-in flow below tries the next five (20129 to 20133), one at a time, and only
@@ -287,31 +287,31 @@ function runEmbeddedAttempt(attempt) {
  * @returns {{ title: string, message: string }}
  */
 function describeStartupFailure(result, requestedPort) {
-  const title = "OmniRoute could not start its local server";
+  const title = "Calo could not start its local server";
   const lastPort = Math.min(requestedPort + PORT_FALLBACK_SPAN, MAX_PORT);
   if (result.kind === "bind-error" && result.code === "EADDRINUSE") {
     return {
       title,
-      message: `Ports ${requestedPort} to ${lastPort} are all in use by other programs. Close one of them and start OmniRoute again.`,
+      message: `Ports ${requestedPort} to ${lastPort} are all in use by other programs. Close one of them and start Calo again.`,
     };
   }
   if (result.kind === "bind-error" && result.code === "EACCES") {
     return {
       title,
-      message: `The system does not allow OmniRoute to listen on port ${requestedPort}. Check your security software or permissions and start OmniRoute again.`,
+      message: `The system does not allow Calo to listen on port ${requestedPort}. Check your security software or permissions and start Calo again.`,
     };
   }
   if (result.kind === "bind-error") {
     return {
       title,
-      message: `OmniRoute could not listen on port ${requestedPort} (${result.code}).`,
+      message: `Calo could not listen on port ${requestedPort} (${result.code}).`,
     };
   }
   if (result.kind === "failed" && result.reason === "cleanup") {
     return {
       title,
       message:
-        "A previous OmniRoute server process did not exit during cleanup, so no new one was started. Quit it from your system task manager and start OmniRoute again.",
+        "A previous Calo server process did not exit during cleanup, so no new one was started. Quit it from your system task manager and start Calo again.",
     };
   }
   const detail = result.kind === "failed" ? result.reason : "unknown";

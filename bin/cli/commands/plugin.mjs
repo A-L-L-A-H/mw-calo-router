@@ -21,7 +21,7 @@ const HOST_RANGE = `>=${HOST_MAJOR}.0.0`;
 const TEMPLATE_INDEX = `export const meta = {
   name: "PLUGIN_NAME",
   version: "0.1.0",
-  description: "OmniRoute plugin",
+  description: "Calo plugin",
   omnirouteApi: "HOST_RANGE",
 };
 
@@ -201,7 +201,7 @@ export function registerPlugin(program) {
             version: "0.1.0",
             type: "module",
             main: "index.mjs",
-            description: `OmniRoute CLI plugin: ${safeName}`,
+            description: `Calo CLI plugin: ${safeName}`,
             engines: { omniroute: HOST_RANGE },
             keywords: ["omniroute-plugin", "omniroute-cmd"],
           },
@@ -215,7 +215,7 @@ export function registerPlugin(program) {
       );
       writeFileSync(
         join(dir, "README.md"),
-        `# omniroute-cmd-${safeName}\n\nAn OmniRoute CLI plugin.\n\n## Install\n\n\`\`\`bash\nomniroute plugin install ${safeName}\n\`\`\`\n`
+        `# omniroute-cmd-${safeName}\n\nAn Calo CLI plugin.\n\n## Install\n\n\`\`\`bash\nomniroute plugin install ${safeName}\n\`\`\`\n`
       );
       process.stdout.write(`✓ Scaffolded: ${dir}\n`);
       process.stdout.write(`  Run: cd ${dir} && omniroute plugin install .\n`);

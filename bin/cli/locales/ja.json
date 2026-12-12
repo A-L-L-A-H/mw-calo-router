@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "エラー: {message}",
-    "serverOffline": "OmniRouteサーバーはオフラインです。起動: omniroute serve",
-    "authRequired": "認証が必要です。OMNIROUTE_API_KEYを設定するか実行してください: omniroute setup",
+    "serverOffline": "Caloサーバーはオフラインです。起動: omniroute serve",
+    "authRequired": "認証が必要です。CALO_API_KEYを設定するか実行してください: omniroute setup",
     "rateLimited": "リクエスト制限を超えました。{seconds}秒後に再試行してください。",
     "timeout": "{ms}ms後にリクエストがタイムアウトしました。",
     "success": "完了。",
@@ -14,10 +14,10 @@
     "jsonOpt": "JSON形式で出力",
     "yesOpt": "確認をスキップ",
     "positiveIntegerRequired": "制限は正の整数である必要があります。",
-    "starHint": "★ OmniRouteは無料です。役に立った場合は、スターを付けると他の人が見つけやすくなります: {url}"
+    "starHint": "★ Caloは無料です。役に立った場合は、スターを付けると他の人が見つけやすくなります: {url}"
   },
   "setup": {
-    "title": "OmniRoute セットアップ",
+    "title": "Calo セットアップ",
     "passwordPrompt": "管理者パスワード",
     "providerPrompt": "デフォルトプロバイダー（スキップする場合は空欄）",
     "done": "セットアップが完了しました",
@@ -32,7 +32,7 @@
     "opencode": "OpenCode 用の同梱 @omniroute/opencode-plugin をインストールして設定"
   },
   "doctor": {
-    "title": "OmniRoute 診断",
+    "title": "Calo 診断",
     "dbOk": "データベース: 正常（{path}）",
     "dbMissing": "データベース: 初期化されていません — `omniroute setup` を実行してください",
     "portOk": "ポート {port}: 使用可能",
@@ -84,7 +84,7 @@
       "providerOpt": "プロバイダー名で絞り込む",
       "header": "ID         プロバイダー   名前                     有効期限の状態  テスト状態  クールダウン期限",
       "noData": "利用可能なプロバイダー接続データがありません。",
-      "requiresServer": "providers status を実行するには、OmniRoute サーバーが稼働している必要があります。"
+      "requiresServer": "providers status を実行するには、Calo サーバーが稼働している必要があります。"
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "プロバイダーの API キーを追加または更新する",
     "listDescription": "設定済みのすべての API キーを一覧表示する",
     "removeDescription": "プロバイダーの API キーを削除する",
-    "regenerateDescription": "OmniRoute API キーを再生成する",
-    "revokeDescription": "OmniRoute API キーを失効させる",
+    "regenerateDescription": "Calo API キーを再生成する",
+    "revokeDescription": "Calo API キーを失効させる",
     "revealDescription": "マスクされていない API キーの値を表示する",
     "usageDescription": "API キーの最近の使用状況を表示する",
     "usageLimitOpt": "最近のリクエスト数",
@@ -239,7 +239,7 @@
     "noCombo": "一致するコンボが見つかりません。次のコマンドで設定してください: omniroute combo create"
   },
   "chat": {
-    "description": "OmniRoute に単発のチャットプロンプトを送信",
+    "description": "Calo に単発のチャットプロンプトを送信",
     "file": "ファイルからプロンプトを読み込む",
     "stdin": "標準入力からプロンプトを読み込む",
     "system": "システムプロンプト",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "OmniRoute サーバーを起動（デフォルトのアクション）",
-    "starting": "ポート {port} で OmniRoute サーバーを起動しています...",
+    "description": "Calo サーバーを起動（デフォルトのアクション）",
+    "starting": "ポート {port} で Calo サーバーを起動しています...",
     "ready": "http://localhost:{port} で準備完了",
     "stopping": "サーバーを停止しています（PID {pid}）...",
     "stopped": "サーバーを停止しました。",
@@ -270,16 +270,16 @@
     "log": "サーバーログをインラインで表示",
     "no_recovery": "クラッシュ時の自動再起動を無効化（デバッグモード）",
     "max_restarts": "断念するまでの30秒以内のクラッシュ再起動上限回数（デフォルト: 2）",
-    "headless": "プロキシエンジンのみを実行: ダッシュボード無効 (404)、オプションのサブシステムをスキップ (OMNIROUTE_HEADLESS=1 を設定)",
+    "headless": "プロキシエンジンのみを実行: ダッシュボード無効 (404)、オプションのサブシステムをスキップ (CALO_HEADLESS=1 を設定)",
     "tray": "システムトレイで起動（デスクトップ版のみ、オプトイン）",
     "no_tray": "システムトレイアイコンを無効化",
-    "ready_timeout": "準備状況プローブのタイムアウト（ミリ秒、OMNIROUTE_READY_TIMEOUT_MS でも設定可能、デフォルト: 60000）",
-    "tls_cert": "HTTPS の提供に使用する TLS 証明書（PEM）へのパス（OMNIROUTE_TLS_CERT でも設定可能）",
-    "tls_key": "HTTPS の提供に使用する TLS 秘密鍵（PEM）へのパス（OMNIROUTE_TLS_KEY でも設定可能）"
+    "ready_timeout": "準備状況プローブのタイムアウト（ミリ秒、CALO_READY_TIMEOUT_MS でも設定可能、デフォルト: 60000）",
+    "tls_cert": "HTTPS の提供に使用する TLS 証明書（PEM）へのパス（CALO_TLS_CERT でも設定可能）",
+    "tls_key": "HTTPS の提供に使用する TLS 秘密鍵（PEM）へのパス（CALO_TLS_KEY でも設定可能）"
   },
   "backup": {
     "title": "バックアップ",
-    "description": "OmniRoute データのバックアップを作成",
+    "description": "Calo データのバックアップを作成",
     "creating": "バックアップを作成しています...",
     "done": "バックアップを {path} に保存しました",
     "noFiles": "バックアップするファイルがありません（データベースが初期化されていません）",
@@ -291,7 +291,7 @@
     "noBackups": "バックアップが見つかりません。",
     "notFound": "バックアップが見つかりません: {name}",
     "confirmRestore": "現在のデータを {ts} のバックアップで上書きしますか？",
-    "createDescription": "OmniRoute データのバックアップを作成",
+    "createDescription": "Calo データのバックアップを作成",
     "nameOpt": "カスタムバックアップ名",
     "cloudOpt": "バックアップをクラウドストレージにアップロード",
     "encryptOpt": "AES-256-GCM でバックアップを暗号化",
@@ -336,7 +336,7 @@
     "clearFailed": "キャッシュのクリアに失敗しました。"
   },
   "redis": {
-    "description": "OmniRouteのキャッシュとクォータ追跡用に、ローカルRedisコンテナー（PodmanまたはDocker）をワンクリックで起動"
+    "description": "Caloのキャッシュとクォータ追跡用に、ローカルRedisコンテナー（PodmanまたはDocker）をワンクリックで起動"
   },
   "test": {
     "description": "プロバイダー接続をテスト",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "OmniRouteの認可ポリシーを管理",
+    "description": "Caloの認可ポリシーを管理",
     "list": {
       "description": "ポリシーを一覧表示",
       "kind": "種別（allow|deny|rate-limit|cost-cap）でフィルタリング",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "OmniRouteの圧縮パイプラインを設定および確認",
+    "description": "Caloの圧縮パイプラインを設定および確認",
     "status": {
       "description": "現在の圧縮ステータスと設定を表示"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "トンネル {type} のURLを更新しますか？（新しいURLが生成されます）"
   },
   "stop": {
-    "description": "OmniRouteサーバーを停止",
+    "description": "Caloサーバーを停止",
     "stopping": "サーバーを停止しています（PID {pid}）...",
     "stopped": "サーバーを停止しました。",
     "notRunning": "実行中のサーバーはありません。",
     "portFallback": "PIDファイルが見つからないため、ポートベースでの停止を試行しています..."
   },
   "restart": {
-    "description": "OmniRouteサーバーを再起動",
-    "restarting": "OmniRouteサーバーを再起動しています..."
+    "description": "Caloサーバーを再起動",
+    "restarting": "Caloサーバーを再起動しています..."
   },
   "dashboard": {
-    "description": "ブラウザーでOmniRouteダッシュボードを開く",
+    "description": "ブラウザーでCaloダッシュボードを開く",
     "opening": "{url} でダッシュボードを開いています",
     "urlOnly": "ブラウザーを開かずにダッシュボードURLを出力",
     "tui": "対話型TUIダッシュボードを開く（ターミナルUI、7タブ）"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "OmniRouteスキルを管理（sandbox、builtin、custom、hybrid、skillssh）",
+    "description": "Caloスキルを管理（sandbox、builtin、custom、hybrid、skillssh）",
     "list": {
       "description": "インストール済みのスキルを一覧表示",
       "type": "タイプで絞り込む（sandbox|custom|builtin|hybrid|skillssh）",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "OmniRouteの会話メモリ（FTS5 + vector）を管理",
+    "description": "Caloの会話メモリ（FTS5 + vector）を管理",
     "search": {
       "description": "セマンティッククエリでメモリエントリを検索",
       "type": "メモリタイプでフィルタリング（user|feedback|project|reference）",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "OmniRouteのWebhookを管理",
+    "description": "CaloのWebhookを管理",
     "events": {
       "description": "利用可能なすべてのWebhookイベントタイプを一覧表示"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — 自動フォールバック付きスマートAIルーター",
+    "description": "Calo — 自動フォールバック付きスマートAIルーター",
     "version": "バージョンを表示して終了",
     "output": "出力形式 (table, json, jsonl, csv)",
     "quiet": "重要でない出力を抑制",
     "no_color": "カラー出力を無効化",
     "timeout": "HTTPリクエストタイムアウト（ミリ秒）",
-    "api_key": "OmniRouteサーバーのAPIキー",
-    "base_url": "OmniRouteサーバーのベースURL",
+    "api_key": "CaloサーバーのAPIキー",
+    "base_url": "CaloサーバーのベースURL",
     "context": "このコマンドで使用するサーバーコンテキスト/プロファイル",
-    "lang": "CLI表示言語を設定（OMNIROUTE_LANGを上書き）"
+    "lang": "CLI表示言語を設定（CALO_LANGを上書き）"
   },
   "files": {
     "description": "ファイルを管理（アップロード、一覧表示、取得、ダウンロード、削除）",
@@ -963,18 +963,18 @@
       "prompt": "GitHubでロックを解除します。 {verificationUri}に{userCode}と入力します。",
       "unlocked": "@{login}としてロック解除されました。星をありがとう。",
       "unlockedStatus": "レーダーのロックが解除されました。",
-      "locked": "レーダーはロックされています。オムニルート レーダー スターを実行してロックを解除します。",
+      "locked": "レーダーはロックされています。Calo レーダー スターを実行してロックを解除します。",
       "announced": "レーダーには{enforceAfter}からのGitHubスターが必要です。",
       "notRequired": "現在、レーダーにはGitHubスターは必要ありません。",
       "forgotten": "レーダースターの認証をクリアしました。",
       "not_starred": "あなたのスターはまだ見つかりませんでした。リポジトリにスターを付けて、再度確認します。",
-      "recheckHint": "https://github.com/cheaper-inference/OmniRoute,にアクセスしてから、オムニルート レーダー スター--recheckを実行します。",
+      "recheckHint": "https://github.com/cheaper-inference/Calo,にアクセスしてから、Calo レーダー スター--recheckを実行します。",
       "expired": "GitHub認証の有効期限が切れました。コマンドを再度実行します。",
       "denied": "GitHub承認が拒否されました。",
       "tryLater": "レーダースターの検証は一時的に利用できなくなります。後でもう一度試してください。",
-      "tokenInvalid": "オムニルートレーダースターでGitHub再度認可します。",
+      "tokenInvalid": "CaloレーダースターでGitHub再度認可します。",
       "notConfigured": "GitHubログインがローカル サーバーに設定されていません。",
-      "loginRequired": "オムニルート レーダー スターを実行してGitHubを承認します。",
+      "loginRequired": "Calo レーダー スターを実行してGitHubを承認します。",
       "conflictingOptions": "--status、 --forget、または--recheckのいずれか 1 つだけを選択します。",
       "error": "レーダースターのロック解除を完了できませんでした。"
     }
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "OmniRoute OpenAPI 仕様にアクセスしてテスト",
+    "description": "Calo OpenAPI 仕様にアクセスしてテスト",
     "dump": {
       "description": "OpenAPI 仕様を stdout またはファイルに出力",
       "format": "出力形式: yaml|json（デフォルト: yaml）",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "特定のOmniRouteダッシュボードページをブラウザーで開く",
+    "description": "特定のCaloダッシュボードページをブラウザーで開く",
     "url": "URLのみを表示し、ブラウザーは開かない"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "OmniRouteインスタンス間で設定を同期",
+    "description": "Caloインスタンス間で設定を同期",
     "push": {
       "description": "設定をクラウドまたはリモートインスタンスにプッシュ"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "設定をバンドルファイルとしてエクスポート",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "バンドルファイルをインポート",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "OmniRouteコンテナ内で実行され、ターゲットがホストからマウントされていない場合でも構成を書き込みます",
+      "allowContainerWriteOpt": "Caloコンテナ内で実行され、ターゲットがホストからマウントされていない場合でも構成を書き込みます",
       "unknownTool": "不明なツール: {tool}。サポート: {tools}。",
       "unreadable": "{path}: {reason}を読み取れませんでした。何も変わりませんでした。ファイルを修正するか、手動で編集します。",
       "failed": "クライアント構成を更新できませんでした: {reason}"
@@ -1247,11 +1247,11 @@
       "description": "サーバーのコンテキスト/プロファイルを管理（add、use、list、show、remove、rename、export、import）"
     },
     "disconnect": {
-      "description": "OmniRouteを実行せずにクライアントを独自のプロバイダーに戻す (クロード コード、 Codex)",
-      "alreadyDisconnected": "{tool}はOmniRouteに接続されていません。何も変えることはありません。",
-      "done": "{tool} OmniRouteから切断しました。更新: {files}",
-      "noBaseline": "OmniRouteより前のバックアップが見つからなかったため、 OmniRoute設定は復元されずに削除されました。",
-      "direct": "{tool} 、独自のサインイン キーまたはプロバイダー キーを直接使用するようになりました。そのリクエストはOmniRouteの予算、主要なポリシー、リクエスト ログをスキップし、プロバイダー アカウントに請求されます。",
+      "description": "Caloを実行せずにクライアントを独自のプロバイダーに戻す (クロード コード、 Codex)",
+      "alreadyDisconnected": "{tool}はCaloに接続されていません。何も変えることはありません。",
+      "done": "{tool} Caloから切断しました。更新: {files}",
+      "noBaseline": "Caloより前のバックアップが見つからなかったため、 Calo設定は復元されずに削除されました。",
+      "direct": "{tool} 、独自のサインイン キーまたはプロバイダー キーを直接使用するようになりました。そのリクエストはCaloの予算、主要なポリシー、リクエスト ログをスキップし、プロバイダー アカウントに請求されます。",
       "reconnectHint": "元に戻すには、omniroute config reconnect {tool}を実行します。"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "言語コードが必要です。利用可能なコードを確認するには 'omniroute config lang list' を実行してください。",
       "unknown": "不明な言語コード: {code}。利用可能なコードを確認するには 'omniroute config lang list' を実行してください。",
       "alreadySet": "言語はすでに {code} に設定されています。",
-      "envHint": "ヒント: 環境変数に OMNIROUTE_LANG={code} を設定することもできます。"
+      "envHint": "ヒント: 環境変数に CALO_LANG={code} を設定することもできます。"
     },
     "reconnect": {
-      "description": "接続中に保存された設定を使用して、クライアントをOmniRouteに戻します ( OmniRouteが停止した状態でも動作します)。",
-      "alreadyConnected": "{tool}はすでにOmniRouteに接続されています。何も変えることはありません。",
-      "noSnapshot": "OmniRouteに接続されている{tool}のバックアップが見つかりませんでした。ダッシュボード (CLIコード) から、またはomniroute config set {toolId}を使用して再度接続します。",
-      "done": "{createdAt}に保存された設定を使用して{tool}をOmniRouteに再接続しました。更新: {files}",
-      "missingKey": "{tool}に保存されたOmniRouteキーが見つかりませんでした。使用する前に、 OPENAI_API_KEY OmniRoute APIキーに設定します。",
-      "startHint": "クライアントを使用する前にOmniRoute開始します。クライアントのリクエストは、ゲートウェイに到達できるまで失敗します。"
+      "description": "接続中に保存された設定を使用して、クライアントをCaloに戻します ( Caloが停止した状態でも動作します)。",
+      "alreadyConnected": "{tool}はすでにCaloに接続されています。何も変えることはありません。",
+      "noSnapshot": "Caloに接続されている{tool}のバックアップが見つかりませんでした。ダッシュボード (CLIコード) から、またはomniroute config set {toolId}を使用して再度接続します。",
+      "done": "{createdAt}に保存された設定を使用して{tool}をCaloに再接続しました。更新: {files}",
+      "missingKey": "{tool}に保存されたCaloキーが見つかりませんでした。使用する前に、 OPENAI_API_KEY Calo APIキーに設定します。",
+      "startHint": "クライアントを使用する前にCalo開始します。クライアントのリクエストは、ゲートウェイに到達できるまで失敗します。"
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "レベル（error,warn,info）でフィルタリング — カンマ区切り",
     "lines": "取得する行数",
     "timeout": "接続タイムアウト（ミリ秒）",
-    "baseUrl": "OmniRoute API のベース URL",
+    "baseUrl": "Calo API のベース URL",
     "requestId": "リクエスト ID でフィルタリング",
     "apiKey": "API キーでフィルタリング",
     "combo": "コンボ名でフィルタリング",
@@ -1306,10 +1306,10 @@
     "description": "システムトレイアイコンを制御します",
     "show": "トレイアイコンを表示します（サーバーが --tray オプション付きで実行されている場合）",
     "hide": "トレイアイコンを非表示にします",
-    "quit": "トレイから OmniRoute を終了します"
+    "quit": "トレイから Calo を終了します"
   },
   "autostart": {
-    "description": "起動時の OmniRoute の自動起動を管理します（Linux: systemd ユーザーサービス）",
+    "description": "起動時の Calo の自動起動を管理します（Linux: systemd ユーザーサービス）",
     "enable": "起動時の自動起動を有効にします",
     "disable": "起動時の自動起動を無効にします",
     "toggle": "起動時の自動起動を切り替えます",
@@ -1349,21 +1349,21 @@
     "scaffold": "新しいプラグインのボイラープレートを生成"
   },
   "launch": {
-    "description": "OmniRouteを対象にAIコーディングツールを起動: omniroute launch <tool>（ツール名が指定されていない場合はClaude Code）",
+    "description": "Caloを対象にAIコーディングツールを起動: omniroute launch <tool>（ツール名が指定されていない場合はClaude Code）",
     "token": "Claudeクライアントが送信するトークン（ANTHROPIC_AUTH_TOKEN）",
-    "notRunning": "ポート{port}でOmniRouteに接続できません。'omniroute serve'で起動してください。",
+    "notRunning": "ポート{port}でCaloに接続できません。'omniroute serve'で起動してください。",
     "notFound": "'claude' CLIがPATHに見つかりません。",
-    "toolsHelp": "コーディング ツールを起動します (ゲートウェイ、接続されているプロバイダーからのモデル リストを自動起動します): オムニルート起動<tool> [オプション] [-- toolArgs...] オムニルート起動--listリスト 起動可能なツール オムニルート起動<tool> --helpツール起動のオプション (--model、 --all-models、...) ツール名を指定しないと、起動は上記のオプションでクロード コードを開始します (非推奨)。",
-    "gatewayDescription": "オムニルートの起動が開始されたゲートウェイを検査または制御する"
+    "toolsHelp": "コーディング ツールを起動します (ゲートウェイ、接続されているプロバイダーからのモデル リストを自動起動します): Calo起動<tool> [オプション] [-- toolArgs...] Calo起動--listリスト 起動可能なツール Calo起動<tool> --helpツール起動のオプション (--model、 --all-models、...) ツール名を指定しないと、起動は上記のオプションでクロード コードを開始します (非推奨)。",
+    "gatewayDescription": "Caloの起動が開始されたゲートウェイを検査または制御する"
   },
   "run": {
-    "description": "OmniRoute経由でサポート対象のCLIを起動"
+    "description": "Calo経由でサポート対象のCLIを起動"
   },
   "setupClaude": {
-    "description": "OmniRouteモデルカタログから~/.claude/profiles用のClaude Codeプロファイルを生成"
+    "description": "Caloモデルカタログから~/.claude/profiles用のClaude Codeプロファイルを生成"
   },
   "connect": {
-    "description": "リモートOmniRouteサーバーに接続してリモートモードに移行"
+    "description": "リモートCaloサーバーに接続してリモートモードに移行"
   },
   "tokens": {
     "description": "スコープ付きCLIアクセストークンを管理（リモートモード）"
@@ -1372,10 +1372,10 @@
     "description": "アクティブなサーバーからプロバイダーとモデルを選択し、サポート対象のローカルCLIを設定"
   },
   "launchCodex": {
-    "description": "OmniRouteを参照するCodex CLIを起動（ローカルまたはリモートVPS）"
+    "description": "Caloを参照するCodex CLIを起動（ローカルまたはリモートVPS）"
   },
   "setupCodex": {
-    "description": "OmniRouteのライブモデルカタログから~/.codexプロファイルファイルを生成"
+    "description": "Caloのライブモデルカタログから~/.codexプロファイルファイルを生成"
   },
   "packs": {
     "description": "オプションのランタイムパック（ML／ブラウザー自動化）を管理",
@@ -1388,7 +1388,7 @@
     "errUnknown": "不明なパック：{name}",
     "errNoIndex": "パックインデックスが見つかりません。パックのペイロードを格納したディレクトリを--source <dir>で指定してください（デスクトップバンドルではアプリの隣に同梱されています）",
     "installed": "パック「{name}」を{dir}にインストールし、検証しました",
-    "restartHint": "ランタイムがパックを認識するように、OmniRouteサーバー（またはデスクトップアプリ）を再起動してください",
+    "restartHint": "ランタイムがパックを認識するように、Caloサーバー（またはデスクトップアプリ）を再起動してください",
     "removed": "パック「{name}」を削除しました",
     "notInstalled": "パック「{name}」はインストールされていません",
     "verifyOk": "インストール済みのすべてのパックを検証しました",

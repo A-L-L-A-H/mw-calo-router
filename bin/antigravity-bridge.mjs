@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
- * OmniRoute Antigravity Bridge Proxy
+ * Calo Antigravity Bridge Proxy
  *
  * Intercepts Antigravity CLI and IDE requests:
  * - Directs Gemini 3.8 models directly to Google backend (100% native, untouched).
- * - Directs other models (Claude Sonnet 4.5/4.6, Opus, Gemini 3.7, GPT-OSS, etc.) to OmniRoute /v1/antigravity.
+ * - Directs other models (Claude Sonnet 4.5/4.6, Opus, Gemini 3.7, GPT-OSS, etc.) to Calo /v1/antigravity.
  * - Passes all non-model Google requests (auth, onboarding, telemetry) directly to Google backend.
  * - Transparently forwards all other non-target internet traffic.
  */
@@ -96,7 +96,7 @@ function extractModel(body, url) {
 }
 
 const MODEL_ROUTING_MAP = {
-  // Official OmniRoute Auto Groups
+  // Official Calo Auto Groups
   "auto/best-fast": "groq/openai/gpt-oss-120b",
   "auto/best-coding": "mistral/mistral-large-4",
   "auto/best-reasoning": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
@@ -115,22 +115,22 @@ const MODEL_ROUTING_MAP = {
   "auto/gemma": "groq/qwen/qwen3.8-27b",
 
   // Human-readable Display Names (in case CLI sends displayName in envelope)
-  "Auto: Best Fast (OmniRoute)": "groq/openai/gpt-oss-120b",
-  "Auto: Best Coding (OmniRoute)": "mistral/mistral-large-4",
-  "Auto: Best Reasoning (OmniRoute)": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
-  "Auto: Best Free (OmniRoute)": "groq/qwen/qwen3.8-27b",
-  "Auto: Best Vision (OmniRoute)": "nvidia/meta/llama-3.2-90b-vision-instruct",
-  "Auto: Coding Pro (OmniRoute)": "mistral/mistral-large-4",
-  "Auto: Coding Fast (OmniRoute)": "groq/openai/gpt-oss-120b",
-  "Auto: Coding Free (OmniRoute)": "groq/qwen/qwen3.8-27b",
-  "Auto: Coding Reliable (OmniRoute)": "mistral/mistral-large-4",
-  "Auto: Reasoning Pro (OmniRoute)": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
-  "Auto: Smart (OmniRoute)": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
-  "Auto: Claude Sonnet (OmniRoute)": "mistral/mistral-large-4",
-  "Auto: Claude Opus (OmniRoute)": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
-  "Auto: Gemini (OmniRoute)": "gemini/gemini-2.5-flash",
-  "Auto: Llama (OmniRoute)": "groq/openai/gpt-oss-120b",
-  "Auto: Gemma (OmniRoute)": "groq/qwen/qwen3.8-27b",
+  "Auto: Best Fast (Calo)": "groq/openai/gpt-oss-120b",
+  "Auto: Best Coding (Calo)": "mistral/mistral-large-4",
+  "Auto: Best Reasoning (Calo)": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "Auto: Best Free (Calo)": "groq/qwen/qwen3.8-27b",
+  "Auto: Best Vision (Calo)": "nvidia/meta/llama-3.2-90b-vision-instruct",
+  "Auto: Coding Pro (Calo)": "mistral/mistral-large-4",
+  "Auto: Coding Fast (Calo)": "groq/openai/gpt-oss-120b",
+  "Auto: Coding Free (Calo)": "groq/qwen/qwen3.8-27b",
+  "Auto: Coding Reliable (Calo)": "mistral/mistral-large-4",
+  "Auto: Reasoning Pro (Calo)": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "Auto: Smart (Calo)": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "Auto: Claude Sonnet (Calo)": "mistral/mistral-large-4",
+  "Auto: Claude Opus (Calo)": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "Auto: Gemini (Calo)": "gemini/gemini-2.5-flash",
+  "Auto: Llama (Calo)": "groq/openai/gpt-oss-120b",
+  "Auto: Gemma (Calo)": "groq/qwen/qwen3.8-27b",
 
   // Fail-safe self-healing for dead/retired models
   // #21894: Mistral retires Codestral 25.08 on 2026-12-31 with no replacement.
@@ -170,85 +170,85 @@ function resolveTargetModel(model) {
 const OMNIROUTE_BUILTIN_GROUPS = [
   {
     id: "auto/best-coding",
-    displayName: "Auto: Best Coding (OmniRoute)",
+    displayName: "Auto: Best Coding (Calo)",
     descriptionText:
-      "OmniRoute dynamic routing to the highest benchmark coding model available (Mistral Codestral)",
+      "Calo dynamic routing to the highest benchmark coding model available (Mistral Codestral)",
   },
   {
     id: "auto/best-reasoning",
-    displayName: "Auto: Best Reasoning (OmniRoute)",
+    displayName: "Auto: Best Reasoning (Calo)",
     descriptionText:
-      "OmniRoute dynamic routing to the highest benchmark reasoning model available (Nemotron 3 Super 120B)",
+      "Calo dynamic routing to the highest benchmark reasoning model available (Nemotron 3 Super 120B)",
   },
   {
     id: "auto/best-fast",
-    displayName: "Auto: Best Fast (OmniRoute)",
-    descriptionText: "OmniRoute sub-second lowest latency high-throughput model (Groq LPUs)",
+    displayName: "Auto: Best Fast (Calo)",
+    descriptionText: "Calo sub-second lowest latency high-throughput model (Groq LPUs)",
   },
   {
     id: "auto/best-vision",
-    displayName: "Auto: Best Vision (OmniRoute)",
-    descriptionText: "OmniRoute multimodal & computer vision routing",
+    displayName: "Auto: Best Vision (Calo)",
+    descriptionText: "Calo multimodal & computer vision routing",
   },
   {
     id: "auto/best-free",
-    displayName: "Auto: Best Free (OmniRoute)",
-    descriptionText: "OmniRoute 100% unmetered free tier model routing (Qwen 3.8 27B)",
+    displayName: "Auto: Best Free (Calo)",
+    descriptionText: "Calo 100% unmetered free tier model routing (Qwen 3.8 27B)",
   },
   {
     id: "auto/coding:pro",
-    displayName: "Auto: Coding Pro (OmniRoute)",
-    descriptionText: "OmniRoute frontier pro-tier coding model (Codestral)",
+    displayName: "Auto: Coding Pro (Calo)",
+    descriptionText: "Calo frontier pro-tier coding model (Codestral)",
   },
   {
     id: "auto/coding:fast",
-    displayName: "Auto: Coding Fast (OmniRoute)",
-    descriptionText: "OmniRoute fast sub-second daily coding model (Groq 120B)",
+    displayName: "Auto: Coding Fast (Calo)",
+    descriptionText: "Calo fast sub-second daily coding model (Groq 120B)",
   },
   {
     id: "auto/coding:free",
-    displayName: "Auto: Coding Free (OmniRoute)",
-    descriptionText: "OmniRoute zero-cost free coding model",
+    displayName: "Auto: Coding Free (Calo)",
+    descriptionText: "Calo zero-cost free coding model",
   },
   {
     id: "auto/coding:reliable",
-    displayName: "Auto: Coding Reliable (OmniRoute)",
-    descriptionText: "OmniRoute maximum uptime and reliability coding model",
+    displayName: "Auto: Coding Reliable (Calo)",
+    descriptionText: "Calo maximum uptime and reliability coding model",
   },
   {
     id: "auto/reasoning:pro",
-    displayName: "Auto: Reasoning Pro (OmniRoute)",
-    descriptionText: "OmniRoute deep reasoning frontier model",
+    displayName: "Auto: Reasoning Pro (Calo)",
+    descriptionText: "Calo deep reasoning frontier model",
   },
   {
     id: "auto/smart",
-    displayName: "Auto: Smart (OmniRoute)",
-    descriptionText: "OmniRoute highest intelligence general-purpose model",
+    displayName: "Auto: Smart (Calo)",
+    descriptionText: "Calo highest intelligence general-purpose model",
   },
   {
     id: "auto/claude-sonnet",
-    displayName: "Auto: Claude Sonnet (OmniRoute)",
-    descriptionText: "OmniRoute automated routing across Claude Sonnet providers",
+    displayName: "Auto: Claude Sonnet (Calo)",
+    descriptionText: "Calo automated routing across Claude Sonnet providers",
   },
   {
     id: "auto/claude-opus",
-    displayName: "Auto: Claude Opus (OmniRoute)",
-    descriptionText: "OmniRoute automated routing across Claude Opus providers",
+    displayName: "Auto: Claude Opus (Calo)",
+    descriptionText: "Calo automated routing across Claude Opus providers",
   },
   {
     id: "auto/gemini",
-    displayName: "Auto: Gemini (OmniRoute)",
-    descriptionText: "OmniRoute automated routing across Gemini providers",
+    displayName: "Auto: Gemini (Calo)",
+    descriptionText: "Calo automated routing across Gemini providers",
   },
   {
     id: "auto/llama",
-    displayName: "Auto: Llama (OmniRoute)",
-    descriptionText: "OmniRoute automated routing across Llama providers",
+    displayName: "Auto: Llama (Calo)",
+    descriptionText: "Calo automated routing across Llama providers",
   },
   {
     id: "auto/gemma",
-    displayName: "Auto: Gemma (OmniRoute)",
-    descriptionText: "OmniRoute automated routing across Gemma providers",
+    displayName: "Auto: Gemma (Calo)",
+    descriptionText: "Calo automated routing across Gemma providers",
   },
   // Active, verified provider models
   {
@@ -312,7 +312,7 @@ function shouldInterceptToOmniRoute(model, url) {
     return false;
   }
 
-  // Intercept any OmniRoute auto group, provider model, or mapped alias
+  // Intercept any Calo auto group, provider model, or mapped alias
   const clean = model.replace(/^models\//, "").trim();
   if (
     clean.startsWith("auto/") ||
@@ -353,7 +353,7 @@ const internalApp = http.createServer(async (req, res) => {
   if (shouldIntercept) {
     const resolvedModel = resolveTargetModel(model);
     console.log(
-      `[Bridge] 🔀 INTERCEPTING -> OmniRoute: "${model || "default"}" => "${resolvedModel}" (${url})`
+      `[Bridge] 🔀 INTERCEPTING -> Calo: "${model || "default"}" => "${resolvedModel}" (${url})`
     );
 
     let outgoingBuffer = bodyBuffer;
@@ -366,7 +366,7 @@ const internalApp = http.createServer(async (req, res) => {
       outgoingBuffer = Buffer.from(JSON.stringify(cloned), "utf-8");
     }
 
-    // Forward to OmniRoute /v1/antigravity
+    // Forward to Calo /v1/antigravity
     try {
       const forwardHeaders = {
         "Content-Type": "application/json",
@@ -392,10 +392,10 @@ const internalApp = http.createServer(async (req, res) => {
       upstreamReq.setNoDelay(true);
 
       upstreamReq.on("error", (err) => {
-        console.error(`[Bridge] ❌ Error forwarding to OmniRoute: ${err.message}`);
+        console.error(`[Bridge] ❌ Error forwarding to Calo: ${err.message}`);
         if (!res.headersSent) {
           res.writeHead(502, { "Content-Type": "application/json" });
-          res.end(JSON.stringify({ error: { message: `OmniRoute bridge error: ${err.message}` } }));
+          res.end(JSON.stringify({ error: { message: `Calo bridge error: ${err.message}` } }));
         }
       });
 
@@ -403,7 +403,7 @@ const internalApp = http.createServer(async (req, res) => {
       upstreamReq.end();
       return;
     } catch (err) {
-      console.error(`[Bridge] ❌ Failed to invoke OmniRoute: ${err.message}`);
+      console.error(`[Bridge] ❌ Failed to invoke Calo: ${err.message}`);
     }
   }
 
@@ -437,7 +437,7 @@ const internalApp = http.createServer(async (req, res) => {
           try {
             const data = JSON.parse(respBuffer.toString("utf-8"));
             if (data && data.models) {
-              // Inject OmniRoute built-in auto groups and models
+              // Inject Calo built-in auto groups and models
               const baseTemplate =
                 data.models["claude-sonnet-4-6"] ||
                 data.models["gpt-oss-120b-medium"] ||
@@ -456,7 +456,7 @@ const internalApp = http.createServer(async (req, res) => {
                 injectedIds.push(group.id);
               }
 
-              // Prepend OmniRoute groups to agentModelSorts recommended group
+              // Prepend Calo groups to agentModelSorts recommended group
               if (
                 Array.isArray(data.agentModelSorts) &&
                 data.agentModelSorts[0]?.groups?.[0]?.modelIds
@@ -513,7 +513,7 @@ internalApp.headersTimeout = 66000;
 const proxyServer = http.createServer((req, res) => {
   // Plain HTTP request (non-CONNECT)
   res.writeHead(200, { "Content-Type": "text/plain" });
-  res.end("OmniRoute Antigravity Bridge Proxy Active\n");
+  res.end("Calo Antigravity Bridge Proxy Active\n");
 });
 
 proxyServer.keepAliveTimeout = 65000;
@@ -596,7 +596,7 @@ if (isMain) {
   const certModel =
     tlsProvider.mode === "use-root-ca" ? "root CA, per-host leaf" : "legacy leaf certificate";
   proxyServer.listen(PORT, "127.0.0.1", () => {
-    console.log(`🚀 OmniRoute Antigravity Bridge listening on 127.0.0.1:${PORT}`);
+    console.log(`🚀 Calo Antigravity Bridge listening on 127.0.0.1:${PORT}`);
     console.log(`   Routing non-Gemini 3.8 model traffic -> ${ROUTER_URL}`);
     console.log(`   Preserving Gemini 3.8 native traffic -> Google`);
     console.log(`   TLS: ${certModel} from ${tlsProvider.certDir}`);

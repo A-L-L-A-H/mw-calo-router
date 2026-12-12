@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "Kuskure: {message}",
-    "serverOffline": "Sabar OmniRoute ba ta kan layi. Kunna ta da: omniroute serve",
-    "authRequired": "Ana buƙatar tantancewa. Saita OMNIROUTE_API_KEY ko gudanar da: omniroute setup",
+    "serverOffline": "Sabar Calo ba ta kan layi. Kunna ta da: omniroute serve",
+    "authRequired": "Ana buƙatar tantancewa. Saita CALO_API_KEY ko gudanar da: omniroute setup",
     "rateLimited": "An wuce iyakar buƙatu. Sake gwadawa bayan {seconds}s.",
     "timeout": "Lokacin buƙata ya ƙare bayan {ms}ms.",
     "success": "An gama.",
@@ -14,10 +14,10 @@
     "jsonOpt": "Fitar da sakamako a matsayin JSON",
     "yesOpt": "Tsallake tambayar tabbatarwa",
     "positiveIntegerRequired": "Dole ne iyakar ta zama cikakkiyar lamba wadda ta fi sifili.",
-    "starHint": "★ OmniRoute kyauta ne. Idan ya taimaka, tauraro yana taimaka wa wasu su same shi: {url}"
+    "starHint": "★ Calo kyauta ne. Idan ya taimaka, tauraro yana taimaka wa wasu su same shi: {url}"
   },
   "setup": {
-    "title": "Saitin OmniRoute",
+    "title": "Saitin Calo",
     "passwordPrompt": "Kalmar sirrin mai gudanarwa",
     "providerPrompt": "Mai bayarwa na asali (bar shi babu komai don tsallakewa)",
     "done": "An kammala saiti",
@@ -32,7 +32,7 @@
     "opencode": "Shigar da kuma saita @omniroute/opencode-plugin da aka haɗa don OpenCode"
   },
   "doctor": {
-    "title": "Mai Binciken OmniRoute",
+    "title": "Mai Binciken Calo",
     "dbOk": "Ma'ajiyar bayanai: Lafiya ({path})",
     "dbMissing": "Ma'ajiyar bayanai: ba a fara ta ba — gudanar da `omniroute setup`",
     "portOk": "Tashar {port}: tana samuwa",
@@ -84,7 +84,7 @@
       "providerOpt": "Tace ta sunan mai samarwa",
       "header": "ID         Mai samarwa    Suna                     Matsayin ƙarewa  Matsayin gwaji  Dakatawa har zuwa",
       "noData": "Babu bayanan haɗin mai samarwa da ake da su.",
-      "requiresServer": "providers status yana buƙatar sabar OmniRoute ta kasance tana aiki."
+      "requiresServer": "providers status yana buƙatar sabar Calo ta kasance tana aiki."
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "Ƙara ko sabunta maɓallin API na mai samarwa",
     "listDescription": "Jera duk maɓallan API da aka saita",
     "removeDescription": "Cire maɓallin API na mai samarwa",
-    "regenerateDescription": "Sake samar da maɓallin API na OmniRoute",
-    "revokeDescription": "Soke maɓallin API na OmniRoute",
+    "regenerateDescription": "Sake samar da maɓallin API na Calo",
+    "revokeDescription": "Soke maɓallin API na Calo",
     "revealDescription": "Bayyana ƙimar maɓallin API da aka ɓoye",
     "usageDescription": "Nuna amfanin baya-bayan nan na maɓallin API",
     "usageLimitOpt": "Adadin buƙatun baya-bayan nan",
@@ -239,7 +239,7 @@
     "noCombo": "Ba a sami combo mai dacewa ba. Saita ɗaya da: omniroute combo create"
   },
   "chat": {
-    "description": "Aika saƙon tattaunawa na sau ɗaya zuwa OmniRoute",
+    "description": "Aika saƙon tattaunawa na sau ɗaya zuwa Calo",
     "file": "Karanta saƙon umarni daga fayil",
     "stdin": "Karanta saƙon umarni daga stdin",
     "system": "Saƙon umarnin tsarin",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "Kaddamar da uwar garken OmniRoute (aikin tsoho)",
-    "starting": "Ana kaddamar da uwar garken OmniRoute a tashar {port}...",
+    "description": "Kaddamar da uwar garken Calo (aikin tsoho)",
+    "starting": "Ana kaddamar da uwar garken Calo a tashar {port}...",
     "ready": "A shirye yake a http://localhost:{port}",
     "stopping": "Ana dakatar da uwar garke (PID {pid})...",
     "stopped": "An dakatar da uwar garke.",
@@ -270,16 +270,16 @@
     "log": "Nuna rajistan ayyukan uwar garke a nan take",
     "no_recovery": "Kashe sake farawa ta atomatik idan ya rushe (yanayin debugging)",
     "max_restarts": "Matsakaicin sake farawa bayan rushewa cikin daƙiƙa 30 kafin a haƙura (tsoho: 2)",
-    "headless": "Gudanar da injin proxy kawai: an kashe dashboard (404), an tsallake ƙananan tsarin zaɓi (yana saita OMNIROUTE_HEADLESS=1)",
+    "headless": "Gudanar da injin proxy kawai: an kashe dashboard (404), an tsallake ƙananan tsarin zaɓi (yana saita CALO_HEADLESS=1)",
     "tray": "Fara a tiren tsarin (na kwamfutar tebur kawai, sai an zaɓa)",
     "no_tray": "Kashe gunkin tiren tsarin",
-    "ready_timeout": "Lokacin ƙarewar gwajin shiri a ms (har ila yau OMNIROUTE_READY_TIMEOUT_MS, tsoho 60000)",
-    "tls_cert": "Hanyar zuwa takardar shaidar TLS (PEM) don samar da HTTPS (haka kuma OMNIROUTE_TLS_CERT)",
-    "tls_key": "Hanyar zuwa maɓallin sirri na TLS (PEM) don samar da HTTPS (haka kuma OMNIROUTE_TLS_KEY)"
+    "ready_timeout": "Lokacin ƙarewar gwajin shiri a ms (har ila yau CALO_READY_TIMEOUT_MS, tsoho 60000)",
+    "tls_cert": "Hanyar zuwa takardar shaidar TLS (PEM) don samar da HTTPS (haka kuma CALO_TLS_CERT)",
+    "tls_key": "Hanyar zuwa maɓallin sirri na TLS (PEM) don samar da HTTPS (haka kuma CALO_TLS_KEY)"
   },
   "backup": {
     "title": "Ajiyar madadin",
-    "description": "Ƙirƙiri ajiyar madadin bayanan OmniRoute",
+    "description": "Ƙirƙiri ajiyar madadin bayanan Calo",
     "creating": "Ana ƙirƙirar ajiyar madadin...",
     "done": "An adana ajiyar madadin zuwa {path}",
     "noFiles": "Babu fayilolin da za a yi wa ajiyar madadin (ba a fara amfani da ma'ajiyar bayanai ba)",
@@ -291,7 +291,7 @@
     "noBackups": "Ba a sami ajiyoyin madadin ba.",
     "notFound": "Ba a sami ajiyar madadin ba: {name}",
     "confirmRestore": "A rubuta a kan bayanan yanzu da ajiyar madadin daga {ts}?",
-    "createDescription": "Ƙirƙiri ajiyar madadin bayanan OmniRoute",
+    "createDescription": "Ƙirƙiri ajiyar madadin bayanan Calo",
     "nameOpt": "Sunan ajiyar madadin na musamman",
     "cloudOpt": "Loda ajiyar madadin zuwa ma'ajiyar girgije",
     "encryptOpt": "Rufaffen ajiyar madadin da AES-256-GCM",
@@ -336,7 +336,7 @@
     "clearFailed": "An kasa share ma'ajiyar."
   },
   "redis": {
-    "description": "Ƙaddamar da kwantenar Redis na cikin gida da dannawa 1 (Podman ko Docker) don ma'ajiyar OmniRoute da bin diddigin ƙa'idar adadi"
+    "description": "Ƙaddamar da kwantenar Redis na cikin gida da dannawa 1 (Podman ko Docker) don ma'ajiyar Calo da bin diddigin ƙa'idar adadi"
   },
   "test": {
     "description": "Gwada haɗin mai samarwa",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "Sarrafa manufofin ba da izini na OmniRoute",
+    "description": "Sarrafa manufofin ba da izini na Calo",
     "list": {
       "description": "Jera manufofi",
       "kind": "Tace bisa nau'i (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "Saita kuma bincika tsarin matse bayanai na OmniRoute",
+    "description": "Saita kuma bincika tsarin matse bayanai na Calo",
     "status": {
       "description": "Nuna halin matse bayanai da saitunan yanzu"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "A sauya tunnel {type}? (za a samar da sabon URL)"
   },
   "stop": {
-    "description": "Dakatar da sabar OmniRoute",
+    "description": "Dakatar da sabar Calo",
     "stopping": "Ana dakatar da sabar (PID {pid})...",
     "stopped": "An dakatar da sabar.",
     "notRunning": "Babu sabar da ke aiki.",
     "portFallback": "Ba a sami fayil ɗin PID ba, ana ƙoƙarin dakatarwa ta hanyar port..."
   },
   "restart": {
-    "description": "Sake kunna sabar OmniRoute",
-    "restarting": "Ana sake kunna sabar OmniRoute..."
+    "description": "Sake kunna sabar Calo",
+    "restarting": "Ana sake kunna sabar Calo..."
   },
   "dashboard": {
-    "description": "Buɗe dashboard na OmniRoute a cikin burauza",
+    "description": "Buɗe dashboard na Calo a cikin burauza",
     "opening": "Ana buɗe dashboard a {url}",
     "urlOnly": "Buga URL na dashboard ba tare da buɗe burauza ba",
     "tui": "Buɗe dashboard na TUI mai hulɗa (UI na tasha, shafuka 7)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "Sarrafa ƙwarewar OmniRoute (sandbox, builtin, custom, hybrid, skillssh)",
+    "description": "Sarrafa ƙwarewar Calo (sandbox, builtin, custom, hybrid, skillssh)",
     "list": {
       "description": "Jera ƙwarewar da aka girka",
       "type": "Tace ta nau’i (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "Sarrafa ma'ajiyar tattaunawar OmniRoute (FTS5 + vector)",
+    "description": "Sarrafa ma'ajiyar tattaunawar Calo (FTS5 + vector)",
     "search": {
       "description": "Nemo shigarwar ma'ajiya ta tambayar ma'ana",
       "type": "Tace ta nau'in ma'ajiya (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "Sarrafa webhooks na OmniRoute",
+    "description": "Sarrafa webhooks na Calo",
     "events": {
       "description": "Jera duk nau'ikan abubuwan da suka faru na webhook da ake da su"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — Mai Zabar Hanyar AI Mai Wayo tare da Komawar Kai-tsaye",
+    "description": "Calo — Mai Zabar Hanyar AI Mai Wayo tare da Komawar Kai-tsaye",
     "version": "Buga sigar sannan a fita",
     "output": "Tsarin fitarwa (table, json, jsonl, csv)",
     "quiet": "Ɗakile fitarwar da ba ta da muhimmanci",
     "no_color": "Kashe fitarwa mai launuka",
     "timeout": "Wa'adin buƙatar HTTP a cikin milisakan",
-    "api_key": "Maɓallin API na sabar OmniRoute",
-    "base_url": "URL na asalin sabar OmniRoute",
+    "api_key": "Maɓallin API na sabar Calo",
+    "base_url": "URL na asalin sabar Calo",
     "context": "Mahallin/fayil ɗin saitin sabar da za a yi amfani da shi don wannan umarni",
-    "lang": "Saita harshen nunawar CLI (yana maye gurbin OMNIROUTE_LANG)"
+    "lang": "Saita harshen nunawar CLI (yana maye gurbin CALO_LANG)"
   },
   "files": {
     "description": "Sarrafa fayiloli (ɗorawa, jere, samu, saukewa, gogewa)",
@@ -968,7 +968,7 @@
       "notRequired": "Radar a halin yanzu baya buƙatar tauraruwar GitHub.",
       "forgotten": "An share izinin tauraruwar Radar.",
       "not_starred": "Har yanzu ba mu sami tauraruwar ku ba. Tauraro wurin ajiya, sannan a sake dubawa.",
-      "recheckHint": "Ziyarci https://github.com/cheaper-inference/OmniRoute, sa'an nan kuma gudanar da omniroute radar star --recheck.",
+      "recheckHint": "Ziyarci https://github.com/cheaper-inference/Calo, sa'an nan kuma gudanar da omniroute radar star --recheck.",
       "expired": "izinin GitHub ya ƙare. sake gudanar da umurnin.",
       "denied": "an hana izinin GitHub.",
       "tryLater": "Babu tabbacin tauraruwar Radar na ɗan lokaci. A sake gwadawa daga baya.",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "Samun dama da gwada ƙayyadaddun OmniRoute OpenAPI",
+    "description": "Samun dama da gwada ƙayyadaddun Calo OpenAPI",
     "dump": {
       "description": "Fitar da ƙayyadaddun OpenAPI zuwa stdout ko fayil",
       "format": "Tsarin fitarwa: yaml|json (tsoho: yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "Buɗe takamaiman shafin dashboard na OmniRoute a cikin burauza",
+    "description": "Buɗe takamaiman shafin dashboard na Calo a cikin burauza",
     "url": "Buga URL kawai, kada a buɗe burauza"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "Daidaita saituna tsakanin instances na OmniRoute",
+    "description": "Daidaita saituna tsakanin instances na Calo",
     "push": {
       "description": "Tura saituna zuwa cloud ko remote instance"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "Fitar da saituna a matsayin fayil ɗin bundle",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "Shigo da fayil ɗin bundle",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "Rubuta saitin ko da lokacin da OmniRoute ke gudana a cikin akwati kuma ba a ɗora makasudin daga mai watsa shiri ba",
+      "allowContainerWriteOpt": "Rubuta saitin ko da lokacin da Calo ke gudana a cikin akwati kuma ba a ɗora makasudin daga mai watsa shiri ba",
       "unknownTool": "Unknown kayan aiki: {tool}. Tallafin: {tools}.",
       "unreadable": "An kasa karanta {path}: {reason}. Ba a canza komai ba. Gyara fayil ɗin ko gyara shi da hannu.",
       "failed": "An kasa sabunta tsarin abokin ciniki: {reason}"
@@ -1247,11 +1247,11 @@
       "description": "Sarrafa mahallai/furofayilolin sabar (ƙara, yi amfani, jera, nuna, cire, sake suna, fitarwa, shigo da su)"
     },
     "disconnect": {
-      "description": "Nuna abokin ciniki baya ga mai bada nasa ba tare da gudanar da OmniRoute (Claude Code, Codex)",
-      "alreadyDisconnected": "ba a haɗa {tool} da OmniRoute. Babu abin da zai canza.",
-      "done": "An cire haɗin {tool} daga OmniRoute. An sabunta: {files}",
-      "noBaseline": "Ba a sami madadin kafin OmniRoute ba, don haka an cire saitunan OmniRoute maimakon a mayar da su.",
-      "direct": "{tool} yanzu yana amfani da naku maɓallin shiga ko mai bada sabis kai tsaye. Buƙatun sa sun tsallake kasafin kuɗin OmniRoute, mahimman manufofin da buƙatun buƙatun, kuma ana cajin su zuwa asusun mai bada ku.",
+      "description": "Nuna abokin ciniki baya ga mai bada nasa ba tare da gudanar da Calo (Claude Code, Codex)",
+      "alreadyDisconnected": "ba a haɗa {tool} da Calo. Babu abin da zai canza.",
+      "done": "An cire haɗin {tool} daga Calo. An sabunta: {files}",
+      "noBaseline": "Ba a sami madadin kafin Calo ba, don haka an cire saitunan Calo maimakon a mayar da su.",
+      "direct": "{tool} yanzu yana amfani da naku maɓallin shiga ko mai bada sabis kai tsaye. Buƙatun sa sun tsallake kasafin kuɗin Calo, mahimman manufofin da buƙatun buƙatun, kuma ana cajin su zuwa asusun mai bada ku.",
       "reconnectHint": "Don komawa baya, gudu: omniroute config reconnect {tool}"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "Ana buƙatar lambar harshe. Gudanar da 'omniroute config lang list' don ganin lambobin da ake da su.",
       "unknown": "Lambar harshe da ba a sani ba: {code}. Gudanar da 'omniroute config lang list' don ganin lambobin da ake da su.",
       "alreadySet": "An riga an saita harshe zuwa {code}.",
-      "envHint": "Shawara: za ka kuma iya saita OMNIROUTE_LANG={code} a cikin environment ɗinka."
+      "envHint": "Shawara: za ka kuma iya saita CALO_LANG={code} a cikin environment ɗinka."
     },
     "reconnect": {
-      "description": "Nuna abokin ciniki baya zuwa OmniRoute tare da adana saituna yayin da aka haɗa shi (aiki tare da tsayawar OmniRoute )",
-      "alreadyConnected": "An riga an haɗa {tool} zuwa OmniRoute. Babu abin da zai canza.",
-      "noSnapshot": "Ba a sami madadin {tool} da ke da alaƙa da OmniRoute ba. Haɗa shi kuma daga dashboard (Lambar CLI ) ko tare da: saitin saitin {toolId} omniroute",
-      "done": "Sake haɗa {tool} zuwa OmniRoute tare da saitunan da aka ajiye akan {createdAt}. An sabunta: {files}",
-      "missingKey": "Ba a sami maɓalli OmniRoute aka ajiye don {tool} ba. Saita OPENAI_API_KEY zuwa maɓallin OmniRoute API ɗinku kafin amfani da shi.",
-      "startHint": "Fara OmniRoute kafin amfani da abokin ciniki: buƙatun sa sun gaza har sai an isa ƙofa."
+      "description": "Nuna abokin ciniki baya zuwa Calo tare da adana saituna yayin da aka haɗa shi (aiki tare da tsayawar Calo )",
+      "alreadyConnected": "An riga an haɗa {tool} zuwa Calo. Babu abin da zai canza.",
+      "noSnapshot": "Ba a sami madadin {tool} da ke da alaƙa da Calo ba. Haɗa shi kuma daga dashboard (Lambar CLI ) ko tare da: saitin saitin {toolId} omniroute",
+      "done": "Sake haɗa {tool} zuwa Calo tare da saitunan da aka ajiye akan {createdAt}. An sabunta: {files}",
+      "missingKey": "Ba a sami maɓalli Calo aka ajiye don {tool} ba. Saita OPENAI_API_KEY zuwa maɓallin Calo API ɗinku kafin amfani da shi.",
+      "startHint": "Fara Calo kafin amfani da abokin ciniki: buƙatun sa sun gaza har sai an isa ƙofa."
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "Tace ta mataki (error,warn,info) — waƙafi ya raba su",
     "lines": "Adadin layukan da za a ɗauko",
     "timeout": "Lokacin ƙarewar haɗi a ms",
-    "baseUrl": "Tushen URL na OmniRoute API",
+    "baseUrl": "Tushen URL na Calo API",
     "requestId": "Tace ta ID na buƙata",
     "apiKey": "Tace ta maɓallin API",
     "combo": "Tace ta sunan combo",
@@ -1306,10 +1306,10 @@
     "description": "Sarrafa alamar tiren tsarin",
     "show": "Nuna alamar tire (idan uwar garken na gudana da --tray)",
     "hide": "Ɓoye alamar tire",
-    "quit": "Rufe OmniRoute ta tire"
+    "quit": "Rufe Calo ta tire"
   },
   "autostart": {
-    "description": "Sarrafa farawa ta atomatik na OmniRoute yayin boot (Linux: sabis ɗin mai amfani na systemd)",
+    "description": "Sarrafa farawa ta atomatik na Calo yayin boot (Linux: sabis ɗin mai amfani na systemd)",
     "enable": "Kunna farawa ta atomatik yayin boot",
     "disable": "Kashe farawa ta atomatik yayin boot",
     "toggle": "Sauya yanayin farawa ta atomatik yayin boot",
@@ -1349,21 +1349,21 @@
     "scaffold": "Ƙirƙiri samfurin farko na sabon plugin"
   },
   "launch": {
-    "description": "Ƙaddamar da kayan aikin rubuta lamba na AI da aka danganta da OmniRoute: omniroute launch <tool> (Claude Code idan ba a ambaci wani kayan aiki ba)",
+    "description": "Ƙaddamar da kayan aikin rubuta lamba na AI da aka danganta da Calo: omniroute launch <tool> (Claude Code idan ba a ambaci wani kayan aiki ba)",
     "token": "Token da ya kamata abokin cinikin Claude ya aika (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "Ba a iya isa ga OmniRoute a {port}. Fara shi da 'omniroute serve'.",
+    "notRunning": "Ba a iya isa ga Calo a {port}. Fara shi da 'omniroute serve'.",
     "notFound": "Ba a sami CLI na 'claude' a PATH ba.",
     "toolsHelp": "Kaddamar da kayan aikin coding (atomatik yana farawa ƙofar, jeri na samfuri daga masu samar da ku da aka haɗa): omniroute ƙaddamar <tool> [zaɓuɓɓuka] [- toolArgs...] omniroute ƙaddamar da jerin kayan aikin ƙaddamar da --list omniroute ƙaddamar da zaɓukan <tool> --help don ƙaddamar da kayan aiki (--model, --all-models, ...) Ba tare da sunan kayan aiki ba, ƙaddamar da zaɓuɓɓukan Clade a sama.",
     "gatewayDescription": "Bincika ko sarrafa ƙofa wanda ƙaddamarwar ko'ina ta fara"
   },
   "run": {
-    "description": "Ƙaddamar da manufa ta CLI mai goyan baya ta hanyar OmniRoute"
+    "description": "Ƙaddamar da manufa ta CLI mai goyan baya ta hanyar Calo"
   },
   "setupClaude": {
-    "description": "Samar da bayanan martabar Claude Code na ~/.claude/profiles daga kundin samfuran OmniRoute"
+    "description": "Samar da bayanan martabar Claude Code na ~/.claude/profiles daga kundin samfuran Calo"
   },
   "connect": {
-    "description": "Haɗa zuwa sabar OmniRoute ta nesa kuma shiga yanayin nesa"
+    "description": "Haɗa zuwa sabar Calo ta nesa kuma shiga yanayin nesa"
   },
   "tokens": {
     "description": "Sarrafa alamomin samun damar CLI masu iyakantaccen izini (yanayin nesa)"
@@ -1372,10 +1372,10 @@
     "description": "Zaɓi mai samarwa+samfuri daga sabar da ke aiki sannan saita CLI na gida mai goyan baya"
   },
   "launchCodex": {
-    "description": "Ƙaddamar da Codex CLI da aka nuna masa OmniRoute (na gida ko VPS na nesa)"
+    "description": "Ƙaddamar da Codex CLI da aka nuna masa Calo (na gida ko VPS na nesa)"
   },
   "setupCodex": {
-    "description": "Samar da fayilolin bayanan martabar ~/.codex daga kundin samfuran OmniRoute kai tsaye"
+    "description": "Samar da fayilolin bayanan martabar ~/.codex daga kundin samfuran Calo kai tsaye"
   },
   "packs": {
     "description": "Sarrafa fakitin runtime na zaɓi (ML / sarrafa burauza ta atomatik)",
@@ -1388,7 +1388,7 @@
     "errUnknown": "fakitin da ba a sani ba: {name}",
     "errNoIndex": "ba a sami fihirisar fakiti ba; saka --source <dir> mai ɗauke da abubuwan fakitin (kunshin manhajar tebur na kawo shi kusa da manhajar)",
     "installed": "an shigar da fakitin \"{name}\" kuma an tabbatar da shi a {dir}",
-    "restartHint": "sake kunna sabar OmniRoute (ko manhajar tebur) domin runtime ya ɗauki fakitin",
+    "restartHint": "sake kunna sabar Calo (ko manhajar tebur) domin runtime ya ɗauki fakitin",
     "removed": "an cire fakitin \"{name}\"",
     "notInstalled": "ba a shigar da fakitin \"{name}\" ba",
     "verifyOk": "an tabbatar da duk fakitin da aka shigar",

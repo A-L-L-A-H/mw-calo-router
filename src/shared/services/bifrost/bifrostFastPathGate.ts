@@ -15,7 +15,7 @@ export interface BifrostFastPathGate {
  *
  * The fast-path answers BEFORE `handleChat()`, which is the only place that runs
  * `enforceApiKeyPolicy()` (allowedModels, budget, schedule, rate limit) on the normal
- * path. Without this gate a disabled or over-budget OmniRoute key would be served by
+ * path. Without this gate a disabled or over-budget Calo key would be served by
  * the sidecar with the server's own `BIFROST_API_KEY` credential.
  *
  * Two routing rewrites live inside `handleChat()` and are not replicated by the

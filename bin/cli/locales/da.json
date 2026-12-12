@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "Fejl: {message}",
-    "serverOffline": "OmniRoute-serveren er offline. Start med: omniroute serve",
-    "authRequired": "Godkendelse kræves. Sæt OMNIROUTE_API_KEY eller kør: omniroute setup",
+    "serverOffline": "Calo-serveren er offline. Start med: omniroute serve",
+    "authRequired": "Godkendelse kræves. Sæt CALO_API_KEY eller kør: omniroute setup",
     "rateLimited": "Anmodningsgrænse overskredet. Prøv igen om {seconds}s.",
     "timeout": "Anmodningen timed ud efter {ms}ms.",
     "success": "Færdig.",
@@ -14,10 +14,10 @@
     "jsonOpt": "Output som JSON",
     "yesOpt": "Spring bekræftelse over",
     "positiveIntegerRequired": "Grænse skal være et positivt heltal.",
-    "starHint": "★ OmniRoute er gratis. Hvis det hjalp, hjælper en stjerne andre med at finde den: {url}"
+    "starHint": "★ Calo er gratis. Hvis det hjalp, hjælper en stjerne andre med at finde den: {url}"
   },
   "setup": {
-    "title": "Opsætning af OmniRoute",
+    "title": "Opsætning af Calo",
     "passwordPrompt": "Administratoradgangskode",
     "providerPrompt": "Standardudbyder (lad feltet være tomt for at springe over)",
     "done": "Opsætning fuldført",
@@ -32,7 +32,7 @@
     "opencode": "Installer og konfigurer det medfølgende @omniroute/opencode-plugin til OpenCode"
   },
   "doctor": {
-    "title": "OmniRoute-diagnosticering",
+    "title": "Calo-diagnosticering",
     "dbOk": "Database: OK ({path})",
     "dbMissing": "Database: ikke initialiseret — kør `omniroute setup`",
     "portOk": "Port {port}: tilgængelig",
@@ -84,7 +84,7 @@
       "providerOpt": "Filtrer efter udbydernavn",
       "header": "ID         Udbyder        Navn                     Udløbsstatus  Teststatus  Nedkøling indtil",
       "noData": "Ingen data om udbyderforbindelser tilgængelige.",
-      "requiresServer": "providers status kræver, at OmniRoute-serveren kører."
+      "requiresServer": "providers status kræver, at Calo-serveren kører."
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "Tilføj eller opdater en API-nøgle for en udbyder",
     "listDescription": "Vis alle konfigurerede API-nøgler",
     "removeDescription": "Fjern en API-nøgle for en udbyder",
-    "regenerateDescription": "Generér en OmniRoute API-nøgle igen",
-    "revokeDescription": "Tilbagekald en OmniRoute API-nøgle",
+    "regenerateDescription": "Generér en Calo API-nøgle igen",
+    "revokeDescription": "Tilbagekald en Calo API-nøgle",
     "revealDescription": "Vis den umaskerede API-nøgleværdi",
     "usageDescription": "Vis seneste brug af en API-nøgle",
     "usageLimitOpt": "Antal seneste anmodninger",
@@ -239,7 +239,7 @@
     "noCombo": "Ingen matchende kombination fundet. Konfigurer en med: omniroute combo create"
   },
   "chat": {
-    "description": "Send en enkeltstående chatprompt til OmniRoute",
+    "description": "Send en enkeltstående chatprompt til Calo",
     "file": "Læs prompt fra fil",
     "stdin": "Læs prompt fra stdin",
     "system": "Systemprompt",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "Start OmniRoute-serveren (standardhandling)",
-    "starting": "Starter OmniRoute-serveren på port {port}...",
+    "description": "Start Calo-serveren (standardhandling)",
+    "starting": "Starter Calo-serveren på port {port}...",
     "ready": "Klar på http://localhost:{port}",
     "stopping": "Stopper serveren (PID {pid})...",
     "stopped": "Serveren er stoppet.",
@@ -270,16 +270,16 @@
     "log": "Vis serverlogfiler direkte",
     "no_recovery": "Deaktivér automatisk genstart efter nedbrud (fejlretningstilstand)",
     "max_restarts": "Maksimalt antal genstarter efter nedbrud inden for 30 sek., før der gives op (standard: 2)",
-    "headless": "Kør kun proxy-motoren: dashboard deaktiveret (404), valgfrie undersystemer springes over (sætter OMNIROUTE_HEADLESS=1)",
+    "headless": "Kør kun proxy-motoren: dashboard deaktiveret (404), valgfrie undersystemer springes over (sætter CALO_HEADLESS=1)",
     "tray": "Start i systembakken (kun desktop, tilvalg)",
     "no_tray": "Deaktivér ikonet i systembakken",
-    "ready_timeout": "Timeout for klargøringstest i ms (også OMNIROUTE_READY_TIMEOUT_MS, standard 60000)",
-    "tls_cert": "Sti til et TLS-certifikat (PEM) til HTTPS (også OMNIROUTE_TLS_CERT)",
-    "tls_key": "Sti til den private TLS-nøgle (PEM) til HTTPS (også OMNIROUTE_TLS_KEY)"
+    "ready_timeout": "Timeout for klargøringstest i ms (også CALO_READY_TIMEOUT_MS, standard 60000)",
+    "tls_cert": "Sti til et TLS-certifikat (PEM) til HTTPS (også CALO_TLS_CERT)",
+    "tls_key": "Sti til den private TLS-nøgle (PEM) til HTTPS (også CALO_TLS_KEY)"
   },
   "backup": {
     "title": "Sikkerhedskopi",
-    "description": "Opret en sikkerhedskopi af OmniRoute-data",
+    "description": "Opret en sikkerhedskopi af Calo-data",
     "creating": "Opretter sikkerhedskopi...",
     "done": "Sikkerhedskopien blev gemt i {path}",
     "noFiles": "Ingen filer at sikkerhedskopiere (databasen er ikke initialiseret)",
@@ -291,7 +291,7 @@
     "noBackups": "Ingen sikkerhedskopier fundet.",
     "notFound": "Sikkerhedskopien blev ikke fundet: {name}",
     "confirmRestore": "Overskriv aktuelle data med sikkerhedskopien fra {ts}?",
-    "createDescription": "Opret en sikkerhedskopi af OmniRoute-data",
+    "createDescription": "Opret en sikkerhedskopi af Calo-data",
     "nameOpt": "Brugerdefineret navn på sikkerhedskopi",
     "cloudOpt": "Upload sikkerhedskopi til cloudlager",
     "encryptOpt": "Kryptér sikkerhedskopi med AES-256-GCM",
@@ -336,7 +336,7 @@
     "clearFailed": "Cachen kunne ikke ryddes."
   },
   "redis": {
-    "description": "Start en lokal Redis-container med ét klik (Podman eller Docker) til OmniRoute-caching og kvoteovervågning"
+    "description": "Start en lokal Redis-container med ét klik (Podman eller Docker) til Calo-caching og kvoteovervågning"
   },
   "test": {
     "description": "Test en udbyderforbindelse",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "Administrer OmniRoute-godkendelsespolitikker",
+    "description": "Administrer Calo-godkendelsespolitikker",
     "list": {
       "description": "Vis politikker",
       "kind": "Filtrer efter type (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "Konfigurer og inspicer OmniRoute-komprimeringspipelinen",
+    "description": "Konfigurer og inspicer Calo-komprimeringspipelinen",
     "status": {
       "description": "Vis aktuel komprimeringsstatus og indstillinger"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "Skift URL for tunnel {type}? (en ny URL bliver genereret)"
   },
   "stop": {
-    "description": "Stop OmniRoute-serveren",
+    "description": "Stop Calo-serveren",
     "stopping": "Stopper serveren (PID {pid})...",
     "stopped": "Serveren er stoppet.",
     "notRunning": "Der kører ingen server.",
     "portFallback": "Ingen PID-fil fundet, forsøger portbaseret stop..."
   },
   "restart": {
-    "description": "Genstart OmniRoute-serveren",
-    "restarting": "Genstarter OmniRoute-serveren..."
+    "description": "Genstart Calo-serveren",
+    "restarting": "Genstarter Calo-serveren..."
   },
   "dashboard": {
-    "description": "Åbn OmniRoute-dashboardet i en browser",
+    "description": "Åbn Calo-dashboardet i en browser",
     "opening": "Åbner dashboardet på {url}",
     "urlOnly": "Udskriv dashboardets URL uden at åbne browseren",
     "tui": "Åbn interaktivt TUI-dashboard (terminalbrugerflade, 7 faner)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "Administrer OmniRoute-færdigheder (sandbox, builtin, custom, hybrid, skillssh)",
+    "description": "Administrer Calo-færdigheder (sandbox, builtin, custom, hybrid, skillssh)",
     "list": {
       "description": "Vis installerede færdigheder",
       "type": "Filtrer efter type (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "Administrer OmniRoute-samtalehukommelse (FTS5 + vector)",
+    "description": "Administrer Calo-samtalehukommelse (FTS5 + vector)",
     "search": {
       "description": "Søg i hukommelsesposter med en semantisk forespørgsel",
       "type": "Filtrer efter hukommelsestype (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "Administrer OmniRoute-webhooks",
+    "description": "Administrer Calo-webhooks",
     "events": {
       "description": "Vis alle tilgængelige webhook-hændelsestyper"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — Smart AI-router med automatisk fallback",
+    "description": "Calo — Smart AI-router med automatisk fallback",
     "version": "Vis version og afslut",
     "output": "Outputformat (table, json, jsonl, csv)",
     "quiet": "Undertryk ikke-essentielt output",
     "no_color": "Deaktiver farvet output",
     "timeout": "HTTP-anmodnings timeout i millisekunder",
-    "api_key": "API-nøgle til OmniRoute-serveren",
-    "base_url": "OmniRoute-serverens basis-URL",
+    "api_key": "API-nøgle til Calo-serveren",
+    "base_url": "Calo-serverens basis-URL",
     "context": "Server-kontekst/profil til denne kommando",
-    "lang": "Angiv CLI-visningssprog (tilsidesætter OMNIROUTE_LANG)"
+    "lang": "Angiv CLI-visningssprog (tilsidesætter CALO_LANG)"
   },
   "files": {
     "description": "Administrer filer (upload, vis, hent, download, slet)",
@@ -968,7 +968,7 @@
       "notRequired": "Radar kræver i øjeblikket ikke en GitHub stjerne.",
       "forgotten": "Radarstjernegodkendelse ryddet.",
       "not_starred": "Vi kunne ikke finde din stjerne endnu. Stjerne til lageret, og tjek derefter igen.",
-      "recheckHint": "Besøg https://github.com/cheaper-inference/OmniRoute, og kør derefter omniroute radar star --recheck.",
+      "recheckHint": "Besøg https://github.com/cheaper-inference/Calo, og kør derefter omniroute radar star --recheck.",
       "expired": "GitHub autorisation er udløbet. Kør kommandoen igen.",
       "denied": "GitHub -autorisation blev nægtet.",
       "tryLater": "Radarstjernebekræftelse er midlertidigt utilgængelig. Prøv igen senere.",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "Tilgå og test OmniRoute OpenAPI-specifikationen",
+    "description": "Tilgå og test Calo OpenAPI-specifikationen",
     "dump": {
       "description": "Udskriv OpenAPI-specifikationen til stdout eller en fil",
       "format": "Outputformat: yaml|json (standard: yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "Åbn en bestemt OmniRoute-dashboardside i browseren",
+    "description": "Åbn en bestemt Calo-dashboardside i browseren",
     "url": "Udskriv kun URL, åbn ikke browseren"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "Synkroniser konfiguration mellem OmniRoute-instanser",
+    "description": "Synkroniser konfiguration mellem Calo-instanser",
     "push": {
       "description": "Send konfiguration til cloud eller fjerninstans"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "Eksportér konfiguration som en pakkefil",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "Importér en pakkefil",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "Skriv konfigurationen, selvom OmniRoute kører i en container, og målet ikke er monteret fra værten",
+      "allowContainerWriteOpt": "Skriv konfigurationen, selvom Calo kører i en container, og målet ikke er monteret fra værten",
       "unknownTool": "Ukendt værktøj: {tool}. Understøttet: {tools}.",
       "unreadable": "Kunne ikke læse {path}: {reason}. Intet blev ændret. Ret filen eller rediger den manuelt.",
       "failed": "Kunde ikke opdatere klientkonfigurationen: {reason}"
@@ -1247,11 +1247,11 @@
       "description": "Administrer serverkontekster/-profiler (tilføj, brug, vis liste, vis, fjern, omdøb, eksportér, importér)"
     },
     "disconnect": {
-      "description": "Ret en klient tilbage til sin egen udbyder uden at OmniRoute kører (Claude Code, Codex)",
-      "alreadyDisconnected": "{tool} er ikke forbundet til OmniRoute. Intet at ændre.",
-      "done": "Frakoblet {tool} fra OmniRoute. Opdateret: {files}",
-      "noBaseline": "Ingen backup fra før OmniRoute blev fundet, så OmniRoute -indstillingerne blev fjernet i stedet for at blive gendannet.",
-      "direct": "{tool} bruger nu din egen login- eller udbydernøgle direkte. Dens anmodninger springer over OmniRoute budgetter, nøglepolitikker og anmodningslogfiler og faktureres til din udbyderkonto.",
+      "description": "Ret en klient tilbage til sin egen udbyder uden at Calo kører (Claude Code, Codex)",
+      "alreadyDisconnected": "{tool} er ikke forbundet til Calo. Intet at ændre.",
+      "done": "Frakoblet {tool} fra Calo. Opdateret: {files}",
+      "noBaseline": "Ingen backup fra før Calo blev fundet, så Calo -indstillingerne blev fjernet i stedet for at blive gendannet.",
+      "direct": "{tool} bruger nu din egen login- eller udbydernøgle direkte. Dens anmodninger springer over Calo budgetter, nøglepolitikker og anmodningslogfiler og faktureres til din udbyderkonto.",
       "reconnectHint": "For at skifte tilbage, kør: omniroute config reconnect {tool}"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "Sprogkode er påkrævet. Kør 'omniroute config lang list' for at se tilgængelige koder.",
       "unknown": "Ukendt sprogkode: {code}. Kør 'omniroute config lang list' for at se tilgængelige koder.",
       "alreadySet": "Sproget er allerede indstillet til {code}.",
-      "envHint": "Tip: Du kan også indstille OMNIROUTE_LANG={code} i dit miljø."
+      "envHint": "Tip: Du kan også indstille CALO_LANG={code} i dit miljø."
     },
     "reconnect": {
-      "description": "Ret en klient tilbage til OmniRoute med indstillingerne gemt, mens den var tilsluttet (fungerer med OmniRoute stoppet)",
-      "alreadyConnected": "{tool} er allerede forbundet til OmniRoute. Intet at ændre.",
-      "noSnapshot": "Der blev ikke fundet nogen backup af {tool} forbundet til OmniRoute. Tilslut den igen fra dashboardet (CLI Code) eller med: omniroute config set {toolId}",
-      "done": "Gentilsluttede {tool} til OmniRoute med indstillingerne gemt på {createdAt}. Opdateret: {files}",
-      "missingKey": "Der blev ikke fundet nogen gemt OmniRoute nøgle til {tool}. Indstil OPENAI_API_KEY til din OmniRoute API nøgle, før du bruger den.",
-      "startHint": "Start OmniRoute før du bruger klienten: dens anmodninger mislykkes, indtil gatewayen er tilgængelig."
+      "description": "Ret en klient tilbage til Calo med indstillingerne gemt, mens den var tilsluttet (fungerer med Calo stoppet)",
+      "alreadyConnected": "{tool} er allerede forbundet til Calo. Intet at ændre.",
+      "noSnapshot": "Der blev ikke fundet nogen backup af {tool} forbundet til Calo. Tilslut den igen fra dashboardet (CLI Code) eller med: omniroute config set {toolId}",
+      "done": "Gentilsluttede {tool} til Calo med indstillingerne gemt på {createdAt}. Opdateret: {files}",
+      "missingKey": "Der blev ikke fundet nogen gemt Calo nøgle til {tool}. Indstil OPENAI_API_KEY til din Calo API nøgle, før du bruger den.",
+      "startHint": "Start Calo før du bruger klienten: dens anmodninger mislykkes, indtil gatewayen er tilgængelig."
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "Filtrér efter niveau (error,warn,info) — kommasepareret",
     "lines": "Antal linjer, der skal hentes",
     "timeout": "Timeout for forbindelse i ms",
-    "baseUrl": "Basis-URL til OmniRoute API",
+    "baseUrl": "Basis-URL til Calo API",
     "requestId": "Filtrér efter anmodnings-id",
     "apiKey": "Filtrér efter API-nøgle",
     "combo": "Filtrér efter kombinationsnavn",
@@ -1306,10 +1306,10 @@
     "description": "Administrer ikonet i systembakken",
     "show": "Vis ikonet i systembakken (hvis serveren kører med --tray)",
     "hide": "Skjul ikonet i systembakken",
-    "quit": "Afslut OmniRoute via systembakken"
+    "quit": "Afslut Calo via systembakken"
   },
   "autostart": {
-    "description": "Administrer automatisk start af OmniRoute ved opstart (Linux: systemd-brugertjeneste)",
+    "description": "Administrer automatisk start af Calo ved opstart (Linux: systemd-brugertjeneste)",
     "enable": "Aktivér automatisk start ved opstart",
     "disable": "Deaktivér automatisk start ved opstart",
     "toggle": "Slå automatisk start ved opstart til eller fra",
@@ -1349,21 +1349,21 @@
     "scaffold": "Opret en skabelon til et nyt plugin"
   },
   "launch": {
-    "description": "Start et AI-kodningsværktøj rettet mod OmniRoute: omniroute launch <tool> (Claude Code, når intet værktøj er angivet)",
+    "description": "Start et AI-kodningsværktøj rettet mod Calo: omniroute launch <tool> (Claude Code, når intet værktøj er angivet)",
     "token": "Token, som Claude-klienten skal sende (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "OmniRoute kan ikke nås på {port}. Start den med 'omniroute serve'.",
+    "notRunning": "Calo kan ikke nås på {port}. Start den med 'omniroute serve'.",
     "notFound": "'claude'-CLI'en blev ikke fundet i PATH.",
     "toolsHelp": "Start et kodningsværktøj (starter automatisk gatewayen, modelliste fra dine tilsluttede udbydere): omniroute launch <tool> [options] [-- toolArgs...] omniroute launch --list list launchable tools omniroute launch <tool> --help muligheder for en værktøjsstart (--model, --all-models, ...) Uden et værktøjskode med lanceringen starter ovenstående (Claudedeprec).",
     "gatewayDescription": "Undersøg eller kontroller den gateway, som omniroute-lanceringen startede"
   },
   "run": {
-    "description": "Start et understøttet CLI-mål via OmniRoute"
+    "description": "Start et understøttet CLI-mål via Calo"
   },
   "setupClaude": {
-    "description": "Generér Claude Code-profiler i ~/.claude/profiles ud fra OmniRoutes modelkatalog"
+    "description": "Generér Claude Code-profiler i ~/.claude/profiles ud fra Calos modelkatalog"
   },
   "connect": {
-    "description": "Opret forbindelse til en ekstern OmniRoute-server, og skift til ekstern tilstand"
+    "description": "Opret forbindelse til en ekstern Calo-server, og skift til ekstern tilstand"
   },
   "tokens": {
     "description": "Administrer afgrænsede CLI-adgangstokens (ekstern tilstand)"
@@ -1372,10 +1372,10 @@
     "description": "Vælg en udbyder og model fra den aktive server, og konfigurer en understøttet lokal CLI"
   },
   "launchCodex": {
-    "description": "Start Codex CLI med forbindelse til OmniRoute (lokalt eller på en ekstern VPS)"
+    "description": "Start Codex CLI med forbindelse til Calo (lokalt eller på en ekstern VPS)"
   },
   "setupCodex": {
-    "description": "Generér profilfiler i ~/.codex ud fra OmniRoutes aktive modelkatalog"
+    "description": "Generér profilfiler i ~/.codex ud fra Calos aktive modelkatalog"
   },
   "packs": {
     "description": "Administrer valgfrie runtime-pakker (ML/browserautomatisering)",
@@ -1388,7 +1388,7 @@
     "errUnknown": "ukendt pakke: {name}",
     "errNoIndex": "pakkeindekset blev ikke fundet; angiv --source <dir> med pakkedataene (desktop-pakker indeholder det ved siden af appen)",
     "installed": "pakken \"{name}\" er installeret og kontrolleret i {dir}",
-    "restartHint": "genstart OmniRoute-serveren (eller desktopappen), så runtime-miljøet registrerer pakken",
+    "restartHint": "genstart Calo-serveren (eller desktopappen), så runtime-miljøet registrerer pakken",
     "removed": "pakken \"{name}\" er fjernet",
     "notInstalled": "pakken \"{name}\" var ikke installeret",
     "verifyOk": "alle installerede pakker er verificeret",

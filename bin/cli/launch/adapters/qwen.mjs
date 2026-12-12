@@ -48,7 +48,7 @@ const AUTH_FLAG = "--auth-type";
 function providerEntry(row, baseUrl) {
   const entry = {
     id: row.id,
-    name: `${rowLabel(row)} (OmniRoute)`,
+    name: `${rowLabel(row)} (Calo)`,
     baseUrl,
     envKey: KEY_ENV,
   };
@@ -90,7 +90,7 @@ const CAPABILITIES = {
     {
       flag: "--openai-base-url",
       action: "warn",
-      message: "--openai-base-url bypasses the OmniRoute gateway for this launch.",
+      message: "--openai-base-url bypasses the Calo gateway for this launch.",
     },
     {
       flag: "--openai-api-key",
@@ -125,7 +125,7 @@ function warnUserAuth(args, warnings) {
   const userAuth = findFlag(args, [AUTH_FLAG]);
   if (userAuth && userAuth.value !== "openai") {
     warnings.push(
-      `--auth-type ${userAuth.value ?? ""} was passed by the user and may bypass the OmniRoute gateway.`
+      `--auth-type ${userAuth.value ?? ""} was passed by the user and may bypass the Calo gateway.`
     );
   }
 }

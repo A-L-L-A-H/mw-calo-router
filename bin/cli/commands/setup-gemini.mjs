@@ -1,4 +1,4 @@
-/** Configure Google Gemini CLI's native Gemini endpoint for OmniRoute. */
+/** Configure Google Gemini CLI's native Gemini endpoint for Calo. */
 
 import { existsSync, readFileSync } from "node:fs";
 import os from "node:os";
@@ -101,7 +101,7 @@ export function mergeGeminiSettings(existing, model) {
   return next;
 }
 
-/** Replace only variables owned by the OmniRoute Gemini recipe. */
+/** Replace only variables owned by the Calo Gemini recipe. */
 export function mergeGeminiEnv(existing, { baseUrl, apiKey, model }) {
   const lines = String(existing || "")
     .split(/\r?\n/)
@@ -137,7 +137,7 @@ export async function runSetupGeminiCommand(opts = {}) {
     opts.settingsPath ?? opts["settings-path"] ?? path.join(userHome, ".gemini", "settings.json");
   const envPath = opts.envPath ?? opts["env-path"] ?? path.join(path.dirname(settingsPath), ".env");
 
-  printHeading("OmniRoute → Google Gemini CLI (native Gemini API)");
+  printHeading("Calo → Google Gemini CLI (native Gemini API)");
   printInfo(`GOOGLE_GEMINI_BASE_URL: ${baseUrl}`);
 
   for (const target of [settingsPath, envPath]) {
@@ -190,11 +190,11 @@ export async function runSetupGeminiCommand(opts = {}) {
 export function registerSetupGemini(program) {
   program
     .command("setup-gemini")
-    .description("Configure Google Gemini CLI's native endpoint for OmniRoute")
-    .option("--port <port>", "Local OmniRoute port (ignored when --remote is set)", "20128")
-    .option("--remote <url>", "Remote OmniRoute URL")
+    .description("Configure Google Gemini CLI's native endpoint for Calo")
+    .option("--port <port>", "Local Calo port (ignored when --remote is set)", "20128")
+    .option("--remote <url>", "Remote Calo URL")
     .option("--context <name>", "Named local/remote context")
-    .option("--api-key <key>", "OmniRoute API key")
+    .option("--api-key <key>", "Calo API key")
     .option("--model <id>", "Default model id for Gemini CLI")
     .option("--gemini-home <dir>", "Gemini CLI home root (default: GEMINI_CLI_HOME or ~)")
     .option("--settings-path <path>", "Gemini CLI settings.json path")

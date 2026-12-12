@@ -56,7 +56,7 @@ function getCurrentVersion(): string {
  * Shared restart step for both npm-mode update flows (source-checkout and global-install
  * below). #11885: this used to hardcode `pm2 restart omniroute` in each branch separately
  * and silently report "skipped" — reading like a completed update — whenever pm2 wasn't
- * the process manager. `restartRunningServer()` tries OmniRoute's own PID-file-managed
+ * the process manager. `restartRunningServer()` tries Calo's own PID-file-managed
  * supervisor first, then pm2, and this wrapper turns its honest "restart-required" outcome
  * into an SSE step the dashboard renders as a warning instead of a false "done".
  */

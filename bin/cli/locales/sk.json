@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "Chyba: {message}",
-    "serverOffline": "Server OmniRoute je offline. Spustite: omniroute serve",
-    "authRequired": "Vyžaduje sa overenie. Nastavte OMNIROUTE_API_KEY alebo spustite: omniroute setup",
+    "serverOffline": "Server Calo je offline. Spustite: omniroute serve",
+    "authRequired": "Vyžaduje sa overenie. Nastavte CALO_API_KEY alebo spustite: omniroute setup",
     "rateLimited": "Prekročený limit požiadaviek. Skúste za {seconds}s.",
     "timeout": "Požiadavka vypršala po {ms}ms.",
     "success": "Hotovo.",
@@ -14,10 +14,10 @@
     "jsonOpt": "Výstup ako JSON",
     "yesOpt": "Preskočiť potvrdenie",
     "positiveIntegerRequired": "Limit musí byť kladné celé číslo.",
-    "starHint": "★ OmniRoute je zadarmo. Ak to pomohlo, hviezda pomáha ostatným nájsť to: {url}"
+    "starHint": "★ Calo je zadarmo. Ak to pomohlo, hviezda pomáha ostatným nájsť to: {url}"
   },
   "setup": {
-    "title": "Nastavenie OmniRoute",
+    "title": "Nastavenie Calo",
     "passwordPrompt": "Heslo správcu",
     "providerPrompt": "Predvolený poskytovateľ (ak chcete preskočiť, nechajte prázdne)",
     "done": "Nastavenie dokončené",
@@ -32,7 +32,7 @@
     "opencode": "Nainštalovať a nakonfigurovať pribalený doplnok @omniroute/opencode-plugin pre OpenCode"
   },
   "doctor": {
-    "title": "Diagnostika OmniRoute",
+    "title": "Diagnostika Calo",
     "dbOk": "Databáza: OK ({path})",
     "dbMissing": "Databáza: nie je inicializovaná — spustite `omniroute setup`",
     "portOk": "Port {port}: dostupný",
@@ -84,7 +84,7 @@
       "providerOpt": "Filtrovať podľa názvu poskytovateľa",
       "header": "ID         Poskytovateľ  Názov                    Stav platnosti  Stav testu  Pozastavené do",
       "noData": "Nie sú k dispozícii žiadne údaje o pripojeniach poskytovateľov.",
-      "requiresServer": "Príkaz providers status vyžaduje, aby bol server OmniRoute spustený."
+      "requiresServer": "Príkaz providers status vyžaduje, aby bol server Calo spustený."
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "Pridať alebo aktualizovať API kľúč pre poskytovateľa",
     "listDescription": "Zobraziť všetky nakonfigurované API kľúče",
     "removeDescription": "Odstrániť API kľúč poskytovateľa",
-    "regenerateDescription": "Opätovne vygenerovať API kľúč OmniRoute",
-    "revokeDescription": "Zrušiť API kľúč OmniRoute",
+    "regenerateDescription": "Opätovne vygenerovať API kľúč Calo",
+    "revokeDescription": "Zrušiť API kľúč Calo",
     "revealDescription": "Odkryť nezamaskovanú hodnotu API kľúča",
     "usageDescription": "Zobraziť nedávne použitie API kľúča",
     "usageLimitOpt": "Počet nedávnych požiadaviek",
@@ -239,7 +239,7 @@
     "noCombo": "Nenašla sa žiadna zodpovedajúca kombinácia. Nakonfigurujte ju pomocou: omniroute combo create"
   },
   "chat": {
-    "description": "Odoslať jednorazovú chatovú výzvu do OmniRoute",
+    "description": "Odoslať jednorazovú chatovú výzvu do Calo",
     "file": "Načítať výzvu zo súboru",
     "stdin": "Načítať výzvu zo štandardného vstupu",
     "system": "Systémová výzva",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "Spustiť server OmniRoute (predvolená akcia)",
-    "starting": "Spúšťa sa server OmniRoute na porte {port}...",
+    "description": "Spustiť server Calo (predvolená akcia)",
+    "starting": "Spúšťa sa server Calo na porte {port}...",
     "ready": "Pripravené na http://localhost:{port}",
     "stopping": "Zastavuje sa server (PID {pid})...",
     "stopped": "Server bol zastavený.",
@@ -270,16 +270,16 @@
     "log": "Zobrazovať protokoly servera priamo",
     "no_recovery": "Zakázať automatické reštartovanie pri zlyhaní (režim ladenia)",
     "max_restarts": "Maximálny počet reštartov po zlyhaní v priebehu 30 s pred ukončením pokusov (predvolené: 2)",
-    "headless": "Spustiť iba proxy jadro: ovládací panel vypnutý (404), voliteľné subsystémy preskočené (nastaví OMNIROUTE_HEADLESS=1)",
+    "headless": "Spustiť iba proxy jadro: ovládací panel vypnutý (404), voliteľné subsystémy preskočené (nastaví CALO_HEADLESS=1)",
     "tray": "Spustiť v systémovej lište (iba počítačová verzia, voliteľné)",
     "no_tray": "Zakázať ikonu v systémovej lište",
-    "ready_timeout": "Časový limit sondy pripravenosti v ms (tiež OMNIROUTE_READY_TIMEOUT_MS, predvolené: 60000)",
-    "tls_cert": "Cesta k certifikátu TLS (PEM) na poskytovanie HTTPS (tiež OMNIROUTE_TLS_CERT)",
-    "tls_key": "Cesta k súkromnému kľúču TLS (PEM) na poskytovanie HTTPS (tiež OMNIROUTE_TLS_KEY)"
+    "ready_timeout": "Časový limit sondy pripravenosti v ms (tiež CALO_READY_TIMEOUT_MS, predvolené: 60000)",
+    "tls_cert": "Cesta k certifikátu TLS (PEM) na poskytovanie HTTPS (tiež CALO_TLS_CERT)",
+    "tls_key": "Cesta k súkromnému kľúču TLS (PEM) na poskytovanie HTTPS (tiež CALO_TLS_KEY)"
   },
   "backup": {
     "title": "Záloha",
-    "description": "Vytvoriť zálohu údajov OmniRoute",
+    "description": "Vytvoriť zálohu údajov Calo",
     "creating": "Vytvára sa záloha...",
     "done": "Záloha bola uložená do {path}",
     "noFiles": "Žiadne súbory na zálohovanie (databáza nebola inicializovaná)",
@@ -291,7 +291,7 @@
     "noBackups": "Nenašli sa žiadne zálohy.",
     "notFound": "Záloha sa nenašla: {name}",
     "confirmRestore": "Prepísať aktuálne údaje zálohou z {ts}?",
-    "createDescription": "Vytvoriť zálohu údajov OmniRoute",
+    "createDescription": "Vytvoriť zálohu údajov Calo",
     "nameOpt": "Vlastný názov zálohy",
     "cloudOpt": "Nahrať zálohu do cloudového úložiska",
     "encryptOpt": "Zašifrovať zálohu pomocou AES-256-GCM",
@@ -336,7 +336,7 @@
     "clearFailed": "Vymazanie vyrovnávacej pamäte zlyhalo."
   },
   "redis": {
-    "description": "Spustiť miestny kontajner Redis jedným kliknutím (Podman alebo Docker) na ukladanie do vyrovnávacej pamäte a sledovanie kvót OmniRoute"
+    "description": "Spustiť miestny kontajner Redis jedným kliknutím (Podman alebo Docker) na ukladanie do vyrovnávacej pamäte a sledovanie kvót Calo"
   },
   "test": {
     "description": "Otestovať pripojenie k poskytovateľovi",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "Spravovať autorizačné politiky OmniRoute",
+    "description": "Spravovať autorizačné politiky Calo",
     "list": {
       "description": "Zobraziť zoznam politík",
       "kind": "Filtrovať podľa typu (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "Konfigurovať a kontrolovať kompresný proces OmniRoute",
+    "description": "Konfigurovať a kontrolovať kompresný proces Calo",
     "status": {
       "description": "Zobraziť aktuálny stav a nastavenia kompresie"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "Zmeniť adresu URL tunela {type}? (vygeneruje sa nová adresa URL)"
   },
   "stop": {
-    "description": "Zastaviť server OmniRoute",
+    "description": "Zastaviť server Calo",
     "stopping": "Server sa zastavuje (PID {pid})...",
     "stopped": "Server bol zastavený.",
     "notRunning": "Nie je spustený žiadny server.",
     "portFallback": "Nenašiel sa žiadny súbor PID, skúša sa zastavenie podľa portu..."
   },
   "restart": {
-    "description": "Reštartovať server OmniRoute",
-    "restarting": "Server OmniRoute sa reštartuje..."
+    "description": "Reštartovať server Calo",
+    "restarting": "Server Calo sa reštartuje..."
   },
   "dashboard": {
-    "description": "Otvoriť ovládací panel OmniRoute v prehliadači",
+    "description": "Otvoriť ovládací panel Calo v prehliadači",
     "opening": "Otvára sa ovládací panel na adrese {url}",
     "urlOnly": "Vypísať adresu URL ovládacieho panela bez otvorenia prehliadača",
     "tui": "Otvoriť interaktívny ovládací panel TUI (terminálové používateľské rozhranie, 7 kariet)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "Spravovať zručnosti OmniRoute (sandbox, builtin, custom, hybrid, skillssh)",
+    "description": "Spravovať zručnosti Calo (sandbox, builtin, custom, hybrid, skillssh)",
     "list": {
       "description": "Zobraziť zoznam nainštalovaných zručností",
       "type": "Filtrovať podľa typu (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "Spravovať konverzačnú pamäť OmniRoute (FTS5 + vector)",
+    "description": "Spravovať konverzačnú pamäť Calo (FTS5 + vector)",
     "search": {
       "description": "Vyhľadávať záznamy v pamäti pomocou sémantického dopytu",
       "type": "Filtrovať podľa typu pamäte (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "Spravovať webhooky OmniRoute",
+    "description": "Spravovať webhooky Calo",
     "events": {
       "description": "Zobraziť zoznam všetkých dostupných typov udalostí webhookov"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — Inteligentný AI router s automatickým prepínaním",
+    "description": "Calo — Inteligentný AI router s automatickým prepínaním",
     "version": "Vypísať verziu a skončiť",
     "output": "Formát výstupu (table, json, jsonl, csv)",
     "quiet": "Potlačiť nepodstatný výstup",
     "no_color": "Zakázať farebný výstup",
     "timeout": "Časový limit HTTP požiadaviek v milisekundách",
-    "api_key": "API kľúč pre server OmniRoute",
-    "base_url": "Základná URL servera OmniRoute",
+    "api_key": "API kľúč pre server Calo",
+    "base_url": "Základná URL servera Calo",
     "context": "Kontext/profil servera pre tento príkaz",
-    "lang": "Nastaviť jazyk zobrazenia CLI (prepíše OMNIROUTE_LANG)"
+    "lang": "Nastaviť jazyk zobrazenia CLI (prepíše CALO_LANG)"
   },
   "files": {
     "description": "Spravovať súbory (nahrať, zobraziť zoznam, získať, stiahnuť, odstrániť)",
@@ -968,7 +968,7 @@
       "notRequired": "Radar v súčasnosti nevyžaduje hviezdu GitHub.",
       "forgotten": "Autorizácia radarovej hviezdy bola vymazaná.",
       "not_starred": "Vašu hviezdu sa nám zatiaľ nepodarilo nájsť. Označte úložisko a potom znova skontrolujte.",
-      "recheckHint": "Navštívte https://github.com/cheaper-inference/OmniRoute, a potom spustite omniroute radar star --recheck.",
+      "recheckHint": "Navštívte https://github.com/cheaper-inference/Calo, a potom spustite omniroute radar star --recheck.",
       "expired": "Platnosť autorizácie GitHub vypršala. Znova spustite príkaz.",
       "denied": "Autorizácia GitHub bola zamietnutá.",
       "tryLater": "Overenie radarovou hviezdičkou je dočasne nedostupné. Skúste to znova neskôr.",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "Prístup k špecifikácii OmniRoute OpenAPI a jej testovanie",
+    "description": "Prístup k špecifikácii Calo OpenAPI a jej testovanie",
     "dump": {
       "description": "Vypísať špecifikáciu OpenAPI na štandardný výstup alebo do súboru",
       "format": "Výstupný formát: yaml|json (predvolené: yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "Otvoriť konkrétnu stránku ovládacieho panela OmniRoute v prehliadači",
+    "description": "Otvoriť konkrétnu stránku ovládacieho panela Calo v prehliadači",
     "url": "Vypísať iba URL, neotvárať prehliadač"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "Synchronizovať konfiguráciu medzi inštanciami OmniRoute",
+    "description": "Synchronizovať konfiguráciu medzi inštanciami Calo",
     "push": {
       "description": "Odoslať konfiguráciu do cloudu alebo vzdialenej inštancie"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "Exportovať konfiguráciu ako súbor balíka",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "Importovať súbor balíka",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "Napíšte konfiguráciu, aj keď OmniRoute beží v kontajneri a cieľ nie je pripojený z hostiteľa",
+      "allowContainerWriteOpt": "Napíšte konfiguráciu, aj keď Calo beží v kontajneri a cieľ nie je pripojený z hostiteľa",
       "unknownTool": "Neznámy nástroj: {tool}. Podporované: {tools}.",
       "unreadable": "Nepodarilo sa prečítať {path}: {reason}. Nič sa nezmenilo. Opravte súbor alebo ho upravte ručne.",
       "failed": "Nepodarilo sa aktualizovať konfiguráciu klienta: {reason}"
@@ -1247,11 +1247,11 @@
       "description": "Spravovať kontexty/profily servera (pridať, použiť, zobraziť zoznam, zobraziť, odstrániť, premenovať, exportovať, importovať)"
     },
     "disconnect": {
-      "description": "Nasmerujte klienta späť na jeho vlastného poskytovateľa bez spustenia OmniRoute (Claude Code, Codex)",
-      "alreadyDisconnected": "{tool} nie je pripojený k OmniRoute. Niet čo meniť.",
-      "done": "Odpojené {tool} od OmniRoute. Aktualizované: {files}",
-      "noBaseline": "Nebola nájdená žiadna záloha spred OmniRoute, takže nastavenia OmniRoute boli skôr odstránené ako obnovené.",
-      "direct": "{tool} teraz priamo používa váš vlastný prihlasovací kľúč alebo kľúč poskytovateľa. Jeho požiadavky preskočia OmniRoute rozpočty, kľúčové zásady a protokoly požiadaviek a sú účtované na váš účet poskytovateľa.",
+      "description": "Nasmerujte klienta späť na jeho vlastného poskytovateľa bez spustenia Calo (Claude Code, Codex)",
+      "alreadyDisconnected": "{tool} nie je pripojený k Calo. Niet čo meniť.",
+      "done": "Odpojené {tool} od Calo. Aktualizované: {files}",
+      "noBaseline": "Nebola nájdená žiadna záloha spred Calo, takže nastavenia Calo boli skôr odstránené ako obnovené.",
+      "direct": "{tool} teraz priamo používa váš vlastný prihlasovací kľúč alebo kľúč poskytovateľa. Jeho požiadavky preskočia Calo rozpočty, kľúčové zásady a protokoly požiadaviek a sú účtované na váš účet poskytovateľa.",
       "reconnectHint": "Ak chcete prepnúť späť, spustite: omniroute config reconnect {tool}"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "Vyžaduje sa kód jazyka. Dostupné kódy zobrazíte spustením príkazu 'omniroute config lang list'.",
       "unknown": "Neznámy kód jazyka: {code}. Dostupné kódy zobrazíte spustením príkazu 'omniroute config lang list'.",
       "alreadySet": "Jazyk je už nastavený na {code}.",
-      "envHint": "Tip: vo svojom prostredí môžete nastaviť aj OMNIROUTE_LANG={code}."
+      "envHint": "Tip: vo svojom prostredí môžete nastaviť aj CALO_LANG={code}."
     },
     "reconnect": {
-      "description": "Nasmerujte klienta späť na OmniRoute s nastaveniami uloženými počas pripojenia (funguje so zastaveným OmniRoute )",
-      "alreadyConnected": "{tool} je už pripojený k OmniRoute. Niet čo meniť.",
-      "noSnapshot": "Nenašla sa žiadna záloha {tool} pripojená k OmniRoute. Pripojte ho znova z palubnej dosky (CLI Code) alebo pomocou: omniroute config set {toolId}",
-      "done": "{tool} bolo znova pripojené k OmniRoute s nastaveniami uloženými na {createdAt}. Aktualizované: {files}",
-      "missingKey": "Pre {tool} sa nenašiel žiadny uložený kľúč OmniRoute. Pred použitím nastavte OPENAI_API_KEY na váš kľúč OmniRoute API.",
-      "startHint": "Pred použitím klienta spustite OmniRoute : jeho požiadavky zlyhajú, kým nebude brána dostupná."
+      "description": "Nasmerujte klienta späť na Calo s nastaveniami uloženými počas pripojenia (funguje so zastaveným Calo )",
+      "alreadyConnected": "{tool} je už pripojený k Calo. Niet čo meniť.",
+      "noSnapshot": "Nenašla sa žiadna záloha {tool} pripojená k Calo. Pripojte ho znova z palubnej dosky (CLI Code) alebo pomocou: omniroute config set {toolId}",
+      "done": "{tool} bolo znova pripojené k Calo s nastaveniami uloženými na {createdAt}. Aktualizované: {files}",
+      "missingKey": "Pre {tool} sa nenašiel žiadny uložený kľúč Calo. Pred použitím nastavte OPENAI_API_KEY na váš kľúč Calo API.",
+      "startHint": "Pred použitím klienta spustite Calo : jeho požiadavky zlyhajú, kým nebude brána dostupná."
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "Filtrovať podľa úrovne (error,warn,info) — hodnoty oddelené čiarkami",
     "lines": "Počet riadkov na načítanie",
     "timeout": "Časový limit pripojenia v ms",
-    "baseUrl": "Základná URL adresa API OmniRoute",
+    "baseUrl": "Základná URL adresa API Calo",
     "requestId": "Filtrovať podľa ID požiadavky",
     "apiKey": "Filtrovať podľa kľúča API",
     "combo": "Filtrovať podľa názvu kombinácie",
@@ -1306,10 +1306,10 @@
     "description": "Ovládať ikonu v systémovej lište",
     "show": "Zobraziť ikonu v systémovej lište (ak je server spustený s --tray)",
     "hide": "Skryť ikonu v systémovej lište",
-    "quit": "Ukončiť OmniRoute prostredníctvom systémovej lišty"
+    "quit": "Ukončiť Calo prostredníctvom systémovej lišty"
   },
   "autostart": {
-    "description": "Spravovať automatické spustenie OmniRoute pri štarte systému (Linux: používateľská služba systemd)",
+    "description": "Spravovať automatické spustenie Calo pri štarte systému (Linux: používateľská služba systemd)",
     "enable": "Povoliť automatické spustenie pri štarte systému",
     "disable": "Zakázať automatické spustenie pri štarte systému",
     "toggle": "Prepnúť automatické spustenie pri štarte systému",
@@ -1349,21 +1349,21 @@
     "scaffold": "Vytvoriť základnú štruktúru nového doplnku"
   },
   "launch": {
-    "description": "Spustite nástroj AI na programovanie nasmerovaný na OmniRoute: omniroute launch <tool> (Claude Code, ak nie je zadaný žiadny nástroj)",
+    "description": "Spustite nástroj AI na programovanie nasmerovaný na Calo: omniroute launch <tool> (Claude Code, ak nie je zadaný žiadny nástroj)",
     "token": "Token, ktorý má klient Claude odosielať (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "OmniRoute nie je dostupný na porte {port}. Spustite ho pomocou príkazu 'omniroute serve'.",
+    "notRunning": "Calo nie je dostupný na porte {port}. Spustite ho pomocou príkazu 'omniroute serve'.",
     "notFound": "CLI 'claude' sa nenašlo v PATH.",
     "toolsHelp": "Spustite nástroj na kódovanie (automatické spustenie brány, zoznam modelov od vašich pripojených poskytovateľov): spustenie omniroute <tool> [možnosti] [-- toolArgs...] spustenie omniroute spustenie zoznamu --list spustiteľné nástroje omniroute spustenie <tool> --help možnosti spustenia nástroja (--model, --all-models, ...) Bez názvu nástroja sa spúšťajú možnosti spustenia vyššie (Claude).",
     "gatewayDescription": "Skontrolujte alebo ovládajte bránu, ktorá spustila omniroute"
   },
   "run": {
-    "description": "Spustiť podporovaný cieľ CLI prostredníctvom OmniRoute"
+    "description": "Spustiť podporovaný cieľ CLI prostredníctvom Calo"
   },
   "setupClaude": {
-    "description": "Vygenerovať profily Claude Code v ~/.claude/profiles z katalógu modelov OmniRoute"
+    "description": "Vygenerovať profily Claude Code v ~/.claude/profiles z katalógu modelov Calo"
   },
   "connect": {
-    "description": "Pripojiť sa k vzdialenému serveru OmniRoute a prejsť do vzdialeného režimu"
+    "description": "Pripojiť sa k vzdialenému serveru Calo a prejsť do vzdialeného režimu"
   },
   "tokens": {
     "description": "Spravovať tokeny prístupu CLI s obmedzeným rozsahom (vzdialený režim)"
@@ -1372,10 +1372,10 @@
     "description": "Vybrať poskytovateľa a model z aktívneho servera a nakonfigurovať podporované lokálne CLI"
   },
   "launchCodex": {
-    "description": "Spustiť Codex CLI nasmerovaný na OmniRoute (lokálne alebo na vzdialenom VPS)"
+    "description": "Spustiť Codex CLI nasmerovaný na Calo (lokálne alebo na vzdialenom VPS)"
   },
   "setupCodex": {
-    "description": "Vygenerovať súbory profilov v ~/.codex zo živého katalógu modelov OmniRoute"
+    "description": "Vygenerovať súbory profilov v ~/.codex zo živého katalógu modelov Calo"
   },
   "packs": {
     "description": "Spravovať voliteľné balíky behového prostredia (ML / automatizácia prehliadača)",
@@ -1388,7 +1388,7 @@
     "errUnknown": "neznámy balík: {name}",
     "errNoIndex": "index balíkov sa nenašiel; zadajte --source <dir> odkazujúci na adresár s dátami balíka (balíky pre desktop ho obsahujú vedľa aplikácie)",
     "installed": "balík „{name}“ bol nainštalovaný a overený v adresári {dir}",
-    "restartHint": "reštartujte server OmniRoute (alebo desktopovú aplikáciu), aby modul runtime načítal balík",
+    "restartHint": "reštartujte server Calo (alebo desktopovú aplikáciu), aby modul runtime načítal balík",
     "removed": "balík „{name}“ bol odstránený",
     "notInstalled": "balík „{name}“ nebol nainštalovaný",
     "verifyOk": "všetky nainštalované balíky boli overené",

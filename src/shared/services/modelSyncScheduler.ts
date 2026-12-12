@@ -437,7 +437,7 @@ function resolveModelSyncIntervalMs(intervalMs: number): number | null {
 
 /**
  * Start the model sync scheduler and report whether it is scheduled or running.
- * @param apiBaseUrl — internal base URL to call OmniRoute's own API
+ * @param apiBaseUrl — internal base URL to call Calo's own API
  * @param intervalMs — sync interval in milliseconds (default: 6h)
  */
 export function startModelSyncScheduler(

@@ -96,7 +96,7 @@ function preflightSpec(ctx) {
     tooOld: `Gemini CLI ${version} is older than ${VERSION_GATE.min} (needs GEMINI_CLI_HOME support)`,
     tooOldHint: UPGRADE_HINT,
     behind: `Gemini CLI ${version} is older than the tested ${VERSION_GATE.recommended}; upgrade with: ${UPGRADE_HINT}`,
-    noRows: "No OmniRoute model matches the gemini view",
+    noRows: "No Calo model matches the gemini view",
     noRowsHint: "Connect a provider with tool-calling chat models, then retry",
     noModel: "Gemini CLI needs a model",
     noModelHint: MODEL_HINT,

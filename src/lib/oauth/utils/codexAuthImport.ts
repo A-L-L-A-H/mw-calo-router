@@ -93,7 +93,7 @@ export interface CreateConnectionOptions {
 export function parseAndValidateCodexAuth(raw: unknown): ParsedCodexAuth {
   const doc = toRecord(raw);
 
-  // Codex CLI no longer writes auth_mode in auth.json (only OmniRoute's own export
+  // Codex CLI no longer writes auth_mode in auth.json (only Calo's own export
   // includes it). Accept both formats as long as the required tokens are present.
   if (doc.auth_mode !== undefined && doc.auth_mode !== null && doc.auth_mode !== "chatgpt") {
     throw new CodexAuthFileError(
@@ -103,7 +103,7 @@ export function parseAndValidateCodexAuth(raw: unknown): ParsedCodexAuth {
     );
   }
 
-  // The OAuth fields live under `tokens` in the Codex CLI / OmniRoute export shape, but
+  // The OAuth fields live under `tokens` in the Codex CLI / Calo export shape, but
   // other Codex-compatible clients write the same fields at the top level of auth.json.
   // `/api/oauth/codex/import` already accepts both (see unwrapCodexAuthJson in
   // lib/oauth/services/codexImport.ts); read both here too so the dashboard import

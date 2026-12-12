@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { resolveDataDir } from "./data-dir.mjs";
 import { t } from "./i18n.mjs";
 
-const OMNIROUTE_REPO_URL = "https://github.com/cheaper-inference/OmniRoute";
+const OMNIROUTE_REPO_URL = "https://github.com/cheaper-inference/Calo";
 
 /**
  * @param {{ json?: boolean, output?: string, quiet?: boolean }} opts

@@ -1,5 +1,5 @@
 /**
- * OmniRoute Copilot — Chat Engine
+ * Calo Copilot — Chat Engine
  *
  * Processes user messages, classifies intent, executes tools,
  * queries CodeGraph, invokes CLI commands, or responds with
@@ -47,7 +47,7 @@ function getKnowledgeResponse(query: string): string | null {
     /architecture|arquitectura|pipeline/.test(q) ||
     (q.includes("request") && (q.includes("flow") || q.includes("path")))
   ) {
-    return `## OmniRoute Architecture
+    return `## Calo Architecture
 
 The request pipeline flows through:
 1. **API Route** → CORS → Zod validation → Auth (optional)
@@ -93,7 +93,7 @@ Use \`createCombo\` tool or \`runOmniRouteCli\` to create them.`;
   if (/provider|proveedor/.test(q)) {
     return `## Providers (212+)
 
-OmniRoute supports 212+ providers across categories:
+Calo supports 212+ providers across categories:
 - **Free**: Qoder AI, Kiro AI
 - **OAuth** (14): Claude Code, Antigravity, Codex, GitHub Copilot, Cursor, Kimi Coding, Devin Desktop, etc.
 - **API Key** (120+): OpenAI, Anthropic, Gemini, DeepSeek, Groq, xAI, Mistral, etc.
@@ -122,7 +122,7 @@ Use \`listProviders\` to see your configured ones.`;
   if (/codigo|código|codebase|cómo funciona|how does|where is|dónde está/.test(q)) {
     return `## Codebase Investigation
 
-I can use CodeGraph to explore the OmniRoute codebase. Just ask me:
+I can use CodeGraph to explore the Calo codebase. Just ask me:
 - "Search for the handleChatCore function"
 - "Who calls sanitizeMessage?"
 - "What functions are in combo.ts?"
@@ -252,7 +252,7 @@ function classifyIntent(text: string): { tool: string; args: Record<string, unkn
 // ── Help Response ────────────────────────────────────────────────────────────
 
 function getHelpResponse(): string {
-  return `## OmniRoute Copilot — Available commands
+  return `## Calo Copilot — Available commands
 
 ### Configuration
 - "List the providers" → \`listProviders\`
@@ -275,7 +275,7 @@ function getHelpResponse(): string {
 - "CLI set-budget 10" → runs \`omniroute set-budget 10\`
 
 ### Knowledge
-- "How does OmniRoute work?" → explains the architecture
+- "How does Calo work?" → explains the architecture
 - "What are combos?" → explains routing
 - "How do I debug an error?" → troubleshooting
 

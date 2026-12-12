@@ -1762,7 +1762,7 @@ export async function getProviderCredentials(
         // unset; the upstream message and status live on the lock entry. Only a billing-class
         // upstream (400 "credit balance is too low", 402) keeps its status so the client can
         // tell "add credit" from "wait". Any other lock (429, 401/403, 5xx, or one without
-        // metadata) stays the local 429 — a 401/403 would read as a rejected OmniRoute key.
+        // metadata) stays the local 429 — a 401/403 would read as a rejected Calo key.
         const earliestModelLock =
           allBlockedByModelCooldown && earliestConn && requestedModel
             ? getModelLockoutInfo(provider, earliestConn.id, requestedModel)
@@ -3455,7 +3455,7 @@ export async function markAccountUnavailable(
       // combo-provider-cooldown-sibling.test.ts — "Gemini 503 should NOT skip
       // cooldown"). 502/503/504 keep the pre-#6216 model-lockout path: cooldownMs
       // 0 hot-loops the failing upstream (broke resilience-http-e2e on the PR).
-      // The empty-stream 502 is synthesized by OmniRoute, not the provider: locking
+      // The empty-stream 502 is synthesized by Calo, not the provider: locking
       // the model benched healthy accounts and emptied the combo (incident 2026-09-21).
       const exemptAfterOutput =
         status >= 500 &&
@@ -4041,7 +4041,7 @@ export function readNonEmptyUrlToken(request: AuthRequestLike): string | null {
  *
  * Honors explicit auth headers and (for client-facing routes only) a
  * path-scoped URL token:
- * - `Authorization: Bearer <key>` (OpenAI / OmniRoute / Codex CLI / Bearer clients)
+ * - `Authorization: Bearer <key>` (OpenAI / Calo / Codex CLI / Bearer clients)
  * - `x-api-key: <key>` (Anthropic Messages API contract — Claude Code,
  *   `@anthropic-ai/sdk`, any SDK that sets `anthropic-version`) / `x-goog-api-key` (#7034)
  * - `/vscode/<key>/...` (path-scoped tokenized aliases — only when `allowUrl`)
@@ -4053,7 +4053,7 @@ export function readNonEmptyUrlToken(request: AuthRequestLike): string | null {
  * speaking the Anthropic Messages API contract. Without this scoping,
  * non-Anthropic SDKs that happen to set `x-api-key` (or local-mode tools
  * with placeholder keys) would be treated as authenticated attempts and
- * rejected by per-route gates that compare against OmniRoute keys.
+ * rejected by per-route gates that compare against Calo keys.
  *
  * `opts.allowUrl` (default `true`) gates the path-scoped URL token. Management
  * auth MUST pass `allowUrl: false` — a credential in the URL must never

@@ -14,7 +14,7 @@ export const CLI_TOOLS: Record<string, CliCatalogEntry> = {
     name: "Claude Code",
     image: "/providers/claude.svg",
     color: "#D97757",
-    description: "Anthropic Claude Code CLI — ANTHROPIC_BASE_URL points to OmniRoute",
+    description: "Anthropic Claude Code CLI — ANTHROPIC_BASE_URL points to Calo",
     docsUrl: "https://docs.anthropic.com/en/docs/claude-code/overview",
     configType: "env",
     category: "code",
@@ -77,7 +77,7 @@ export const CLI_TOOLS: Record<string, CliCatalogEntry> = {
     name: "OpenAI Codex CLI",
     image: "/providers/codex.svg",
     color: "#10A37F",
-    description: "OpenAI Codex CLI — OpenAI-compatible base URL targets OmniRoute",
+    description: "OpenAI Codex CLI — OpenAI-compatible base URL targets Calo",
     docsUrl: "https://github.com/openai/codex",
     configType: "custom",
     category: "code",
@@ -307,7 +307,7 @@ export const CLI_TOOLS: Record<string, CliCatalogEntry> = {
   "provider": {
     "omniroute": {
       "npm": "@ai-sdk/openai-compatible",
-      "name": "OmniRoute",
+      "name": "Calo",
       "options": {
         "baseURL": "{{baseUrl}}",
         "apiKey": "{{apiKey}}"
@@ -412,7 +412,7 @@ export const CLI_TOOLS: Record<string, CliCatalogEntry> = {
     name: "Qwen Code",
     image: "/providers/qwen.svg",
     color: "#10B981",
-    description: "Qwen Code CLI — current V4 OpenAI-compatible model provider via OmniRoute",
+    description: "Qwen Code CLI — current V4 OpenAI-compatible model provider via Calo",
     docsUrl: "https://qwenlm.github.io/qwen-code-docs/en/users/configuration/model-providers/",
     configType: "guide",
     category: "code",
@@ -424,7 +424,7 @@ export const CLI_TOOLS: Record<string, CliCatalogEntry> = {
     notes: [
       {
         type: "info",
-        text: "OmniRoute is registered under modelProviders.openai using Qwen Code's current bare-array V4 format.",
+        text: "Calo is registered under modelProviders.openai using Qwen Code's current bare-array V4 format.",
       },
       {
         type: "info",
@@ -449,7 +449,7 @@ export const CLI_TOOLS: Record<string, CliCatalogEntry> = {
     "openai": [
       {
         "id": "{{model}}",
-        "name": "{{model}} (OmniRoute)",
+        "name": "{{model}} (Calo)",
         "envKey": "OMNIROUTE_API_KEY",
         "baseUrl": "{{baseUrl}}"
       }
@@ -630,7 +630,7 @@ openclaude --provider openai
    * A self-improving RLM coding harness (TypeScript) whose LLM toolkit
    * (prime-agent-ai) supports "any OpenAI-compatible API" + a dedicated
    * "OpenAI Codex (ChatGPT Plus/Pro OAuth)" provider, so it can point at
-   * OmniRoute's OpenAI-compatible base URL like codex/forge. Installed via
+   * Calo's OpenAI-compatible base URL like codex/forge. Installed via
    * `curl -fsSL https://app.primeintellect.ai/prime-agent/install.sh | sh`;
    * provider chosen at first run via `/login`.
    */
@@ -740,7 +740,7 @@ openclaude --provider openai
         '      "api": "openai-completions",',
         '      "apiKey": "sk_omniroute",',
         '      "models": [',
-        '        { "id": "auto/best-coding", "name": "OmniRoute best-coding" }',
+        '        { "id": "auto/best-coding", "name": "Calo best-coding" }',
         "      ]",
         "    }",
         "  }",
@@ -872,7 +872,7 @@ OPENAI_API_KEY: "{{apiKey}}"`,
     image: "/providers/cli-generic.svg",
     color: "#111111",
     docsUrl: "https://github.com/can1357/oh-my-pi",
-    description: "Oh My Pi terminal coding agent via OmniRoute",
+    description: "Oh My Pi terminal coding agent via Calo",
     configType: "custom",
     category: "agent",
     vendor: "OSS",
@@ -882,7 +882,7 @@ OPENAI_API_KEY: "{{apiKey}}"`,
     notes: [
       {
         type: "info",
-        text: "Oh My Pi reads custom OpenAI-compatible providers from ~/.omp/agent/models.yml. OmniRoute adds itself as a provider with auto-discovery — models appear automatically in omp's /model menu.",
+        text: "Oh My Pi reads custom OpenAI-compatible providers from ~/.omp/agent/models.yml. Calo adds itself as a provider with auto-discovery — models appear automatically in omp's /model menu.",
       },
       {
         type: "warning",
@@ -906,11 +906,11 @@ OPENAI_API_KEY: "{{apiKey}}"`,
     notes: [
       {
         type: "info",
-        text: "Letta CLI uses pi-ai which sends OpenAI-compatible requests. OmniRoute configures it as an OpenAI provider with custom base URL.",
+        text: "Letta CLI uses pi-ai which sends OpenAI-compatible requests. Calo configures it as an OpenAI provider with custom base URL.",
       },
       {
         type: "info",
-        text: "CLI (Local Mode): OmniRoute auto-configures ~/.letta/lc-local-backend/providers/auth.json. Use 'letta --info' to check if local mode is enabled.",
+        text: "CLI (Local Mode): Calo auto-configures ~/.letta/lc-local-backend/providers/auth.json. Use 'letta --info' to check if local mode is enabled.",
       },
       {
         type: "warning",
@@ -976,7 +976,7 @@ OPENAI_API_KEY: "{{apiKey}}"`,
     icon: "hub",
     color: "#7C3AED",
     description:
-      "5dive — self-hosted fleet of long-running coding agents; one auth profile points every claude seat at OmniRoute",
+      "5dive — self-hosted fleet of long-running coding agents; one auth profile points every claude seat at Calo",
     docsUrl: "https://5dive.ai",
     configType: "custom",
     category: "agent",
@@ -1015,7 +1015,7 @@ OPENAI_API_KEY: "{{apiKey}}"`,
     icon: "terminal",
     color: "#2563EB",
     description:
-      "WhyCodes — broad-purpose autonomous CLI agent (TUI, named agents, tools, memory); OpenAI-compatible base URL points at OmniRoute",
+      "WhyCodes — broad-purpose autonomous CLI agent (TUI, named agents, tools, memory); OpenAI-compatible base URL points at Calo",
     docsUrl: "https://github.com/whycorporation/whycodes",
     configType: "custom",
     category: "agent",

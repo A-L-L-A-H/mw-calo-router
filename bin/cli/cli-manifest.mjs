@@ -1,5 +1,5 @@
 /**
- * Canonical executable manifest for the OmniRoute CLI command surfaces.
+ * Canonical executable manifest for the Calo CLI command surfaces.
  *
  * One entry per canonical target id. `run.mjs`, `configure.mjs` and
  * `completion.mjs` derive their target lists, alias resolution and model-flag

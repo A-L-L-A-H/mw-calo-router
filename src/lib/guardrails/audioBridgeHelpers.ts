@@ -216,7 +216,7 @@ async function resolveAudioBytes(
   return { bytes: Buffer.from(part.ref, "base64") };
 }
 
-/** Build the exact multipart body OmniRoute's own transcription route expects. */
+/** Build the exact multipart body Calo's own transcription route expects. */
 function buildTranscriptionMultipartBody(
   bytes: Buffer,
   format: string,
@@ -256,7 +256,7 @@ function buildTranscriptionMultipartBody(
 }
 
 /**
- * Send one audio part through OmniRoute's existing multipart transcription
+ * Send one audio part through Calo's existing multipart transcription
  * route (the one Audio Bridge transcription boundary) and return the parsed
  * JSON response. `extraFields` lets callers request provider extras (e.g.
  * `response_format=verbose_json`) without duplicating this HTTP client.
@@ -325,7 +325,7 @@ async function sendAudioTranscriptionRequest(
   }
 }
 
-/** Send one audio part through OmniRoute's existing multipart transcription route. */
+/** Send one audio part through Calo's existing multipart transcription route. */
 export async function callAudioTranscription(
   part: AudioPart,
   config: AudioTranscriptionConfig,

@@ -361,7 +361,7 @@ const CLI_TOOLS: Record<string, any> = {
 
 /**
  * 5dive's state dir. 5dive itself reads `STATE_DIR` (default /var/lib/5dive);
- * that name is too generic to consume from OmniRoute's environment, so we take
+ * that name is too generic to consume from Calo's environment, so we take
  * an explicit override and otherwise use the same default.
  */
 export const getFivediveStateDir = (): string =>

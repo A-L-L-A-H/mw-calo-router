@@ -881,7 +881,7 @@ export default function ProviderOnboardingWizard() {
             <Card.Section className="text-sm text-text-muted">
               {text(
                 "onboardingOAuthFlowDescription",
-                "OmniRoute will open the existing OAuth flow for this provider. After login, the wizard reloads the saved connection and runs the same connection test as the provider page."
+                "Calo will open the existing OAuth flow for this provider. After login, the wizard reloads the saved connection and runs the same connection test as the provider page."
               )}
             </Card.Section>
             <div className="flex flex-wrap gap-2">

@@ -370,7 +370,7 @@ export default function ClaudeToolCard({
                   <>
                     {/*
                       Always surface Manual Config even when the CLI is not
-                      detected locally — typical of remote OmniRoute
+                      detected locally — typical of remote Calo
                       deployments where the CLI lives on the user's machine,
                       not on the server. Upstream report: #589.
                     */}

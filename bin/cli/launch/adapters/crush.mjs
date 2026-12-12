@@ -139,7 +139,7 @@ export default defineAdapter({
     const config = {
       providers: {
         [PROVIDER_ID]: {
-          name: "OmniRoute",
+          name: "Calo",
           type: "completions",
           base_url: "$OMNIROUTE_BASE_URL/v1",
           api_key: "$OMNIROUTE_API_KEY",

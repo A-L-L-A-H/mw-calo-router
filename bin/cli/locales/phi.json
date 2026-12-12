@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "Error: {message}",
-    "serverOffline": "Offline ang OmniRoute server. Simulan ito gamit ang: omniroute serve",
-    "authRequired": "Kinakailangan ang authentication. Itakda ang OMNIROUTE_API_KEY o patakbuhin ang: omniroute setup",
+    "serverOffline": "Offline ang Calo server. Simulan ito gamit ang: omniroute serve",
+    "authRequired": "Kinakailangan ang authentication. Itakda ang CALO_API_KEY o patakbuhin ang: omniroute setup",
     "rateLimited": "Lumampas sa limitasyon ng rate. Subukan muli pagkalipas ng {seconds}s.",
     "timeout": "Nag-timeout ang request pagkalipas ng {ms}ms.",
     "success": "Tapos na.",
@@ -14,10 +14,10 @@
     "jsonOpt": "I-output bilang JSON",
     "yesOpt": "Laktawan ang prompt sa pagkumpirma",
     "positiveIntegerRequired": "Ang limitasyon ay dapat na isang positibong integer.",
-    "starHint": "★ OmniRoute ay libre. Kung nakatulong ito, tinutulungan ng isang bituin ang iba na mahanap ito: {url}"
+    "starHint": "★ Calo ay libre. Kung nakatulong ito, tinutulungan ng isang bituin ang iba na mahanap ito: {url}"
   },
   "setup": {
-    "title": "Pag-setup ng OmniRoute",
+    "title": "Pag-setup ng Calo",
     "passwordPrompt": "Password ng admin",
     "providerPrompt": "Default na provider (iwanang blangko para laktawan)",
     "done": "Kumpleto na ang pag-setup",
@@ -32,7 +32,7 @@
     "opencode": "I-install at i-configure ang kasamang @omniroute/opencode-plugin para sa OpenCode"
   },
   "doctor": {
-    "title": "OmniRoute Doctor",
+    "title": "Calo Doctor",
     "dbOk": "Database: OK ({path})",
     "dbMissing": "Database: hindi pa nasisimulan — patakbuhin ang `omniroute setup`",
     "portOk": "Port {port}: available",
@@ -84,7 +84,7 @@
       "providerOpt": "I-filter ayon sa pangalan ng provider",
       "header": "ID         Provider       Pangalan                 Status ng Expiration  Status ng Test  Cooldown Hanggang",
       "noData": "Walang available na data ng koneksyon ng provider.",
-      "requiresServer": "Kailangang tumatakbo ang server ng OmniRoute para sa providers status."
+      "requiresServer": "Kailangang tumatakbo ang server ng Calo para sa providers status."
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "Magdagdag o mag-update ng API key para sa isang provider",
     "listDescription": "Ilista ang lahat ng naka-configure na API key",
     "removeDescription": "Alisin ang API key para sa isang provider",
-    "regenerateDescription": "Muling bumuo ng OmniRoute API key",
-    "revokeDescription": "Bawiin ang OmniRoute API key",
+    "regenerateDescription": "Muling bumuo ng Calo API key",
+    "revokeDescription": "Bawiin ang Calo API key",
     "revealDescription": "Ipakita ang hindi natatakpang value ng API key",
     "usageDescription": "Ipakita ang kamakailang paggamit ng isang API key",
     "usageLimitOpt": "Bilang ng mga kamakailang request",
@@ -239,7 +239,7 @@
     "noCombo": "Walang nakitang tumutugmang combo. Mag-configure ng isa gamit ang: omniroute combo create"
   },
   "chat": {
-    "description": "Magpadala ng one-shot na chat prompt sa OmniRoute",
+    "description": "Magpadala ng one-shot na chat prompt sa Calo",
     "file": "Basahin ang prompt mula sa file",
     "stdin": "Basahin ang prompt mula sa stdin",
     "system": "System prompt",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "Simulan ang OmniRoute server (default na aksyon)",
-    "starting": "Sinisimulan ang OmniRoute server sa port {port}...",
+    "description": "Simulan ang Calo server (default na aksyon)",
+    "starting": "Sinisimulan ang Calo server sa port {port}...",
     "ready": "Handa na sa http://localhost:{port}",
     "stopping": "Itinitigil ang server (PID {pid})...",
     "stopped": "Itinigil na ang server.",
@@ -270,16 +270,16 @@
     "log": "Ipakita ang mga log ng server nang inline",
     "no_recovery": "I-disable ang awtomatikong pag-restart kapag nag-crash (debugging mode)",
     "max_restarts": "Pinakamataas na bilang ng pag-restart dahil sa pag-crash sa loob ng 30s bago sumuko (default: 2)",
-    "headless": "Patakbuhin lamang ang proxy engine: naka-disable ang dashboard (404), nilalaktawan ang mga opsyonal na subsystem (nagse-set ng OMNIROUTE_HEADLESS=1)",
+    "headless": "Patakbuhin lamang ang proxy engine: naka-disable ang dashboard (404), nilalaktawan ang mga opsyonal na subsystem (nagse-set ng CALO_HEADLESS=1)",
     "tray": "Magsimula sa system tray (desktop lang, kailangang i-enable)",
     "no_tray": "I-disable ang icon sa system tray",
-    "ready_timeout": "Timeout ng readiness probe sa ms (OMNIROUTE_READY_TIMEOUT_MS din, default na 60000)",
-    "tls_cert": "Path patungo sa TLS certificate (PEM) para maghatid ng HTTPS (OMNIROUTE_TLS_CERT din)",
-    "tls_key": "Path patungo sa pribadong TLS key (PEM) para maghatid ng HTTPS (OMNIROUTE_TLS_KEY din)"
+    "ready_timeout": "Timeout ng readiness probe sa ms (CALO_READY_TIMEOUT_MS din, default na 60000)",
+    "tls_cert": "Path patungo sa TLS certificate (PEM) para maghatid ng HTTPS (CALO_TLS_CERT din)",
+    "tls_key": "Path patungo sa pribadong TLS key (PEM) para maghatid ng HTTPS (CALO_TLS_KEY din)"
   },
   "backup": {
     "title": "Backup",
-    "description": "Gumawa ng backup ng data ng OmniRoute",
+    "description": "Gumawa ng backup ng data ng Calo",
     "creating": "Ginagawa ang backup...",
     "done": "Na-save ang backup sa {path}",
     "noFiles": "Walang file na iba-backup (hindi pa nasisimulan ang database)",
@@ -291,7 +291,7 @@
     "noBackups": "Walang nakitang backup.",
     "notFound": "Hindi nakita ang backup: {name}",
     "confirmRestore": "I-overwrite ang kasalukuyang data gamit ang backup mula noong {ts}?",
-    "createDescription": "Gumawa ng backup ng data ng OmniRoute",
+    "createDescription": "Gumawa ng backup ng data ng Calo",
     "nameOpt": "Custom na pangalan ng backup",
     "cloudOpt": "I-upload ang backup sa cloud storage",
     "encryptOpt": "I-encrypt ang backup gamit ang AES-256-GCM",
@@ -336,7 +336,7 @@
     "clearFailed": "Hindi na-clear ang cache."
   },
   "redis": {
-    "description": "Maglunsad ng lokal na Redis container sa isang click (Podman o Docker) para sa pag-cache at pagsubaybay ng quota ng OmniRoute"
+    "description": "Maglunsad ng lokal na Redis container sa isang click (Podman o Docker) para sa pag-cache at pagsubaybay ng quota ng Calo"
   },
   "test": {
     "description": "Subukan ang koneksyon sa isang provider",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "Pamahalaan ang mga patakaran sa awtorisasyon ng OmniRoute",
+    "description": "Pamahalaan ang mga patakaran sa awtorisasyon ng Calo",
     "list": {
       "description": "Ilista ang mga patakaran",
       "kind": "I-filter ayon sa uri (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "I-configure at siyasatin ang compression pipeline ng OmniRoute",
+    "description": "I-configure at siyasatin ang compression pipeline ng Calo",
     "status": {
       "description": "Ipakita ang kasalukuyang status at mga setting ng compression"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "I-rotate ang tunnel na {type}? (gagawa ng bagong URL)"
   },
   "stop": {
-    "description": "Ihinto ang OmniRoute server",
+    "description": "Ihinto ang Calo server",
     "stopping": "Ihihinto ang server (PID {pid})...",
     "stopped": "Nahinto na ang server.",
     "notRunning": "Walang tumatakbong server.",
     "portFallback": "Walang nakitang PID file, susubukang ihinto batay sa port..."
   },
   "restart": {
-    "description": "I-restart ang OmniRoute server",
-    "restarting": "Nire-restart ang OmniRoute server..."
+    "description": "I-restart ang Calo server",
+    "restarting": "Nire-restart ang Calo server..."
   },
   "dashboard": {
-    "description": "Buksan ang OmniRoute dashboard sa browser",
+    "description": "Buksan ang Calo dashboard sa browser",
     "opening": "Binubuksan ang dashboard sa {url}",
     "urlOnly": "I-print ang URL ng dashboard nang hindi binubuksan ang browser",
     "tui": "Buksan ang interaktibong TUI dashboard (terminal UI, 7 tab)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "Pamahalaan ang mga skill ng OmniRoute (sandbox, builtin, custom, hybrid, skillssh)",
+    "description": "Pamahalaan ang mga skill ng Calo (sandbox, builtin, custom, hybrid, skillssh)",
     "list": {
       "description": "Ilista ang mga naka-install na skill",
       "type": "I-filter ayon sa uri (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "Pamahalaan ang memorya ng pag-uusap ng OmniRoute (FTS5 + vector)",
+    "description": "Pamahalaan ang memorya ng pag-uusap ng Calo (FTS5 + vector)",
     "search": {
       "description": "Maghanap sa mga entry ng memorya gamit ang semantic query",
       "type": "I-filter ayon sa uri ng memorya (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "Pamahalaan ang mga webhook ng OmniRoute",
+    "description": "Pamahalaan ang mga webhook ng Calo",
     "events": {
       "description": "Ilista ang lahat ng available na uri ng webhook event"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — Matalinong AI Router na may Awtomatikong Fallback",
+    "description": "Calo — Matalinong AI Router na may Awtomatikong Fallback",
     "version": "I-print ang bersyon at lumabas",
     "output": "Format ng output (table, json, jsonl, csv)",
     "quiet": "Itago ang hindi mahalagang output",
     "no_color": "I-disable ang may-kulay na output",
     "timeout": "Timeout ng HTTP request sa millisecond",
-    "api_key": "API key para sa OmniRoute server",
-    "base_url": "Base URL ng OmniRoute server",
+    "api_key": "API key para sa Calo server",
+    "base_url": "Base URL ng Calo server",
     "context": "Context/profile ng server na gagamitin para sa command na ito",
-    "lang": "Itakda ang wika ng display ng CLI (ino-override ang OMNIROUTE_LANG)"
+    "lang": "Itakda ang wika ng display ng CLI (ino-override ang CALO_LANG)"
   },
   "files": {
     "description": "Pamahalaan ang mga file (upload, ilista, kunin, i-download, tanggalin)",
@@ -968,7 +968,7 @@
       "notRequired": "Kasalukuyang hindi nangangailangan ng GitHub star ang radar.",
       "forgotten": "Na-clear ang awtorisasyon ng radar star.",
       "not_starred": "Hindi pa namin mahanap ang iyong bituin. Lagyan ng star ang repository, pagkatapos ay suriin muli.",
-      "recheckHint": "Bisitahin ang https://github.com/cheaper-inference/OmniRoute, pagkatapos ay patakbuhin ang omniroute radar star --recheck.",
+      "recheckHint": "Bisitahin ang https://github.com/cheaper-inference/Calo, pagkatapos ay patakbuhin ang omniroute radar star --recheck.",
       "expired": "Nag-expire ang pahintulot GitHub. Patakbuhin muli ang utos.",
       "denied": "tinanggihan ang pahintulot GitHub.",
       "tryLater": "Pansamantalang hindi available ang radar star verification. Subukan ulit mamaya.",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "I-access at subukan ang OmniRoute OpenAPI spec",
+    "description": "I-access at subukan ang Calo OpenAPI spec",
     "dump": {
       "description": "I-dump ang OpenAPI spec sa stdout o file",
       "format": "Format ng output: yaml|json (default: yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "Magbukas ng partikular na page ng dashboard ng OmniRoute sa browser",
+    "description": "Magbukas ng partikular na page ng dashboard ng Calo sa browser",
     "url": "URL lang ang i-print, huwag buksan ang browser"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "I-sync ang configuration sa pagitan ng mga instance ng OmniRoute",
+    "description": "I-sync ang configuration sa pagitan ng mga instance ng Calo",
     "push": {
       "description": "I-push ang config sa cloud o remote instance"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "I-export ang config bilang bundle file",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "Mag-import ng bundle file",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "Isulat ang config kahit na OmniRoute ay tumatakbo sa isang lalagyan at ang target ay hindi naka-mount mula sa host",
+      "allowContainerWriteOpt": "Isulat ang config kahit na Calo ay tumatakbo sa isang lalagyan at ang target ay hindi naka-mount mula sa host",
       "unknownTool": "Hindi kilalang tool: {tool}. Sinusuportahan: {tools}.",
       "unreadable": "Hindi mabasa {path}: {reason}. Walang pinagbago. Ayusin ang file o i-edit ito sa pamamagitan ng kamay.",
       "failed": "Hindi ma-update ang configuration ng kliyente: {reason}"
@@ -1247,11 +1247,11 @@
       "description": "Pamahalaan ang mga server context/profile (add, use, list, show, remove, rename, export, import)"
     },
     "disconnect": {
-      "description": "Ituro ang isang kliyente pabalik sa sarili nitong provider nang hindi tumatakbo ang OmniRoute (Claude Code, Codex)",
-      "alreadyDisconnected": "{tool} ay hindi konektado sa OmniRoute. Walang mababago.",
-      "done": "Nadiskonekta {tool} mula sa OmniRoute. Na-update: {files}",
-      "noBaseline": "Walang nahanap na backup bago OmniRoute, kaya inalis ang mga setting OmniRoute sa halip na ibalik.",
-      "direct": "Ginagamit na ngayon {tool} ang sarili mong sign-in o provider key nang direkta. Nilaktawan ng mga kahilingan nito ang mga badyet, pangunahing patakaran at mga log ng kahilingan ng OmniRoute, at sinisingil sa iyong provider account.",
+      "description": "Ituro ang isang kliyente pabalik sa sarili nitong provider nang hindi tumatakbo ang Calo (Claude Code, Codex)",
+      "alreadyDisconnected": "{tool} ay hindi konektado sa Calo. Walang mababago.",
+      "done": "Nadiskonekta {tool} mula sa Calo. Na-update: {files}",
+      "noBaseline": "Walang nahanap na backup bago Calo, kaya inalis ang mga setting Calo sa halip na ibalik.",
+      "direct": "Ginagamit na ngayon {tool} ang sarili mong sign-in o provider key nang direkta. Nilaktawan ng mga kahilingan nito ang mga badyet, pangunahing patakaran at mga log ng kahilingan ng Calo, at sinisingil sa iyong provider account.",
       "reconnectHint": "Upang bumalik, patakbuhin ang: omniroute config reconnect {tool}"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "Kailangan ang code ng wika. Patakbuhin ang 'omniroute config lang list' upang makita ang mga available na code.",
       "unknown": "Hindi kilalang code ng wika: {code}. Patakbuhin ang 'omniroute config lang list' upang makita ang mga available na code.",
       "alreadySet": "Nakatakda na ang wika sa {code}.",
-      "envHint": "Tip: maaari mo ring itakda ang OMNIROUTE_LANG={code} sa iyong environment."
+      "envHint": "Tip: maaari mo ring itakda ang CALO_LANG={code} sa iyong environment."
     },
     "reconnect": {
-      "description": "Ituro ang isang kliyente pabalik sa OmniRoute na may mga setting na naka-save habang ito ay konektado (gumagana sa OmniRoute na huminto)",
-      "alreadyConnected": "Nakakonekta na {tool} sa OmniRoute. Walang mababago.",
-      "noSnapshot": "Walang nahanap na backup ng {tool} na konektado sa OmniRoute. Ikonekta itong muli mula sa dashboard (CLI Code) o gamit ang: omniroute config set {toolId}",
-      "done": "Muling ikinonekta {tool} sa OmniRoute gamit ang mga setting na naka-save sa {createdAt}. Na-update: {files}",
-      "missingKey": "Walang nahanap na naka-save na OmniRoute key para sa {tool}. Itakda ang OPENAI_API_KEY sa iyong OmniRoute API key bago ito gamitin.",
-      "startHint": "Simulan ang OmniRoute bago gamitin ang kliyente: nabigo ang mga kahilingan nito hanggang sa maabot ang gateway."
+      "description": "Ituro ang isang kliyente pabalik sa Calo na may mga setting na naka-save habang ito ay konektado (gumagana sa Calo na huminto)",
+      "alreadyConnected": "Nakakonekta na {tool} sa Calo. Walang mababago.",
+      "noSnapshot": "Walang nahanap na backup ng {tool} na konektado sa Calo. Ikonekta itong muli mula sa dashboard (CLI Code) o gamit ang: omniroute config set {toolId}",
+      "done": "Muling ikinonekta {tool} sa Calo gamit ang mga setting na naka-save sa {createdAt}. Na-update: {files}",
+      "missingKey": "Walang nahanap na naka-save na Calo key para sa {tool}. Itakda ang OPENAI_API_KEY sa iyong Calo API key bago ito gamitin.",
+      "startHint": "Simulan ang Calo bago gamitin ang kliyente: nabigo ang mga kahilingan nito hanggang sa maabot ang gateway."
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "I-filter ayon sa antas (error,warn,info) — pinaghihiwalay ng kuwit",
     "lines": "Bilang ng mga linyang kukunin",
     "timeout": "Timeout ng koneksyon sa ms",
-    "baseUrl": "Base URL ng OmniRoute API",
+    "baseUrl": "Base URL ng Calo API",
     "requestId": "I-filter ayon sa request ID",
     "apiKey": "I-filter ayon sa API key",
     "combo": "I-filter ayon sa pangalan ng combo",
@@ -1306,10 +1306,10 @@
     "description": "Kontrolin ang icon sa system tray",
     "show": "Ipakita ang icon sa tray (kung tumatakbo ang server gamit ang --tray)",
     "hide": "Itago ang icon sa tray",
-    "quit": "Isara ang OmniRoute sa pamamagitan ng tray"
+    "quit": "Isara ang Calo sa pamamagitan ng tray"
   },
   "autostart": {
-    "description": "Pamahalaan ang awtomatikong pagsisimula ng OmniRoute sa pag-boot (Linux: systemd user service)",
+    "description": "Pamahalaan ang awtomatikong pagsisimula ng Calo sa pag-boot (Linux: systemd user service)",
     "enable": "Paganahin ang awtomatikong pagsisimula sa pag-boot",
     "disable": "Huwag paganahin ang awtomatikong pagsisimula sa pag-boot",
     "toggle": "I-toggle ang awtomatikong pagsisimula sa pag-boot",
@@ -1349,21 +1349,21 @@
     "scaffold": "Bumuo ng boilerplate para sa bagong plugin"
   },
   "launch": {
-    "description": "Maglunsad ng AI coding tool na nakaturo sa OmniRoute: omniroute launch <tool> (Claude Code kapag walang tinukoy na tool)",
+    "description": "Maglunsad ng AI coding tool na nakaturo sa Calo: omniroute launch <tool> (Claude Code kapag walang tinukoy na tool)",
     "token": "Token na dapat ipadala ng Claude client (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "Hindi maabot ang OmniRoute sa {port}. Simulan ito gamit ang 'omniroute serve'.",
+    "notRunning": "Hindi maabot ang Calo sa {port}. Simulan ito gamit ang 'omniroute serve'.",
     "notFound": "Hindi natagpuan sa PATH ang 'claude' CLI.",
     "toolsHelp": "Maglunsad ng coding tool (awtomatikong sinisimulan ang gateway, listahan ng modelo mula sa iyong mga konektadong provider): omniroute launch <tool> [options] [-- toolArgs...] omniroute launch --list list launchable tools omniroute launch <tool> --help options para sa isang tool launch (--model, --all-models, ...) Kung walang pangalan ng tool, magsisimula ang paglulunsad ng mga opsyon na Claudepre Code.",
     "gatewayDescription": "Siyasatin o kontrolin ang gateway kung saan nagsimula ang paglulunsad ng omniroute"
   },
   "run": {
-    "description": "Maglunsad ng sinusuportahang CLI target sa pamamagitan ng OmniRoute"
+    "description": "Maglunsad ng sinusuportahang CLI target sa pamamagitan ng Calo"
   },
   "setupClaude": {
-    "description": "Bumuo ng mga Claude Code profile sa ~/.claude/profiles mula sa catalog ng modelo ng OmniRoute"
+    "description": "Bumuo ng mga Claude Code profile sa ~/.claude/profiles mula sa catalog ng modelo ng Calo"
   },
   "connect": {
-    "description": "Kumonekta sa isang remote na OmniRoute server at pumasok sa remote mode"
+    "description": "Kumonekta sa isang remote na Calo server at pumasok sa remote mode"
   },
   "tokens": {
     "description": "Pamahalaan ang mga scoped CLI access token (remote mode)"
@@ -1372,10 +1372,10 @@
     "description": "Pumili ng provider+model mula sa aktibong server at i-configure ang isang sinusuportahang lokal na CLI"
   },
   "launchCodex": {
-    "description": "Ilunsad ang Codex CLI na nakaturo sa OmniRoute (lokal o remote VPS)"
+    "description": "Ilunsad ang Codex CLI na nakaturo sa Calo (lokal o remote VPS)"
   },
   "setupCodex": {
-    "description": "Bumuo ng mga ~/.codex profile file mula sa live na catalog ng modelo ng OmniRoute"
+    "description": "Bumuo ng mga ~/.codex profile file mula sa live na catalog ng modelo ng Calo"
   },
   "packs": {
     "description": "Pamahalaan ang mga opsyonal na runtime pack (ML / browser automation)",
@@ -1388,7 +1388,7 @@
     "errUnknown": "hindi kilalang pack: {name}",
     "errNoIndex": "hindi natagpuan ang pack index; ipasa ang --source <dir> na naglalaman ng pack payload (kasama ito sa mga desktop bundle, katabi ng app)",
     "installed": "na-install at na-verify ang pack na \"{name}\" sa {dir}",
-    "restartHint": "i-restart ang OmniRoute server (o desktop app) upang magamit ng runtime ang pack",
+    "restartHint": "i-restart ang Calo server (o desktop app) upang magamit ng runtime ang pack",
     "removed": "inalis ang pack na \"{name}\"",
     "notInstalled": "hindi naka-install ang pack na \"{name}\"",
     "verifyOk": "na-verify ang lahat ng naka-install na pack",

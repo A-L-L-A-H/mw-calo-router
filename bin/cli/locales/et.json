@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "Viga: {message}",
-    "serverOffline": "OmniRoute server on offline. Käivita see käsuga: omniroute serve",
-    "authRequired": "Autentimine on nõutav. Määra OMNIROUTE_API_KEY või käivita: omniroute setup",
+    "serverOffline": "Calo server on offline. Käivita see käsuga: omniroute serve",
+    "authRequired": "Autentimine on nõutav. Määra CALO_API_KEY või käivita: omniroute setup",
     "rateLimited": "Kiiruspiirang on ületatud. Proovi uuesti {seconds}s pärast.",
     "timeout": "Päring aegus {ms}ms pärast.",
     "success": "Valmis.",
@@ -14,10 +14,10 @@
     "jsonOpt": "Väljund JSON-formaadis",
     "yesOpt": "Jäta kinnitusküsimus vahele",
     "positiveIntegerRequired": "Limiit peab olema positiivne täisarv.",
-    "starHint": "★ OmniRoute on tasuta. Kui see aitas, aitab täht teistel seda leida: {url}"
+    "starHint": "★ Calo on tasuta. Kui see aitas, aitab täht teistel seda leida: {url}"
   },
   "setup": {
-    "title": "OmniRoute seadistus",
+    "title": "Calo seadistus",
     "passwordPrompt": "Administraatori parool",
     "providerPrompt": "Vaikepakkuja (jäta tühjaks, et vahele jätta)",
     "done": "Seadistamine on lõpetatud",
@@ -32,7 +32,7 @@
     "opencode": "Installi ja seadista OpenCode'i jaoks kaasas olev @omniroute/opencode-plugin"
   },
   "doctor": {
-    "title": "OmniRoute'i diagnostika",
+    "title": "Calo'i diagnostika",
     "dbOk": "Andmebaas: korras ({path})",
     "dbMissing": "Andmebaas: pole lähtestatud — käivita `omniroute setup`",
     "portOk": "Port {port}: saadaval",
@@ -84,7 +84,7 @@
       "providerOpt": "Filtreeri pakkuja nime järgi",
       "header": "ID         Pakkuja       Nimi                     Kehtivuse olek  Testi olek  Jahtumisperiood kuni",
       "noData": "Pakkuja ühenduse andmed puuduvad.",
-      "requiresServer": "providers status eeldab, et OmniRoute server töötab."
+      "requiresServer": "providers status eeldab, et Calo server töötab."
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "Lisa või värskenda pakkuja API-võtit",
     "listDescription": "Loetle kõik konfigureeritud API-võtmed",
     "removeDescription": "Eemalda pakkuja API-võti",
-    "regenerateDescription": "Genereeri OmniRoute API-võti uuesti",
-    "revokeDescription": "Tühista OmniRoute API-võti",
+    "regenerateDescription": "Genereeri Calo API-võti uuesti",
+    "revokeDescription": "Tühista Calo API-võti",
     "revealDescription": "Näita API-võtme peidetut väärtust",
     "usageDescription": "Kuva API-võtme viimatine kasutus",
     "usageLimitOpt": "Viimaste päringute arv",
@@ -239,7 +239,7 @@
     "noCombo": "Sobivat kombot ei leitud. Loo see käsuga: omniroute combo create"
   },
   "chat": {
-    "description": "Saada OmniRoute'ile ühekordne vestlusteade",
+    "description": "Saada Calo'ile ühekordne vestlusteade",
     "file": "Loe vestlusteade failist",
     "stdin": "Loe vestlusteade stdin-ist",
     "system": "Süsteemi vestlusteade",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "Käivita OmniRoute'i server (vaiketoiming)",
-    "starting": "OmniRoute'i serveri käivitamine pordil {port}...",
+    "description": "Käivita Calo'i server (vaiketoiming)",
+    "starting": "Calo'i serveri käivitamine pordil {port}...",
     "ready": "Valmis aadressil http://localhost:{port}",
     "stopping": "Serveri peatamine (PID {pid})...",
     "stopped": "Server on peatatud.",
@@ -270,16 +270,16 @@
     "log": "Kuva serveri logid otse",
     "no_recovery": "Keela automaatne taaskäivitus krahhi korral (silumisrežiim)",
     "max_restarts": "Maksimaalne krahhijärgsete taaskäivituste arv 30 sekundi jooksul enne alla andmist (vaikimisi: 2)",
-    "headless": "Käivita ainult puhverserveri mootor: juhtpaneel keelatud (404), valikulised alamsüsteemid jäetakse vahele (määrab OMNIROUTE_HEADLESS=1)",
+    "headless": "Käivita ainult puhverserveri mootor: juhtpaneel keelatud (404), valikulised alamsüsteemid jäetakse vahele (määrab CALO_HEADLESS=1)",
     "tray": "Käivita süsteemisalves (ainult töölaual, valikuline)",
     "no_tray": "Keela süsteemisalve ikoon",
-    "ready_timeout": "Valmisolekukontrolli ajalõpp millisekundites (ka OMNIROUTE_READY_TIMEOUT_MS, vaikimisi 60000)",
-    "tls_cert": "TLS-sertifikaadi (PEM) tee HTTPS-i teenindamiseks (ka OMNIROUTE_TLS_CERT)",
-    "tls_key": "TLS privaatvõtme (PEM) tee HTTPS-i teenindamiseks (ka OMNIROUTE_TLS_KEY)"
+    "ready_timeout": "Valmisolekukontrolli ajalõpp millisekundites (ka CALO_READY_TIMEOUT_MS, vaikimisi 60000)",
+    "tls_cert": "TLS-sertifikaadi (PEM) tee HTTPS-i teenindamiseks (ka CALO_TLS_CERT)",
+    "tls_key": "TLS privaatvõtme (PEM) tee HTTPS-i teenindamiseks (ka CALO_TLS_KEY)"
   },
   "backup": {
     "title": "Varukoopia",
-    "description": "Loo OmniRoute andmete varukoopia",
+    "description": "Loo Calo andmete varukoopia",
     "creating": "Varukoopia loomine...",
     "done": "Varukoopia salvestatud asukohta {path}",
     "noFiles": "Varundamiseks ei leitud faile (andmebaas ei ole initsialiseeritud)",
@@ -291,7 +291,7 @@
     "noBackups": "Varukoopiaid ei leitud.",
     "notFound": "Varukoopiat ei leitud: {name}",
     "confirmRestore": "Kirjutada praegused andmed üle varukoopiaga ajast {ts}?",
-    "createDescription": "Loo OmniRoute andmete varukoopia",
+    "createDescription": "Loo Calo andmete varukoopia",
     "nameOpt": "Kohandatud varukoopia nimi",
     "cloudOpt": "Laadi varukoopia pilvesalvestusse",
     "encryptOpt": "Krüpteeri varukoopia AES-256-GCM-iga",
@@ -336,7 +336,7 @@
     "clearFailed": "Vahemälu tühjendamine ebaõnnestus."
   },
   "redis": {
-    "description": "Käivita ühe klikiga kohalik Redis konteiner (Podman või Docker) OmniRoute'i vahemälu ja kvoodi jälgimise jaoks"
+    "description": "Käivita ühe klikiga kohalik Redis konteiner (Podman või Docker) Calo'i vahemälu ja kvoodi jälgimise jaoks"
   },
   "test": {
     "description": "Testi teenusepakkuja ühendust",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "Halda OmniRoute'i autoriseerimispoliitikaid",
+    "description": "Halda Calo'i autoriseerimispoliitikaid",
     "list": {
       "description": "Kuva poliitikad",
       "kind": "Filtreeri liigi järgi (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "Konfigureeri ja kontrolli OmniRoute'i tihenduskonveierit",
+    "description": "Konfigureeri ja kontrolli Calo'i tihenduskonveierit",
     "status": {
       "description": "Kuva praegune tihenduse olek ja seaded"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "Vaheta tunneli {type} URL? (genereeritakse uus URL)"
   },
   "stop": {
-    "description": "Peata OmniRoute server",
+    "description": "Peata Calo server",
     "stopping": "Serveri peatamine (PID {pid})...",
     "stopped": "Server on peatatud.",
     "notRunning": "Ühtegi serverit ei töötle.",
     "portFallback": "PID-faili ei leitud, proovitakse peatada pordi järgi..."
   },
   "restart": {
-    "description": "Taaskäivita OmniRoute server",
-    "restarting": "OmniRoute serveri taaskäivitamine..."
+    "description": "Taaskäivita Calo server",
+    "restarting": "Calo serveri taaskäivitamine..."
   },
   "dashboard": {
-    "description": "Ava OmniRoute'i töölaud brauseris",
+    "description": "Ava Calo'i töölaud brauseris",
     "opening": "Töölaua avamine aadressil {url}",
     "urlOnly": "Prindi töölaua URL brauserit avamata",
     "tui": "Ava interaktiivne TUI töölaud (terminali kasutajaliides, 7 vahekaarti)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "Halda OmniRoute'i oskusi (sandbox, sisseehitatud, kohandatud, hübriid, skillssh)",
+    "description": "Halda Calo'i oskusi (sandbox, sisseehitatud, kohandatud, hübriid, skillssh)",
     "list": {
       "description": "Loetle installitud oskused",
       "type": "Filtreeri tüübi alusel (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "Halda OmniRoute'i vestlusmälu (FTS5 + vektor)",
+    "description": "Halda Calo'i vestlusmälu (FTS5 + vektor)",
     "search": {
       "description": "Otsi mälukirjeid semantilise päringu järgi",
       "type": "Filtreeri mälu tüübi järgi (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "Halda OmniRoute veebihaake",
+    "description": "Halda Calo veebihaake",
     "events": {
       "description": "Kuva kõikide saadaolevate veebihaagi sündmuste tüüpide loend"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — nutikas AI ruuter automaatse tõrketaluvusega",
+    "description": "Calo — nutikas AI ruuter automaatse tõrketaluvusega",
     "version": "Prindi versioon ja väljume",
     "output": "Väljundvorming (table, json, jsonl, csv)",
     "quiet": "Peida ebaolulised väljundid",
     "no_color": "Keela värviline väljund",
     "timeout": "HTTP päringu ajalõpp millisekundites",
-    "api_key": "OmniRoute serveri API võti",
-    "base_url": "OmniRoute serveri baas-URL",
+    "api_key": "Calo serveri API võti",
+    "base_url": "Calo serveri baas-URL",
     "context": "Selle käsu jaoks kasutatav serveri kontekst/profiil",
-    "lang": "Määra CLI kuvamiskeel (tühistab OMNIROUTE_LANG)"
+    "lang": "Määra CLI kuvamiskeel (tühistab CALO_LANG)"
   },
   "files": {
     "description": "Failide haldamine (üleslaadimine, loend, hankimine, allalaadimine, kustutamine)",
@@ -968,7 +968,7 @@
       "notRequired": "Radar ei vaja praegu GitHub tähte.",
       "forgotten": "Radari tähe luba kustutati.",
       "not_starred": "Me ei leidnud teie tähte veel. Tähistage hoidla tärniga ja kontrollige seejärel uuesti.",
-      "recheckHint": "Külastage saiti https://github.com/cheaper-inference/OmniRoute, ja seejärel käivitage omniroute radar star --recheck.",
+      "recheckHint": "Külastage saiti https://github.com/cheaper-inference/Calo, ja seejärel käivitage omniroute radar star --recheck.",
       "expired": "GitHub luba aegus. Käivitage käsk uuesti.",
       "denied": "GitHub volitus lükati tagasi.",
       "tryLater": "Radari tähega kinnitamine pole ajutiselt saadaval. Proovige hiljem uuesti.",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "OmniRoute OpenAPI spetsifikatsiooni vaatamine ja testimine",
+    "description": "Calo OpenAPI spetsifikatsiooni vaatamine ja testimine",
     "dump": {
       "description": "OpenAPI spetsifikatsiooni väljastamine standardväljundisse või faili",
       "format": "Väljundvorming: yaml|json (vaikimisi: yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "Ava veebibrauseris konkreetne OmniRoute juhtpaneeli leht",
+    "description": "Ava veebibrauseris konkreetne Calo juhtpaneeli leht",
     "url": "Kuva ainult URL, ära ava brauserit"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "Sünkroonib seadeid OmniRoute'i eksemplaride vahel",
+    "description": "Sünkroonib seadeid Calo'i eksemplaride vahel",
     "push": {
       "description": "Saada seaded pilve või kaugeksemplari"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "Ekspordi seadistus paketifailina",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "Impordi paketifail",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "Kirjutage konfiguratsioon isegi siis, kui OmniRoute töötab konteineris ja sihtmärk pole hostist ühendatud",
+      "allowContainerWriteOpt": "Kirjutage konfiguratsioon isegi siis, kui Calo töötab konteineris ja sihtmärk pole hostist ühendatud",
       "unknownTool": "Tundmatu tööriist: {tool}. Toetatud: {tools}.",
       "unreadable": "Ei õnnestunud lugeda {path}: {reason}. Midagi ei muudetud. Parandage fail või redigeerige seda käsitsi.",
       "failed": "Kliendi konfiguratsiooni ei saanud värskendada: {reason}"
@@ -1247,11 +1247,11 @@
       "description": "Halda serverikontekste/profiile (lisa, kasuta, loetle, näita, eemalda, nimeta ümber, ekspordi, impordi)"
     },
     "disconnect": {
-      "description": "Suunake klient tagasi oma teenusepakkuja juurde, ilma et OmniRoute töötaks (Claude Code, Codex)",
-      "alreadyDisconnected": "{tool} pole OmniRoute-ga ühendatud. Pole midagi muuta.",
-      "done": "{tool} on OmniRoute lahti ühendatud. Värskendatud: {files}",
-      "noBaseline": "Varukoopiat varasemast OmniRoute ei leitud, seega OmniRoute seaded eemaldati, mitte ei taastati.",
-      "direct": "{tool} kasutab nüüd otse teie enda sisselogimis- või teenusepakkuja võtit. Selle päringud jätavad vahele OmniRoute eelarved, peamised eeskirjad ja taotluste logid ning arve esitatakse teie teenusepakkuja kontole.",
+      "description": "Suunake klient tagasi oma teenusepakkuja juurde, ilma et Calo töötaks (Claude Code, Codex)",
+      "alreadyDisconnected": "{tool} pole Calo-ga ühendatud. Pole midagi muuta.",
+      "done": "{tool} on Calo lahti ühendatud. Värskendatud: {files}",
+      "noBaseline": "Varukoopiat varasemast Calo ei leitud, seega Calo seaded eemaldati, mitte ei taastati.",
+      "direct": "{tool} kasutab nüüd otse teie enda sisselogimis- või teenusepakkuja võtit. Selle päringud jätavad vahele Calo eelarved, peamised eeskirjad ja taotluste logid ning arve esitatakse teie teenusepakkuja kontole.",
       "reconnectHint": "Tagasilülitamiseks käivitage: omniroute config reconnect {tool}"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "Vajalik on keelekood. Käivita 'omniroute config lang list', et näha saadaolevaid koode.",
       "unknown": "Tundmatu keelekood: {code}. Käivita 'omniroute config lang list', et näha saadaolevaid koode.",
       "alreadySet": "Keeleks on juba määratud {code}.",
-      "envHint": "Nõuanne: võid ka määrata OMNIROUTE_LANG={code} oma keskkonnas."
+      "envHint": "Nõuanne: võid ka määrata CALO_LANG={code} oma keskkonnas."
     },
     "reconnect": {
-      "description": "Suunake klient ühenduse ajal salvestatud sätetega tagasi OmniRoute (töötab OmniRoute -ga peatatud)",
-      "alreadyConnected": "{tool} on juba OmniRoute-ga ühendatud. Pole midagi muuta.",
-      "noSnapshot": "OmniRoute -ga ühendatud {tool} varukoopiat ei leitud. Ühendage see uuesti armatuurlaualt (CLI Code) või kasutades: omniroute config set {toolId}",
-      "done": "{tool} ühendati uuesti OmniRoute -ga {createdAt} sse salvestatud sätetega. Värskendatud: {files}",
-      "missingKey": "{tool} jaoks ei leitud salvestatud OmniRoute võtit. Enne selle kasutamist määrake OPENAI_API_KEY võtmeks OmniRoute API.",
-      "startHint": "Käivitage OmniRoute enne kliendi kasutamist: selle päringud nurjuvad, kuni lüüs on kättesaadav."
+      "description": "Suunake klient ühenduse ajal salvestatud sätetega tagasi Calo (töötab Calo -ga peatatud)",
+      "alreadyConnected": "{tool} on juba Calo-ga ühendatud. Pole midagi muuta.",
+      "noSnapshot": "Calo -ga ühendatud {tool} varukoopiat ei leitud. Ühendage see uuesti armatuurlaualt (CLI Code) või kasutades: omniroute config set {toolId}",
+      "done": "{tool} ühendati uuesti Calo -ga {createdAt} sse salvestatud sätetega. Värskendatud: {files}",
+      "missingKey": "{tool} jaoks ei leitud salvestatud Calo võtit. Enne selle kasutamist määrake OPENAI_API_KEY võtmeks Calo API.",
+      "startHint": "Käivitage Calo enne kliendi kasutamist: selle päringud nurjuvad, kuni lüüs on kättesaadav."
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "Filtreeri tasemete järgi (error,warn,info) — komadega eraldatud",
     "lines": "Toodavate ridade arv",
     "timeout": "Ühenduse aegumine millisekundites",
-    "baseUrl": "OmniRoute API baas-URL",
+    "baseUrl": "Calo API baas-URL",
     "requestId": "Filtreeri päringu ID järgi",
     "apiKey": "Filtreeri API võtme järgi",
     "combo": "Filtreeri combo nime järgi",
@@ -1306,10 +1306,10 @@
     "description": "Juhi süsteemisalve ikooni",
     "show": "Näita süsteemisalve ikooni (kui server töötab lipuga --tray)",
     "hide": "Peida süsteemisalve ikoon",
-    "quit": "Sulge OmniRoute süsteemisalve kaudu"
+    "quit": "Sulge Calo süsteemisalve kaudu"
   },
   "autostart": {
-    "description": "Halda OmniRoute automaatkäivitust arvuti käivitumisel (Linux: systemd kasutajateenus)",
+    "description": "Halda Calo automaatkäivitust arvuti käivitumisel (Linux: systemd kasutajateenus)",
     "enable": "Luba automaatkäivitus arvuti käivitumisel",
     "disable": "Keela automaatkäivitus arvuti käivitumisel",
     "toggle": "Lülita automaatkäivitus arvuti käivitumisel sisse/välja",
@@ -1349,21 +1349,21 @@
     "scaffold": "Loo uue plugina põhistruktuur"
   },
   "launch": {
-    "description": "Käivita OmniRoute'ile suunatud AI-kodeerimistööriist: omniroute launch <tool> (Claude Code, kui tööriista pole nimetatud)",
+    "description": "Käivita Calo'ile suunatud AI-kodeerimistööriist: omniroute launch <tool> (Claude Code, kui tööriista pole nimetatud)",
     "token": "Token, mille Claude klient peaks saatma (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "OmniRoute ei ole aadressil {port} kättesaadav. Käivita see käsuga 'omniroute serve'.",
+    "notRunning": "Calo ei ole aadressil {port} kättesaadav. Käivita see käsuga 'omniroute serve'.",
     "notFound": "'claude' CLI-d ei leitud PATH-ist.",
     "toolsHelp": "Käivitage kodeerimistööriist (käivitab automaatselt lüüsi, mudeliloendi teie ühendatud pakkujatelt): omniroute'i käivitamine <tool> [suvandid] [-- toolArgs...] omniroute'i käivitamine --list loend käivitatavad tööriistad omniroute'i käivitamine <tool> --help suvandid tööriista käivitamiseks (--model, --all-models valikud ülaltoodud tööriistaga, käivitamine ülaltoodud tööriistaga, ...) (aegunud).",
     "gatewayDescription": "Kontrollige või kontrollige lüüsi, mille omniroute'i käivitamine algas"
   },
   "run": {
-    "description": "Käivita toetatud CLI sihtmärk OmniRoute'i kaudu"
+    "description": "Käivita toetatud CLI sihtmärk Calo'i kaudu"
   },
   "setupClaude": {
-    "description": "Genereeri ~/.claude/profiles Claude Code profiilid OmniRoute'i mudelikataloogist"
+    "description": "Genereeri ~/.claude/profiles Claude Code profiilid Calo'i mudelikataloogist"
   },
   "connect": {
-    "description": "Ühendu kaugserveriga OmniRoute ja lülitu kaugrežiimi"
+    "description": "Ühendu kaugserveriga Calo ja lülitu kaugrežiimi"
   },
   "tokens": {
     "description": "Halda ulatusega CLI juurdepääsutokeneid (kaugrežiim)"
@@ -1372,10 +1372,10 @@
     "description": "Vali pakkuja+mudel aktiivselt serverilt ja konfigureeri toetatud kohalik CLI"
   },
   "launchCodex": {
-    "description": "Käivita Codex CLI, mis on suunatud OmniRoute'ile (kohalik või kaug-VPS)"
+    "description": "Käivita Codex CLI, mis on suunatud Calo'ile (kohalik või kaug-VPS)"
   },
   "setupCodex": {
-    "description": "Genereeri ~/.codex profiilifailid OmniRoute'i reaalajas mudelikataloogist"
+    "description": "Genereeri ~/.codex profiilifailid Calo'i reaalajas mudelikataloogist"
   },
   "packs": {
     "description": "Halda valikulisi käitusaja pakke (ML / brauseri automatiseerimine)",
@@ -1388,7 +1388,7 @@
     "errUnknown": "tundmatu pakk: {name}",
     "errNoIndex": "pakkide indeksit ei leitud; edasta --source <kataloog>, mis sisaldab paki sisu (töölauapaketid sisaldavad seda rakenduse kõrval)",
     "installed": "pakk \"{name}\" on installitud ja kontrollitud asukohas {dir}",
-    "restartHint": "taaskäivita OmniRoute server (või töölauarakendus), et käitusaeg paki üles korjaks",
+    "restartHint": "taaskäivita Calo server (või töölauarakendus), et käitusaeg paki üles korjaks",
     "removed": "pakk \"{name}\" on eemaldatud",
     "notInstalled": "pakki \"{name}\" ei olnud installitud",
     "verifyOk": "kõik installitud pakid on kontrollitud",

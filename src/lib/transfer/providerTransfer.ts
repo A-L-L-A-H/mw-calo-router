@@ -1,5 +1,5 @@
 /**
- * Selective provider-account transfer between OmniRoute installs.
+ * Selective provider-account transfer between Calo installs.
  *
  * Export picks provider connections by id, pulls in the custom provider nodes
  * they depend on (OpenAI/Anthropic-compatible endpoints), and seals the whole

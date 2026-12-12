@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "Kļūda: {message}",
-    "serverOffline": "OmniRoute serveris nedarbojas. Startējiet to ar: omniroute serve",
-    "authRequired": "Nepieciešama autentifikācija. Iestatiet OMNIROUTE_API_KEY vai palaidiet: omniroute setup",
+    "serverOffline": "Calo serveris nedarbojas. Startējiet to ar: omniroute serve",
+    "authRequired": "Nepieciešama autentifikācija. Iestatiet CALO_API_KEY vai palaidiet: omniroute setup",
     "rateLimited": "Pieprasījumu limits pārsniegs. Mēģiniet vēlreiz pēc {seconds}s.",
     "timeout": "Pieprasījums beidzās pēc {ms}ms.",
     "success": "Gatavs.",
@@ -14,10 +14,10 @@
     "jsonOpt": "Izvade JSON formātā",
     "yesOpt": "Izlaist apstiprinājuma pieprasījumu",
     "positiveIntegerRequired": "Ierobežojumam ir jābūt pozitīvam veselam skaitlim.",
-    "starHint": "★ OmniRoute ir bezmaksas. Ja tas palīdzēja, zvaigzne palīdz citiem to atrast: {url}"
+    "starHint": "★ Calo ir bezmaksas. Ja tas palīdzēja, zvaigzne palīdz citiem to atrast: {url}"
   },
   "setup": {
-    "title": "OmniRoute iestatīšana",
+    "title": "Calo iestatīšana",
     "passwordPrompt": "Administrēšanas parole",
     "providerPrompt": "Noklusējuma pakalpojumu sniedzējs (atstājiet tukšu, lai izlaistu)",
     "done": "Iestatīšana pabeigta",
@@ -32,7 +32,7 @@
     "opencode": "Instalēt un konfigurēt iekļauto @omniroute/opencode-plugin OpenCode lietošanai"
   },
   "doctor": {
-    "title": "OmniRoute Diagnostika",
+    "title": "Calo Diagnostika",
     "dbOk": "Datubāze: kārtībā ({path})",
     "dbMissing": "Datubāze nav inicializēta — palaidiet `omnīroute setup`",
     "portOk": "Ports {port}: pieejams",
@@ -84,7 +84,7 @@
       "providerOpt": "Filtrēt pēc pakalpojumu sniedzēja nosaukuma",
       "header": "ID         Pakalpojumu sniedzējs       Nosaukums                     Termiņa beigu statuss  Testa statuss  Atdzesēšana līdz",
       "noData": "Nav pieejamu pakalpojumu sniedzēju savienojumu datu.",
-      "requiresServer": "providers status prasa, lai OmniRoute serveris darbotos."
+      "requiresServer": "providers status prasa, lai Calo serveris darbotos."
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "Pievienot vai atjaunināt API atslēgu pakalpojumu sniedzējam",
     "listDescription": "Uzskaitīt visus konfigurētos API atslēgas",
     "removeDescription": "Noņemt API atslēgu pakalpojumu sniedzējam",
-    "regenerateDescription": "Ģenerēt OmniRoute API atslēgu atkārtoti",
-    "revokeDescription": "Atsaukt OmniRoute API atslēgu",
+    "regenerateDescription": "Ģenerēt Calo API atslēgu atkārtoti",
+    "revokeDescription": "Atsaukt Calo API atslēgu",
     "revealDescription": "Atklāt neaizsegto API atslēgas vērtību",
     "usageDescription": "Rādīt neseno lietojumu API atslēgai",
     "usageLimitOpt": "Neseno pieprasījumu skaits",
@@ -239,7 +239,7 @@
     "noCombo": "Nav atbilstošas kombinācijas. Konfigurēt vienu ar: omniroute combo create"
   },
   "chat": {
-    "description": "Sūtīt vienreizēju tērzēšanas pieprasījumu uz OmniRoute",
+    "description": "Sūtīt vienreizēju tērzēšanas pieprasījumu uz Calo",
     "file": "Lasīt pieprasījumu no faila",
     "stdin": "Lasīt pieprasījumu no stdin",
     "system": "Sistēmas pieprasījums",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "Startēt OmniRoute serveri (noklusējuma darbība)",
-    "starting": "Startēju OmniRoute serveri uz porta {port}...",
+    "description": "Startēt Calo serveri (noklusējuma darbība)",
+    "starting": "Startēju Calo serveri uz porta {port}...",
     "ready": "Gatavs pie http://localhost:{port}",
     "stopping": "Apturot serveri (PID {pid})...",
     "stopped": "Serveris apturēts.",
@@ -270,16 +270,16 @@
     "log": "Rādīt servera žurnālus tiešā veidā",
     "no_recovery": "Atspējot automātisko restartēšanu pie avārijas (turināšanas režīms)",
     "max_restarts": "Maksimālās avāriju restartēšanas 30 sekunžu laikā pirms padoties (noklusējums: 2)",
-    "headless": "Palaist tikai starpniekservera dzinēju: informācijas panelis atspējots (404), izvēles apakšsistēmas izlaistas (iestata OMNIROUTE_HEADLESS=1)",
+    "headless": "Palaist tikai starpniekservera dzinēju: informācijas panelis atspējots (404), izvēles apakšsistēmas izlaistas (iestata CALO_HEADLESS=1)",
     "tray": "Sākt sistēmas tray (tikai darbvirsmas, izvēlēties)",
     "no_tray": "Atspējot sistēmas tray ikonu",
-    "ready_timeout": "Gatavības pārbaudes taimauts milisekundēs (arī OMNIROUTE_READY_TIMEOUT_MS, noklusējuma vērtība 60000)",
-    "tls_cert": "Ceļš uz TLS sertifikātu (PEM) HTTPS apkalpošanai (arī OMNIROUTE_TLS_CERT)",
-    "tls_key": "Ceļš uz TLS privāto atslēgu (PEM) HTTPS apkalpošanai (arī OMNIROUTE_TLS_KEY)"
+    "ready_timeout": "Gatavības pārbaudes taimauts milisekundēs (arī CALO_READY_TIMEOUT_MS, noklusējuma vērtība 60000)",
+    "tls_cert": "Ceļš uz TLS sertifikātu (PEM) HTTPS apkalpošanai (arī CALO_TLS_CERT)",
+    "tls_key": "Ceļš uz TLS privāto atslēgu (PEM) HTTPS apkalpošanai (arī CALO_TLS_KEY)"
   },
   "backup": {
     "title": "Dublēšana",
-    "description": "Izveidot OmniRoute datu dublējumu",
+    "description": "Izveidot Calo datu dublējumu",
     "creating": "Veido dublējumu...",
     "done": "Dublējums saglabāts {path}",
     "noFiles": "Nav failu dublēšanai (datubāze nav inicializēta)",
@@ -291,7 +291,7 @@
     "noBackups": "Dublējumi nav atrasti.",
     "notFound": "Dublējums nav atrasts: {name}",
     "confirmRestore": "Pārrakstīt pašreizējos datus ar dublējumu no {ts}?",
-    "createDescription": "Izveidot OmniRoute datu dublējumu",
+    "createDescription": "Izveidot Calo datu dublējumu",
     "nameOpt": "Pielāgots dublējuma nosaukums",
     "cloudOpt": "Augšupielādēt dublējumu mākoņkrātuvē",
     "encryptOpt": "Šifrēt dublējumu ar AES-256-GCM",
@@ -336,7 +336,7 @@
     "clearFailed": "Neizdevās iztīrīt kešatmiņu."
   },
   "redis": {
-    "description": "Palaidiet vienas klikšķa lokālo Redis konteineru (Podman vai Docker) OmniRoute kešatmiņai un kvotas izsekošanai"
+    "description": "Palaidiet vienas klikšķa lokālo Redis konteineru (Podman vai Docker) Calo kešatmiņai un kvotas izsekošanai"
   },
   "test": {
     "description": "Testēt pakalpojumu sniedzēja savienojumu",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "Pārvaldīt OmniRoute autorizācijas politikas",
+    "description": "Pārvaldīt Calo autorizācijas politikas",
     "list": {
       "description": "Uzskaitīt politikas",
       "kind": "Filtrēt pēc veida (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "Konfigurēt un pārbaudīt OmniRoute saspiešanas kanālu",
+    "description": "Konfigurēt un pārbaudīt Calo saspiešanas kanālu",
     "status": {
       "description": "Parādīt pašreizējo saspiešanas statusu un iestatījumus"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "Mainīt tuneļu {type}? (tiks ģenerēts jauns URL)"
   },
   "stop": {
-    "description": "Apturēt OmniRoute serveri",
+    "description": "Apturēt Calo serveri",
     "stopping": "Aptur serveri (PID {pid})...",
     "stopped": "Serveris apturēts.",
     "notRunning": "Nedarbojas neviens serveris.",
     "portFallback": "PID fails nav atrasts, mēģina apturēt, balstoties uz portu..."
   },
   "restart": {
-    "description": "Restartēt OmniRoute serveri",
-    "restarting": "Restartēju OmniRoute serveri..."
+    "description": "Restartēt Calo serveri",
+    "restarting": "Restartēju Calo serveri..."
   },
   "dashboard": {
-    "description": "Atveriet OmniRoute vadīklu pārlūkprogrammā",
+    "description": "Atveriet Calo vadīklu pārlūkprogrammā",
     "opening": "Atveru vadīklu {url}",
     "urlOnly": "Izdrukāt vadīkla URL neatverot pārlūkprogrammu",
     "tui": "Atvērt interaktīvu TUI vadīklu (termināla interfeiss, 7 cilnes)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "Pārvaldīt OmniRoute prasmes (sandbox, builtin, custom, hybrid, skillssh)",
+    "description": "Pārvaldīt Calo prasmes (sandbox, builtin, custom, hybrid, skillssh)",
     "list": {
       "description": "Uzskaitīt instalētās prasmes",
       "type": "Filtrēt pēc veida (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "Pārvaldīt OmniRoute sarunu atmiņu (FTS5 + vektors)",
+    "description": "Pārvaldīt Calo sarunu atmiņu (FTS5 + vektors)",
     "search": {
       "description": "Meklēt atmiņas ierakstus ar semantisko vaicājumu",
       "type": "Filtrēt pēc atmiņas veida (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "Pārvaldīt OmniRoute tīmekļa āķus",
+    "description": "Pārvaldīt Calo tīmekļa āķus",
     "events": {
       "description": "Uzskaitīt visus pieejamos tīmekļa āķa notikumu veidus"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — Viedais AI maršrutētājs ar automātisko rezerves režīmu",
+    "description": "Calo — Viedais AI maršrutētājs ar automātisko rezerves režīmu",
     "version": "Drukāt versiju un iziet",
     "output": "Izvades formāts (table, json, jsonl, csv)",
     "quiet": "Nomāc nebūtisko izvadi",
     "no_color": "Atspējot krāsaino izvadi",
     "timeout": "HTTP pieprasījuma taimauts milisekundēs",
-    "api_key": "API atslēga OmniRoute serverim",
-    "base_url": "OmniRoute servera bāzes URL",
+    "api_key": "API atslēga Calo serverim",
+    "base_url": "Calo servera bāzes URL",
     "context": "Servera konteksts/profils šai komandai",
-    "lang": "Iestatīt CLI displeja valodu (pārraksta OMNIROUTE_LANG)"
+    "lang": "Iestatīt CLI displeja valodu (pārraksta CALO_LANG)"
   },
   "files": {
     "description": "Pārvaldīt failus (augšupielādēt, uzskaitīt, iegūt, lejupielādēt, dzēst)",
@@ -968,7 +968,7 @@
       "notRequired": "Pašlaik radaram nav nepieciešama GitHub zvaigzne.",
       "forgotten": "Radara zvaigznes autorizācija ir notīrīta.",
       "not_starred": "Mēs vēl nevarējām atrast jūsu zvaigzni. Atzīmējiet repozitoriju ar zvaigznīti un pēc tam pārbaudiet vēlreiz.",
-      "recheckHint": "Apmeklējiet vietni https://github.com/cheaper-inference/OmniRoute, pēc tam palaidiet omniroute radar star --recheck.",
+      "recheckHint": "Apmeklējiet vietni https://github.com/cheaper-inference/Calo, pēc tam palaidiet omniroute radar star --recheck.",
       "expired": "GitHub pilnvaras termiņš ir beidzies. Palaidiet komandu vēlreiz.",
       "denied": "GitHub atļauja tika liegta.",
       "tryLater": "Radara zvaigznes verifikācija īslaicīgi nav pieejama. Vēlāk mēģiniet vēlreiz.",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "Piekļūt un pārbaudīt OmniRoute OpenAPI specifikāciju",
+    "description": "Piekļūt un pārbaudīt Calo OpenAPI specifikāciju",
     "dump": {
       "description": "Izvadīt OpenAPI specifikāciju uz stdout vai failu",
       "format": "Izvades formāts: yaml|json (noklusējums: yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "Atvērt konkrētu OmniRoute informācijas paneli pārlūkā",
+    "description": "Atvērt konkrētu Calo informācijas paneli pārlūkā",
     "url": "Tikai izdrukāt URL, neatvērt pārlūku"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "Sinhronizēt konfigurāciju starp OmniRoute instancēm",
+    "description": "Sinhronizēt konfigurāciju starp Calo instancēm",
     "push": {
       "description": "Iespiest konfigurāciju mākoņvai attālai instancei"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "Eksportēt konfigurāciju kā saišķa failu",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "Importēt saišķa failu",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "Rakstiet konfigurāciju pat tad, ja OmniRoute darbojas konteinerā un mērķis nav uzstādīts no resursdatora",
+      "allowContainerWriteOpt": "Rakstiet konfigurāciju pat tad, ja Calo darbojas konteinerā un mērķis nav uzstādīts no resursdatora",
       "unknownTool": "Nezināms rīks: {tool}. Atbalstīts: {tools}.",
       "unreadable": "Nevarēja nolasīt {path}: {reason}. Nekas netika mainīts. Labojiet failu vai rediģējiet to ar roku.",
       "failed": "Nevarēja atjaunināt klienta konfigurāciju: {reason}"
@@ -1247,11 +1247,11 @@
       "description": "Pārvaldīt servera kontekstus/profilus (pievienot, izmantot, sarakstīt, parādīt, noņemt, pārdēvēt, eksportēt, importēt)"
     },
     "disconnect": {
-      "description": "Novirziet klientu atpakaļ uz tā pakalpojumu sniedzēju bez OmniRoute palaišanas (Claude Code, Codex)",
-      "alreadyDisconnected": "{tool} nav savienots ar OmniRoute. Nav ko mainīt.",
-      "done": "Atvienots {tool} no OmniRoute. Atjaunināts: {files}",
-      "noBaseline": "Netika atrasts dublējums no pirms OmniRoute, tāpēc OmniRoute iestatījumi tika noņemti, nevis atjaunoti.",
-      "direct": "{tool} tagad tieši izmanto jūsu pierakstīšanās vai pakalpojumu sniedzēja atslēgu. Tās pieprasījumos tiek izlaists OmniRoute budžets, galvenās politikas un pieprasījumu žurnāli, un rēķini tiek iekasēti no jūsu pakalpojumu sniedzēja konta.",
+      "description": "Novirziet klientu atpakaļ uz tā pakalpojumu sniedzēju bez Calo palaišanas (Claude Code, Codex)",
+      "alreadyDisconnected": "{tool} nav savienots ar Calo. Nav ko mainīt.",
+      "done": "Atvienots {tool} no Calo. Atjaunināts: {files}",
+      "noBaseline": "Netika atrasts dublējums no pirms Calo, tāpēc Calo iestatījumi tika noņemti, nevis atjaunoti.",
+      "direct": "{tool} tagad tieši izmanto jūsu pierakstīšanās vai pakalpojumu sniedzēja atslēgu. Tās pieprasījumos tiek izlaists Calo budžets, galvenās politikas un pieprasījumu žurnāli, un rēķini tiek iekasēti no jūsu pakalpojumu sniedzēja konta.",
       "reconnectHint": "Lai pārslēgtos atpakaļ, palaidiet: omniroute config reconnect {tool}"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "Valodas kods nepieciešams. Izpildiet 'omniroute config lang list', lai redzētu pieejamos kodus.",
       "unknown": "Nezināms valodas kods: {code}. Izpildiet 'omniroute config lang list', lai redzētu pieejamos kodus.",
       "alreadySet": "Valoda jau ir iestatīta uz {code}.",
-      "envHint": "Padoms: jūs varat arī iestatīt OMNIROUTE_LANG={code} savā vidē."
+      "envHint": "Padoms: jūs varat arī iestatīt CALO_LANG={code} savā vidē."
     },
     "reconnect": {
-      "description": "Novirziet klientu atpakaļ uz OmniRoute ar iestatījumiem, kas saglabāti, kamēr tas bija savienots (darbojas ar apturētu OmniRoute )",
-      "alreadyConnected": "{tool} jau ir savienots ar OmniRoute. Nav ko mainīt.",
-      "noSnapshot": "Ar OmniRoute savienotā {tool} dublējums netika atrasts. Pievienojiet to vēlreiz no informācijas paneļa (CLI Code) vai ar: omniroute config set {toolId}",
-      "done": "Atkārtoti savienots {tool} ar OmniRoute ar {createdAt} saglabātajiem iestatījumiem. Atjaunināts: {files}",
-      "missingKey": "{tool} saglabāta OmniRoute atslēga netika atrasta. Pirms lietošanas iestatiet OPENAI_API_KEY uz OmniRoute API taustiņu.",
-      "startHint": "Sāciet OmniRoute pirms klienta izmantošanas: tā pieprasījumi neizdodas, līdz vārteja ir sasniedzama."
+      "description": "Novirziet klientu atpakaļ uz Calo ar iestatījumiem, kas saglabāti, kamēr tas bija savienots (darbojas ar apturētu Calo )",
+      "alreadyConnected": "{tool} jau ir savienots ar Calo. Nav ko mainīt.",
+      "noSnapshot": "Ar Calo savienotā {tool} dublējums netika atrasts. Pievienojiet to vēlreiz no informācijas paneļa (CLI Code) vai ar: omniroute config set {toolId}",
+      "done": "Atkārtoti savienots {tool} ar Calo ar {createdAt} saglabātajiem iestatījumiem. Atjaunināts: {files}",
+      "missingKey": "{tool} saglabāta Calo atslēga netika atrasta. Pirms lietošanas iestatiet OPENAI_API_KEY uz Calo API taustiņu.",
+      "startHint": "Sāciet Calo pirms klienta izmantošanas: tā pieprasījumi neizdodas, līdz vārteja ir sasniedzama."
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "Filtrēt pēc līmeņa (error,warn,info) — atdalīts ar komatu",
     "lines": "Ielādējamo rindu skaits",
     "timeout": "Savienojuma taimauts milisekundēs",
-    "baseUrl": "OmniRoute API bāzes URL",
+    "baseUrl": "Calo API bāzes URL",
     "requestId": "Filtrēt pēc pieprasījuma ID",
     "apiKey": "Filtrēt pēc API atslēgas",
     "combo": "Filtrēt pēc kombo nosaukuma",
@@ -1306,10 +1306,10 @@
     "description": "Kontrolēt sistēkas paneļa ikonu",
     "show": "Rādīt paneļa ikonu (ja serveris darbojas ar --tray)",
     "hide": "Paslēpt paneļa ikonu",
-    "quit": "Iziet no OmniRoute caur paneli"
+    "quit": "Iziet no Calo caur paneli"
   },
   "autostart": {
-    "description": "Pārvaldīt OmniRoute automātisko startu pie startēšanas (Linux: systemd lietotāja pakalpojums)",
+    "description": "Pārvaldīt Calo automātisko startu pie startēšanas (Linux: systemd lietotāja pakalpojums)",
     "enable": "Iespējot automātisko startu pie startēšanas",
     "disable": "Atspējot automātisko startu pie startēšanas",
     "toggle": "Pārslēgt automātisko startu pie startēšanas",
@@ -1349,21 +1349,21 @@
     "scaffold": "Izveidot jauna spraudņa veidni"
   },
   "launch": {
-    "description": "Palaidiet AI programmēšanas rīku, kas izmanto OmniRoute: omniroute launch <tool> (Claude Code, ja rīks nav norādīts)",
+    "description": "Palaidiet AI programmēšanas rīku, kas izmanto Calo: omniroute launch <tool> (Claude Code, ja rīks nav norādīts)",
     "token": "Tokens, ko Claude klients jānosūta (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "OmniRoute nav sasniedzams pie {port}. Palaidiet to ar 'omniroute serve'.",
+    "notRunning": "Calo nav sasniedzams pie {port}. Palaidiet to ar 'omniroute serve'.",
     "notFound": "'claude' CLI netika atrasts PATH.",
     "toolsHelp": "Palaidiet kodēšanas rīku (automātiski palaiž vārteju, modeļu sarakstu no jūsu pievienotajiem pakalpojumu sniedzējiem): omniroute palaišana <tool> [opcijas] [-- toolArgs...] omniroute palaišana --list saraksts palaišanas rīki omniroute palaišana <tool> --help opcijas rīka palaišanai (--model, --all-models palaišanas opcijas ar iepriekš minēto rīku, startēt ar Claud rīka nosaukumu, ...) (novecojis).",
     "gatewayDescription": "Pārbaudiet vai kontrolējiet vārteju, kurā sākās universālā maršruta palaišana"
   },
   "run": {
-    "description": "Palaidiet atbalstītu CLI mērķi caur OmniRoute"
+    "description": "Palaidiet atbalstītu CLI mērķi caur Calo"
   },
   "setupClaude": {
-    "description": "Ģenerēt ~/.claude/profiles Claude Code profilus no OmniRoute modeļu kataloga"
+    "description": "Ģenerēt ~/.claude/profiles Claude Code profilus no Calo modeļu kataloga"
   },
   "connect": {
-    "description": "Savienoties ar attālinātu OmniRoute serveri un ievadīt attālināto režīmu"
+    "description": "Savienoties ar attālinātu Calo serveri un ievadīt attālināto režīmu"
   },
   "tokens": {
     "description": "Pārvaldīt ierobežotus CLI pieejas žetonus (attālinātais režīms)"
@@ -1372,10 +1372,10 @@
     "description": "Izvēlēties piegādātāju+modeli no aktīvā servera un konfigurēt atbalstītu vietējo CLI"
   },
   "launchCodex": {
-    "description": "Palaidiet Codex CLI vērstu uz OmniRoute (vietējā vai attālinātā VPS)"
+    "description": "Palaidiet Codex CLI vērstu uz Calo (vietējā vai attālinātā VPS)"
   },
   "setupCodex": {
-    "description": "Ģenerēt ~/.codex profila failus no OmniRoute dzīvā modeļu kataloga"
+    "description": "Ģenerēt ~/.codex profila failus no Calo dzīvā modeļu kataloga"
   },
   "packs": {
     "description": "Pārvaldīt izvēles runtime pakotnes (ML / pārlūkprogrammu automatizācija)",
@@ -1388,7 +1388,7 @@
     "errUnknown": "nezināma pakotne: {name}",
     "errNoIndex": "pakotnes indekss nav atrasts; padod --source <dir>, kas satur pakotnes ielādi (darbvirsmas komplekti to piegādā blakus lietotnei)",
     "installed": "pakotne \"{name}\" instalēta un pārbaudīta {dir}",
-    "restartHint": "restartēt OmniRoute serveri (vai darbvirsmas lietotni), lai runtime pārņemtu pakotni",
+    "restartHint": "restartēt Calo serveri (vai darbvirsmas lietotni), lai runtime pārņemtu pakotni",
     "removed": "pakotne \"{name}\" noņemta",
     "notInstalled": "pakotne \"{name}\" netika instalēta",
     "verifyOk": "visas instalētās pakotnes pārbaudītas",

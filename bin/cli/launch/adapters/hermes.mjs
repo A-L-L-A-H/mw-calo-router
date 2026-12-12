@@ -4,7 +4,7 @@
 //
 // Shape of the launch (verified live):
 // - a launcher-owned temp HERMES_HOME (${TMP}) holding one config.yaml whose `model.provider`
-//   names the `providers.omniroute` entry pointed at OmniRoute's /v1, the key by env reference
+//   names the `providers.omniroute` entry pointed at Calo's /v1, the key by env reference
 //   (`key_env`), the catalog context window pinned (`model.context_length`), update checks and
 //   telemetry consent pre-answered;
 // - why the named entry and not `provider: custom`: Hermes 0.19.0 resolves bare `custom` through
@@ -47,7 +47,7 @@ const OWNED_FLAGS = [
     aliases: ["-m"],
     message: "the model is set in the launch config.yaml; -m also drops the context pin",
   },
-  { flag: "--provider", message: "the provider is the launch config's custom OmniRoute entry" },
+  { flag: "--provider", message: "the provider is the launch config's custom Calo entry" },
   { flag: "--base-url", message: "the endpoint is set by the launcher (and --tui refuses it)" },
   { flag: "--api-key", message: "the key is passed by env reference, never in argv" },
 ];
@@ -187,7 +187,7 @@ function plan(ctx) {
   if (ctx.view.rows.length === 0) {
     throw new LaunchError(
       "ModelNotFound",
-      "No OmniRoute model fits Hermes (tool calling and a known context window >= 64,000)",
+      "No Calo model fits Hermes (tool calling and a known context window >= 64,000)",
       { hint: "Connect a provider with a large-context, tool-capable model, then retry" }
     );
   }
@@ -219,7 +219,7 @@ function plan(ctx) {
     },
     providers: {
       [PROVIDER_NAME]: {
-        name: "OmniRoute",
+        name: "Calo",
         api: baseUrl,
         key_env: KEY_ENV,
         transport: "chat_completions",

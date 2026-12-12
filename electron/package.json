@@ -1,7 +1,7 @@
 {
   "name": "omniroute-desktop",
   "version": "3.8.56",
-  "description": "OmniRoute Desktop Application",
+  "description": "Calo Desktop Application",
   "main": "main.js",
   "author": {
     "name": "Diego Souza",
@@ -46,8 +46,8 @@
   },
   "build": {
     "appId": "online.omniroute.desktop",
-    "productName": "OmniRoute",
-    "copyright": "Copyright © 2026 OmniRoute",
+    "productName": "Calo",
+    "copyright": "Copyright © 2026 Calo",
     "buildDependenciesFromSource": false,
     "npmRebuild": false,
     "afterPack": "../scripts/build/afterpack-copy-node-modules.mjs",
@@ -58,7 +58,7 @@
     "publish": {
       "provider": "github",
       "owner": "cheaper-inference",
-      "repo": "OmniRoute"
+      "repo": "Calo"
     },
     "files": [
       "main.js",
@@ -126,11 +126,11 @@
       "icon": "assets/icon.ico"
     },
     "appx": {
-      "applicationId": "OmniRoute",
+      "applicationId": "Calo",
       "minVersion": "10.0.17763.0",
       "maxVersionTested": "10.0.22621.0",
       "artifactName": "${productName}-${version}-${arch}.msix",
-      "displayName": "OmniRoute",
+      "displayName": "Calo",
       "addAutoLaunchExtension": false
     },
     "mac": {

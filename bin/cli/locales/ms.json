@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "Ralat: {message}",
-    "serverOffline": "Pelayan OmniRoute di luar talian. Mulakannya dengan: omniroute serve",
-    "authRequired": "Pengesahan diperlukan. Tetapkan OMNIROUTE_API_KEY atau jalankan: omniroute setup",
+    "serverOffline": "Pelayan Calo di luar talian. Mulakannya dengan: omniroute serve",
+    "authRequired": "Pengesahan diperlukan. Tetapkan CALO_API_KEY atau jalankan: omniroute setup",
     "rateLimited": "Had kadar telah dilebihi. Cuba semula selepas {seconds}s.",
     "timeout": "Permintaan tamat masa selepas {ms}ms.",
     "success": "Selesai.",
@@ -14,10 +14,10 @@
     "jsonOpt": "Output sebagai JSON",
     "yesOpt": "Langkau gesaan pengesahan",
     "positiveIntegerRequired": "Had mestilah integer positif.",
-    "starHint": "★ OmniRoute adalah percuma. Jika ia membantu, bintang membantu orang lain mencarinya: {url}"
+    "starHint": "★ Calo adalah percuma. Jika ia membantu, bintang membantu orang lain mencarinya: {url}"
   },
   "setup": {
-    "title": "Persediaan OmniRoute",
+    "title": "Persediaan Calo",
     "passwordPrompt": "Kata laluan pentadbir",
     "providerPrompt": "Penyedia lalai (biarkan kosong untuk langkau)",
     "done": "Persediaan selesai",
@@ -32,7 +32,7 @@
     "opencode": "Pasang dan konfigurasikan @omniroute/opencode-plugin terbina dalam untuk OpenCode"
   },
   "doctor": {
-    "title": "Diagnostik OmniRoute",
+    "title": "Diagnostik Calo",
     "dbOk": "Pangkalan data: OK ({path})",
     "dbMissing": "Pangkalan data: belum dimulakan — jalankan `omniroute setup`",
     "portOk": "Port {port}: tersedia",
@@ -84,7 +84,7 @@
       "providerOpt": "Tapis mengikut nama penyedia",
       "header": "ID         Penyedia       Nama                     Status Tamat Tempoh  Status Ujian  Tempoh Bertenang Hingga",
       "noData": "Tiada data sambungan penyedia tersedia.",
-      "requiresServer": "providers status memerlukan pelayan OmniRoute sedang berjalan."
+      "requiresServer": "providers status memerlukan pelayan Calo sedang berjalan."
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "Tambah atau kemas kini kunci API untuk penyedia",
     "listDescription": "Senaraikan semua kunci API yang dikonfigurasikan",
     "removeDescription": "Alih keluar kunci API untuk penyedia",
-    "regenerateDescription": "Jana semula kunci API OmniRoute",
-    "revokeDescription": "Batalkan kunci API OmniRoute",
+    "regenerateDescription": "Jana semula kunci API Calo",
+    "revokeDescription": "Batalkan kunci API Calo",
     "revealDescription": "Dedahkan nilai kunci API yang tidak disamarkan",
     "usageDescription": "Tunjukkan penggunaan terkini untuk kunci API",
     "usageLimitOpt": "Bilangan permintaan terkini",
@@ -239,7 +239,7 @@
     "noCombo": "Tiada combo yang sepadan ditemui. Konfigurasikan satu dengan: omniroute combo create"
   },
   "chat": {
-    "description": "Hantar gesaan sembang sekali sahaja kepada OmniRoute",
+    "description": "Hantar gesaan sembang sekali sahaja kepada Calo",
     "file": "Baca gesaan daripada fail",
     "stdin": "Baca gesaan daripada stdin",
     "system": "Gesaan sistem",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "Mulakan pelayan OmniRoute (tindakan lalai)",
-    "starting": "Memulakan pelayan OmniRoute pada port {port}...",
+    "description": "Mulakan pelayan Calo (tindakan lalai)",
+    "starting": "Memulakan pelayan Calo pada port {port}...",
     "ready": "Sedia di http://localhost:{port}",
     "stopping": "Menghentikan pelayan (PID {pid})...",
     "stopped": "Pelayan dihentikan.",
@@ -270,16 +270,16 @@
     "log": "Tunjukkan log pelayan sebaris",
     "no_recovery": "Lumpuhkan mula semula automatik apabila ranap (mod penyahpepijatan)",
     "max_restarts": "Bilangan maksimum mula semula akibat ranap dalam tempoh 30s sebelum berhenti mencuba (lalai: 2)",
-    "headless": "Jalankan enjin proksi sahaja: papan pemuka dilumpuhkan (404), subsistem pilihan dilangkau (menetapkan OMNIROUTE_HEADLESS=1)",
+    "headless": "Jalankan enjin proksi sahaja: papan pemuka dilumpuhkan (404), subsistem pilihan dilangkau (menetapkan CALO_HEADLESS=1)",
     "tray": "Mulakan dalam dulang sistem (desktop sahaja, ikut serta)",
     "no_tray": "Lumpuhkan ikon dulang sistem",
-    "ready_timeout": "Tamat masa prob kesediaan dalam ms (juga OMNIROUTE_READY_TIMEOUT_MS, lalai 60000)",
-    "tls_cert": "Laluan ke sijil TLS (PEM) untuk menyediakan HTTPS (juga OMNIROUTE_TLS_CERT)",
-    "tls_key": "Laluan ke kunci peribadi TLS (PEM) untuk menyediakan HTTPS (juga OMNIROUTE_TLS_KEY)"
+    "ready_timeout": "Tamat masa prob kesediaan dalam ms (juga CALO_READY_TIMEOUT_MS, lalai 60000)",
+    "tls_cert": "Laluan ke sijil TLS (PEM) untuk menyediakan HTTPS (juga CALO_TLS_CERT)",
+    "tls_key": "Laluan ke kunci peribadi TLS (PEM) untuk menyediakan HTTPS (juga CALO_TLS_KEY)"
   },
   "backup": {
     "title": "Sandaran",
-    "description": "Cipta sandaran data OmniRoute",
+    "description": "Cipta sandaran data Calo",
     "creating": "Mencipta sandaran...",
     "done": "Sandaran disimpan ke {path}",
     "noFiles": "Tiada fail untuk disandarkan (pangkalan data belum dimulakan)",
@@ -291,7 +291,7 @@
     "noBackups": "Tiada sandaran ditemukan.",
     "notFound": "Sandaran tidak ditemukan: {name}",
     "confirmRestore": "Tulis ganti data semasa dengan sandaran daripada {ts}?",
-    "createDescription": "Cipta sandaran data OmniRoute",
+    "createDescription": "Cipta sandaran data Calo",
     "nameOpt": "Nama sandaran tersuai",
     "cloudOpt": "Muat naik sandaran ke storan awan",
     "encryptOpt": "Sulitkan sandaran dengan AES-256-GCM",
@@ -336,7 +336,7 @@
     "clearFailed": "Gagal mengosongkan cache."
   },
   "redis": {
-    "description": "Lancarkan kontena Redis tempatan dengan satu klik (Podman atau Docker) untuk caching dan penjejakan kuota OmniRoute"
+    "description": "Lancarkan kontena Redis tempatan dengan satu klik (Podman atau Docker) untuk caching dan penjejakan kuota Calo"
   },
   "test": {
     "description": "Uji sambungan penyedia",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "Urus dasar kebenaran OmniRoute",
+    "description": "Urus dasar kebenaran Calo",
     "list": {
       "description": "Senaraikan dasar",
       "kind": "Tapis mengikut jenis (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "Konfigurasikan dan periksa saluran pemampatan OmniRoute",
+    "description": "Konfigurasikan dan periksa saluran pemampatan Calo",
     "status": {
       "description": "Tunjukkan status dan tetapan pemampatan semasa"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "Tukar URL terowong {type}? (URL baharu akan dijana)"
   },
   "stop": {
-    "description": "Hentikan pelayan OmniRoute",
+    "description": "Hentikan pelayan Calo",
     "stopping": "Sedang menghentikan pelayan (PID {pid})...",
     "stopped": "Pelayan dihentikan.",
     "notRunning": "Tiada pelayan sedang berjalan.",
     "portFallback": "Tiada fail PID ditemukan, cuba menghentikan berdasarkan port..."
   },
   "restart": {
-    "description": "Mulakan semula pelayan OmniRoute",
-    "restarting": "Sedang memulakan semula pelayan OmniRoute..."
+    "description": "Mulakan semula pelayan Calo",
+    "restarting": "Sedang memulakan semula pelayan Calo..."
   },
   "dashboard": {
-    "description": "Buka papan pemuka OmniRoute dalam pelayar",
+    "description": "Buka papan pemuka Calo dalam pelayar",
     "opening": "Sedang membuka papan pemuka di {url}",
     "urlOnly": "Paparkan URL papan pemuka tanpa membuka pelayar",
     "tui": "Buka papan pemuka TUI interaktif (UI terminal, 7 tab)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "Urus kemahiran OmniRoute (sandbox, builtin, custom, hybrid, skillssh)",
+    "description": "Urus kemahiran Calo (sandbox, builtin, custom, hybrid, skillssh)",
     "list": {
       "description": "Senaraikan kemahiran yang dipasang",
       "type": "Tapis mengikut jenis (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "Urus memori perbualan OmniRoute (FTS5 + vector)",
+    "description": "Urus memori perbualan Calo (FTS5 + vector)",
     "search": {
       "description": "Cari entri memori menggunakan pertanyaan semantik",
       "type": "Tapis mengikut jenis memori (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "Urus webhook OmniRoute",
+    "description": "Urus webhook Calo",
     "events": {
       "description": "Senaraikan semua jenis peristiwa webhook yang tersedia"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — Penghala AI Pintar dengan Sandaran Automatik",
+    "description": "Calo — Penghala AI Pintar dengan Sandaran Automatik",
     "version": "Paparkan versi dan keluar",
     "output": "Format output (table, json, jsonl, csv)",
     "quiet": "Sembunyikan output yang tidak penting",
     "no_color": "Nyahdayakan output berwarna",
     "timeout": "Had masa permintaan HTTP dalam milisaat",
-    "api_key": "Kunci API untuk pelayan OmniRoute",
-    "base_url": "URL asas pelayan OmniRoute",
+    "api_key": "Kunci API untuk pelayan Calo",
+    "base_url": "URL asas pelayan Calo",
     "context": "Konteks/profil pelayan untuk digunakan bagi perintah ini",
-    "lang": "Tetapkan bahasa paparan CLI (mengatasi OMNIROUTE_LANG)"
+    "lang": "Tetapkan bahasa paparan CLI (mengatasi CALO_LANG)"
   },
   "files": {
     "description": "Urus fail (muat naik, senaraikan, dapatkan, muat turun, padam)",
@@ -968,7 +968,7 @@
       "notRequired": "Radar pada masa ini tidak memerlukan bintang GitHub.",
       "forgotten": "Keizinan bintang radar dibersihkan.",
       "not_starred": "Kami belum dapat mencari bintang anda. Bintangkan repositori, kemudian semak semula.",
-      "recheckHint": "Lawati https://github.com/cheaper-inference/OmniRoute, kemudian jalankan omniroute radar star --recheck.",
+      "recheckHint": "Lawati https://github.com/cheaper-inference/Calo, kemudian jalankan omniroute radar star --recheck.",
       "expired": "kebenaran GitHub tamat tempoh. Jalankan arahan sekali lagi.",
       "denied": "kebenaran GitHub telah dinafikan.",
       "tryLater": "Pengesahan bintang radar tidak tersedia buat sementara waktu. Cuba lagi nanti.",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "Akses dan uji spesifikasi OpenAPI OmniRoute",
+    "description": "Akses dan uji spesifikasi OpenAPI Calo",
     "dump": {
       "description": "Eksport spesifikasi OpenAPI ke stdout atau fail",
       "format": "Format output: yaml|json (lalai: yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "Buka halaman papan pemuka OmniRoute tertentu dalam pelayar",
+    "description": "Buka halaman papan pemuka Calo tertentu dalam pelayar",
     "url": "Cetak URL sahaja, jangan buka pelayar"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "Segerakkan konfigurasi antara tika OmniRoute",
+    "description": "Segerakkan konfigurasi antara tika Calo",
     "push": {
       "description": "Tolak konfigurasi ke awan atau tika jauh"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "Eksport konfigurasi sebagai fail pakej",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "Import fail pakej",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "Tulis konfigurasi walaupun OmniRoute berjalan dalam bekas dan sasaran tidak dipasang dari hos",
+      "allowContainerWriteOpt": "Tulis konfigurasi walaupun Calo berjalan dalam bekas dan sasaran tidak dipasang dari hos",
       "unknownTool": "Alat tidak diketahui: {tool}. Disokong: {tools}.",
       "unreadable": "Tidak boleh membaca {path}: {reason}. Tiada apa yang diubah. Betulkan fail atau edit dengan tangan.",
       "failed": "Tidak dapat mengemas kini konfigurasi klien: {reason}"
@@ -1247,11 +1247,11 @@
       "description": "Urus konteks/profil pelayan (tambah, guna, senarai, papar, alih keluar, namakan semula, eksport, import)"
     },
     "disconnect": {
-      "description": "Arahkan pelanggan kembali ke pembekalnya sendiri tanpa OmniRoute berjalan (Claude Code, Codex)",
-      "alreadyDisconnected": "{tool} tidak disambungkan ke OmniRoute. Tiada apa yang perlu diubah.",
-      "done": "{tool} terputus dari OmniRoute. Dikemas kini: {files}",
-      "noBaseline": "Tiada sandaran dari sebelum OmniRoute ditemui, jadi tetapan OmniRoute telah dialih keluar dan bukannya dipulihkan.",
-      "direct": "{tool} kini menggunakan log masuk atau kunci pembekal anda sendiri secara langsung. Permintaannya melangkau belanjawan OmniRoute, dasar utama dan log permintaan dan dibilkan ke akaun pembekal anda.",
+      "description": "Arahkan pelanggan kembali ke pembekalnya sendiri tanpa Calo berjalan (Claude Code, Codex)",
+      "alreadyDisconnected": "{tool} tidak disambungkan ke Calo. Tiada apa yang perlu diubah.",
+      "done": "{tool} terputus dari Calo. Dikemas kini: {files}",
+      "noBaseline": "Tiada sandaran dari sebelum Calo ditemui, jadi tetapan Calo telah dialih keluar dan bukannya dipulihkan.",
+      "direct": "{tool} kini menggunakan log masuk atau kunci pembekal anda sendiri secara langsung. Permintaannya melangkau belanjawan Calo, dasar utama dan log permintaan dan dibilkan ke akaun pembekal anda.",
       "reconnectHint": "Untuk bertukar kembali, jalankan: omniroute config sambung semula {tool}"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "Kod bahasa diperlukan. Jalankan 'omniroute config lang list' untuk melihat kod yang tersedia.",
       "unknown": "Kod bahasa tidak diketahui: {code}. Jalankan 'omniroute config lang list' untuk melihat kod yang tersedia.",
       "alreadySet": "Bahasa telah pun ditetapkan kepada {code}.",
-      "envHint": "Petua: anda juga boleh menetapkan OMNIROUTE_LANG={code} dalam persekitaran anda."
+      "envHint": "Petua: anda juga boleh menetapkan CALO_LANG={code} dalam persekitaran anda."
     },
     "reconnect": {
-      "description": "Arahkan pelanggan kembali ke OmniRoute dengan tetapan disimpan semasa ia disambungkan (berfungsi dengan OmniRoute dihentikan)",
-      "alreadyConnected": "{tool} sudah bersambung dengan OmniRoute. Tiada apa yang perlu diubah.",
-      "noSnapshot": "Tiada sandaran {tool} yang disambungkan ke OmniRoute ditemui. Sambungkannya semula dari papan pemuka ( Kod CLI ) atau dengan: omniroute config set {toolId}",
-      "done": "Menyambung semula {tool} kepada OmniRoute dengan tetapan yang disimpan pada {createdAt}. Dikemas kini: {files}",
-      "missingKey": "Tiada kunci OmniRoute yang disimpan ditemui untuk {tool}. Tetapkan OPENAI_API_KEY kepada kunci API OmniRoute sebelum menggunakannya.",
-      "startHint": "Mulakan OmniRoute sebelum menggunakan klien: permintaannya gagal sehingga gerbang dapat dicapai."
+      "description": "Arahkan pelanggan kembali ke Calo dengan tetapan disimpan semasa ia disambungkan (berfungsi dengan Calo dihentikan)",
+      "alreadyConnected": "{tool} sudah bersambung dengan Calo. Tiada apa yang perlu diubah.",
+      "noSnapshot": "Tiada sandaran {tool} yang disambungkan ke Calo ditemui. Sambungkannya semula dari papan pemuka ( Kod CLI ) atau dengan: omniroute config set {toolId}",
+      "done": "Menyambung semula {tool} kepada Calo dengan tetapan yang disimpan pada {createdAt}. Dikemas kini: {files}",
+      "missingKey": "Tiada kunci Calo yang disimpan ditemui untuk {tool}. Tetapkan OPENAI_API_KEY kepada kunci API Calo sebelum menggunakannya.",
+      "startHint": "Mulakan Calo sebelum menggunakan klien: permintaannya gagal sehingga gerbang dapat dicapai."
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "Tapis mengikut tahap (error,warn,info) — dipisahkan dengan koma",
     "lines": "Bilangan baris untuk diambil",
     "timeout": "Tamat masa sambungan dalam ms",
-    "baseUrl": "URL asas API OmniRoute",
+    "baseUrl": "URL asas API Calo",
     "requestId": "Tapis mengikut ID permintaan",
     "apiKey": "Tapis mengikut kunci API",
     "combo": "Tapis mengikut nama kombo",
@@ -1306,10 +1306,10 @@
     "description": "Kawal ikon dulang sistem",
     "show": "Tunjukkan ikon dulang (jika pelayan sedang berjalan dengan --tray)",
     "hide": "Sembunyikan ikon dulang",
-    "quit": "Keluar daripada OmniRoute melalui dulang"
+    "quit": "Keluar daripada Calo melalui dulang"
   },
   "autostart": {
-    "description": "Urus mula automatik OmniRoute semasa but (Linux: perkhidmatan pengguna systemd)",
+    "description": "Urus mula automatik Calo semasa but (Linux: perkhidmatan pengguna systemd)",
     "enable": "Dayakan mula automatik semasa but",
     "disable": "Lumpuhkan mula automatik semasa but",
     "toggle": "Togol mula automatik semasa but",
@@ -1349,21 +1349,21 @@
     "scaffold": "Jana rangka asas pemalam baharu"
   },
   "launch": {
-    "description": "Lancarkan alat pengekodan AI yang diarahkan kepada OmniRoute: omniroute launch <tool> (Claude Code apabila tiada alat dinyatakan)",
+    "description": "Lancarkan alat pengekodan AI yang diarahkan kepada Calo: omniroute launch <tool> (Claude Code apabila tiada alat dinyatakan)",
     "token": "Token yang perlu dihantar oleh klien Claude (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "OmniRoute tidak dapat dicapai pada {port}. Mulakannya dengan 'omniroute serve'.",
+    "notRunning": "Calo tidak dapat dicapai pada {port}. Mulakannya dengan 'omniroute serve'.",
     "notFound": "CLI 'claude' tidak ditemukan dalam PATH.",
     "toolsHelp": "Lancarkan alat pengekodan (auto-mulakan get laluan, senarai model daripada pembekal anda yang disambungkan): omniroute launch <tool> [options] [-- toolArgs...] omniroute launch --list list launch tools omniroute launch <tool> --help options for a tool launch (--model, --all-models, ...) Tanpa nama alat, pelancaran bermula dengan pilihan Claudeprene.",
     "gatewayDescription": "Periksa atau kawal pintu masuk yang pelancaran omniroute bermula"
   },
   "run": {
-    "description": "Lancarkan sasaran CLI yang disokong melalui OmniRoute"
+    "description": "Lancarkan sasaran CLI yang disokong melalui Calo"
   },
   "setupClaude": {
-    "description": "Jana profil Claude Code ~/.claude/profiles daripada katalog model OmniRoute"
+    "description": "Jana profil Claude Code ~/.claude/profiles daripada katalog model Calo"
   },
   "connect": {
-    "description": "Sambung ke pelayan OmniRoute jauh dan masuk ke mod jauh"
+    "description": "Sambung ke pelayan Calo jauh dan masuk ke mod jauh"
   },
   "tokens": {
     "description": "Urus token akses CLI berskop (mod jauh)"
@@ -1372,10 +1372,10 @@
     "description": "Pilih penyedia+model daripada pelayan aktif dan konfigurasikan CLI setempat yang disokong"
   },
   "launchCodex": {
-    "description": "Lancarkan Codex CLI yang diarahkan ke OmniRoute (VPS setempat atau jauh)"
+    "description": "Lancarkan Codex CLI yang diarahkan ke Calo (VPS setempat atau jauh)"
   },
   "setupCodex": {
-    "description": "Jana fail profil ~/.codex daripada katalog model langsung OmniRoute"
+    "description": "Jana fail profil ~/.codex daripada katalog model langsung Calo"
   },
   "packs": {
     "description": "Urus pek masa jalan pilihan (ML / automasi pelayar)",
@@ -1388,7 +1388,7 @@
     "errUnknown": "pek tidak diketahui: {name}",
     "errNoIndex": "indeks pek tidak ditemukan; berikan --source <dir> yang mengandungi muatan pek (berkas desktop menyertakannya bersebelahan dengan aplikasi)",
     "installed": "pek \"{name}\" dipasang dan disahkan di {dir}",
-    "restartHint": "mulakan semula pelayan OmniRoute (atau aplikasi desktop) supaya masa jalan mengesan pek tersebut",
+    "restartHint": "mulakan semula pelayan Calo (atau aplikasi desktop) supaya masa jalan mengesan pek tersebut",
     "removed": "pek \"{name}\" dialih keluar",
     "notInstalled": "pek \"{name}\" tidak dipasang",
     "verifyOk": "semua pek yang dipasang telah disahkan",

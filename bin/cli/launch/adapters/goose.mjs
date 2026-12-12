@@ -196,7 +196,7 @@ export default defineAdapter({
       {
         flag: "--provider",
         action: "warn",
-        message: "goose --provider overrides the OmniRoute provider set by the launcher.",
+        message: "goose --provider overrides the Calo provider set by the launcher.",
       },
       {
         flag: "--model",

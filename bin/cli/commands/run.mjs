@@ -252,7 +252,7 @@ function genericEnv(baseEnv, kind, baseUrl, authToken, model, options = {}) {
       provider: {
         omniroute: {
           npm: "@ai-sdk/openai-compatible",
-          name: "OmniRoute",
+          name: "Calo",
           options: {
             baseURL: ensureV1BaseUrl(baseUrl),
             apiKey: "{env:OMNIROUTE_API_KEY}",
@@ -270,7 +270,7 @@ function genericEnv(baseEnv, kind, baseUrl, authToken, model, options = {}) {
   } else if (kind === "gemini") {
     // Verified against @google/gemini-cli 0.50.0: the SDK appends
     // /v1beta/models/<model>:generateContent to this base URL, which is
-    // OmniRoute's native Gemini surface. Auth is the API-key path; the
+    // Calo's native Gemini surface. Auth is the API-key path; the
     // isolated GEMINI_CLI_HOME (set at spawn time) keeps any stored OAuth
     // session from overriding it.
     env.GOOGLE_GEMINI_BASE_URL = baseUrl;
@@ -291,7 +291,7 @@ function modelArgsForTarget(target, model) {
 
 function buildGeminiSettings() {
   // Force API-key auth in the isolated home so the operator's stored OAuth
-  // session (Code Assist) never leaks into an OmniRoute-directed launch.
+  // session (Code Assist) never leaks into an Calo-directed launch.
   return JSON.stringify({ security: { auth: { selectedType: "gemini-api-key" } } }, null, 2);
 }
 
@@ -303,7 +303,7 @@ function buildQwenSettings(baseUrl, model) {
         openai: [
           {
             id: model,
-            name: `${model} (OmniRoute)`,
+            name: `${model} (Calo)`,
             envKey: "OMNIROUTE_API_KEY",
             baseUrl: qwenBaseUrl,
           },
@@ -325,7 +325,7 @@ async function buildGenericPlan(target, rawOpts, args = []) {
   const commandSpec = resolveGenericSpawn(target);
   const model = resolveModelFromTargetOptions(rawOpts);
   if (manifestRequiresModel(target) && !model) {
-    throw new Error("Qwen Code requires --model in non-interactive OmniRoute launches");
+    throw new Error("Qwen Code requires --model in non-interactive Calo launches");
   }
   const modelArgs = modelArgsForTarget(target, model);
   const providerArgs = target === "whycodes" ? ["-P", "omniroute"] : [];
@@ -393,13 +393,13 @@ async function runGenericTarget(target, rawOpts, args) {
     apiKey: resolveAuthTokenOption(rawOpts),
   });
   if (!(await healthCheckForRun(baseUrl))) {
-    console.error(`OmniRoute is not reachable at ${baseUrl}. Start it or check --remote.`);
+    console.error(`Calo is not reachable at ${baseUrl}. Start it or check --remote.`);
     return 1;
   }
 
   const model = resolveModelFromTargetOptions(rawOpts);
   if (manifestRequiresModel(target) && !model) {
-    console.error("Qwen Code requires --model in non-interactive OmniRoute launches.");
+    console.error("Qwen Code requires --model in non-interactive Calo launches.");
     return 2;
   }
   const modelArgs = modelArgsForTarget(target, model);
@@ -597,17 +597,17 @@ export async function runCliTarget(target, opts = {}, args = []) {
 export function registerRun(program) {
   program
     .command("run <target>")
-    .description(t("run.description") || "Run a supported CLI target through OmniRoute")
+    .description(t("run.description") || "Run a supported CLI target through Calo")
     .option(
       "--port <port>",
-      "Local OmniRoute port (ignored when --remote or --base-url is set)",
+      "Local Calo port (ignored when --remote or --base-url is set)",
       "20128"
     )
     .option(
       "--remote <url>",
-      "Remote OmniRoute base URL (overrides --port, --base-url, and the active context)"
+      "Remote Calo base URL (overrides --port, --base-url, and the active context)"
     )
-    .option("--base-url <url>", "OmniRoute base URL (alias for --remote)")
+    .option("--base-url <url>", "Calo base URL (alias for --remote)")
     .option("--context <name>", "Named local/remote context to use for URL and credentials")
     .option("--provider <id>", "Provider id for shorthand model composition")
     .option("--model <id>", "Model id to inject in the launched target where supported")

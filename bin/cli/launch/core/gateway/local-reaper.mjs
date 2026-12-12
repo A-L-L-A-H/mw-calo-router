@@ -321,7 +321,7 @@ async function startGateway(ctx, g, d) {
   if (!(await probePortFree(port))) {
     throw new LaunchError(
       "PortInUse",
-      `Port ${port} is in use by a process that is not a healthy OmniRoute gateway`,
+      `Port ${port} is in use by a process that is not a healthy Calo gateway`,
       { hint: "Free the port, or pass --port <other-port>" }
     );
   }
@@ -354,7 +354,7 @@ const OUTCOMES = {
     return { owned: false, generation: null };
   },
   unreachable: (ctx) => {
-    throw new LaunchError("GatewayUnreachable", `OmniRoute is not reachable at ${ctx.rootUrl}`, {
+    throw new LaunchError("GatewayUnreachable", `Calo is not reachable at ${ctx.rootUrl}`, {
       hint: "Start it with `omniroute serve`, or drop --no-start",
     });
   },

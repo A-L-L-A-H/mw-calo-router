@@ -4,7 +4,7 @@ import type { FleetSkill } from "@/lib/conductor/fleetSkills";
 /** Common discovery metadata; protocol-specific envelopes stay in the routes. */
 export function buildAgentCardMetadata(baseUrl: string, fleetSkills: FleetSkill[]) {
   return {
-    name: "OmniRoute AI Gateway",
+    name: "Calo AI Gateway",
     description:
       "Intelligent AI routing gateway with 36+ providers, smart fallback, quota tracking, " +
       "format translation, and auto-managed combos. Routes AI requests to the optimal " +
@@ -65,7 +65,7 @@ export function buildAgentCardMetadata(baseUrl: string, fleetSkills: FleetSkill[
       {
         id: "list-capabilities",
         name: "List Capabilities",
-        description: "Returns the full catalog of OmniRoute agent skills.",
+        description: "Returns the full catalog of Calo agent skills.",
         tags: ["discovery", "capabilities"],
         examples: ["What can you do?", "List your skills"],
       },

@@ -74,7 +74,7 @@ describe("Header on the kit shell", () => {
       expect(header.getAttribute("role")).toBeNull();
       expect(screen.getByRole("button", { name: "Collapse sidebar" })).not.toBeNull();
       expect(screen.getByRole("heading", { level: 1 }).textContent).toMatch(/Providers/);
-      expect(screen.getByRole("navigation", { name: "Keak products" })).not.toBeNull();
+      // The Keak product switcher is gone: the header no longer links to another vendor's products.
       // jsdom omits the separators that the browser derives from the flex layout.
       const desktopQuickNav = screen.getByRole("button", { name: /^Quick nav\s*Ctrl\s*K$/ });
       const mobileQuickNav = screen.getByRole("button", { name: "Open quick navigation" });
@@ -95,7 +95,7 @@ describe("Header on the kit shell", () => {
         <Header onOpenCommandPalette={() => {}} />
       </SidebarProvider>
     );
-    // At 1280 px the Cache page subtitle squeezed this group and wrapped "Keak OmniRoute" and
+    // At 1280 px the Cache page subtitle squeezed this group and wrapped "Calo" and
     // "Quick nav" onto two lines; the title column (min-w-0 + truncate) must give way instead.
     const actions = screen.getByRole("button", { name: "Logout" }).parentElement!;
     expect(actions.className).toContain("shrink-0");

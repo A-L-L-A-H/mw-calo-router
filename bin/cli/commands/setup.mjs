@@ -139,7 +139,7 @@ async function setupProvider(db, opts, prompt, nonInteractive) {
 /**
  * Merge the `setup` subcommand options with the program-level ones.
  *
- * The program declares a global `--api-key` (the OmniRoute *server* key, see
+ * The program declares a global `--api-key` (the Calo *server* key, see
  * bin/cli/program.mjs) and `setup` declares its own `--api-key` (the *provider*
  * key). Commander binds the value to the program-level option, so the
  * subcommand's `opts.apiKey` is always `undefined` and `--add-provider` failed
@@ -207,7 +207,7 @@ export async function runSetupCommand(opts = {}) {
   const prompt = createPrompt();
 
   try {
-    printHeading("OmniRoute Setup");
+    printHeading("Calo Setup");
     const { db, dbPath } = await openOmniRouteDb();
     printInfo(`Database: ${dbPath}`);
 

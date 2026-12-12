@@ -27,7 +27,7 @@ export const isManagedQwenCodeModel = (value: unknown): boolean => {
 
   return (
     typeof value.name === "string" &&
-    value.name.endsWith(" (OmniRoute)") &&
+    value.name.endsWith(" (Calo)") &&
     typeof value.envKey === "string" &&
     LEGACY_ENV_KEYS.has(value.envKey)
   );
@@ -90,14 +90,14 @@ export const buildQwenCodeModel = ({
 
   return {
     id: normalizedModel,
-    name: `${String(modelName || normalizedModel).trim()} (OmniRoute)`,
+    name: `${String(modelName || normalizedModel).trim()} (Calo)`,
     envKey: QWEN_CODE_ENV_KEY,
     baseUrl: normalizedBaseUrl,
   };
 };
 
 /**
- * Merge one OmniRoute model into Qwen Code's current V4 settings contract.
+ * Merge one Calo model into Qwen Code's current V4 settings contract.
  * `modelProviders.openai` is a bare ModelConfig[] array. Other settings and
  * user-owned provider entries are preserved.
  */

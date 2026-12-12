@@ -34,7 +34,7 @@ export function registerLaunchCommand(program, { legacy = false, deps = {} } = {
 
   const cmd = program
     .command("launch")
-    .description("Launch an AI coding tool through OmniRoute (auto-starts the gateway)")
+    .description("Launch an AI coding tool through Calo (auto-starts the gateway)")
     .argument("[tool]", "tool id or alias (see the list below)")
     .argument("[toolArgs...]", "arguments for the tool, after --");
   addLaunchOptions(cmd);

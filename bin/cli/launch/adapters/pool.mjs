@@ -66,7 +66,7 @@ export default defineAdapter({
       );
     }
     if (ctx.view.rows.length === 0) {
-      throw new LaunchError("ModelNotFound", "No OmniRoute model matches the pool view.", {
+      throw new LaunchError("ModelNotFound", "No Calo model matches the pool view.", {
         hint: "connect a provider with a tool-capable chat model, then retry",
       });
     }

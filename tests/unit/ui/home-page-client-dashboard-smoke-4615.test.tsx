@@ -166,7 +166,7 @@ it("shows both versions and a restart notice when npm is already up to date", as
   });
 
   expect(container.querySelector('[role="status"]')?.textContent).toBe(
-    "OmniRoute is running v3.8.55. Restart OmniRoute to use the installed npm package (v3.8.56)."
+    "Calo is running v3.8.55. Restart Calo to use the installed npm package (v3.8.56)."
   );
   expect(container.textContent).not.toContain("Update Available");
 });

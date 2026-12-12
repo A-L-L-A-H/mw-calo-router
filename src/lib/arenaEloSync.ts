@@ -120,7 +120,7 @@ const ARENA_ELO_API_BASE = "https://api.wulong.dev/arena-ai-leaderboards/v1/lead
 const FETCH_CATEGORIES = ["text", "code"] as const;
 
 /**
- * Maps Arena leaderboard categories to OmniRoute task-type categories.
+ * Maps Arena leaderboard categories to Calo task-type categories.
  *
  * - "text" leaderboard → default, review, documentation, debugging
  * - "code" leaderboard → coding
@@ -441,7 +441,7 @@ function computeConfidence(votes: number): "high" | "medium" | "low" {
  * This ensures scores never reach 0 or 1, leaving room for user overrides.
  * Models with fewer than 100 votes are marked as confidence="low".
  *
- * Leaderboard categories are mapped to OmniRoute task types:
+ * Leaderboard categories are mapped to Calo task types:
  * - "text" → default, review, documentation, debugging
  * - "code" → coding
  *

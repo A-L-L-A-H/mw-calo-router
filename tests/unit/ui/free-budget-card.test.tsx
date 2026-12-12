@@ -100,7 +100,7 @@ describe("FreeBudgetView", () => {
       />
     );
     const rows = Array.from(html.matchAll(/<tr[\s\S]*?<\/tr>/g), ([row]) => row);
-    const routable = "New. It becomes routable after the next OmniRoute update.";
+    const routable = "New. It becomes routable after the next Calo update.";
     const notInRelease = "Shown from Radar. This version doesn&#x27;t treat it as free yet.";
     const existing = rows.find((row) => row.includes("Mistral Large"));
     expect(existing).toBeDefined();

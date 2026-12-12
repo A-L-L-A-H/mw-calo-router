@@ -7,7 +7,7 @@ const MESSAGES = vi.hoisted<Record<string, string>>(() => ({
   tabBrowserLogin: "Browser Login",
   tabPasteRefreshToken: "Refresh Token",
   antigravityRefreshTokenDescription:
-    "Paste your Google OAuth refresh token for Antigravity. OmniRoute validates and exchanges it before saving.",
+    "Paste your Google OAuth refresh token for Antigravity. Calo validates and exchanges it before saving.",
   antigravityRefreshTokenPlaceholder: "1//...",
   apiKeyTokenLabel: "API Key / Token",
   saveConnection: "Save Connection",

@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "Napaka: {message}",
-    "serverOffline": "Strežnik OmniRoute ne deluje. Zaženite ga z ukazom: omniroute serve",
-    "authRequired": "Zahtevano je preverjanje pristnosti. Nastavite OMNIROUTE_API_KEY ali zaženite: omniroute setup",
+    "serverOffline": "Strežnik Calo ne deluje. Zaženite ga z ukazom: omniroute serve",
+    "authRequired": "Zahtevano je preverjanje pristnosti. Nastavite CALO_API_KEY ali zaženite: omniroute setup",
     "rateLimited": "Omejitev števila zahtev je presežena. Poskusite znova čez {seconds} s.",
     "timeout": "Časovna omejitev zahteve je potekla po {ms} ms.",
     "success": "Dokončano.",
@@ -14,10 +14,10 @@
     "jsonOpt": "Izpis v obliki JSON",
     "yesOpt": "Preskoči poziv za potrditev",
     "positiveIntegerRequired": "Omejitev mora biti pozitivno celo število.",
-    "starHint": "★ OmniRoute je brezplačen. Če je pomagalo, zvezda pomaga drugim, da jo najdejo: {url}"
+    "starHint": "★ Calo je brezplačen. Če je pomagalo, zvezda pomaga drugim, da jo najdejo: {url}"
   },
   "setup": {
-    "title": "Nastavitev OmniRoute",
+    "title": "Nastavitev Calo",
     "passwordPrompt": "Skrbniško geslo",
     "providerPrompt": "Privzeti ponudnik (pustite prazno, če želite preskočiti)",
     "done": "Nastavitev je končana",
@@ -32,7 +32,7 @@
     "opencode": "Namesti in nastavi priloženi vtičnik @omniroute/opencode-plugin za OpenCode"
   },
   "doctor": {
-    "title": "Diagnostika OmniRoute",
+    "title": "Diagnostika Calo",
     "dbOk": "Podatkovna zbirka: V REDU ({path})",
     "dbMissing": "Podatkovna zbirka ni inicializirana — zaženite `omniroute setup`",
     "portOk": "Vrata {port}: na voljo",
@@ -84,7 +84,7 @@
       "providerOpt": "Filtriraj po imenu ponudnika",
       "header": "ID         Ponudnik       Ime                      Potek veljavnosti  Stanje preskusa  Premor do",
       "noData": "Podatki o povezavah s ponudniki niso na voljo.",
-      "requiresServer": "Ukaz providers status zahteva, da strežnik OmniRoute deluje."
+      "requiresServer": "Ukaz providers status zahteva, da strežnik Calo deluje."
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "Dodaj ali posodobi ključ API za ponudnika",
     "listDescription": "Prikaži vse konfigurirane ključe API",
     "removeDescription": "Odstrani ključ API za ponudnika",
-    "regenerateDescription": "Znova ustvari ključ API OmniRoute",
-    "revokeDescription": "Prekliči ključ API OmniRoute",
+    "regenerateDescription": "Znova ustvari ključ API Calo",
+    "revokeDescription": "Prekliči ključ API Calo",
     "revealDescription": "Razkrij nezakrito vrednost ključa API",
     "usageDescription": "Prikaži nedavno uporabo ključa API",
     "usageLimitOpt": "Število nedavnih zahtev",
@@ -239,7 +239,7 @@
     "noCombo": "Ni ustrezne kombinacije. Ustvarite jo z ukazom: omniroute combo create"
   },
   "chat": {
-    "description": "Pošlji enkratni poziv za klepet v OmniRoute",
+    "description": "Pošlji enkratni poziv za klepet v Calo",
     "file": "Preberi poziv iz datoteke",
     "stdin": "Preberi poziv iz stdin",
     "system": "Sistemski poziv",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "Zaženi strežnik OmniRoute (privzeto dejanje)",
-    "starting": "Zaganjanje strežnika OmniRoute na vratih {port} ...",
+    "description": "Zaženi strežnik Calo (privzeto dejanje)",
+    "starting": "Zaganjanje strežnika Calo na vratih {port} ...",
     "ready": "Na voljo na http://localhost:{port}",
     "stopping": "Ustavljanje strežnika (PID {pid}) ...",
     "stopped": "Strežnik je ustavljen.",
@@ -270,16 +270,16 @@
     "log": "Prikaži strežniške dnevnike neposredno",
     "no_recovery": "Onemogoči samodejni ponovni zagon ob sesutju (način za razhroščevanje)",
     "max_restarts": "Največje število ponovnih zagonov po sesutju v 30 s, preden se poskušanje opusti (privzeto: 2)",
-    "headless": "Zaženi samo posredniški pogon: nadzorna plošča onemogočena (404), izbirni podsistemi preskočeni (nastavi OMNIROUTE_HEADLESS=1)",
+    "headless": "Zaženi samo posredniški pogon: nadzorna plošča onemogočena (404), izbirni podsistemi preskočeni (nastavi CALO_HEADLESS=1)",
     "tray": "Zaženi v sistemski vrstici (samo za namizne sisteme, po izbiri)",
     "no_tray": "Onemogoči ikono sistemske vrstice",
-    "ready_timeout": "Časovna omejitev preverjanja pripravljenosti v ms (tudi OMNIROUTE_READY_TIMEOUT_MS, privzeto 60000)",
-    "tls_cert": "Pot do potrdila TLS (PEM) za streženje prek HTTPS (tudi OMNIROUTE_TLS_CERT)",
-    "tls_key": "Pot do zasebnega ključa TLS (PEM) za streženje prek HTTPS (tudi OMNIROUTE_TLS_KEY)"
+    "ready_timeout": "Časovna omejitev preverjanja pripravljenosti v ms (tudi CALO_READY_TIMEOUT_MS, privzeto 60000)",
+    "tls_cert": "Pot do potrdila TLS (PEM) za streženje prek HTTPS (tudi CALO_TLS_CERT)",
+    "tls_key": "Pot do zasebnega ključa TLS (PEM) za streženje prek HTTPS (tudi CALO_TLS_KEY)"
   },
   "backup": {
     "title": "Varnostno kopiranje",
-    "description": "Ustvari varnostno kopijo podatkov OmniRoute",
+    "description": "Ustvari varnostno kopijo podatkov Calo",
     "creating": "Ustvarjanje varnostne kopije ...",
     "done": "Varnostna kopija je shranjena: {path}",
     "noFiles": "Ni datotek za varnostno kopiranje (podatkovna zbirka ni inicializirana)",
@@ -291,7 +291,7 @@
     "noBackups": "Ni najdenih varnostnih kopij.",
     "notFound": "Varnostna kopija ni najdena: {name}",
     "confirmRestore": "Ali želite trenutne podatke prepisati z varnostno kopijo z dne {ts}?",
-    "createDescription": "Ustvari varnostno kopijo podatkov OmniRoute",
+    "createDescription": "Ustvari varnostno kopijo podatkov Calo",
     "nameOpt": "Ime varnostne kopije po meri",
     "cloudOpt": "Naloži varnostno kopijo v shrambo v oblaku",
     "encryptOpt": "Šifriraj varnostno kopijo z AES-256-GCM",
@@ -336,7 +336,7 @@
     "clearFailed": "Predpomnilnika ni bilo mogoče počistiti."
   },
   "redis": {
-    "description": "Z enim klikom zaženite lokalni vsebnik Redis (Podman ali Docker) za predpomnjenje in spremljanje kvot v OmniRoute"
+    "description": "Z enim klikom zaženite lokalni vsebnik Redis (Podman ali Docker) za predpomnjenje in spremljanje kvot v Calo"
   },
   "test": {
     "description": "Preizkusi povezavo s ponudnikom",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "Upravljaj pravilnike za avtorizacijo OmniRoute",
+    "description": "Upravljaj pravilnike za avtorizacijo Calo",
     "list": {
       "description": "Prikaži pravilnike",
       "kind": "Filtriraj po vrsti (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "Konfigurirajte in preglejte cevovod stiskanja OmniRoute",
+    "description": "Konfigurirajte in preglejte cevovod stiskanja Calo",
     "status": {
       "description": "Prikaži trenutno stanje in nastavitve stiskanja"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "Želite zamenjati URL tunela {type}? (ustvarjen bo nov URL)"
   },
   "stop": {
-    "description": "Ustavi strežnik OmniRoute",
+    "description": "Ustavi strežnik Calo",
     "stopping": "Ustavljanje strežnika (PID {pid}) ...",
     "stopped": "Strežnik je ustavljen.",
     "notRunning": "Noben strežnik se ne izvaja.",
     "portFallback": "Datoteka PID ni bila najdena, poskus ustavitve prek vrat ..."
   },
   "restart": {
-    "description": "Znova zaženi strežnik OmniRoute",
-    "restarting": "Ponovni zagon strežnika OmniRoute ..."
+    "description": "Znova zaženi strežnik Calo",
+    "restarting": "Ponovni zagon strežnika Calo ..."
   },
   "dashboard": {
-    "description": "Odpri nadzorno ploščo OmniRoute v brskalniku",
+    "description": "Odpri nadzorno ploščo Calo v brskalniku",
     "opening": "Odpiranje nadzorne plošče na naslovu {url}",
     "urlOnly": "Izpiši URL nadzorne plošče, ne da bi odprli brskalnik",
     "tui": "Odpri interaktivno nadzorno ploščo TUI (terminalski uporabniški vmesnik, 7 zavihkov)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "Upravljaj veščine OmniRoute (sandbox, builtin, custom, hybrid, skillssh)",
+    "description": "Upravljaj veščine Calo (sandbox, builtin, custom, hybrid, skillssh)",
     "list": {
       "description": "Prikaži seznam nameščenih veščin",
       "type": "Filtriraj po vrsti (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "Upravljaj pogovorni pomnilnik OmniRoute (FTS5 + vektorsko iskanje)",
+    "description": "Upravljaj pogovorni pomnilnik Calo (FTS5 + vektorsko iskanje)",
     "search": {
       "description": "Išči vnose v pomnilniku s semantično poizvedbo",
       "type": "Filtriraj po vrsti pomnilnika (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "Upravljaj webhooke OmniRoute",
+    "description": "Upravljaj webhooke Calo",
     "events": {
       "description": "Prikaži seznam vseh razpoložljivih vrst dogodkov webhookov"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — pametni usmerjevalnik za UI s samodejnim preklopom",
+    "description": "Calo — pametni usmerjevalnik za UI s samodejnim preklopom",
     "version": "Izpiši različico in končaj",
     "output": "Oblika izpisa (table, json, jsonl, csv)",
     "quiet": "Prepreči nebistven izpis",
     "no_color": "Onemogoči barvni izpis",
     "timeout": "Časovna omejitev zahteve HTTP v milisekundah",
-    "api_key": "Ključ API za strežnik OmniRoute",
-    "base_url": "Osnovni URL strežnika OmniRoute",
+    "api_key": "Ključ API za strežnik Calo",
+    "base_url": "Osnovni URL strežnika Calo",
     "context": "Kontekst/profil strežnika, uporabljen za ta ukaz",
-    "lang": "Nastavi jezik prikaza CLI (preglasi OMNIROUTE_LANG)"
+    "lang": "Nastavi jezik prikaza CLI (preglasi CALO_LANG)"
   },
   "files": {
     "description": "Upravljaj datoteke (nalaganje, seznam, pridobivanje, prenos, brisanje)",
@@ -968,7 +968,7 @@
       "notRequired": "Radar trenutno ne potrebuje zvezdice GitHub.",
       "forgotten": "Pooblastilo za radar star je očiščeno.",
       "not_starred": "Vaše zvezdice še nismo našli. Označite skladišče z zvezdico in nato znova preverite.",
-      "recheckHint": "Obiščite https://github.com/cheaper-inference/OmniRoute, in zaženite omniroute radar star --recheck.",
+      "recheckHint": "Obiščite https://github.com/cheaper-inference/Calo, in zaženite omniroute radar star --recheck.",
       "expired": "pooblastilo GitHub je poteklo. Ponovno zaženite ukaz.",
       "denied": "avtorizacija GitHub je bila zavrnjena.",
       "tryLater": "Preverjanje z radarsko zvezdico trenutno ni na voljo. Poskusite znova pozneje.",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "Dostop do specifikacije OmniRoute OpenAPI in njeno preizkušanje",
+    "description": "Dostop do specifikacije Calo OpenAPI in njeno preizkušanje",
     "dump": {
       "description": "Izpiši specifikacijo OpenAPI v standardni izhod ali datoteko",
       "format": "Izhodna oblika: yaml|json (privzeto: yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "Odpri določeno stran nadzorne plošče OmniRoute v brskalniku",
+    "description": "Odpri določeno stran nadzorne plošče Calo v brskalniku",
     "url": "Samo izpiši URL, ne odpiraj brskalnika"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "Sinhroniziraj konfiguracijo med primerki OmniRoute",
+    "description": "Sinhroniziraj konfiguracijo med primerki Calo",
     "push": {
       "description": "Potisni konfiguracijo v oblak ali oddaljeni primerek"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "Izvozi konfiguracijo kot datoteko paketa",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "Uvozi datoteko paketa",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "Napišite konfiguracijo, tudi če se OmniRoute izvaja v vsebniku in cilj ni nameščen iz gostitelja",
+      "allowContainerWriteOpt": "Napišite konfiguracijo, tudi če se Calo izvaja v vsebniku in cilj ni nameščen iz gostitelja",
       "unknownTool": "Neznano orodje: {tool}. Podprto: {tools}.",
       "unreadable": "Ni bilo mogoče prebrati {path}: {reason}. Nič se ni spremenilo. Popravite datoteko ali jo uredite ročno.",
       "failed": "Ni bilo mogoče posodobiti konfiguracije odjemalca: {reason}"
@@ -1247,11 +1247,11 @@
       "description": "Upravljaj kontekste/profile strežnika (dodaj, uporabi, prikaži seznam, prikaži, odstrani, preimenuj, izvozi, uvozi)"
     },
     "disconnect": {
-      "description": "Usmeri odjemalca nazaj na njegovega lastnega ponudnika brez izvajanja OmniRoute (Claude Code, Codex)",
-      "alreadyDisconnected": "{tool} ni povezan z OmniRoute. Nič za spremeniti.",
-      "done": "Povezava med {tool} in OmniRoute je bila prekinjena. Posodobljeno: {files}",
-      "noBaseline": "Ni bilo mogoče najti varnostne kopije pred OmniRoute, zato so bile nastavitve OmniRoute odstranjene in ne obnovljene.",
-      "direct": "{tool} zdaj neposredno uporablja vaš lasten ključ za prijavo ali ponudnika. Njegove zahteve preskočijo OmniRoute-jeve proračune, ključne politike in dnevnike zahtev ter se zaračunajo vašemu ponudnikovemu računu.",
+      "description": "Usmeri odjemalca nazaj na njegovega lastnega ponudnika brez izvajanja Calo (Claude Code, Codex)",
+      "alreadyDisconnected": "{tool} ni povezan z Calo. Nič za spremeniti.",
+      "done": "Povezava med {tool} in Calo je bila prekinjena. Posodobljeno: {files}",
+      "noBaseline": "Ni bilo mogoče najti varnostne kopije pred Calo, zato so bile nastavitve Calo odstranjene in ne obnovljene.",
+      "direct": "{tool} zdaj neposredno uporablja vaš lasten ključ za prijavo ali ponudnika. Njegove zahteve preskočijo Calo-jeve proračune, ključne politike in dnevnike zahtev ter se zaračunajo vašemu ponudnikovemu računu.",
       "reconnectHint": "Za preklop nazaj zaženite: omniroute config reconnect {tool}"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "Koda jezika je obvezna. Za ogled razpoložljivih kod zaženite 'omniroute config lang list'.",
       "unknown": "Neznana koda jezika: {code}. Za ogled razpoložljivih kod zaženite 'omniroute config lang list'.",
       "alreadySet": "Jezik je že nastavljen na {code}.",
-      "envHint": "Namig: v svojem okolju lahko nastavite tudi OMNIROUTE_LANG={code}."
+      "envHint": "Namig: v svojem okolju lahko nastavite tudi CALO_LANG={code}."
     },
     "reconnect": {
-      "description": "Odjemalca usmerite nazaj na OmniRoute s shranjenimi nastavitvami, ko je bil povezan (deluje z OmniRoute ustavljeno)",
-      "alreadyConnected": "{tool} je že povezan z OmniRoute. Nič za spremeniti.",
-      "noSnapshot": "Najdena ni bila nobena varnostna kopija {tool}, povezanega z OmniRoute. Ponovno ga povežite z nadzorne plošče (koda CLI ) ali z: omniroute config set {toolId}",
-      "done": "Ponovno povezal {tool} z OmniRoute z nastavitvami, shranjenimi na {createdAt}. Posodobljeno: {files}",
-      "missingKey": "Za {tool} ni bilo mogoče najti nobenega shranjenega ključa OmniRoute. Pred uporabo nastavite OPENAI_API_KEY na ključ OmniRoute API.",
-      "startHint": "Zaženite OmniRoute pred uporabo odjemalca: njegove zahteve ne uspejo, dokler prehod ni dosegljiv."
+      "description": "Odjemalca usmerite nazaj na Calo s shranjenimi nastavitvami, ko je bil povezan (deluje z Calo ustavljeno)",
+      "alreadyConnected": "{tool} je že povezan z Calo. Nič za spremeniti.",
+      "noSnapshot": "Najdena ni bila nobena varnostna kopija {tool}, povezanega z Calo. Ponovno ga povežite z nadzorne plošče (koda CLI ) ali z: omniroute config set {toolId}",
+      "done": "Ponovno povezal {tool} z Calo z nastavitvami, shranjenimi na {createdAt}. Posodobljeno: {files}",
+      "missingKey": "Za {tool} ni bilo mogoče najti nobenega shranjenega ključa Calo. Pred uporabo nastavite OPENAI_API_KEY na ključ Calo API.",
+      "startHint": "Zaženite Calo pred uporabo odjemalca: njegove zahteve ne uspejo, dokler prehod ni dosegljiv."
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "Filtriraj po ravni (error,warn,info) — vrednosti ločite z vejicami",
     "lines": "Število vrstic za pridobitev",
     "timeout": "Časovna omejitev povezave v ms",
-    "baseUrl": "Osnovni URL API-ja OmniRoute",
+    "baseUrl": "Osnovni URL API-ja Calo",
     "requestId": "Filtriraj po ID-ju zahteve",
     "apiKey": "Filtriraj po ključu API",
     "combo": "Filtriraj po imenu kombinacije",
@@ -1306,10 +1306,10 @@
     "description": "Upravljaj ikono v sistemskem pladnju",
     "show": "Prikaži ikono v sistemskem pladnju (če strežnik deluje z --tray)",
     "hide": "Skrij ikono v sistemskem pladnju",
-    "quit": "Zapri OmniRoute prek sistemskega pladnja"
+    "quit": "Zapri Calo prek sistemskega pladnja"
   },
   "autostart": {
-    "description": "Upravljaj samodejni zagon OmniRoute ob zagonu sistema (Linux: uporabniška storitev systemd)",
+    "description": "Upravljaj samodejni zagon Calo ob zagonu sistema (Linux: uporabniška storitev systemd)",
     "enable": "Omogoči samodejni zagon ob zagonu sistema",
     "disable": "Onemogoči samodejni zagon ob zagonu sistema",
     "toggle": "Preklopi samodejni zagon ob zagonu sistema",
@@ -1349,21 +1349,21 @@
     "scaffold": "Ustvari osnovno ogrodje novega vtičnika"
   },
   "launch": {
-    "description": "Zaženite orodje za programiranje z umetno inteligenco, usmerjeno v OmniRoute: omniroute launch <tool> (Claude Code, če ni navedeno nobeno orodje)",
+    "description": "Zaženite orodje za programiranje z umetno inteligenco, usmerjeno v Calo: omniroute launch <tool> (Claude Code, če ni navedeno nobeno orodje)",
     "token": "Žeton, ki naj ga pošlje odjemalec Claude (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "OmniRoute ni dosegljiv na vratih {port}. Zaženite ga z ukazom 'omniroute serve'.",
+    "notRunning": "Calo ni dosegljiv na vratih {port}. Zaženite ga z ukazom 'omniroute serve'.",
     "notFound": "V PATH ni bilo mogoče najti CLI-ja 'claude'.",
     "toolsHelp": "Zaženite orodje za kodiranje (samodejno zažene prehod, seznam modelov vaših povezanih ponudnikov): omniroute launch <tool> [možnosti] [-- toolArgs...] omniroute launch --list seznam orodij za zagon omniroute launch <tool> --help možnosti za zagon orodja (--model, --all-models, ...) Brez imena orodja zagon zažene Claude Code z zgornjimi možnostmi (zastarelo).",
     "gatewayDescription": "Preglejte ali nadzirajte prehod, ki ga je zagnal omniroute"
   },
   "run": {
-    "description": "Zaženite podprt cilj CLI prek OmniRoute"
+    "description": "Zaženite podprt cilj CLI prek Calo"
   },
   "setupClaude": {
-    "description": "Ustvarite profile Claude Code v ~/.claude/profiles iz kataloga modelov OmniRoute"
+    "description": "Ustvarite profile Claude Code v ~/.claude/profiles iz kataloga modelov Calo"
   },
   "connect": {
-    "description": "Povežite se z oddaljenim strežnikom OmniRoute in preklopite v oddaljeni način"
+    "description": "Povežite se z oddaljenim strežnikom Calo in preklopite v oddaljeni način"
   },
   "tokens": {
     "description": "Upravljajte žetone za dostop do CLI z določenim obsegom (oddaljeni način)"
@@ -1372,10 +1372,10 @@
     "description": "Izberite ponudnika in model v aktivnem strežniku ter konfigurirajte podprt lokalni CLI"
   },
   "launchCodex": {
-    "description": "Zaženite Codex CLI, usmerjen v OmniRoute (lokalni ali oddaljeni VPS)"
+    "description": "Zaženite Codex CLI, usmerjen v Calo (lokalni ali oddaljeni VPS)"
   },
   "setupCodex": {
-    "description": "Ustvarite datoteke profilov v ~/.codex iz aktualnega kataloga modelov OmniRoute"
+    "description": "Ustvarite datoteke profilov v ~/.codex iz aktualnega kataloga modelov Calo"
   },
   "packs": {
     "description": "Upravljajte neobvezne izvajalne pakete (ML/avtomatizacija brskalnika)",
@@ -1388,7 +1388,7 @@
     "errUnknown": "neznan paket: {name}",
     "errNoIndex": "indeksa paketov ni bilo mogoče najti; podajte --source <dir> z vsebino paketa (namizni paketi ga vključujejo poleg aplikacije)",
     "installed": "paket »{name}« je nameščen in preverjen v {dir}",
-    "restartHint": "znova zaženite strežnik OmniRoute (ali namizno aplikacijo), da bo izvajalno okolje zaznalo paket",
+    "restartHint": "znova zaženite strežnik Calo (ali namizno aplikacijo), da bo izvajalno okolje zaznalo paket",
     "removed": "paket »{name}« je odstranjen",
     "notInstalled": "paket »{name}« ni bil nameščen",
     "verifyOk": "vsi nameščeni paketi so preverjeni",

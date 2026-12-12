@@ -16,7 +16,7 @@ import path from "path";
 type JsonRecord = Record<string, unknown>;
 
 /**
- * CLIProxyAPI `type` → OmniRoute provider id. Only OAuth-based providers OmniRoute
+ * CLIProxyAPI `type` → Calo provider id. Only OAuth-based providers Calo
  * supports are mapped; unknown types are skipped during import.
  */
 export const CLIPROXY_TYPE_TO_PROVIDER: Record<string, string> = {

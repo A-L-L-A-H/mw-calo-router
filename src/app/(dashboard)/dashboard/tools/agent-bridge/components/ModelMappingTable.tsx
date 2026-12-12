@@ -27,7 +27,7 @@ interface ModelMappingTableProps {
 }
 
 /**
- * Editable table: source model → target OmniRoute model.
+ * Editable table: source model → target Calo model.
  */
 export function ModelMappingTable({ agentId, mappings, onSave }: ModelMappingTableProps) {
   const t = useTranslations("agentBridge");
@@ -84,7 +84,7 @@ export function ModelMappingTable({ agentId, mappings, onSave }: ModelMappingTab
             <TableHeader>
               <TableRow>
                 <TableHead>{t("sourceModel") || "Source model (agent native)"}</TableHead>
-                <TableHead>{t("targetModel") || "Target model (OmniRoute)"}</TableHead>
+                <TableHead>{t("targetModel") || "Target model (Calo)"}</TableHead>
                 <TableHead action>
                   <span className="sr-only">{t("removeMapping")}</span>
                 </TableHead>
@@ -110,7 +110,7 @@ export function ModelMappingTable({ agentId, mappings, onSave }: ModelMappingTab
                       size="sm"
                       fullWidth
                       className="justify-between font-mono"
-                      aria-label={`${t("targetModel") || "Target model (OmniRoute)"}: ${row.target || t("selectModel") || "Select…"}`}
+                      aria-label={`${t("targetModel") || "Target model (Calo)"}: ${row.target || t("selectModel") || "Select…"}`}
                       onClick={() => setSelectorOpen(i)}
                     >
                       {row.target || (

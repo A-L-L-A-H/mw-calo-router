@@ -21,7 +21,7 @@ import {
 
 /**
  * Where each guide tool's config lands, and the host command that writes the
- * same thing when OmniRoute itself runs in a container.
+ * same thing when Calo itself runs in a container.
  */
 const GUIDE_TOOL_TARGETS: Record<string, { resolve: () => string; hostCommand: string }> = {
   continue: {
@@ -148,7 +148,7 @@ async function saveContinueConfig({ baseUrl, apiKey, model }) {
   const existingConfig: Record<string, any> =
     (await readExistingConfig(configPath, parseContinueConfig)) ?? {};
 
-  // Build the OmniRoute model entry
+  // Build the Calo model entry
   const normalizedBaseUrl = String(baseUrl || "")
     .trim()
     .replace(/\/+$/, "");
@@ -171,7 +171,7 @@ async function saveContinueConfig({ baseUrl, apiKey, model }) {
       .toLowerCase();
   }
 
-  // Check if OmniRoute entry already exists and update it, or add new
+  // Check if Calo entry already exists and update it, or add new
   const existingIdx = models.findIndex(
     (m) =>
       m &&
@@ -253,7 +253,7 @@ async function saveOpenCodeConfig({ baseUrl, apiKey, model, models, modelLabels,
  * Save Hermes config to ~/.hermes/config.yaml
  *
  * Hermes stores its primary routing settings in YAML. Preserve any existing
- * keys, but make sure the OmniRoute provider entry is present and selected.
+ * keys, but make sure the Calo provider entry is present and selected.
  */
 async function saveHermesConfig({ baseUrl, apiKey, model }) {
   const configPath =

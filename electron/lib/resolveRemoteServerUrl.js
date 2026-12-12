@@ -4,7 +4,7 @@ const fs = require("fs");
 
 /**
  * resolveRemoteServerUrl.js — pure helper for resolving an operator-configured
- * remote OmniRoute server URL, so the Electron shell can attach to an
+ * remote Calo server URL, so the Electron shell can attach to an
  * already-running instance (e.g. a Docker/OrbStack container, or a server on
  * another machine on the LAN) instead of spawning its own bundled Next.js
  * server.

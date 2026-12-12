@@ -45,7 +45,7 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
   },
   // 1min.ai (https://docs.1min.ai) — multi-model chat aggregator with its own
   // custom API (single `prompt` string + real SSE, not OpenAI-compatible).
-  // OmniRoute's oneminai executor translates both directions.
+  // Calo's oneminai executor translates both directions.
   oneminai: {
     id: "oneminai",
     serviceKinds: ["llm"],
@@ -58,7 +58,7 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
     authHint:
       "Create an API key at https://docs.1min.ai/docs/api/create-api-key, then paste it here.",
     apiHint:
-      "1min.ai uses a proprietary chat API (single prompt string + SSE) instead of OpenAI chat/completions. OmniRoute flattens OpenAI messages into a labeled prompt and translates the SSE stream.",
+      "1min.ai uses a proprietary chat API (single prompt string + SSE) instead of OpenAI chat/completions. Calo flattens OpenAI messages into a labeled prompt and translates the SSE stream.",
     passthroughModels: true,
   },
   // Cheaper Inference (https://cheaperinference.com) — OSS-sponsor gateway.
@@ -915,7 +915,7 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
     authHint:
       "Bake anonymous cake credits at g4f.dev/chat, or use a g4f.dev member key (create one at g4f.dev/members.html).",
     notice: {
-      text: "Remote third-party gateway: prompts and request metadata leave OmniRoute and are handled by g4f.space. Its Terms and Privacy links were unavailable when last verified on 2026-08-27.",
+      text: "Remote third-party gateway: prompts and request metadata leave Calo and are handled by g4f.space. Its Terms and Privacy links were unavailable when last verified on 2026-08-27.",
       apiKeyUrl: "https://g4f.dev/members.html",
     },
   },
@@ -935,7 +935,7 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
     authHint:
       "Bake anonymous cake credits at g4f.dev/chat, or use a g4f.dev member key (create one at g4f.dev/members.html).",
     notice: {
-      text: "Remote third-party gateway: prompts and request metadata leave OmniRoute and are handled by g4f.space. Its Terms and Privacy links were unavailable when last verified on 2026-08-27.",
+      text: "Remote third-party gateway: prompts and request metadata leave Calo and are handled by g4f.space. Its Terms and Privacy links were unavailable when last verified on 2026-08-27.",
       apiKeyUrl: "https://g4f.dev/members.html",
     },
   },
@@ -955,7 +955,7 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
     authHint:
       "Bake anonymous cake credits at g4f.dev/chat, or use a g4f.dev member key (create one at g4f.dev/members.html).",
     notice: {
-      text: "Remote third-party gateway: prompts and request metadata leave OmniRoute and are handled by g4f.space. Its Terms and Privacy links were unavailable when last verified on 2026-08-27.",
+      text: "Remote third-party gateway: prompts and request metadata leave Calo and are handled by g4f.space. Its Terms and Privacy links were unavailable when last verified on 2026-08-27.",
       apiKeyUrl: "https://g4f.dev/members.html",
     },
   },
@@ -975,7 +975,7 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
     authHint:
       "Bake anonymous cake credits at g4f.dev/chat, or use a g4f.dev member key (create one at g4f.dev/members.html).",
     notice: {
-      text: "Remote third-party gateway: prompts and request metadata leave OmniRoute and are handled by g4f.space. Its Terms and Privacy links were unavailable when last verified on 2026-08-27.",
+      text: "Remote third-party gateway: prompts and request metadata leave Calo and are handled by g4f.space. Its Terms and Privacy links were unavailable when last verified on 2026-08-27.",
       apiKeyUrl: "https://g4f.dev/members.html",
     },
   },
@@ -995,7 +995,7 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
     authHint:
       "Bake anonymous cake credits at g4f.dev/chat, or use a g4f.dev member key (create one at g4f.dev/members.html).",
     notice: {
-      text: "Remote third-party gateway: prompts and request metadata leave OmniRoute and are handled by g4f.space. Its Terms and Privacy links were unavailable when last verified on 2026-08-27.",
+      text: "Remote third-party gateway: prompts and request metadata leave Calo and are handled by g4f.space. Its Terms and Privacy links were unavailable when last verified on 2026-08-27.",
       apiKeyUrl: "https://g4f.dev/members.html",
     },
   },
@@ -1317,7 +1317,7 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
     authHint:
       "Use your ZenMux API key in Authorization: Bearer <key>. ZenMux is fully OpenAI-compatible. Base URL: https://zenmux.ai/api/v1.",
     apiHint:
-      "ZenMux exposes an OpenAI-compatible chat completions endpoint at /api/v1/chat/completions, plus Anthropic Messages (/api/anthropic/v1/messages) and Google Gemini (/api/vertex-ai) protocol surfaces. OmniRoute uses the OpenAI protocol.",
+      "ZenMux exposes an OpenAI-compatible chat completions endpoint at /api/v1/chat/completions, plus Anthropic Messages (/api/anthropic/v1/messages) and Google Gemini (/api/vertex-ai) protocol surfaces. Calo uses the OpenAI protocol.",
   },
   openadapter: {
     id: "openadapter",
@@ -1334,7 +1334,7 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
     authHint:
       "Use your OpenAdapter API key in Authorization: Bearer sk-cv-<key>. Fully OpenAI-compatible. API base URL: https://api.openadapter.in/v1.",
     apiHint:
-      "OpenAdapter exposes an OpenAI-compatible chat completions endpoint at https://api.openadapter.in/v1/chat/completions, aggregating 70+ open-source models (DeepSeek, Qwen, Kimi, MiniMax, GLM, Llama, Mistral, …). OmniRoute uses the OpenAI protocol.",
+      "OpenAdapter exposes an OpenAI-compatible chat completions endpoint at https://api.openadapter.in/v1/chat/completions, aggregating 70+ open-source models (DeepSeek, Qwen, Kimi, MiniMax, GLM, Llama, Mistral, …). Calo uses the OpenAI protocol.",
   },
   dit: {
     id: "dit",
@@ -1348,7 +1348,7 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
     authHint:
       "Use your dit.ai API key in Authorization: Bearer <key>. Fully OpenAI-compatible — a drop-in replacement, just change the base URL to https://api.dit.ai/v1.",
     apiHint:
-      "dit.ai (Distributed Intelligence Trade) is an OpenAI-compatible router/gateway with dynamic per-request pricing, exposing /v1/chat/completions at https://api.dit.ai/v1. OmniRoute uses the OpenAI protocol; spend/savings analytics live in the dit.ai dashboard.",
+      "dit.ai (Distributed Intelligence Trade) is an OpenAI-compatible router/gateway with dynamic per-request pricing, exposing /v1/chat/completions at https://api.dit.ai/v1. Calo uses the OpenAI protocol; spend/savings analytics live in the dit.ai dashboard.",
   },
   tokenrouter: {
     id: "tokenrouter",
@@ -1394,7 +1394,7 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
     authHint:
       "Use your SumoPod API key (sk-...) in Authorization: Bearer <key>. Fully OpenAI-compatible. API base URL: https://ai.sumopod.com/v1.",
     apiHint:
-      "SumoPod exposes an OpenAI-compatible chat completions endpoint at https://ai.sumopod.com/v1/chat/completions, plus a live /v1/models catalog. OmniRoute uses the OpenAI protocol and lists models via passthrough.",
+      "SumoPod exposes an OpenAI-compatible chat completions endpoint at https://ai.sumopod.com/v1/chat/completions, plus a live /v1/models catalog. Calo uses the OpenAI protocol and lists models via passthrough.",
   },
   x5lab: {
     id: "x5lab",
@@ -1409,7 +1409,7 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
     authHint:
       "Use your X5Lab API key (x5-...) in Authorization: Bearer <key>. Fully OpenAI-compatible. API base URL: https://api.x5lab.dev/v1.",
     apiHint:
-      "X5Lab exposes an OpenAI-compatible chat completions endpoint at https://api.x5lab.dev/v1/chat/completions, plus a live /v1/models catalog. OmniRoute uses the OpenAI protocol and lists models via passthrough.",
+      "X5Lab exposes an OpenAI-compatible chat completions endpoint at https://api.x5lab.dev/v1/chat/completions, plus a live /v1/models catalog. Calo uses the OpenAI protocol and lists models via passthrough.",
   },
   chenzk: {
     id: "chenzk",
@@ -1531,7 +1531,7 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
     freeNote: "No free tier: the Hobbyist plan is $5/mo after a 3-day trial (checked 2026-11-23).",
     authHint: "Create an API key at ainative.studio, then paste it here as a Bearer token.",
     apiHint:
-      "OpenAI-compatible endpoint at https://api.ainative.studio/api/v1 with a public /models catalog (84 models). OmniRoute lists models via passthrough.",
+      "OpenAI-compatible endpoint at https://api.ainative.studio/api/v1 with a public /models catalog (84 models). Calo lists models via passthrough.",
   },
   aion: {
     id: "aion",

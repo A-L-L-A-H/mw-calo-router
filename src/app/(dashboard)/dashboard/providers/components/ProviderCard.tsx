@@ -408,7 +408,7 @@ const ProviderCard = forwardRef<ProviderCardHandle, ProviderCardProps>(function 
       title={providerText(
         t,
         "kimiOfficialSupporterTooltip",
-        "Kimi (Moonshot AI) is OmniRoute's founding Open Source Friend"
+        "Kimi (Moonshot AI) is Calo's founding Open Source Friend"
       )}
     >
       {providerText(t, "kimiOfficialSupporterBadge", "Founding Friend")}

@@ -56,10 +56,10 @@ export function formatUpdateInstallError(
   if (!isWindowsFileLockError(err, platform)) return rawErrorMessage(err);
 
   return [
-    "Windows is holding files of the running OmniRoute server, so npm cannot replace the installed package (EBUSY/EPERM).",
-    "Stop OmniRoute completely (quit the tray app or terminal, or `pm2 stop omniroute`), then open a new terminal and run:",
+    "Windows is holding files of the running Calo server, so npm cannot replace the installed package (EBUSY/EPERM).",
+    "Stop Calo completely (quit the tray app or terminal, or `pm2 stop omniroute`), then open a new terminal and run:",
     `  npm install -g omniroute@${latest}`,
-    "(or `omniroute update --apply`) and start OmniRoute again.",
+    "(or `omniroute update --apply`) and start Calo again.",
     `npm said: ${firstLockLine(err)}`,
   ].join("\n");
 }

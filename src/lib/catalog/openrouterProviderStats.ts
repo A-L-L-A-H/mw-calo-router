@@ -1,7 +1,7 @@
 /**
  * openrouterProviderStats.ts
  *
- * Enriches OmniRoute's provider directory with data scraped from OpenRouter's
+ * Enriches Calo's provider directory with data scraped from OpenRouter's
  * *internal* frontend API (openrouter.ai/api/frontend/v1/*) — undocumented and
  * unversioned, unlike the public /api/v1/models consumed by openrouterCatalog.ts.
  * Three bulk endpoints, one request each, refreshed once/day — never per-model:

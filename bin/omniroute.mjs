@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 /**
- * OmniRoute CLI entry point.
+ * Calo CLI entry point.
  *
  * Special bypasses (handled before Commander):
  *   --version / -V (alone)    Fast-path: print the version and exit, skipping the
@@ -61,7 +61,7 @@ const operatorAgyEnv = captureNativeAgyEnvironment(nativeAgyCommand);
 // polyfill import, env-file loading, or Commander's command registration (~70
 // modules — DB, providers, OAuth, etc.) run. None of that work is needed to answer
 // "what version is this" — mirrors upstream 9router PR #2414 (fast-path help/version
-// ahead of expensive self-heal hooks), adapted to OmniRoute's Commander CLI where the
+// ahead of expensive self-heal hooks), adapted to Calo's Commander CLI where the
 // equivalent expensive work is eager command registration rather than npm-install-based
 // runtime self-healing. `--help` is intentionally NOT fast-pathed here: its output is
 // generated dynamically from every registered subcommand, so skipping registration
@@ -90,7 +90,7 @@ if (nativeAgyCommand || shouldProvisionStorageKey(process.argv)) {
         `  ${runtimeWarning}\n` +
         `  Supported runtimes: ${nodeSupport.supportedDisplay}\n` +
         `  Recommended: Node.js ${nodeSupport.recommendedVersion}\n` +
-        `  If you installed OmniRoute globally, run \`node -v\` and confirm \`omniroute\` is not resolving to\n` +
+        `  If you installed Calo globally, run \`node -v\` and confirm \`omniroute\` is not resolving to\n` +
         `  a stale/distro-packaged \`nodejs\` binary (e.g. /usr/bin/node) instead of the version you expect —\n` +
         `  that mismatch is the most common cause even when package.json's engines range is correct.`
     );
@@ -112,7 +112,7 @@ if (isStdoutData(process.argv)) {
 await import("tsx/esm");
 await import("../open-sse/utils/setupPolyfill.ts");
 
-// #7791: tsx's tsconfig-path resolution does not apply when OmniRoute is
+// #7791: tsx's tsconfig-path resolution does not apply when Calo is
 // installed globally (files live under node_modules/omniroute/), so bare
 // `@/...` specifiers (declared in tsconfig.json paths as `@/* → ./src/*`)
 // fail with ERR_MODULE_NOT_FOUND. Register an ESM resolve hook that maps
@@ -301,7 +301,7 @@ if (!nativeAgyCommand) {
 
 // Generate STORAGE_ENCRYPTION_KEY if not set (persisted to DATA_DIR or getDefaultDataDir()/.env)
 // This ensures the key survives across upgrades and is not regenerated on each install.
-// See: https://github.com/cheaper-inference/OmniRoute/issues/1622
+// See: https://github.com/cheaper-inference/Calo/issues/1622
 //
 // Only provision for commands that actually touch encrypted storage. Purely
 // informational invocations (`--version`, `--help`, `help`) must not create a

@@ -35,7 +35,7 @@ import {
 /**
  * /api/cli-tools/pi-settings
  *
- * Manages the OmniRoute provider inside Pi Coding Agent's models.json
+ * Manages the Calo provider inside Pi Coding Agent's models.json
  * (`~/.pi/agent/models.json`, overridable with `PI_CODING_AGENT_DIR`).
  *
  * Pi loads custom providers from `providers.<name>` in that file and never
@@ -85,7 +85,7 @@ function piRuntimeFields(runtime: PiRuntimeStatus, modelsPath: string) {
   };
 }
 
-/** The OmniRoute provider state the current models.json holds. */
+/** The Calo provider state the current models.json holds. */
 function piProviderState({ config, error }: PiModelsRead) {
   const provider = readOmniRoutePiProvider(config);
   const { apiPort } = getRuntimePorts();
@@ -111,7 +111,7 @@ function piProviderState({ config, error }: PiModelsRead) {
   };
 }
 
-// GET — detect the pi binary and report the current OmniRoute provider state
+// GET — detect the pi binary and report the current Calo provider state
 export async function GET(request: Request) {
   const authError = await requireCliToolsAuth(request);
   if (authError) return authError;
@@ -141,7 +141,7 @@ export async function GET(request: Request) {
   }
 }
 
-// POST — write the OmniRoute provider into Pi's models.json
+// POST — write the Calo provider into Pi's models.json
 export async function POST(request: Request) {
   const authError = await requireCliToolsAuth(request);
   if (authError) return authError;
@@ -246,7 +246,7 @@ export async function DELETE(request: Request) {
 
     return NextResponse.json({
       success: true,
-      message: removed ? "Pi OmniRoute settings removed" : "No OmniRoute provider to remove",
+      message: removed ? "Pi Calo settings removed" : "No Calo provider to remove",
     });
   } catch (err) {
     return NextResponse.json({ error: { message: sanitizeErrorMessage(err) } }, { status: 500 });

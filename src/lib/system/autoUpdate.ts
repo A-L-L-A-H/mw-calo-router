@@ -372,7 +372,7 @@ export async function validateAutoUpdateRuntime(
   if (!(await existsImpl("/var/run/docker.sock"))) {
     return {
       supported: false,
-      reason: "Docker socket is not mounted into the OmniRoute container.",
+      reason: "Docker socket is not mounted into the Calo container.",
       composeCommand: null,
     };
   }
@@ -382,7 +382,7 @@ export async function validateAutoUpdateRuntime(
   } catch {
     return {
       supported: false,
-      reason: "git is not available inside the OmniRoute container.",
+      reason: "git is not available inside the Calo container.",
       composeCommand: null,
     };
   }
@@ -392,7 +392,7 @@ export async function validateAutoUpdateRuntime(
     return {
       supported: false,
       reason:
-        "Neither docker compose nor docker-compose is available inside the OmniRoute container.",
+        "Neither docker compose nor docker-compose is available inside the Calo container.",
       composeCommand: null,
     };
   }
@@ -530,7 +530,7 @@ export async function launchAutoUpdate({
   }
 
   if (config.mode === "docker-trigger" && config.dockerTriggerFile) {
-    // The host watcher does the pull/recreate; OmniRoute only drops a request file (no shell).
+    // The host watcher does the pull/recreate; Calo only drops a request file (no shell).
     const written = await writeDockerUpdateRequest(
       config.dataDir,
       config.dockerTriggerFile,

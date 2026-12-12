@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "त्रुटी: {message}",
-    "serverOffline": "OmniRoute सर्व्हर ऑफलाइन आहे. तो सुरू करण्यासाठी चालवा: omniroute serve",
-    "authRequired": "प्रमाणीकरण आवश्यक आहे. OMNIROUTE_API_KEY सेट करा किंवा हे चालवा: omniroute setup",
+    "serverOffline": "Calo सर्व्हर ऑफलाइन आहे. तो सुरू करण्यासाठी चालवा: omniroute serve",
+    "authRequired": "प्रमाणीकरण आवश्यक आहे. CALO_API_KEY सेट करा किंवा हे चालवा: omniroute setup",
     "rateLimited": "दरमर्यादा ओलांडली आहे. {seconds} सेकंदांनंतर पुन्हा प्रयत्न करा.",
     "timeout": "{ms} मि.से. नंतर विनंतीची कालमर्यादा संपली.",
     "success": "पूर्ण झाले.",
@@ -14,10 +14,10 @@
     "jsonOpt": "JSON स्वरूपात आउटपुट द्या",
     "yesOpt": "पुष्टीकरण प्रॉम्प्ट वगळा",
     "positiveIntegerRequired": "मर्यादा सकारात्मक पूर्णांक असणे आवश्यक आहे.",
-    "starHint": "★ OmniRoute विनामूल्य आहे. जर त्याने मदत केली तर, तारा इतरांना ते शोधण्यात मदत करतो: {url}"
+    "starHint": "★ Calo विनामूल्य आहे. जर त्याने मदत केली तर, तारा इतरांना ते शोधण्यात मदत करतो: {url}"
   },
   "setup": {
-    "title": "OmniRoute सेटअप",
+    "title": "Calo सेटअप",
     "passwordPrompt": "प्रशासकाचा पासवर्ड",
     "providerPrompt": "डीफॉल्ट सेवा-प्रदाता (वगळण्यासाठी रिक्त ठेवा)",
     "done": "सेटअप पूर्ण झाला",
@@ -32,7 +32,7 @@
     "opencode": "OpenCode साठी सोबत दिलेले @omniroute/opencode-plugin स्थापित आणि कॉन्फिगर करा"
   },
   "doctor": {
-    "title": "OmniRoute निदान",
+    "title": "Calo निदान",
     "dbOk": "डेटाबेस: ठीक आहे ({path})",
     "dbMissing": "डेटाबेस: प्रारंभित केलेला नाही — `omniroute setup` चालवा",
     "portOk": "पोर्ट {port}: उपलब्ध",
@@ -84,7 +84,7 @@
       "providerOpt": "प्रदात्याच्या नावानुसार फिल्टर करा",
       "header": "ID         प्रदाता       नाव                     कालबाह्यता स्थिती  चाचणी स्थिती  कूलडाउनपर्यंत",
       "noData": "प्रदाता कनेक्शनचा डेटा उपलब्ध नाही.",
-      "requiresServer": "providers status साठी OmniRoute सर्व्हर चालू असणे आवश्यक आहे."
+      "requiresServer": "providers status साठी Calo सर्व्हर चालू असणे आवश्यक आहे."
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "प्रदात्यासाठी API की जोडा किंवा अपडेट करा",
     "listDescription": "कॉन्फिगर केलेल्या सर्व API कींची सूची दाखवा",
     "removeDescription": "प्रदात्यासाठी API की काढून टाका",
-    "regenerateDescription": "OmniRoute API की पुन्हा व्युत्पन्न करा",
-    "revokeDescription": "OmniRoute API की रद्द करा",
+    "regenerateDescription": "Calo API की पुन्हा व्युत्पन्न करा",
+    "revokeDescription": "Calo API की रद्द करा",
     "revealDescription": "लपवलेले नसलेले API कीचे मूल्य दाखवा",
     "usageDescription": "API कीचा अलीकडील वापर दाखवा",
     "usageLimitOpt": "अलीकडील विनंत्यांची संख्या",
@@ -239,7 +239,7 @@
     "noCombo": "जुळणारा कॉम्बो आढळला नाही. याद्वारे एक कॉन्फिगर करा: omniroute combo create"
   },
   "chat": {
-    "description": "OmniRoute ला एकदाच वापरायचा चॅट प्रॉम्प्ट पाठवा",
+    "description": "Calo ला एकदाच वापरायचा चॅट प्रॉम्प्ट पाठवा",
     "file": "फाइलमधून प्रॉम्प्ट वाचा",
     "stdin": "stdin मधून प्रॉम्प्ट वाचा",
     "system": "सिस्टम प्रॉम्प्ट",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "OmniRoute सर्व्हर सुरू करा (डीफॉल्ट कृती)",
-    "starting": "पोर्ट {port} वर OmniRoute सर्व्हर सुरू होत आहे...",
+    "description": "Calo सर्व्हर सुरू करा (डीफॉल्ट कृती)",
+    "starting": "पोर्ट {port} वर Calo सर्व्हर सुरू होत आहे...",
     "ready": "http://localhost:{port} येथे तयार आहे",
     "stopping": "सर्व्हर थांबवत आहे (PID {pid})...",
     "stopped": "सर्व्हर थांबवला.",
@@ -270,16 +270,16 @@
     "log": "सर्व्हर लॉग इनलाइन दाखवा",
     "no_recovery": "क्रॅश झाल्यावर स्वयंचलित रीस्टार्ट अक्षम करा (डीबगिंग मोड)",
     "max_restarts": "हार मानण्यापूर्वी 30s मध्ये क्रॅशनंतर कमाल रीस्टार्ट संख्या (डीफॉल्ट: 2)",
-    "headless": "फक्त प्रॉक्सी इंजिन चालवा: डॅशबोर्ड अक्षम (404), पर्यायी उपप्रणाली वगळल्या जातात (OMNIROUTE_HEADLESS=1 सेट करते)",
+    "headless": "फक्त प्रॉक्सी इंजिन चालवा: डॅशबोर्ड अक्षम (404), पर्यायी उपप्रणाली वगळल्या जातात (CALO_HEADLESS=1 सेट करते)",
     "tray": "सिस्टम ट्रेमध्ये सुरू करा (फक्त डेस्कटॉप, निवड केल्यास)",
     "no_tray": "सिस्टम ट्रे चिन्ह अक्षम करा",
-    "ready_timeout": "रेडिनेस प्रोब कालबाह्यता मिलीसेकंदांमध्ये (OMNIROUTE_READY_TIMEOUT_MS देखील, डीफॉल्ट 60000)",
-    "tls_cert": "HTTPS सेवा देण्यासाठी TLS प्रमाणपत्राचा (PEM) पाथ (OMNIROUTE_TLS_CERT देखील)",
-    "tls_key": "HTTPS सेवा देण्यासाठी TLS खासगी कीचा (PEM) पाथ (OMNIROUTE_TLS_KEY देखील)"
+    "ready_timeout": "रेडिनेस प्रोब कालबाह्यता मिलीसेकंदांमध्ये (CALO_READY_TIMEOUT_MS देखील, डीफॉल्ट 60000)",
+    "tls_cert": "HTTPS सेवा देण्यासाठी TLS प्रमाणपत्राचा (PEM) पाथ (CALO_TLS_CERT देखील)",
+    "tls_key": "HTTPS सेवा देण्यासाठी TLS खासगी कीचा (PEM) पाथ (CALO_TLS_KEY देखील)"
   },
   "backup": {
     "title": "बॅकअप",
-    "description": "OmniRoute डेटाचा बॅकअप तयार करा",
+    "description": "Calo डेटाचा बॅकअप तयार करा",
     "creating": "बॅकअप तयार करत आहे...",
     "done": "बॅकअप {path} येथे जतन केला",
     "noFiles": "बॅकअप घेण्यासाठी फायली नाहीत (डेटाबेस प्रारंभ केलेला नाही)",
@@ -291,7 +291,7 @@
     "noBackups": "कोणतेही बॅकअप आढळले नाहीत.",
     "notFound": "बॅकअप आढळला नाही: {name}",
     "confirmRestore": "{ts} च्या बॅकअपने सध्याचा डेटा अधिलिखित करायचा?",
-    "createDescription": "OmniRoute डेटाचा बॅकअप तयार करा",
+    "createDescription": "Calo डेटाचा बॅकअप तयार करा",
     "nameOpt": "सानुकूल बॅकअप नाव",
     "cloudOpt": "क्लाउड स्टोरेजवर बॅकअप अपलोड करा",
     "encryptOpt": "AES-256-GCM वापरून बॅकअप कूटबद्ध करा",
@@ -336,7 +336,7 @@
     "clearFailed": "कॅशे साफ करण्यात अयशस्वी."
   },
   "redis": {
-    "description": "OmniRoute कॅशिंग आणि कोटा ट्रॅकिंगसाठी एका क्लिकमध्ये स्थानिक Redis कंटेनर (Podman किंवा Docker) लाँच करा"
+    "description": "Calo कॅशिंग आणि कोटा ट्रॅकिंगसाठी एका क्लिकमध्ये स्थानिक Redis कंटेनर (Podman किंवा Docker) लाँच करा"
   },
   "test": {
     "description": "प्रदात्याच्या कनेक्शनची चाचणी करा",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "OmniRoute अधिकृतता धोरणे व्यवस्थापित करा",
+    "description": "Calo अधिकृतता धोरणे व्यवस्थापित करा",
     "list": {
       "description": "धोरणांची सूची दाखवा",
       "kind": "प्रकारानुसार फिल्टर करा (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "OmniRoute कॉम्प्रेशन पाइपलाइन कॉन्फिगर करा आणि तपासा",
+    "description": "Calo कॉम्प्रेशन पाइपलाइन कॉन्फिगर करा आणि तपासा",
     "status": {
       "description": "सध्याची कॉम्प्रेशन स्थिती आणि सेटिंग्ज दाखवा"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "टनेल {type} चा URL बदलायचा? (नवीन URL व्युत्पन्न केला जाईल)"
   },
   "stop": {
-    "description": "OmniRoute सर्व्हर थांबवा",
+    "description": "Calo सर्व्हर थांबवा",
     "stopping": "सर्व्हर थांबवत आहे (PID {pid})...",
     "stopped": "सर्व्हर थांबवला.",
     "notRunning": "कोणताही सर्व्हर चालू नाही.",
     "portFallback": "कोणतीही PID फाइल सापडली नाही, पोर्टच्या आधारे थांबवण्याचा प्रयत्न करत आहे..."
   },
   "restart": {
-    "description": "OmniRoute सर्व्हर रीस्टार्ट करा",
-    "restarting": "OmniRoute सर्व्हर रीस्टार्ट करत आहे..."
+    "description": "Calo सर्व्हर रीस्टार्ट करा",
+    "restarting": "Calo सर्व्हर रीस्टार्ट करत आहे..."
   },
   "dashboard": {
-    "description": "ब्राउझरमध्ये OmniRoute डॅशबोर्ड उघडा",
+    "description": "ब्राउझरमध्ये Calo डॅशबोर्ड उघडा",
     "opening": "{url} येथे डॅशबोर्ड उघडत आहे",
     "urlOnly": "ब्राउझर न उघडता डॅशबोर्डची URL दाखवा",
     "tui": "परस्परसंवादी TUI डॅशबोर्ड उघडा (टर्मिनल UI, 7 टॅब)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "OmniRoute कौशल्ये व्यवस्थापित करा (sandbox, builtin, custom, hybrid, skillssh)",
+    "description": "Calo कौशल्ये व्यवस्थापित करा (sandbox, builtin, custom, hybrid, skillssh)",
     "list": {
       "description": "स्थापित कौशल्यांची सूची दाखवा",
       "type": "प्रकारानुसार फिल्टर करा (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "OmniRoute संभाषणात्मक मेमरी व्यवस्थापित करा (FTS5 + vector)",
+    "description": "Calo संभाषणात्मक मेमरी व्यवस्थापित करा (FTS5 + vector)",
     "search": {
       "description": "अर्थाधारित क्वेरीने मेमरी नोंदी शोधा",
       "type": "मेमरी प्रकारानुसार फिल्टर करा (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "OmniRoute वेबहुक्स व्यवस्थापित करा",
+    "description": "Calo वेबहुक्स व्यवस्थापित करा",
     "events": {
       "description": "सर्व उपलब्ध वेबहुक इव्हेंट प्रकारांची सूची दाखवा"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — स्वयंचलित फॉलबॅकसह स्मार्ट AI राउटर",
+    "description": "Calo — स्वयंचलित फॉलबॅकसह स्मार्ट AI राउटर",
     "version": "आवृत्ती प्रिंट करा आणि बाहेर पडा",
     "output": "आउटपुट स्वरूप (table, json, jsonl, csv)",
     "quiet": "अनावश्यक आउटपुट दडपून टाका",
     "no_color": "रंगीत आउटपुट अक्षम करा",
     "timeout": "HTTP विनंतीची कालमर्यादा मिलिसेकंदांत",
-    "api_key": "OmniRoute सर्व्हरसाठी API की",
-    "base_url": "OmniRoute सर्व्हरचा मूळ URL",
+    "api_key": "Calo सर्व्हरसाठी API की",
+    "base_url": "Calo सर्व्हरचा मूळ URL",
     "context": "या कमांडसाठी वापरायचा सर्व्हर संदर्भ/प्रोफाइल",
-    "lang": "CLI प्रदर्शन भाषा सेट करा (OMNIROUTE_LANG वर अधिलिखित करते)"
+    "lang": "CLI प्रदर्शन भाषा सेट करा (CALO_LANG वर अधिलिखित करते)"
   },
   "files": {
     "description": "फाइल्स व्यवस्थापित करा (अपलोड, सूची, मिळवा, डाउनलोड, हटवा)",
@@ -968,7 +968,7 @@
       "notRequired": "रडारला सध्या GitHub स्टारची आवश्यकता नाही.",
       "forgotten": "रडार तारा अधिकृतता साफ केली.",
       "not_starred": "आम्हाला तुमचा तारा अजून सापडला नाही. रेपॉजिटरी तारांकित करा, नंतर पुन्हा तपासा.",
-      "recheckHint": "https://github.com/cheaper-inference/OmniRoute, भेट द्या नंतर सर्वदूर रडार स्टार --recheck चालवा.",
+      "recheckHint": "https://github.com/cheaper-inference/Calo, भेट द्या नंतर सर्वदूर रडार स्टार --recheck चालवा.",
       "expired": "GitHub अधिकृतता कालबाह्य झाली. पुन्हा कमांड चालवा.",
       "denied": "GitHub अधिकृतता नाकारण्यात आली.",
       "tryLater": "रडार तारा सत्यापन तात्पुरते अनुपलब्ध आहे. नंतर पुन्हा प्रयत्न करा.",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "OmniRoute OpenAPI स्पेकमध्ये प्रवेश करा आणि त्याची चाचणी करा",
+    "description": "Calo OpenAPI स्पेकमध्ये प्रवेश करा आणि त्याची चाचणी करा",
     "dump": {
       "description": "OpenAPI स्पेक stdout किंवा फाइलमध्ये डंप करा",
       "format": "आउटपुट फॉरमॅट: yaml|json (डीफॉल्ट: yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "ब्राउझरमध्ये विशिष्ट OmniRoute डॅशबोर्ड पृष्ठ उघडा",
+    "description": "ब्राउझरमध्ये विशिष्ट Calo डॅशबोर्ड पृष्ठ उघडा",
     "url": "फक्त URL प्रिंट करा, ब्राउझर उघडू नका"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "OmniRoute इन्स्टन्सेसदरम्यान कॉन्फिगरेशन सिंक करा",
+    "description": "Calo इन्स्टन्सेसदरम्यान कॉन्फिगरेशन सिंक करा",
     "push": {
       "description": "कॉन्फिगरेशन क्लाउड किंवा रिमोट इन्स्टन्सवर पुश करा"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "कॉन्फिग बंडल फाइल म्हणून निर्यात करा",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "बंडल फाइल आयात करा",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "OmniRoute कंटेनरमध्ये चालत असताना आणि होस्टकडून लक्ष्य माउंट केलेले नसतानाही कॉन्फिगरेशन लिहा",
+      "allowContainerWriteOpt": "Calo कंटेनरमध्ये चालत असताना आणि होस्टकडून लक्ष्य माउंट केलेले नसतानाही कॉन्फिगरेशन लिहा",
       "unknownTool": "अज्ञात साधन: {tool}. समर्थित: {tools}.",
       "unreadable": "{path} वाचू शकलो नाही : {reason}. काहीही बदलले नाही. फाइल दुरुस्त करा किंवा हाताने संपादित करा.",
       "failed": "क्लायंट कॉन्फिगरेशन अपडेट करू शकलो नाही: {reason}"
@@ -1247,11 +1247,11 @@
       "description": "सर्व्हर कॉन्टेक्स्ट/प्रोफाइल व्यवस्थापित करा (जोडा, वापरा, सूची दाखवा, तपशील दाखवा, काढा, नाव बदला, निर्यात करा, आयात करा)"
     },
     "disconnect": {
-      "description": "OmniRoute चालू न करता क्लायंटला त्याच्या स्वतःच्या प्रदात्याकडे परत निर्देशित करा (क्लॉड कोड, Codex)",
-      "alreadyDisconnected": "{tool} OmniRoute शी कनेक्ट केलेले नाही. बदलण्यासाठी काहीही नाही.",
-      "done": "OmniRoute वरून {tool} डिस्कनेक्ट केले. अद्यतनित: {files}",
-      "noBaseline": "OmniRoute पूर्वीचा कोणताही बॅकअप आढळला नाही, म्हणून OmniRoute सेटिंग्ज पुनर्संचयित करण्याऐवजी काढल्या गेल्या.",
-      "direct": "{tool} आता तुमची स्वतःची साइन-इन किंवा प्रदाता की थेट वापरते. त्याच्या विनंत्या OmniRoute चे बजेट, मुख्य धोरणे आणि विनंती लॉग वगळतात आणि आपल्या प्रदाता खात्यावर बिल केले जातात.",
+      "description": "Calo चालू न करता क्लायंटला त्याच्या स्वतःच्या प्रदात्याकडे परत निर्देशित करा (क्लॉड कोड, Codex)",
+      "alreadyDisconnected": "{tool} Calo शी कनेक्ट केलेले नाही. बदलण्यासाठी काहीही नाही.",
+      "done": "Calo वरून {tool} डिस्कनेक्ट केले. अद्यतनित: {files}",
+      "noBaseline": "Calo पूर्वीचा कोणताही बॅकअप आढळला नाही, म्हणून Calo सेटिंग्ज पुनर्संचयित करण्याऐवजी काढल्या गेल्या.",
+      "direct": "{tool} आता तुमची स्वतःची साइन-इन किंवा प्रदाता की थेट वापरते. त्याच्या विनंत्या Calo चे बजेट, मुख्य धोरणे आणि विनंती लॉग वगळतात आणि आपल्या प्रदाता खात्यावर बिल केले जातात.",
       "reconnectHint": "परत स्विच करण्यासाठी, चालवा: omniroute config reconnect {tool}"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "भाषा कोड आवश्यक आहे. उपलब्ध कोड पाहण्यासाठी 'omniroute config lang list' चालवा.",
       "unknown": "अज्ञात भाषा कोड: {code}. उपलब्ध कोड पाहण्यासाठी 'omniroute config lang list' चालवा.",
       "alreadySet": "भाषा आधीपासूनच {code} वर सेट आहे.",
-      "envHint": "टीप: तुम्ही तुमच्या एन्व्हायर्नमेंटमध्ये OMNIROUTE_LANG={code} देखील सेट करू शकता."
+      "envHint": "टीप: तुम्ही तुमच्या एन्व्हायर्नमेंटमध्ये CALO_LANG={code} देखील सेट करू शकता."
     },
     "reconnect": {
-      "description": "क्लायंट कनेक्ट असताना सेव्ह केलेल्या सेटिंग्जसह परत OmniRoute कडे निर्देशित करा ( OmniRoute सह कार्य थांबवले)",
-      "alreadyConnected": "{tool} आधीच OmniRoute शी जोडलेले आहे. बदलण्यासाठी काहीही नाही.",
-      "noSnapshot": "OmniRoute शी जोडलेल्या {tool} चा कोणताही बॅकअप आढळला नाही. ते पुन्हा डॅशबोर्डवरून कनेक्ट करा (CLI कोड) किंवा यासह: omniroute config set {toolId}",
-      "done": "{createdAt} वर सेव्ह केलेल्या सेटिंग्जसह {tool} ला OmniRoute ला पुन्हा कनेक्ट केले. अद्यतनित: {files}",
-      "missingKey": "{tool} साठी कोणतीही जतन केलेली OmniRoute की आढळली नाही. तुमच्या OmniRoute API की वापरण्यापूर्वी OPENAI_API_KEY वर सेट करा.",
-      "startHint": "क्लायंट वापरण्यापूर्वी OmniRoute सुरू करा: गेटवे पोहोचेपर्यंत त्याच्या विनंत्या अयशस्वी होतात."
+      "description": "क्लायंट कनेक्ट असताना सेव्ह केलेल्या सेटिंग्जसह परत Calo कडे निर्देशित करा ( Calo सह कार्य थांबवले)",
+      "alreadyConnected": "{tool} आधीच Calo शी जोडलेले आहे. बदलण्यासाठी काहीही नाही.",
+      "noSnapshot": "Calo शी जोडलेल्या {tool} चा कोणताही बॅकअप आढळला नाही. ते पुन्हा डॅशबोर्डवरून कनेक्ट करा (CLI कोड) किंवा यासह: omniroute config set {toolId}",
+      "done": "{createdAt} वर सेव्ह केलेल्या सेटिंग्जसह {tool} ला Calo ला पुन्हा कनेक्ट केले. अद्यतनित: {files}",
+      "missingKey": "{tool} साठी कोणतीही जतन केलेली Calo की आढळली नाही. तुमच्या Calo API की वापरण्यापूर्वी OPENAI_API_KEY वर सेट करा.",
+      "startHint": "क्लायंट वापरण्यापूर्वी Calo सुरू करा: गेटवे पोहोचेपर्यंत त्याच्या विनंत्या अयशस्वी होतात."
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "पातळीनुसार फिल्टर करा (error,warn,info) — स्वल्पविरामाने विभक्त",
     "lines": "आणायच्या ओळींची संख्या",
     "timeout": "कनेक्शन टाइमआउट ms मध्ये",
-    "baseUrl": "OmniRoute API बेस URL",
+    "baseUrl": "Calo API बेस URL",
     "requestId": "विनंती ID नुसार फिल्टर करा",
     "apiKey": "API कीनुसार फिल्टर करा",
     "combo": "कॉम्बो नावानुसार फिल्टर करा",
@@ -1306,10 +1306,10 @@
     "description": "सिस्टम ट्रे आयकॉन नियंत्रित करा",
     "show": "ट्रे आयकॉन दाखवा (सर्व्हर --tray सह चालू असल्यास)",
     "hide": "ट्रे आयकॉन लपवा",
-    "quit": "ट्रेद्वारे OmniRoute बंद करा"
+    "quit": "ट्रेद्वारे Calo बंद करा"
   },
   "autostart": {
-    "description": "बूटवेळी OmniRoute चे स्वयंचलित प्रारंभ व्यवस्थापित करा (Linux: systemd वापरकर्ता सेवा)",
+    "description": "बूटवेळी Calo चे स्वयंचलित प्रारंभ व्यवस्थापित करा (Linux: systemd वापरकर्ता सेवा)",
     "enable": "बूटवेळी स्वयंचलित प्रारंभ सक्षम करा",
     "disable": "बूटवेळी स्वयंचलित प्रारंभ अक्षम करा",
     "toggle": "बूटवेळी स्वयंचलित प्रारंभ टॉगल करा",
@@ -1349,21 +1349,21 @@
     "scaffold": "नवीन प्लगइनचा मूलभूत आराखडा तयार करा"
   },
   "launch": {
-    "description": "OmniRoute कडे निर्देशित केलेले AI कोडिंग साधन सुरू करा: omniroute launch <tool> (कोणतेही साधन नमूद केले नसल्यास Claude Code)",
+    "description": "Calo कडे निर्देशित केलेले AI कोडिंग साधन सुरू करा: omniroute launch <tool> (कोणतेही साधन नमूद केले नसल्यास Claude Code)",
     "token": "Claude क्लायंटने पाठवायचे टोकन (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "{port} वर OmniRoute उपलब्ध नाही. ते 'omniroute serve' वापरून सुरू करा.",
+    "notRunning": "{port} वर Calo उपलब्ध नाही. ते 'omniroute serve' वापरून सुरू करा.",
     "notFound": "PATH मध्ये 'claude' CLI आढळले नाही.",
     "toolsHelp": "कोडिंग टूल लाँच करा (गेटवे ऑटो-स्टार्ट, तुमच्या कनेक्ट केलेल्या प्रदात्यांकडून मॉडेल सूची):\n  omniroute लाँच <tool> [पर्याय] [-- toolArgs...]\n  omniroute लाँच --list सूची लाँच करण्यायोग्य साधने\n  omniroute लाँच <tool> --help टूल लॉन्चसाठी पर्याय (--model, --all-models, ...)\n\nटूलच्या नावाशिवाय, लॉन्च क्लॉड कोड वरील पर्यायांसह सुरू होतो (नापसलेले).",
     "gatewayDescription": "सर्व मार्ग प्रक्षेपण सुरू झालेल्या गेटवेची तपासणी करा किंवा नियंत्रित करा"
   },
   "run": {
-    "description": "OmniRoute द्वारे समर्थित CLI लक्ष्य सुरू करा"
+    "description": "Calo द्वारे समर्थित CLI लक्ष्य सुरू करा"
   },
   "setupClaude": {
-    "description": "OmniRoute मॉडेल कॅटलॉगमधून ~/.claude/profiles Claude Code प्रोफाइल तयार करा"
+    "description": "Calo मॉडेल कॅटलॉगमधून ~/.claude/profiles Claude Code प्रोफाइल तयार करा"
   },
   "connect": {
-    "description": "दूरस्थ OmniRoute सर्व्हरशी कनेक्ट करा आणि दूरस्थ मोडमध्ये प्रवेश करा"
+    "description": "दूरस्थ Calo सर्व्हरशी कनेक्ट करा आणि दूरस्थ मोडमध्ये प्रवेश करा"
   },
   "tokens": {
     "description": "व्याप्तीबद्ध CLI प्रवेश टोकन व्यवस्थापित करा (दूरस्थ मोड)"
@@ -1372,10 +1372,10 @@
     "description": "सक्रिय सर्व्हरमधून प्रदाता+मॉडेल निवडा आणि समर्थित स्थानिक CLI कॉन्फिगर करा"
   },
   "launchCodex": {
-    "description": "OmniRoute कडे निर्देशित केलेले Codex CLI सुरू करा (स्थानिक किंवा दूरस्थ VPS)"
+    "description": "Calo कडे निर्देशित केलेले Codex CLI सुरू करा (स्थानिक किंवा दूरस्थ VPS)"
   },
   "setupCodex": {
-    "description": "OmniRoute च्या थेट मॉडेल कॅटलॉगमधून ~/.codex प्रोफाइल फाइल्स तयार करा"
+    "description": "Calo च्या थेट मॉडेल कॅटलॉगमधून ~/.codex प्रोफाइल फाइल्स तयार करा"
   },
   "packs": {
     "description": "पर्यायी रनटाइम पॅक व्यवस्थापित करा (ML / ब्राउझर स्वयंचलन)",
@@ -1388,7 +1388,7 @@
     "errUnknown": "अज्ञात पॅक: {name}",
     "errNoIndex": "पॅक निर्देशांक आढळला नाही; पॅक पेलोड असलेली --source <dir> द्या (डेस्कटॉप बंडलमध्ये ती ॲपच्या शेजारी समाविष्ट असते)",
     "installed": "पॅक \"{name}\" {dir} येथे स्थापित आणि सत्यापित केला",
-    "restartHint": "रनटाइमने पॅक वापरावा यासाठी OmniRoute सर्व्हर (किंवा डेस्कटॉप ॲप) रीस्टार्ट करा",
+    "restartHint": "रनटाइमने पॅक वापरावा यासाठी Calo सर्व्हर (किंवा डेस्कटॉप ॲप) रीस्टार्ट करा",
     "removed": "पॅक \"{name}\" काढून टाकला",
     "notInstalled": "पॅक \"{name}\" स्थापित केलेला नव्हता",
     "verifyOk": "सर्व स्थापित पॅक सत्यापित झाले",

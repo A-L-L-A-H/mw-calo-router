@@ -69,7 +69,7 @@ function endpointNotFound(what, code) {
   return new LaunchError(code, `${what}: endpoint not found (HTTP 404)`, {
     hint:
       code === "GatewayTooOld"
-        ? "upgrade the OmniRoute gateway, or use `omniroute run <tool>` (unscoped)"
+        ? "upgrade the Calo gateway, or use `omniroute run <tool>` (unscoped)"
         : undefined,
   });
 }

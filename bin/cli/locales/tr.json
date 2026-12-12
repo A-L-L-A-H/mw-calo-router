@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "Hata: {message}",
-    "serverOffline": "OmniRoute sunucusu çevrimdışı. Başlatın: omniroute serve",
-    "authRequired": "Kimlik doğrulama gerekli. OMNIROUTE_API_KEY ayarlayın veya çalıştırın: omniroute setup",
+    "serverOffline": "Calo sunucusu çevrimdışı. Başlatın: omniroute serve",
+    "authRequired": "Kimlik doğrulama gerekli. CALO_API_KEY ayarlayın veya çalıştırın: omniroute setup",
     "rateLimited": "İstek limiti aşıldı. {seconds}s sonra tekrar deneyin.",
     "timeout": "İstek {ms}ms sonra zaman aşımına uğradı.",
     "success": "Tamamlandı.",
@@ -14,10 +14,10 @@
     "jsonOpt": "JSON olarak çıktı",
     "yesOpt": "Onayı atla",
     "positiveIntegerRequired": "Limit pozitif bir tam sayı olmalıdır.",
-    "starHint": "★ OmniRoute ücretsizdir. Yardımcı olduysa, bir yıldız başkalarının onu bulmasına yardımcı olur: {url}"
+    "starHint": "★ Calo ücretsizdir. Yardımcı olduysa, bir yıldız başkalarının onu bulmasına yardımcı olur: {url}"
   },
   "setup": {
-    "title": "OmniRoute Kurulumu",
+    "title": "Calo Kurulumu",
     "passwordPrompt": "Yönetici parolası",
     "providerPrompt": "Varsayılan sağlayıcı (atlamak için boş bırakın)",
     "done": "Kurulum tamamlandı",
@@ -32,7 +32,7 @@
     "opencode": "OpenCode için paketle birlikte gelen @omniroute/opencode-plugin eklentisini yükleyip yapılandırın"
   },
   "doctor": {
-    "title": "OmniRoute Tanılama",
+    "title": "Calo Tanılama",
     "dbOk": "Veritabanı: Tamam ({path})",
     "dbMissing": "Veritabanı: başlatılmamış — `omniroute setup` komutunu çalıştırın",
     "portOk": "Port {port}: kullanılabilir",
@@ -84,7 +84,7 @@
       "providerOpt": "Sağlayıcı adına göre filtrele",
       "header": "Kimlik     Sağlayıcı      Ad                       Süre Sonu Durumu  Test Durumu  Bekleme Bitişi",
       "noData": "Kullanılabilir sağlayıcı bağlantısı verisi yok.",
-      "requiresServer": "providers status için OmniRoute sunucusunun çalışıyor olması gerekir."
+      "requiresServer": "providers status için Calo sunucusunun çalışıyor olması gerekir."
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "Bir sağlayıcı için API anahtarı ekle veya güncelle",
     "listDescription": "Yapılandırılmış tüm API anahtarlarını listele",
     "removeDescription": "Bir sağlayıcının API anahtarını kaldır",
-    "regenerateDescription": "Bir OmniRoute API anahtarını yeniden oluştur",
-    "revokeDescription": "Bir OmniRoute API anahtarını iptal et",
+    "regenerateDescription": "Bir Calo API anahtarını yeniden oluştur",
+    "revokeDescription": "Bir Calo API anahtarını iptal et",
     "revealDescription": "Maskelenmemiş API anahtarı değerini göster",
     "usageDescription": "Bir API anahtarının son kullanımını göster",
     "usageLimitOpt": "Son isteklerin sayısı",
@@ -239,7 +239,7 @@
     "noCombo": "Eşleşen kombinasyon bulunamadı. Şu komutla yapılandırın: omniroute combo create"
   },
   "chat": {
-    "description": "OmniRoute'a tek seferlik bir sohbet istemi gönder",
+    "description": "Calo'a tek seferlik bir sohbet istemi gönder",
     "file": "İstemi dosyadan oku",
     "stdin": "İstemi stdin'den oku",
     "system": "Sistem istemi",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "OmniRoute sunucusunu başlat (varsayılan eylem)",
-    "starting": "OmniRoute sunucusu {port} portunda başlatılıyor...",
+    "description": "Calo sunucusunu başlat (varsayılan eylem)",
+    "starting": "Calo sunucusu {port} portunda başlatılıyor...",
     "ready": "http://localhost:{port} adresinde hazır",
     "stopping": "Sunucu durduruluyor (PID {pid})...",
     "stopped": "Sunucu durduruldu.",
@@ -270,16 +270,16 @@
     "log": "Sunucu günlüklerini satır içinde göster",
     "no_recovery": "Çökme durumunda otomatik yeniden başlatmayı devre dışı bırak (hata ayıklama modu)",
     "max_restarts": "Vazgeçmeden önce 30 saniye içinde izin verilen en fazla çökme sonrası yeniden başlatma sayısı (varsayılan: 2)",
-    "headless": "Yalnızca proxy motorunu çalıştır: kontrol paneli devre dışı (404), isteğe bağlı alt sistemler atlanır (OMNIROUTE_HEADLESS=1 ayarlar)",
+    "headless": "Yalnızca proxy motorunu çalıştır: kontrol paneli devre dışı (404), isteğe bağlı alt sistemler atlanır (CALO_HEADLESS=1 ayarlar)",
     "tray": "Sistem tepsisinde başlat (yalnızca masaüstü, isteğe bağlı)",
     "no_tray": "Sistem tepsisi simgesini devre dışı bırak",
-    "ready_timeout": "Hazır olma denetimi zaman aşımı, ms cinsinden (ayrıca OMNIROUTE_READY_TIMEOUT_MS, varsayılan 60000)",
-    "tls_cert": "HTTPS sunmak için TLS sertifikasının yolu (PEM) (ayrıca OMNIROUTE_TLS_CERT)",
-    "tls_key": "HTTPS sunmak için TLS özel anahtarının yolu (PEM) (ayrıca OMNIROUTE_TLS_KEY)"
+    "ready_timeout": "Hazır olma denetimi zaman aşımı, ms cinsinden (ayrıca CALO_READY_TIMEOUT_MS, varsayılan 60000)",
+    "tls_cert": "HTTPS sunmak için TLS sertifikasının yolu (PEM) (ayrıca CALO_TLS_CERT)",
+    "tls_key": "HTTPS sunmak için TLS özel anahtarının yolu (PEM) (ayrıca CALO_TLS_KEY)"
   },
   "backup": {
     "title": "Yedekleme",
-    "description": "OmniRoute verilerinin yedeğini oluştur",
+    "description": "Calo verilerinin yedeğini oluştur",
     "creating": "Yedek oluşturuluyor...",
     "done": "Yedek {path} konumuna kaydedildi",
     "noFiles": "Yedeklenecek dosya yok (veritabanı başlatılmamış)",
@@ -291,7 +291,7 @@
     "noBackups": "Yedek bulunamadı.",
     "notFound": "Yedek bulunamadı: {name}",
     "confirmRestore": "Mevcut verilerin üzerine {ts} tarihli yedek yazılsın mı?",
-    "createDescription": "OmniRoute verilerinin yedeğini oluştur",
+    "createDescription": "Calo verilerinin yedeğini oluştur",
     "nameOpt": "Özel yedek adı",
     "cloudOpt": "Yedeği bulut depolama alanına yükle",
     "encryptOpt": "Yedeği AES-256-GCM ile şifrele",
@@ -336,7 +336,7 @@
     "clearFailed": "Önbellek temizlenemedi."
   },
   "redis": {
-    "description": "OmniRoute önbelleği ve kota takibi için tek tıkla yerel Redis konteyneri (Podman veya Docker) başlatın"
+    "description": "Calo önbelleği ve kota takibi için tek tıkla yerel Redis konteyneri (Podman veya Docker) başlatın"
   },
   "test": {
     "description": "Bir sağlayıcı bağlantısını test et",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "OmniRoute yetkilendirme politikalarını yönet",
+    "description": "Calo yetkilendirme politikalarını yönet",
     "list": {
       "description": "Politikaları listele",
       "kind": "Türe göre filtrele (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "OmniRoute sıkıştırma işlem hattını yapılandır ve incele",
+    "description": "Calo sıkıştırma işlem hattını yapılandır ve incele",
     "status": {
       "description": "Geçerli sıkıştırma durumunu ve ayarlarını göster"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "{type} tüneli yenilensin mi? (yeni bir URL oluşturulacak)"
   },
   "stop": {
-    "description": "OmniRoute sunucusunu durdur",
+    "description": "Calo sunucusunu durdur",
     "stopping": "Sunucu durduruluyor (PID {pid})...",
     "stopped": "Sunucu durduruldu.",
     "notRunning": "Çalışan sunucu yok.",
     "portFallback": "PID dosyası bulunamadı, bağlantı noktası üzerinden durdurma deneniyor..."
   },
   "restart": {
-    "description": "OmniRoute sunucusunu yeniden başlat",
-    "restarting": "OmniRoute sunucusu yeniden başlatılıyor..."
+    "description": "Calo sunucusunu yeniden başlat",
+    "restarting": "Calo sunucusu yeniden başlatılıyor..."
   },
   "dashboard": {
-    "description": "OmniRoute panosunu bir tarayıcıda aç",
+    "description": "Calo panosunu bir tarayıcıda aç",
     "opening": "Pano {url} adresinde açılıyor",
     "urlOnly": "Tarayıcıyı açmadan pano URL'sini yazdır",
     "tui": "Etkileşimli TUI panosunu aç (terminal kullanıcı arayüzü, 7 sekme)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "OmniRoute becerilerini yönetin (sandbox, builtin, custom, hybrid, skillssh)",
+    "description": "Calo becerilerini yönetin (sandbox, builtin, custom, hybrid, skillssh)",
     "list": {
       "description": "Yüklü becerileri listele",
       "type": "Türe göre filtrele (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "OmniRoute konuşma belleğini yönet (FTS5 + vector)",
+    "description": "Calo konuşma belleğini yönet (FTS5 + vector)",
     "search": {
       "description": "Bellek girdilerini anlamsal sorguyla ara",
       "type": "Bellek türüne göre filtrele (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "OmniRoute webhook'larını yönet",
+    "description": "Calo webhook'larını yönet",
     "events": {
       "description": "Kullanılabilir tüm webhook olay türlerini listele"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — Otomatik Fallback ile Akıllı AI Yönlendirici",
+    "description": "Calo — Otomatik Fallback ile Akıllı AI Yönlendirici",
     "version": "Sürümü yazdır ve çık",
     "output": "Çıktı formatı (table, json, jsonl, csv)",
     "quiet": "Önemsiz çıktıyı gizle",
     "no_color": "Renkli çıktıyı devre dışı bırak",
     "timeout": "HTTP istek zaman aşımı (milisaniye)",
-    "api_key": "OmniRoute sunucusu için API anahtarı",
-    "base_url": "OmniRoute sunucusu temel URL'si",
+    "api_key": "Calo sunucusu için API anahtarı",
+    "base_url": "Calo sunucusu temel URL'si",
     "context": "Bu komut için sunucu bağlamı/profili",
-    "lang": "CLI görüntüleme dilini ayarla (OMNIROUTE_LANG'ı geçersiz kılar)"
+    "lang": "CLI görüntüleme dilini ayarla (CALO_LANG'ı geçersiz kılar)"
   },
   "files": {
     "description": "Dosyaları yönet (yükle, listele, getir, indir, sil)",
@@ -968,11 +968,11 @@
       "notRequired": "Radar şu anda GitHub yıldızına ihtiyaç duymuyor.",
       "forgotten": "Radar yıldızı yetkilendirmesi temizlendi.",
       "not_starred": "Henüz yıldızınızı bulamadık. Depoya yıldız ekleyin ve tekrar kontrol edin.",
-      "recheckHint": "https://github.com/cheaper-inference/OmniRoute, ziyaret edin ve ardından omniroute radar star --recheck çalıştırın.",
+      "recheckHint": "https://github.com/cheaper-inference/Calo, ziyaret edin ve ardından omniroute radar star --recheck çalıştırın.",
       "expired": "GitHub yetkilendirmesinin süresi doldu. Komutu tekrar çalıştırın.",
       "denied": "GitHub yetkilendirmesi reddedildi.",
       "tryLater": "Radar yıldızı doğrulaması geçici olarak kullanılamıyor. Daha sonra tekrar deneyin.",
-      "tokenInvalid": "Omniroute radar yıldızıyla GitHub tekrar yetkilendirin.",
+      "tokenInvalid": "Calo radar yıldızıyla GitHub tekrar yetkilendirin.",
       "notConfigured": "GitHub oturum açma işlemi yerel sunucuda yapılandırılmamış.",
       "loginRequired": "GitHub yetkilendirmek için omniroute radar yıldızını çalıştırın.",
       "conflictingOptions": "--status, --forget veya --recheck yalnızca birini seçin.",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "OmniRoute OpenAPI spesifikasyonuna erişin ve test edin",
+    "description": "Calo OpenAPI spesifikasyonuna erişin ve test edin",
     "dump": {
       "description": "OpenAPI spesifikasyonunu stdout'a veya dosyaya dökün",
       "format": "Çıktı biçimi: yaml|json (varsayılan: yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "Belirli bir OmniRoute kontrol paneli sayfasını tarayıcıda aç",
+    "description": "Belirli bir Calo kontrol paneli sayfasını tarayıcıda aç",
     "url": "Yalnızca URL'yi yazdır, tarayıcıyı açma"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "Yapılandırmayı OmniRoute örnekleri arasında eşitle",
+    "description": "Yapılandırmayı Calo örnekleri arasında eşitle",
     "push": {
       "description": "Yapılandırmayı buluta veya uzak örneğe gönder"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "Yapılandırmayı paket dosyası olarak dışa aktar",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "Bir paket dosyasını içe aktar",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "OmniRoute bir kapsayıcıda çalıştığında ve hedef ana bilgisayardan bağlanmadığında bile yapılandırmayı yazın",
+      "allowContainerWriteOpt": "Calo bir kapsayıcıda çalıştığında ve hedef ana bilgisayardan bağlanmadığında bile yapılandırmayı yazın",
       "unknownTool": "Bilinmeyen araç: {tool}. Desteklenen: {tools}.",
       "unreadable": "{path} okunamadı: {reason}. Hiçbir şey değişmedi. Dosyayı düzeltin veya elle düzenleyin.",
       "failed": "İstemci yapılandırması güncellenemedi: {reason}"
@@ -1247,11 +1247,11 @@
       "description": "Sunucu bağlamlarını/profillerini yönet (ekle, kullan, listele, göster, kaldır, yeniden adlandır, dışa aktar, içe aktar)"
     },
     "disconnect": {
-      "description": "OmniRoute çalıştırmadan bir istemciyi kendi sağlayıcısına yönlendirin (Claude Code, Codex)",
-      "alreadyDisconnected": "{tool} OmniRoute bağlı değil. Değiştirilecek bir şey yok.",
-      "done": "{tool} OmniRoute ile bağlantısı kesildi. Güncellendi: {files}",
-      "noBaseline": "OmniRoute öncesine ait bir yedekleme bulunamadı, bu nedenle OmniRoute ayarları geri yüklenmek yerine kaldırıldı.",
-      "direct": "{tool} artık doğrudan kendi oturum açma işleminizi veya sağlayıcı anahtarınızı kullanıyor. İstekleri OmniRoute bütçelerini, temel politikalarını ve istek günlüklerini atlar ve sağlayıcı hesabınıza faturalandırılır.",
+      "description": "Calo çalıştırmadan bir istemciyi kendi sağlayıcısına yönlendirin (Claude Code, Codex)",
+      "alreadyDisconnected": "{tool} Calo bağlı değil. Değiştirilecek bir şey yok.",
+      "done": "{tool} Calo ile bağlantısı kesildi. Güncellendi: {files}",
+      "noBaseline": "Calo öncesine ait bir yedekleme bulunamadı, bu nedenle Calo ayarları geri yüklenmek yerine kaldırıldı.",
+      "direct": "{tool} artık doğrudan kendi oturum açma işleminizi veya sağlayıcı anahtarınızı kullanıyor. İstekleri Calo bütçelerini, temel politikalarını ve istek günlüklerini atlar ve sağlayıcı hesabınıza faturalandırılır.",
       "reconnectHint": "Geri dönmek için şunu çalıştırın: omniroute config reconnect {tool}"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "Dil kodu gerekli. Kullanılabilir kodları görmek için 'omniroute config lang list' komutunu çalıştırın.",
       "unknown": "Bilinmeyen dil kodu: {code}. Kullanılabilir kodları görmek için 'omniroute config lang list' komutunu çalıştırın.",
       "alreadySet": "Dil zaten {code} olarak ayarlı.",
-      "envHint": "İpucu: Ortamınızda OMNIROUTE_LANG={code} değişkenini de ayarlayabilirsiniz."
+      "envHint": "İpucu: Ortamınızda CALO_LANG={code} değişkenini de ayarlayabilirsiniz."
     },
     "reconnect": {
-      "description": "Bağlıyken ayarları kaydedilen bir istemciyi tekrar OmniRoute yönlendirin ( OmniRoute durdurulduğunda çalışır)",
-      "alreadyConnected": "{tool} zaten OmniRoute bağlı. Değiştirilecek bir şey yok.",
-      "noSnapshot": "OmniRoute bağlı {tool} yedeği bulunamadı. Kontrol panelinden (CLI Code) veya şunu kullanarak tekrar bağlayın: omniroute config set {toolId}",
-      "done": "{createdAt} kaydedilen ayarlarla {tool} OmniRoute yeniden bağladık. Güncellendi: {files}",
-      "missingKey": "{tool} için kayıtlı OmniRoute anahtarı bulunamadı. Kullanmadan önce OPENAI_API_KEY OmniRoute API anahtarınıza ayarlayın.",
-      "startHint": "İstemciyi kullanmadan önce OmniRoute başlatın: ağ geçidine ulaşılana kadar istekleri başarısız olur."
+      "description": "Bağlıyken ayarları kaydedilen bir istemciyi tekrar Calo yönlendirin ( Calo durdurulduğunda çalışır)",
+      "alreadyConnected": "{tool} zaten Calo bağlı. Değiştirilecek bir şey yok.",
+      "noSnapshot": "Calo bağlı {tool} yedeği bulunamadı. Kontrol panelinden (CLI Code) veya şunu kullanarak tekrar bağlayın: omniroute config set {toolId}",
+      "done": "{createdAt} kaydedilen ayarlarla {tool} Calo yeniden bağladık. Güncellendi: {files}",
+      "missingKey": "{tool} için kayıtlı Calo anahtarı bulunamadı. Kullanmadan önce OPENAI_API_KEY Calo API anahtarınıza ayarlayın.",
+      "startHint": "İstemciyi kullanmadan önce Calo başlatın: ağ geçidine ulaşılana kadar istekleri başarısız olur."
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "Düzeye göre filtrele (error,warn,info) — virgülle ayrılmış",
     "lines": "Getirilecek satır sayısı",
     "timeout": "Bağlantı zaman aşımı (ms)",
-    "baseUrl": "OmniRoute API temel URL'si",
+    "baseUrl": "Calo API temel URL'si",
     "requestId": "İstek kimliğine göre filtrele",
     "apiKey": "API anahtarına göre filtrele",
     "combo": "Kombinasyon adına göre filtrele",
@@ -1306,10 +1306,10 @@
     "description": "Sistem tepsisi simgesini kontrol et",
     "show": "Tepsi simgesini göster (sunucu --tray ile çalışıyorsa)",
     "hide": "Tepsi simgesini gizle",
-    "quit": "OmniRoute'tan tepsi üzerinden çık"
+    "quit": "Calo'tan tepsi üzerinden çık"
   },
   "autostart": {
-    "description": "OmniRoute'un açılışta otomatik başlatılmasını yönet (Linux: systemd kullanıcı hizmeti)",
+    "description": "Calo'un açılışta otomatik başlatılmasını yönet (Linux: systemd kullanıcı hizmeti)",
     "enable": "Açılışta otomatik başlatmayı etkinleştir",
     "disable": "Açılışta otomatik başlatmayı devre dışı bırak",
     "toggle": "Açılışta otomatik başlatmayı aç/kapat",
@@ -1349,21 +1349,21 @@
     "scaffold": "Yeni bir eklenti için başlangıç şablonu oluştur"
   },
   "launch": {
-    "description": "OmniRoute'u hedefleyen bir yapay zekâ kodlama aracı başlatın: omniroute launch <tool> (araç belirtilmediğinde Claude Code)",
+    "description": "Calo'u hedefleyen bir yapay zekâ kodlama aracı başlatın: omniroute launch <tool> (araç belirtilmediğinde Claude Code)",
     "token": "Claude istemcisinin göndermesi gereken token (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "OmniRoute'a {port} üzerinden erişilemiyor. 'omniroute serve' ile başlatın.",
+    "notRunning": "Calo'a {port} üzerinden erişilemiyor. 'omniroute serve' ile başlatın.",
     "notFound": "'claude' CLI, PATH içinde bulunamadı.",
     "toolsHelp": "Bir kodlama aracı başlatın (bağlı sağlayıcılarınızın ağ geçidini, model listesini otomatik olarak başlatır): omniroute launch <tool> [seçenekler] [-- toolArgs...] omniroute launch --list list başlatılabilir araçlar omniroute launch <tool> --help bir araç başlatma seçenekleri (--model, --all-models, ...) Araç adı olmadan, launch Claude Code'u yukarıdaki seçeneklerle başlatır (kullanımdan kaldırıldı).",
-    "gatewayDescription": "Omniroute başlatmanın başlatıldığı ağ geçidini inceleyin veya kontrol edin"
+    "gatewayDescription": "Calo başlatmanın başlatıldığı ağ geçidini inceleyin veya kontrol edin"
   },
   "run": {
-    "description": "Desteklenen bir CLI hedefini OmniRoute üzerinden başlat"
+    "description": "Desteklenen bir CLI hedefini Calo üzerinden başlat"
   },
   "setupClaude": {
-    "description": "OmniRoute model kataloğundan ~/.claude/profiles Claude Code profilleri oluştur"
+    "description": "Calo model kataloğundan ~/.claude/profiles Claude Code profilleri oluştur"
   },
   "connect": {
-    "description": "Uzak bir OmniRoute sunucusuna bağlan ve uzak moda geç"
+    "description": "Uzak bir Calo sunucusuna bağlan ve uzak moda geç"
   },
   "tokens": {
     "description": "Kapsamlı CLI erişim token'larını yönet (uzak mod)"
@@ -1372,10 +1372,10 @@
     "description": "Etkin sunucudan bir sağlayıcı+model seç ve desteklenen bir yerel CLI'ı yapılandır"
   },
   "launchCodex": {
-    "description": "OmniRoute'u hedefleyen Codex CLI'ı başlat (yerel veya uzak VPS)"
+    "description": "Calo'u hedefleyen Codex CLI'ı başlat (yerel veya uzak VPS)"
   },
   "setupCodex": {
-    "description": "OmniRoute canlı model kataloğundan ~/.codex profil dosyaları oluştur"
+    "description": "Calo canlı model kataloğundan ~/.codex profil dosyaları oluştur"
   },
   "packs": {
     "description": "İsteğe bağlı çalışma zamanı paketlerini yönet (ML / tarayıcı otomasyonu)",
@@ -1388,7 +1388,7 @@
     "errUnknown": "bilinmeyen paket: {name}",
     "errNoIndex": "paket dizini bulunamadı; paket içeriğini barındıran --source <dir> parametresini iletin (masaüstü paketleri bunu uygulamanın yanında içerir)",
     "installed": "\"{name}\" paketi {dir} konumuna yüklendi ve doğrulandı",
-    "restartHint": "çalışma zamanının paketi algılaması için OmniRoute sunucusunu (veya masaüstü uygulamasını) yeniden başlatın",
+    "restartHint": "çalışma zamanının paketi algılaması için Calo sunucusunu (veya masaüstü uygulamasını) yeniden başlatın",
     "removed": "\"{name}\" paketi kaldırıldı",
     "notInstalled": "\"{name}\" paketi yüklü değildi",
     "verifyOk": "yüklü tüm paketler doğrulandı",

@@ -95,9 +95,9 @@ export const NOAUTH_PROVIDERS = {
     freeNote:
       "Local passthrough — runs the Augment CLI (`auggie`) on this machine. Auth is handled by `auggie login`, not OmniRoute.",
     authHint:
-      "No API key stored by OmniRoute. Install the Auggie CLI and run `auggie login` on this machine, then OmniRoute spawns it locally for each request.",
+      "No API key stored by OmniRoute. Install the Auggie CLI and run `auggie login` on this machine, then Calo spawns it locally for each request.",
     notice: {
-      text: "Augment (Auggie CLI) requires the `auggie` binary installed and authenticated locally (`auggie login`). OmniRoute spawns it as a subprocess and never sees or stores your Augment credentials.",
+      text: "Augment (Auggie CLI) requires the `auggie` binary installed and authenticated locally (`auggie login`). Calo spawns it as a subprocess and never sees or stores your Augment credentials.",
     },
   },
   zcode: {
@@ -115,7 +115,7 @@ export const NOAUTH_PROVIDERS = {
     authHint:
       "No API key stored by OmniRoute. The local ZCode app-server uses the existing builtin:zai-coding-plan login.",
     notice: {
-      text: "ZCode runs locally through its native app-server. OmniRoute never receives or stores the Z.ai credential.",
+      text: "ZCode runs locally through its native app-server. Calo never receives or stores the Z.ai credential.",
     },
   },
   "minimax-code": {
@@ -133,7 +133,7 @@ export const NOAUTH_PROVIDERS = {
     authHint:
       "No API key stored by OmniRoute. The provider reads the local MiniMax Code profile to authenticate a run. You can also sign in to your MiniMax account from this page (device code) \u2014 the credential is written into that same local profile.",
     notice: {
-      text: "MiniMax Code talks to the managed MiniMax subscription gateway. The credential lives in your local MiniMax Code profile: OmniRoute reads it to authenticate a run, writes a rotated credential back to it, and the dashboard sign-in writes the account credential into it too. The dashboard connection is the account entry \u2014 the credential a run uses is the one in your local profile.",
+      text: "MiniMax Code talks to the managed MiniMax subscription gateway. The credential lives in your local MiniMax Code profile: Calo reads it to authenticate a run, writes a rotated credential back to it, and the dashboard sign-in writes the account credential into it too. The dashboard connection is the account entry \u2014 the credential a run uses is the one in your local profile.",
     },
   },
   "codex-app-server": {
@@ -152,12 +152,12 @@ export const NOAUTH_PROVIDERS = {
     // replays your ChatGPT/OpenAI session token to the API), this transport drives
     // the Codex CLI's own `codex app-server` over JSON-RPC/WebSocket. The CLI owns
     // and self-refreshes its OAuth (~/.codex/auth.json) exactly like an interactive
-    // `codex` session — OmniRoute never replays a token to the API — so the
+    // `codex` session — Calo never replays a token to the API — so the
     // "official session not authorized for proxy use" caveat does not apply.
     authHint:
       "No token stored by OmniRoute. The Codex CLI app-server manages its own ChatGPT sign-in (~/.codex/auth.json, auto-refreshed). Use \u201cSign in with ChatGPT\u201d if the CLI is not yet authenticated.",
     notice: {
-      text: "OpenAI Codex (App-Server) drives the Codex CLI's local app-server (JSON-RPC over WebSocket). The CLI self-manages its OpenAI OAuth, so OmniRoute never sees or replays your token. Requires the codex CLI reachable at the configured app-server URL; sign in via the CLI or the dashboard \u201cSign in with ChatGPT\u201d action.",
+      text: "OpenAI Codex (App-Server) drives the Codex CLI's local app-server (JSON-RPC over WebSocket). The CLI self-manages its OpenAI OAuth, so Calo never sees or replays your token. Requires the codex CLI reachable at the configured app-server URL; sign in via the CLI or the dashboard \u201cSign in with ChatGPT\u201d action.",
     },
   },
   aihorde: {
@@ -199,7 +199,7 @@ export const NOAUTH_PROVIDERS = {
 };
 
 // Provider-level proxy controls are exposed only for transports whose complete
-// upstream path runs through OmniRoute's proxy-aware global fetch. Providers
+// upstream path runs through Calo's proxy-aware global fetch. Providers
 // with browser, WebSocket, direct dispatcher, media, or local CLI paths stay
 // hidden until those paths can guarantee the configured provider proxy.
 export const NOAUTH_PROVIDER_PROXY_SUPPORTED = new Set<string>();

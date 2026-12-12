@@ -121,7 +121,7 @@ export async function printPostApplyGuidance(latest, deps = { readPidFile, isPid
     printWarning(`Files updated to ${latest}, but the running server is still on the old version.`);
     printInfo("  Run `omniroute restart` now to apply this update.");
   } else {
-    printInfo(`No running OmniRoute server was detected via the CLI's PID file.`);
+    printInfo(`No running Calo server was detected via the CLI's PID file.`);
     printInfo(
       `  Start it with \`omniroute serve\` (or restart your existing process) to run ${latest}.`
     );
@@ -136,7 +136,7 @@ const MANAGED_UNSUPPORTED_REASONS = {
   "unsupported-platform": "automatic rollback is only available on Linux",
   container: "this is a container, update it from the host",
   electron: "the desktop app updates itself",
-  "not-global-install": "OmniRoute is not a global npm install",
+  "not-global-install": "Calo is not a global npm install",
   "version-mismatch": "the installed package does not match the running version",
   "no-managed-service": "no CLI-managed service (`omniroute serve --daemon`) is running",
   "supervisor-managed": "the service runs under the foreground supervisor",
@@ -326,7 +326,7 @@ export async function runUpdateCommand(opts = {}) {
     return 0;
   }
 
-  printHeading("OmniRoute Update");
+  printHeading("Calo Update");
   console.log(`  Current version: ${current}`);
   console.log(`  Latest version:  ${latest}`);
 
@@ -385,7 +385,7 @@ export async function runUpdateCommand(opts = {}) {
     if (managed.handled) return managed.exitCode;
   }
 
-  printInfo("Updating OmniRoute...");
+  printInfo("Updating Calo...");
   try {
     const { execSync } = await import("child_process");
     // --include=optional keeps the optionalDependencies (better-sqlite3, keytar,

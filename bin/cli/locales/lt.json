@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "Klaida: {message}",
-    "serverOffline": "OmniRoute serveris nepasiekiamas. Paleiskite jį naudodami komandą: omniroute serve",
-    "authRequired": "Reikalingas autentifikavimas. Nustatykite OMNIROUTE_API_KEY arba vykdykite komandą: omniroute setup",
+    "serverOffline": "Calo serveris nepasiekiamas. Paleiskite jį naudodami komandą: omniroute serve",
+    "authRequired": "Reikalingas autentifikavimas. Nustatykite CALO_API_KEY arba vykdykite komandą: omniroute setup",
     "rateLimited": "Viršytas užklausų dažnio limitas. Bandykite dar kartą po {seconds} sek.",
     "timeout": "Baigėsi užklausai skirtas laikas po {ms} ms.",
     "success": "Atlikta.",
@@ -14,10 +14,10 @@
     "jsonOpt": "Išvesti JSON formatu",
     "yesOpt": "Praleisti patvirtinimo užklausą",
     "positiveIntegerRequired": "Riba turi būti teigiamas sveikasis skaičius.",
-    "starHint": "★ OmniRoute nemokama. Jei tai padėjo, žvaigždė padeda kitiems ją rasti: {url}"
+    "starHint": "★ Calo nemokama. Jei tai padėjo, žvaigždė padeda kitiems ją rasti: {url}"
   },
   "setup": {
-    "title": "OmniRoute sąranka",
+    "title": "Calo sąranka",
     "passwordPrompt": "Administratoriaus slaptažodis",
     "providerPrompt": "Numatytasis teikėjas (palikite tuščią, kad praleistumėte)",
     "done": "Sąranka baigta",
@@ -32,7 +32,7 @@
     "opencode": "Įdiegti ir sukonfigūruoti pridėtą @omniroute/opencode-plugin, skirtą OpenCode"
   },
   "doctor": {
-    "title": "OmniRoute diagnostika",
+    "title": "Calo diagnostika",
     "dbOk": "Duomenų bazė: veikia ({path})",
     "dbMissing": "Duomenų bazė: neinicijuota — vykdykite `omniroute setup`",
     "portOk": "Prievadas {port}: pasiekiamas",
@@ -84,7 +84,7 @@
       "providerOpt": "Filtruoti pagal teikėjo pavadinimą",
       "header": "ID         Teikėjas       Pavadinimas              Galiojimo būsena  Testo būsena  Laukimas iki",
       "noData": "Nėra teikėjų ryšių duomenų.",
-      "requiresServer": "Norint naudoti providers status, turi veikti OmniRoute serveris."
+      "requiresServer": "Norint naudoti providers status, turi veikti Calo serveris."
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "Pridėti arba atnaujinti teikėjo API raktą",
     "listDescription": "Rodyti visus sukonfigūruotus API raktus",
     "removeDescription": "Pašalinti teikėjo API raktą",
-    "regenerateDescription": "Iš naujo sugeneruoti OmniRoute API raktą",
-    "revokeDescription": "Atšaukti OmniRoute API raktą",
+    "regenerateDescription": "Iš naujo sugeneruoti Calo API raktą",
+    "revokeDescription": "Atšaukti Calo API raktą",
     "revealDescription": "Parodyti neužmaskuotą API rakto reikšmę",
     "usageDescription": "Rodyti naujausią API rakto naudojimo statistiką",
     "usageLimitOpt": "Naujausių užklausų skaičius",
@@ -239,7 +239,7 @@
     "noCombo": "Atitinkamas derinys nerastas. Sukonfigūruokite jį naudodami: omniroute combo create"
   },
   "chat": {
-    "description": "Siųsti vienkartinę pokalbio užklausą į OmniRoute",
+    "description": "Siųsti vienkartinę pokalbio užklausą į Calo",
     "file": "Skaityti užklausą iš failo",
     "stdin": "Skaityti užklausą iš stdin",
     "system": "Sistemos užklausa",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "Paleisti OmniRoute serverį (numatytasis veiksmas)",
-    "starting": "Paleidžiamas OmniRoute serveris per prievadą {port}...",
+    "description": "Paleisti Calo serverį (numatytasis veiksmas)",
+    "starting": "Paleidžiamas Calo serveris per prievadą {port}...",
     "ready": "Pasiekiama adresu http://localhost:{port}",
     "stopping": "Stabdomas serveris (PID {pid})...",
     "stopped": "Serveris sustabdytas.",
@@ -270,16 +270,16 @@
     "log": "Rodyti serverio žurnalus tiesiogiai",
     "no_recovery": "Išjungti automatinį paleidimą iš naujo po strigties (derinimo režimas)",
     "max_restarts": "Didžiausias paleidimų iš naujo po strigties skaičius per 30 s prieš nutraukiant bandymus (numatyta: 2)",
-    "headless": "Paleisti tik tarpinio serverio variklį: valdymo skydelis išjungtas (404), pasirenkamos posistemės praleidžiamos (nustato OMNIROUTE_HEADLESS=1)",
+    "headless": "Paleisti tik tarpinio serverio variklį: valdymo skydelis išjungtas (404), pasirenkamos posistemės praleidžiamos (nustato CALO_HEADLESS=1)",
     "tray": "Paleisti sistemos dėkle (tik darbalaukio programoje, pasirenkama)",
     "no_tray": "Išjungti sistemos dėklo piktogramą",
-    "ready_timeout": "Parengties patikros skirtasis laikas ms (taip pat OMNIROUTE_READY_TIMEOUT_MS, numatytoji reikšmė 60000)",
-    "tls_cert": "Kelias į TLS sertifikatą (PEM), skirtą HTTPS teikti (taip pat OMNIROUTE_TLS_CERT)",
-    "tls_key": "Kelias į privatųjį TLS raktą (PEM), skirtą HTTPS teikti (taip pat OMNIROUTE_TLS_KEY)"
+    "ready_timeout": "Parengties patikros skirtasis laikas ms (taip pat CALO_READY_TIMEOUT_MS, numatytoji reikšmė 60000)",
+    "tls_cert": "Kelias į TLS sertifikatą (PEM), skirtą HTTPS teikti (taip pat CALO_TLS_CERT)",
+    "tls_key": "Kelias į privatųjį TLS raktą (PEM), skirtą HTTPS teikti (taip pat CALO_TLS_KEY)"
   },
   "backup": {
     "title": "Atsarginė kopija",
-    "description": "Sukurti OmniRoute duomenų atsarginę kopiją",
+    "description": "Sukurti Calo duomenų atsarginę kopiją",
     "creating": "Kuriama atsarginė kopija...",
     "done": "Atsarginė kopija išsaugota adresu {path}",
     "noFiles": "Nėra failų, kurių atsarginę kopiją būtų galima sukurti (duomenų bazė neinicijuota)",
@@ -291,7 +291,7 @@
     "noBackups": "Atsarginių kopijų nerasta.",
     "notFound": "Atsarginė kopija nerasta: {name}",
     "confirmRestore": "Perrašyti dabartinius duomenis atsargine kopija, sukurta {ts}?",
-    "createDescription": "Sukurti OmniRoute duomenų atsarginę kopiją",
+    "createDescription": "Sukurti Calo duomenų atsarginę kopiją",
     "nameOpt": "Pasirinktinis atsarginės kopijos pavadinimas",
     "cloudOpt": "Įkelti atsarginę kopiją į debesijos saugyklą",
     "encryptOpt": "Užšifruoti atsarginę kopiją naudojant AES-256-GCM",
@@ -336,7 +336,7 @@
     "clearFailed": "Nepavyko išvalyti podėlio."
   },
   "redis": {
-    "description": "Vienu spustelėjimu paleisti vietinį Redis konteinerį (Podman arba Docker), skirtą OmniRoute podėliui ir kvotų stebėjimui"
+    "description": "Vienu spustelėjimu paleisti vietinį Redis konteinerį (Podman arba Docker), skirtą Calo podėliui ir kvotų stebėjimui"
   },
   "test": {
     "description": "Išbandyti ryšį su paslaugų teikėju",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "Tvarkyti OmniRoute autorizavimo strategijas",
+    "description": "Tvarkyti Calo autorizavimo strategijas",
     "list": {
       "description": "Išvardyti strategijas",
       "kind": "Filtruoti pagal tipą (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "Konfigūruoti ir tikrinti OmniRoute glaudinimo konvejerį",
+    "description": "Konfigūruoti ir tikrinti Calo glaudinimo konvejerį",
     "status": {
       "description": "Rodyti dabartinę glaudinimo būseną ir nuostatas"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "Pakeisti tunelio {type} URL? (bus sugeneruotas naujas URL)"
   },
   "stop": {
-    "description": "Sustabdyti OmniRoute serverį",
+    "description": "Sustabdyti Calo serverį",
     "stopping": "Serveris stabdomas (PID {pid})...",
     "stopped": "Serveris sustabdytas.",
     "notRunning": "Nė vienas serveris neveikia.",
     "portFallback": "PID failas nerastas, bandoma sustabdyti pagal prievadą..."
   },
   "restart": {
-    "description": "Paleisti OmniRoute serverį iš naujo",
-    "restarting": "OmniRoute serveris paleidžiamas iš naujo..."
+    "description": "Paleisti Calo serverį iš naujo",
+    "restarting": "Calo serveris paleidžiamas iš naujo..."
   },
   "dashboard": {
-    "description": "Atidaryti OmniRoute valdymo skydą naršyklėje",
+    "description": "Atidaryti Calo valdymo skydą naršyklėje",
     "opening": "Valdymo skydas atidaromas adresu {url}",
     "urlOnly": "Parodyti valdymo skydo URL neatidarant naršyklės",
     "tui": "Atidaryti interaktyvų TUI valdymo skydą (terminalo sąsaja, 7 kortelės)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "Tvarkyti OmniRoute įgūdžius (sandbox, builtin, custom, hybrid, skillssh)",
+    "description": "Tvarkyti Calo įgūdžius (sandbox, builtin, custom, hybrid, skillssh)",
     "list": {
       "description": "Rodyti įdiegtus įgūdžius",
       "type": "Filtruoti pagal tipą (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "Tvarkyti OmniRoute pokalbių atmintį (FTS5 + vektorinė paieška)",
+    "description": "Tvarkyti Calo pokalbių atmintį (FTS5 + vektorinė paieška)",
     "search": {
       "description": "Ieškoti atminties įrašų pagal semantinę užklausą",
       "type": "Filtruoti pagal atminties tipą (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "Tvarkyti OmniRoute žiniatinklio atgalinius iškvietimus",
+    "description": "Tvarkyti Calo žiniatinklio atgalinius iškvietimus",
     "events": {
       "description": "Rodyti visų galimų žiniatinklio atgalinių iškvietimų įvykių tipų sąrašą"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — išmanusis DI maršruto parinktuvas su automatiniu atsarginiu perjungimu",
+    "description": "Calo — išmanusis DI maršruto parinktuvas su automatiniu atsarginiu perjungimu",
     "version": "Parodyti versiją ir išeiti",
     "output": "Išvesties formatas (table, json, jsonl, csv)",
     "quiet": "Nerodyti neesminės išvesties",
     "no_color": "Išjungti spalvotą išvestį",
     "timeout": "HTTP užklausos skirtasis laikas milisekundėmis",
-    "api_key": "OmniRoute serverio API raktas",
-    "base_url": "OmniRoute serverio bazinis URL",
+    "api_key": "Calo serverio API raktas",
+    "base_url": "Calo serverio bazinis URL",
     "context": "Šiai komandai naudotinas serverio kontekstas / profilis",
-    "lang": "Nustatyti CLI rodymo kalbą (nepaisyti OMNIROUTE_LANG)"
+    "lang": "Nustatyti CLI rodymo kalbą (nepaisyti CALO_LANG)"
   },
   "files": {
     "description": "Tvarkyti failus (įkelti, pateikti sąrašą, gauti, atsisiųsti, ištrinti)",
@@ -963,12 +963,12 @@
       "prompt": "Atrakinkite su GitHub. Įveskite {userCode} ties {verificationUri}.",
       "unlocked": "Atrakinta kaip @{login}. Ačiū už žvaigždę.",
       "unlockedStatus": "Radaras atrakintas.",
-      "locked": "Radaras užrakintas. Paleiskite „Omniroute“ radaro žvaigždę, kad ją atrakintumėte.",
+      "locked": "Radaras užrakintas. Paleiskite „Calo“ radaro žvaigždę, kad ją atrakintumėte.",
       "announced": "Radarui reikės GitHub žvaigždės iš {enforceAfter}.",
       "notRequired": "Šiuo metu radarui GitHub žvaigždės nereikia.",
       "forgotten": "Radaro žvaigždės leidimas išvalytas.",
       "not_starred": "Kol kas nepavyko rasti jūsų žvaigždės. Pažymėkite saugyklą žvaigždute, tada patikrinkite dar kartą.",
-      "recheckHint": "Apsilankykite https://github.com/cheaper-inference/OmniRoute, tada paleiskite omniroute radar star --recheck.",
+      "recheckHint": "Apsilankykite https://github.com/cheaper-inference/Calo, tada paleiskite omniroute radar star --recheck.",
       "expired": "GitHub įgaliojimas pasibaigė. Paleiskite komandą dar kartą.",
       "denied": "GitHub leidimas buvo atmestas.",
       "tryLater": "Radaro žvaigždės patvirtinimas laikinai nepasiekiamas. Vėliau bandykite dar kartą.",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "Pasiekti ir išbandyti OmniRoute OpenAPI specifikaciją",
+    "description": "Pasiekti ir išbandyti Calo OpenAPI specifikaciją",
     "dump": {
       "description": "Išvesti OpenAPI specifikaciją į stdout arba failą",
       "format": "Išvesties formatas: yaml|json (numatyta: yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "Naršyklėje atidaryti konkretų OmniRoute skydelio puslapį",
+    "description": "Naršyklėje atidaryti konkretų Calo skydelio puslapį",
     "url": "Tik išvesti URL, neatidaryti naršyklės"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "Sinchronizuoti konfigūraciją tarp OmniRoute egzempliorių",
+    "description": "Sinchronizuoti konfigūraciją tarp Calo egzempliorių",
     "push": {
       "description": "Nusiųsti konfigūraciją į debesiją arba nuotolinį egzempliorių"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "Eksportuoti konfigūraciją kaip paketo failą",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "Importuoti paketo failą",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "Rašykite konfigūraciją net kai OmniRoute veikia konteineryje ir taikinys nėra prijungtas iš pagrindinio kompiuterio",
+      "allowContainerWriteOpt": "Rašykite konfigūraciją net kai Calo veikia konteineryje ir taikinys nėra prijungtas iš pagrindinio kompiuterio",
       "unknownTool": "Nežinomas įrankis: {tool}. Palaikoma: {tools}.",
       "unreadable": "Nepavyko perskaityti {path}: {reason}. Niekas nepasikeitė. Pataisykite failą arba redaguokite jį ranka.",
       "failed": "Nepavyko atnaujinti kliento konfigūracijos: {reason}"
@@ -1247,11 +1247,11 @@
       "description": "Tvarkyti serverio kontekstus / profilius (pridėti, naudoti, išvardyti, rodyti, pašalinti, pervardyti, eksportuoti, importuoti)"
     },
     "disconnect": {
-      "description": "Nukreipkite klientą atgal į savo paslaugų teikėją be OmniRoute (Claude Code, Codex)",
-      "alreadyDisconnected": "{tool} nėra prijungtas prie OmniRoute. Nieko keisti.",
-      "done": "Atjungtas {tool} nuo OmniRoute. Atnaujinta: {files}",
-      "noBaseline": "Atsarginė kopija iš prieš OmniRoute nebuvo rasta, todėl OmniRoute nustatymai buvo pašalinti, o ne atkurti.",
-      "direct": "{tool} dabar tiesiogiai naudoja jūsų prisijungimo arba teikėjo raktą. Jos užklausos praleidžia OmniRoute biudžetus, pagrindines strategijas ir užklausų žurnalus, o apmokestinamos jūsų teikėjo paskyra.",
+      "description": "Nukreipkite klientą atgal į savo paslaugų teikėją be Calo (Claude Code, Codex)",
+      "alreadyDisconnected": "{tool} nėra prijungtas prie Calo. Nieko keisti.",
+      "done": "Atjungtas {tool} nuo Calo. Atnaujinta: {files}",
+      "noBaseline": "Atsarginė kopija iš prieš Calo nebuvo rasta, todėl Calo nustatymai buvo pašalinti, o ne atkurti.",
+      "direct": "{tool} dabar tiesiogiai naudoja jūsų prisijungimo arba teikėjo raktą. Jos užklausos praleidžia Calo biudžetus, pagrindines strategijas ir užklausų žurnalus, o apmokestinamos jūsų teikėjo paskyra.",
       "reconnectHint": "Norėdami perjungti atgal, paleiskite: omniroute config reconnect {tool}"
     },
     "lang": {
@@ -1265,14 +1265,14 @@
       "noCode": "Būtina nurodyti kalbos kodą. Paleiskite „omniroute config lang list“, kad pamatytumėte galimus kodus.",
       "unknown": "Nežinomas kalbos kodas: {code}. Paleiskite „omniroute config lang list“, kad pamatytumėte galimus kodus.",
       "alreadySet": "Kalba jau nustatyta į {code}.",
-      "envHint": "Patarimas: savo aplinkoje taip pat galite nustatyti OMNIROUTE_LANG={code}."
+      "envHint": "Patarimas: savo aplinkoje taip pat galite nustatyti CALO_LANG={code}."
     },
     "reconnect": {
-      "description": "Nukreipkite klientą atgal į OmniRoute su nustatymais, kurie buvo išsaugoti, kai jis buvo prijungtas (veikia, kai OmniRoute sustabdytas)",
-      "alreadyConnected": "{tool} jau prijungtas prie OmniRoute. Nieko keisti.",
-      "noSnapshot": "Nerasta su OmniRoute prijungto {tool} atsarginės kopijos. Dar kartą prijunkite jį iš prietaisų skydelio (CLI kodas) arba naudodami: omniroute config set {toolId}",
-      "done": "Iš naujo prijungtas {tool} prie OmniRoute su {createdAt} išsaugotais nustatymais. Atnaujinta: {files}",
-      "startHint": "Paleiskite OmniRoute prieš naudodami klientą: jo užklausos nepavyksta, kol pasiekiamas šliuzas."
+      "description": "Nukreipkite klientą atgal į Calo su nustatymais, kurie buvo išsaugoti, kai jis buvo prijungtas (veikia, kai Calo sustabdytas)",
+      "alreadyConnected": "{tool} jau prijungtas prie Calo. Nieko keisti.",
+      "noSnapshot": "Nerasta su Calo prijungto {tool} atsarginės kopijos. Dar kartą prijunkite jį iš prietaisų skydelio (CLI kodas) arba naudodami: omniroute config set {toolId}",
+      "done": "Iš naujo prijungtas {tool} prie Calo su {createdAt} išsaugotais nustatymais. Atnaujinta: {files}",
+      "startHint": "Paleiskite Calo prieš naudodami klientą: jo užklausos nepavyksta, kol pasiekiamas šliuzas."
     }
   },
   "completion": {
@@ -1289,7 +1289,7 @@
     "filter": "Filtruoti pagal lygį (error,warn,info) — reikšmės atskiriamos kableliais",
     "lines": "Gaunamų eilučių skaičius",
     "timeout": "Ryšio skirtasis laikas, ms",
-    "baseUrl": "OmniRoute API bazinis URL",
+    "baseUrl": "Calo API bazinis URL",
     "requestId": "Filtruoti pagal užklausos ID",
     "apiKey": "Filtruoti pagal API raktą",
     "combo": "Filtruoti pagal derinio pavadinimą",
@@ -1305,10 +1305,10 @@
     "description": "Valdyti sistemos dėklo piktogramą",
     "show": "Rodyti dėklo piktogramą (jei serveris veikia su --tray)",
     "hide": "Slėpti dėklo piktogramą",
-    "quit": "Išjungti OmniRoute per sistemos dėklą"
+    "quit": "Išjungti Calo per sistemos dėklą"
   },
   "autostart": {
-    "description": "Valdyti automatinį OmniRoute paleidimą įkrovos metu (Linux: systemd naudotojo paslauga)",
+    "description": "Valdyti automatinį Calo paleidimą įkrovos metu (Linux: systemd naudotojo paslauga)",
     "enable": "Įjungti automatinį paleidimą įkrovos metu",
     "disable": "Išjungti automatinį paleidimą įkrovos metu",
     "toggle": "Perjungti automatinį paleidimą įkrovos metu",
@@ -1348,21 +1348,21 @@
     "scaffold": "Sukurti naujo papildinio pradinį šabloną"
   },
   "launch": {
-    "description": "Paleiskite DI programavimo įrankį, nukreiptą į OmniRoute: omniroute launch <tool> (Claude Code, kai įrankis nenurodytas)",
+    "description": "Paleiskite DI programavimo įrankį, nukreiptą į Calo: omniroute launch <tool> (Claude Code, kai įrankis nenurodytas)",
     "token": "Atpažinimo ženklas, kurį turi siųsti Claude klientas (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "OmniRoute nepasiekiamas per {port}. Paleiskite jį naudodami „omniroute serve“.",
+    "notRunning": "Calo nepasiekiamas per {port}. Paleiskite jį naudodami „omniroute serve“.",
     "notFound": "„claude“ CLI nerastas PATH.",
     "toolsHelp": "Paleiskite kodavimo įrankį (automatiškai paleidžia šliuzą, modelių sąrašą iš jūsų prijungtų teikėjų): omniroute paleisti <tool> [parinktys] [-- toolArgs...] omniroute paleisti --list sąrašą paleidžiami įrankiai omniroute paleisti <tool> --help parinktys įrankio paleidimui (--model, --all-models parinktys su aukščiau esančiu Clauds įrankiu, paleisti ...) (nebenaudojama).",
-    "gatewayDescription": "Patikrinkite arba valdykite šliuzą, kai prasidėjo „Omniroute“ paleidimas"
+    "gatewayDescription": "Patikrinkite arba valdykite šliuzą, kai prasidėjo „Calo“ paleidimas"
   },
   "run": {
-    "description": "Paleisti palaikomą CLI taikinį per OmniRoute"
+    "description": "Paleisti palaikomą CLI taikinį per Calo"
   },
   "setupClaude": {
-    "description": "Sugeneruoti ~/.claude/profiles Claude Code profilius iš OmniRoute modelių katalogo"
+    "description": "Sugeneruoti ~/.claude/profiles Claude Code profilius iš Calo modelių katalogo"
   },
   "connect": {
-    "description": "Prisijungti prie nuotolinio OmniRoute serverio ir įjungti nuotolinį režimą"
+    "description": "Prisijungti prie nuotolinio Calo serverio ir įjungti nuotolinį režimą"
   },
   "tokens": {
     "description": "Tvarkyti ribotos apimties CLI prieigos prieigos raktus (nuotolinis režimas)"
@@ -1371,10 +1371,10 @@
     "description": "Pasirinkti teikėją ir modelį iš aktyvaus serverio bei sukonfigūruoti palaikomą vietinę CLI"
   },
   "launchCodex": {
-    "description": "Paleisti Codex CLI, nukreiptą į OmniRoute (vietiniame arba nuotoliniame VPS)"
+    "description": "Paleisti Codex CLI, nukreiptą į Calo (vietiniame arba nuotoliniame VPS)"
   },
   "setupCodex": {
-    "description": "Sugeneruoti ~/.codex profilio failus iš tiesioginio OmniRoute modelių katalogo"
+    "description": "Sugeneruoti ~/.codex profilio failus iš tiesioginio Calo modelių katalogo"
   },
   "packs": {
     "description": "Tvarkyti pasirinktinius vykdymo aplinkos paketus (ML / naršyklės automatizavimas)",
@@ -1387,7 +1387,7 @@
     "errUnknown": "nežinomas paketas: {name}",
     "errNoIndex": "paketų indeksas nerastas; nurodykite --source <dir>, kuriame yra paketo turinys (darbalaukio programos rinkiniuose jis pateikiamas šalia programos)",
     "installed": "paketas „{name}“ įdiegtas ir patikrintas kataloge {dir}",
-    "restartHint": "paleiskite OmniRoute serverį (arba darbalaukio programą) iš naujo, kad vykdymo aplinka aptiktų paketą",
+    "restartHint": "paleiskite Calo serverį (arba darbalaukio programą) iš naujo, kad vykdymo aplinka aptiktų paketą",
     "removed": "paketas „{name}“ pašalintas",
     "notInstalled": "paketas „{name}“ nebuvo įdiegtas",
     "verifyOk": "visi įdiegti paketai patikrinti",

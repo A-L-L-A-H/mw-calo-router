@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "ስህተት፦ {message}",
-    "serverOffline": "የOmniRoute አገልጋይ ከመስመር ውጭ ነው። በዚህ ያስጀምሩት፦ omniroute serve",
-    "authRequired": "ማረጋገጫ ያስፈልጋል። OMNIROUTE_API_KEY ያዘጋጁ ወይም ይህን ያስኪዱ፦ omniroute setup",
+    "serverOffline": "የCalo አገልጋይ ከመስመር ውጭ ነው። በዚህ ያስጀምሩት፦ omniroute serve",
+    "authRequired": "ማረጋገጫ ያስፈልጋል። CALO_API_KEY ያዘጋጁ ወይም ይህን ያስኪዱ፦ omniroute setup",
     "rateLimited": "የጥያቄ መጠን ገደቡ አልፏል። ከ{seconds} ሰከንድ በኋላ እንደገና ይሞክሩ።",
     "timeout": "ጥያቄው ከ{ms} ሚሊሰከንድ በኋላ ጊዜው አልፏል።",
     "success": "ተጠናቋል።",
@@ -14,10 +14,10 @@
     "jsonOpt": "ውጤቱን እንደ JSON አቅርብ",
     "yesOpt": "የማረጋገጫ ጥያቄውን ዝለል",
     "positiveIntegerRequired": "ገደቡ አዎንታዊ ኢንቲጀር መሆን አለበት።",
-    "starHint": "★ OmniRoute ነፃ ነው። ከረዳው፣ ኮከብ ሌሎች እንዲያገኟቸው ይረዳል {url}"
+    "starHint": "★ Calo ነፃ ነው። ከረዳው፣ ኮከብ ሌሎች እንዲያገኟቸው ይረዳል {url}"
   },
   "setup": {
-    "title": "የOmniRoute ማዋቀር",
+    "title": "የCalo ማዋቀር",
     "passwordPrompt": "የአስተዳዳሪ የይለፍ ቃል",
     "providerPrompt": "ነባሪ አቅራቢ (ለመዝለል ባዶ ይተዉት)",
     "done": "ማዋቀሩ ተጠናቋል",
@@ -32,7 +32,7 @@
     "opencode": "ከOpenCode ጋር የተካተተውን @omniroute/opencode-plugin ጫን እና አዋቅር"
   },
   "doctor": {
-    "title": "OmniRoute ዶክተር",
+    "title": "Calo ዶክተር",
     "dbOk": "የውሂብ ጎታ፦ ደህና ({path})",
     "dbMissing": "የውሂብ ጎታ፦ አልተጀመረም — `omniroute setup` ያስኪዱ",
     "portOk": "ወደብ {port}፦ ይገኛል",
@@ -84,7 +84,7 @@
       "providerOpt": "በአቅራቢ ስም አጣራ",
       "header": "ID         አቅራቢ       ስም                     የማብቂያ ሁኔታ  የሙከራ ሁኔታ  የእፎይታ ጊዜ እስከ",
       "noData": "ምንም የአቅራቢ ግንኙነት ውሂብ የለም።",
-      "requiresServer": "providers status የOmniRoute አገልጋይ እየሰራ እንዲሆን ይፈልጋል።"
+      "requiresServer": "providers status የCalo አገልጋይ እየሰራ እንዲሆን ይፈልጋል።"
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "ለአቅራቢ የAPI ቁልፍ ጨምር ወይም አዘምን",
     "listDescription": "ሁሉንም የተዋቀሩ የAPI ቁልፎች ዘርዝር",
     "removeDescription": "የአቅራቢውን የAPI ቁልፍ አስወግድ",
-    "regenerateDescription": "የOmniRoute API ቁልፍን እንደገና ፍጠር",
-    "revokeDescription": "የOmniRoute API ቁልፍን ሻር",
+    "regenerateDescription": "የCalo API ቁልፍን እንደገና ፍጠር",
+    "revokeDescription": "የCalo API ቁልፍን ሻር",
     "revealDescription": "ያልተሸፈነውን የAPI ቁልፍ እሴት አሳይ",
     "usageDescription": "ለአንድ የAPI ቁልፍ የቅርብ ጊዜ አጠቃቀምን አሳይ",
     "usageLimitOpt": "የቅርብ ጊዜ ጥያቄዎች ብዛት",
@@ -239,7 +239,7 @@
     "noCombo": "ምንም ተዛማጅ combo አልተገኘም። በሚከተለው አንድ ያዋቅሩ፦ omniroute combo create"
   },
   "chat": {
-    "description": "የአንድ ጊዜ የውይይት ጥያቄ ወደ OmniRoute ይላኩ",
+    "description": "የአንድ ጊዜ የውይይት ጥያቄ ወደ Calo ይላኩ",
     "file": "ጥያቄውን ከፋይል ያንብቡ",
     "stdin": "ጥያቄውን ከstdin ያንብቡ",
     "system": "የስርዓት ጥያቄ",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "የOmniRoute አገልጋይን ያስጀምሩ (ነባሪ እርምጃ)",
-    "starting": "የOmniRoute አገልጋይ በport {port} ላይ እየተጀመረ ነው...",
+    "description": "የCalo አገልጋይን ያስጀምሩ (ነባሪ እርምጃ)",
+    "starting": "የCalo አገልጋይ በport {port} ላይ እየተጀመረ ነው...",
     "ready": "በhttp://localhost:{port} ላይ ዝግጁ ነው",
     "stopping": "አገልጋዩ እየቆመ ነው (PID {pid})...",
     "stopped": "አገልጋዩ ቆሟል።",
@@ -270,16 +270,16 @@
     "log": "የአገልጋይ ምዝግቦችን inline ያሳዩ",
     "no_recovery": "በብልሽት ጊዜ በራስ-ሰር ዳግም መጀመርን ያሰናክሉ (debugging mode)",
     "max_restarts": "ከመተው በፊት በ30s ውስጥ የሚፈቀደው ከፍተኛ የብልሽት ዳግም መጀመር ብዛት (ነባሪ፦ 2)",
-    "headless": "የፕሮክሲ ሞተሩን ብቻ አሂድ፦ ዳሽቦርዱ ተሰናክሏል (404)፣ አማራጭ ንዑስ ሥርዓቶች ይዘለላሉ (OMNIROUTE_HEADLESS=1 ያዘጋጃል)",
+    "headless": "የፕሮክሲ ሞተሩን ብቻ አሂድ፦ ዳሽቦርዱ ተሰናክሏል (404)፣ አማራጭ ንዑስ ሥርዓቶች ይዘለላሉ (CALO_HEADLESS=1 ያዘጋጃል)",
     "tray": "በስርዓት ትሪ ውስጥ አስጀምር (ለዴስክቶፕ ብቻ፣ በፈቃድ)",
     "no_tray": "የስርዓት ትሪ አዶን አሰናክል",
-    "ready_timeout": "የዝግጁነት ምርመራ ጊዜ ማብቂያ በሚሊሰከንድ (እንዲሁም OMNIROUTE_READY_TIMEOUT_MS፣ ነባሪ 60000)",
-    "tls_cert": "HTTPSን ለማቅረብ የTLS ሰርተፍኬት (PEM) ዱካ (OMNIROUTE_TLS_CERTም ጭምር)",
-    "tls_key": "HTTPSን ለማቅረብ የTLS የግል ቁልፍ (PEM) ዱካ (OMNIROUTE_TLS_KEYም ጭምር)"
+    "ready_timeout": "የዝግጁነት ምርመራ ጊዜ ማብቂያ በሚሊሰከንድ (እንዲሁም CALO_READY_TIMEOUT_MS፣ ነባሪ 60000)",
+    "tls_cert": "HTTPSን ለማቅረብ የTLS ሰርተፍኬት (PEM) ዱካ (CALO_TLS_CERTም ጭምር)",
+    "tls_key": "HTTPSን ለማቅረብ የTLS የግል ቁልፍ (PEM) ዱካ (CALO_TLS_KEYም ጭምር)"
   },
   "backup": {
     "title": "ምትኬ",
-    "description": "የOmniRoute ውሂብ ምትኬ ፍጠር",
+    "description": "የCalo ውሂብ ምትኬ ፍጠር",
     "creating": "ምትኬ በመፍጠር ላይ...",
     "done": "ምትኬው ወደ {path} ተቀምጧል",
     "noFiles": "ምትኬ የሚቀመጥላቸው ፋይሎች የሉም (የውሂብ ጎታው አልተጀመረም)",
@@ -291,7 +291,7 @@
     "noBackups": "ምንም ምትኬ አልተገኘም።",
     "notFound": "ምትኬው አልተገኘም፦ {name}",
     "confirmRestore": "የአሁኑ ውሂብ በ{ts} ምትኬ እንዲተካ ይደረግ?",
-    "createDescription": "የOmniRoute ውሂብ ምትኬ ፍጠር",
+    "createDescription": "የCalo ውሂብ ምትኬ ፍጠር",
     "nameOpt": "ብጁ የምትኬ ስም",
     "cloudOpt": "ምትኬውን ወደ ደመና ማከማቻ ስቀል",
     "encryptOpt": "ምትኬውን በAES-256-GCM አመስጥር",
@@ -336,7 +336,7 @@
     "clearFailed": "መሸጎጫውን ማጽዳት አልተሳካም።"
   },
   "redis": {
-    "description": "ለOmniRoute መሸጎጫ እና ኮታ ክትትል የሚያገለግል አካባቢያዊ Redis ኮንቴይነርን (Podman ወይም Docker) በአንድ ጠቅታ ያስጀምሩ"
+    "description": "ለCalo መሸጎጫ እና ኮታ ክትትል የሚያገለግል አካባቢያዊ Redis ኮንቴይነርን (Podman ወይም Docker) በአንድ ጠቅታ ያስጀምሩ"
   },
   "test": {
     "description": "የአቅራቢ ግንኙነትን ይፈትሹ",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "የOmniRoute ፈቃድ አሰጣጥ ፖሊሲዎችን አስተዳድር",
+    "description": "የCalo ፈቃድ አሰጣጥ ፖሊሲዎችን አስተዳድር",
     "list": {
       "description": "ፖሊሲዎችን ዘርዝር",
       "kind": "በዓይነት አጣራ (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "የOmniRoute መጭመቂያ ሂደትን ያዋቅሩ እና ይመርምሩ",
+    "description": "የCalo መጭመቂያ ሂደትን ያዋቅሩ እና ይመርምሩ",
     "status": {
       "description": "የአሁኑን የመጭመቂያ ሁኔታ እና ቅንብሮች አሳይ"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "ቱነል {type} ይቀየር? (አዲስ URL ይፈጠራል)"
   },
   "stop": {
-    "description": "የOmniRoute ሰርቨርን ያቁሙ",
+    "description": "የCalo ሰርቨርን ያቁሙ",
     "stopping": "ሰርቨሩ እየቆመ ነው (PID {pid})...",
     "stopped": "ሰርቨሩ ቆሟል።",
     "notRunning": "ምንም ሰርቨር እየሰራ አይደለም።",
     "portFallback": "ምንም PID ፋይል አልተገኘም፤ በፖርት ላይ የተመሠረተ ማቆም እየተሞከረ ነው..."
   },
   "restart": {
-    "description": "የOmniRoute ሰርቨርን እንደገና ያስጀምሩ",
-    "restarting": "የOmniRoute አገልጋይ እንደገና እየተጀመረ ነው..."
+    "description": "የCalo ሰርቨርን እንደገና ያስጀምሩ",
+    "restarting": "የCalo አገልጋይ እንደገና እየተጀመረ ነው..."
   },
   "dashboard": {
-    "description": "የOmniRoute ዳሽቦርድን በድር አሳሽ ውስጥ ይክፈቱ",
+    "description": "የCalo ዳሽቦርድን በድር አሳሽ ውስጥ ይክፈቱ",
     "opening": "ዳሽቦርዱ በ{url} እየተከፈተ ነው",
     "urlOnly": "የድር አሳሽ ሳይከፈት የዳሽቦርዱን URL ብቻ አትም",
     "tui": "በይነተገናኝ TUI ዳሽቦርድን ክፈት (የተርሚናል በይነገጽ፣ 7 ትሮች)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "የOmniRoute ክህሎቶችን አስተዳድር (sandbox, builtin, custom, hybrid, skillssh)",
+    "description": "የCalo ክህሎቶችን አስተዳድር (sandbox, builtin, custom, hybrid, skillssh)",
     "list": {
       "description": "የተጫኑ ክህሎቶችን ዘርዝር",
       "type": "በዓይነት አጣራ (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "የOmniRoute የውይይት ማህደረ ትውስታን አስተዳድር (FTS5 + vector)",
+    "description": "የCalo የውይይት ማህደረ ትውስታን አስተዳድር (FTS5 + vector)",
     "search": {
       "description": "የፍቺ ጥያቄን በመጠቀም የማህደረ ትውስታ ግቤቶችን ፈልግ",
       "type": "በማህደረ ትውስታ ዓይነት አጣራ (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "የOmniRoute webhooksን አስተዳድር",
+    "description": "የCalo webhooksን አስተዳድር",
     "events": {
       "description": "ሁሉንም የሚገኙ የwebhook ክስተት አይነቶች ዘርዝር"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — ራስ-ሰር ተተኪ ያለው ብልህ AI ራውተር",
+    "description": "Calo — ራስ-ሰር ተተኪ ያለው ብልህ AI ራውተር",
     "version": "ስሪቱን አትምና ውጣ",
     "output": "የውጤት ቅርጸት (table, json, jsonl, csv)",
     "quiet": "አስፈላጊ ያልሆነ ውጤትን አፍን",
     "no_color": "ባለቀለም ውጤትን አሰናክል",
     "timeout": "የHTTP ጥያቄ የጊዜ ገደብ በሚሊሰከንድ",
-    "api_key": "ለOmniRoute አገልጋይ የAPI ቁልፍ",
-    "base_url": "የOmniRoute አገልጋይ መሠረታዊ URL",
+    "api_key": "ለCalo አገልጋይ የAPI ቁልፍ",
+    "base_url": "የCalo አገልጋይ መሠረታዊ URL",
     "context": "ለዚህ ትዕዛዝ የሚያገለግል የአገልጋይ ዐውድ/መገለጫ",
-    "lang": "የCLI ማሳያ ቋንቋን አዘጋጅ (OMNIROUTE_LANGን ይሽራል)"
+    "lang": "የCLI ማሳያ ቋንቋን አዘጋጅ (CALO_LANGን ይሽራል)"
   },
   "files": {
     "description": "ፋይሎችን አስተዳድር (ስቀል፣ ዘርዝር፣ አግኝ፣ አውርድ፣ ሰርዝ)",
@@ -968,7 +968,7 @@
       "notRequired": "ራዳር በአሁኑ ጊዜ GitHub ኮከብ አያስፈልገውም።",
       "forgotten": "የራዳር ኮከብ ፍቃድ ጸድቷል።",
       "not_starred": "ኮከብህን እስካሁን ማግኘት አልቻልንም። ማከማቻውን ኮከብ ያድርጉ፣ ከዚያ እንደገና ያረጋግጡ።",
-      "recheckHint": "https://github.com/cheaper-inference/OmniRoute, ን ይጎብኙ ከዚያ የ omniroute ራዳር ኮከብ --recheck ያሂዱ።",
+      "recheckHint": "https://github.com/cheaper-inference/Calo, ን ይጎብኙ ከዚያ የ omniroute ራዳር ኮከብ --recheck ያሂዱ።",
       "expired": "GitHub ፍቃድ ጊዜው አልፎበታል። ትዕዛዙን እንደገና ያሂዱ.",
       "denied": "GitHub ፍቃድ ተከልክሏል።",
       "tryLater": "የራዳር ኮከብ ማረጋገጫ ለጊዜው አይገኝም። ቆይተው እንደገና ይሞክሩ።",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "የOmniRoute OpenAPI ዝርዝር መግለጫን ይድረሱበት እና ይፈትሹ",
+    "description": "የCalo OpenAPI ዝርዝር መግለጫን ይድረሱበት እና ይፈትሹ",
     "dump": {
       "description": "የOpenAPI ዝርዝር መግለጫን ወደ stdout ወይም ፋይል አውጣ",
       "format": "የውጤት ቅርጸት፦ yaml|json (ነባሪ፦ yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "የተወሰነ የOmniRoute ዳሽቦርድ ገጽን በአሳሹ ውስጥ ክፈት",
+    "description": "የተወሰነ የCalo ዳሽቦርድ ገጽን በአሳሹ ውስጥ ክፈት",
     "url": "URLን ብቻ አትም፤ አሳሹን አትክፈት"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "በOmniRoute ኢንስታንሶች መካከል ውቅርን አመሳስል",
+    "description": "በCalo ኢንስታንሶች መካከል ውቅርን አመሳስል",
     "push": {
       "description": "ውቅሩን ወደ ደመና ወይም የርቀት ኢንስታንስ ግፋ"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "ውቅሩን እንደ ጥቅል ፋይል ላክ",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "የጥቅል ፋይል አስመጣ",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "OmniRoute በኮንቴይነር ውስጥ ሲሰራ እና ኢላማው ከአስተናጋጁ ላይ ባይሰቀልም ውቅሩን ይፃፉ",
+      "allowContainerWriteOpt": "Calo በኮንቴይነር ውስጥ ሲሰራ እና ኢላማው ከአስተናጋጁ ላይ ባይሰቀልም ውቅሩን ይፃፉ",
       "unknownTool": "ያልታወቀ መሳሪያ {tool}. የሚደገፍ {tools}.",
       "unreadable": "{path}: {reason} ማንበብ አልተቻለም። ምንም አልተለወጠም። ፋይሉን ያስተካክሉት ወይም በእጅ ያርትዑት።",
       "failed": "የደንበኛ ውቅር ማዘመን አልተቻለም {reason}"
@@ -1247,11 +1247,11 @@
       "description": "የአገልጋይ አውዶችን/መገለጫዎችን አስተዳድር (ጨምር፣ ተጠቀም፣ ዘርዝር፣ አሳይ፣ አስወግድ፣ ዳግም ሰይም፣ ላክ፣ አስመጣ)"
     },
     "disconnect": {
-      "description": "OmniRoute ሳይሮጥ ደንበኛን ወደ ራሱ አቅራቢ ይመልሱ (Claude Code፣ Codex)",
-      "alreadyDisconnected": "{tool} ከ OmniRoute ጋር አልተገናኘም። ምንም የሚቀየር ነገር የለም።",
-      "done": "{tool} ከ OmniRoute ተቋርጧል። የዘመነ {files}",
-      "noBaseline": "ከ OmniRoute በፊት ምንም ምትኬ አልተገኘም ስለዚህ የ OmniRoute ቅንጅቶች ወደነበሩበት ከመመለስ ይልቅ ተወግደዋል።",
-      "direct": "{tool} አሁን የራስዎን የመግቢያ ወይም የአቅራቢ ቁልፍ በቀጥታ ይጠቀማል። ጥያቄዎቹ የ OmniRoute በጀቶችን፣ ቁልፍ ፖሊሲዎችን እና የጥያቄ ምዝግብ ማስታወሻዎችን ዘለሉ፣ እና ወደ አቅራቢዎ መለያ ይከፈላሉ።",
+      "description": "Calo ሳይሮጥ ደንበኛን ወደ ራሱ አቅራቢ ይመልሱ (Claude Code፣ Codex)",
+      "alreadyDisconnected": "{tool} ከ Calo ጋር አልተገናኘም። ምንም የሚቀየር ነገር የለም።",
+      "done": "{tool} ከ Calo ተቋርጧል። የዘመነ {files}",
+      "noBaseline": "ከ Calo በፊት ምንም ምትኬ አልተገኘም ስለዚህ የ Calo ቅንጅቶች ወደነበሩበት ከመመለስ ይልቅ ተወግደዋል።",
+      "direct": "{tool} አሁን የራስዎን የመግቢያ ወይም የአቅራቢ ቁልፍ በቀጥታ ይጠቀማል። ጥያቄዎቹ የ Calo በጀቶችን፣ ቁልፍ ፖሊሲዎችን እና የጥያቄ ምዝግብ ማስታወሻዎችን ዘለሉ፣ እና ወደ አቅራቢዎ መለያ ይከፈላሉ።",
       "reconnectHint": "ወደ ኋላ ለመቀየር፣ አሂድ፡ omniroute config {tool} ዳግም ያገናኙት።"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "የቋንቋ ኮድ ያስፈልጋል። የሚገኙ ኮዶችን ለማየት 'omniroute config lang list' ያሂዱ።",
       "unknown": "ያልታወቀ የቋንቋ ኮድ፦ {code}። የሚገኙ ኮዶችን ለማየት 'omniroute config lang list' ያሂዱ።",
       "alreadySet": "ቋንቋው ቀድሞውኑ ወደ {code} ተዘጋጅቷል።",
-      "envHint": "ጠቃሚ ምክር፦ በአካባቢዎ ውስጥ OMNIROUTE_LANG={code} ማዘጋጀትም ይችላሉ።"
+      "envHint": "ጠቃሚ ምክር፦ በአካባቢዎ ውስጥ CALO_LANG={code} ማዘጋጀትም ይችላሉ።"
     },
     "reconnect": {
-      "description": "ሲገናኝ በተቀመጡት ቅንጅቶች ደንበኛን ወደ OmniRoute ይመልሱ (በ OmniRoute በቆመ ይሰራል)",
-      "alreadyConnected": "{tool} አስቀድሞ ከ OmniRoute ጋር ተገናኝቷል። ምንም የሚቀየር ነገር የለም።",
-      "noSnapshot": "ከ OmniRoute ጋር የተገናኘ ምንም {tool} ምትኬ አልተገኘም። ከዳሽቦርዱ (CLI ኮድ) ወይም በ: omniroute config set {toolId} እንደገና ያገናኙት",
-      "done": "በ {createdAt} ላይ በተቀመጡት ቅንብሮች {tool} ከ OmniRoute ጋር እንደገና ተገናኝቷል። የዘመነ {files}",
-      "missingKey": "ለ {tool} ምንም የተቀመጠ OmniRoute ቁልፍ አልተገኘም። ከመጠቀምዎ በፊት OPENAI_API_KEY ወደ የእርስዎ OmniRoute API ቁልፍ ያዘጋጁ።",
-      "startHint": "ደንበኛውን ከመጠቀምዎ በፊት OmniRoute ይጀምሩ፡ የመግቢያ መንገዱ እስኪደረስ ድረስ ጥያቄዎቹ አይሳኩም።"
+      "description": "ሲገናኝ በተቀመጡት ቅንጅቶች ደንበኛን ወደ Calo ይመልሱ (በ Calo በቆመ ይሰራል)",
+      "alreadyConnected": "{tool} አስቀድሞ ከ Calo ጋር ተገናኝቷል። ምንም የሚቀየር ነገር የለም።",
+      "noSnapshot": "ከ Calo ጋር የተገናኘ ምንም {tool} ምትኬ አልተገኘም። ከዳሽቦርዱ (CLI ኮድ) ወይም በ: omniroute config set {toolId} እንደገና ያገናኙት",
+      "done": "በ {createdAt} ላይ በተቀመጡት ቅንብሮች {tool} ከ Calo ጋር እንደገና ተገናኝቷል። የዘመነ {files}",
+      "missingKey": "ለ {tool} ምንም የተቀመጠ Calo ቁልፍ አልተገኘም። ከመጠቀምዎ በፊት OPENAI_API_KEY ወደ የእርስዎ Calo API ቁልፍ ያዘጋጁ።",
+      "startHint": "ደንበኛውን ከመጠቀምዎ በፊት Calo ይጀምሩ፡ የመግቢያ መንገዱ እስኪደረስ ድረስ ጥያቄዎቹ አይሳኩም።"
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "በደረጃ አጣራ (error,warn,info) — በኮማ የተለዩ",
     "lines": "የሚመጡ መስመሮች ብዛት",
     "timeout": "የግንኙነት የጊዜ ገደብ በms",
-    "baseUrl": "የOmniRoute API መሠረታዊ URL",
+    "baseUrl": "የCalo API መሠረታዊ URL",
     "requestId": "በጥያቄ ID አጣራ",
     "apiKey": "በAPI ቁልፍ አጣራ",
     "combo": "በኮምቦ ስም አጣራ",
@@ -1306,10 +1306,10 @@
     "description": "የስርዓት ትሪ አዶውን ይቆጣጠሩ",
     "show": "የትሪ አዶውን አሳይ (ሰርቨሩ በ--tray እየሰራ ከሆነ)",
     "hide": "የትሪ አዶውን ደብቅ",
-    "quit": "OmniRouteን በትሪ በኩል ዝጋ"
+    "quit": "Caloን በትሪ በኩል ዝጋ"
   },
   "autostart": {
-    "description": "OmniRoute ስርዓቱ ሲነሳ በራስ-ሰር እንዲጀምር ያስተዳድሩ (Linux፦ systemd የተጠቃሚ አገልግሎት)",
+    "description": "Calo ስርዓቱ ሲነሳ በራስ-ሰር እንዲጀምር ያስተዳድሩ (Linux፦ systemd የተጠቃሚ አገልግሎት)",
     "enable": "ስርዓቱ ሲነሳ በራስ-ሰር መጀመርን አንቃ",
     "disable": "ስርዓቱ ሲነሳ በራስ-ሰር መጀመርን አሰናክል",
     "toggle": "ስርዓቱ ሲነሳ በራስ-ሰር መጀመርን ቀያይር",
@@ -1349,21 +1349,21 @@
     "scaffold": "ለአዲስ ተሰኪ መነሻ መዋቅር ፍጠር"
   },
   "launch": {
-    "description": "OmniRouteን እንዲጠቀም የተዋቀረ AI የኮድ መጻፊያ መሣሪያ ያስጀምሩ፦ omniroute launch <tool> (መሣሪያ ካልተጠቀሰ Claude Code)",
+    "description": "Caloን እንዲጠቀም የተዋቀረ AI የኮድ መጻፊያ መሣሪያ ያስጀምሩ፦ omniroute launch <tool> (መሣሪያ ካልተጠቀሰ Claude Code)",
     "token": "የClaude ደንበኛው መላክ ያለበት ቶከን (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "OmniRoute በ{port} ላይ ሊደረስበት አልቻለም። በ'omniroute serve' ያስጀምሩት።",
+    "notRunning": "Calo በ{port} ላይ ሊደረስበት አልቻለም። በ'omniroute serve' ያስጀምሩት።",
     "notFound": "'claude' CLI በPATH ውስጥ አልተገኘም።",
     "toolsHelp": "የመቀየሪያ መሳሪያውን ያስጀምሩ (በራስ-በራስ ይጀምራል፣ ከተገናኙት አቅራቢዎችዎ የሞዴል ዝርዝር)፡- omniroute launch <tool> [አማራጮች] [-- toolArgs...] omniroute ማስጀመሪያ --list ዝርዝር ማስጀመሪያ መሳሪያዎች ሁሉን አቀፍ ማስጀመሪያ <tool> --help አማራጮችን ለመሳሪያ ማስጀመሪያ (--model, --all-models, ...) ያለ መሳሪያ ስም ከላይ ያሉትን አማራጮች አስጀምር (ኮድ ከአማራጮች ጋር ይጀምራል)።",
     "gatewayDescription": "በየቦታው ማስጀመር የጀመረውን መግቢያ ይመርምሩ ወይም ይቆጣጠሩ"
   },
   "run": {
-    "description": "በOmniRoute በኩል የሚደገፍ CLI ዒላማ ያስጀምሩ"
+    "description": "በCalo በኩል የሚደገፍ CLI ዒላማ ያስጀምሩ"
   },
   "setupClaude": {
-    "description": "ከOmniRoute ሞዴል ካታሎግ የ~/.claude/profiles Claude Code መገለጫዎችን ይፍጠሩ"
+    "description": "ከCalo ሞዴል ካታሎግ የ~/.claude/profiles Claude Code መገለጫዎችን ይፍጠሩ"
   },
   "connect": {
-    "description": "ከርቀት OmniRoute አገልጋይ ጋር ይገናኙ እና ወደ የርቀት ሁነታ ይግቡ"
+    "description": "ከርቀት Calo አገልጋይ ጋር ይገናኙ እና ወደ የርቀት ሁነታ ይግቡ"
   },
   "tokens": {
     "description": "የተወሰነ ወሰን ያላቸውን የCLI መዳረሻ ቶከኖች ያስተዳድሩ (የርቀት ሁነታ)"
@@ -1372,10 +1372,10 @@
     "description": "ከንቁው አገልጋይ አቅራቢና ሞዴል ይምረጡ እና የሚደገፍ የአካባቢ CLI ያዋቅሩ"
   },
   "launchCodex": {
-    "description": "ወደ OmniRoute (አካባቢያዊ ወይም የርቀት VPS) የሚያመለክተውን Codex CLI ያስጀምሩ"
+    "description": "ወደ Calo (አካባቢያዊ ወይም የርቀት VPS) የሚያመለክተውን Codex CLI ያስጀምሩ"
   },
   "setupCodex": {
-    "description": "ከOmniRoute የቀጥታ ሞዴል ካታሎግ የ~/.codex መገለጫ ፋይሎችን ይፍጠሩ"
+    "description": "ከCalo የቀጥታ ሞዴል ካታሎግ የ~/.codex መገለጫ ፋይሎችን ይፍጠሩ"
   },
   "packs": {
     "description": "አማራጭ የአሂድ ጊዜ ጥቅሎችን ያስተዳድሩ (ML / የአሳሽ አውቶሜሽን)",
@@ -1388,7 +1388,7 @@
     "errUnknown": "ያልታወቀ ጥቅል፦ {name}",
     "errNoIndex": "የጥቅል ማውጫ አልተገኘም፤ የጥቅሉን ይዘት የያዘውን --source <dir> ያስገቡ (የዴስክቶፕ ጥቅሎች ከመተግበሪያው አጠገብ ያካትቱታል)",
     "installed": "ጥቅል \"{name}\" በ{dir} ተጭኗል እና ተረጋግጧል",
-    "restartHint": "የአሂድ ጊዜ ስርዓቱ ጥቅሉን እንዲያውቀው የOmniRoute አገልጋዩን (ወይም የዴስክቶፕ መተግበሪያውን) እንደገና ያስጀምሩ",
+    "restartHint": "የአሂድ ጊዜ ስርዓቱ ጥቅሉን እንዲያውቀው የCalo አገልጋዩን (ወይም የዴስክቶፕ መተግበሪያውን) እንደገና ያስጀምሩ",
     "removed": "ጥቅል \"{name}\" ተወግዷል",
     "notInstalled": "ጥቅል \"{name}\" አልተጫነም ነበር",
     "verifyOk": "ሁሉም የተጫኑ ጥቅሎች ተረጋግጠዋል",

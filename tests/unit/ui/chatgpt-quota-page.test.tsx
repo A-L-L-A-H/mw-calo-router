@@ -90,7 +90,7 @@ it("shows ChatGPT usage management without calling an unsupported quota endpoint
     "href",
     "https://chatgpt.com/settings/usage"
   );
-  expect(screen.getByText("Usage recorded by OmniRoute")).toBeInTheDocument();
+  expect(screen.getByText("Usage recorded by Calo")).toBeInTheDocument();
   expect(await screen.findByText("321")).toBeInTheDocument();
   expect(screen.getByText("Plan linked")).toBeInTheDocument();
   expect(screen.getByText("Plan linked").parentElement).not.toHaveTextContent("Unknown");

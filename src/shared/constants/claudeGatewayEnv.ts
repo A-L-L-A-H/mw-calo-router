@@ -1,5 +1,5 @@
 /**
- * The `env` keys in Claude Code's settings.json that point it at an OmniRoute gateway.
+ * The `env` keys in Claude Code's settings.json that point it at an Calo gateway.
  *
  * The dashboard's Reset (src/app/api/cli-tools/claude-settings/route.ts) removes them, and
  * `omniroute config disconnect claude` / `config reconnect claude` (bin/cli/commands/

@@ -12,7 +12,7 @@ const JSON_FORMATTING_OPTIONS = { insertSpaces: true, tabSize: 2 } as const;
 
 /**
  * SSRF guard for the catalog fetch (CodeQL js/request-forgery #326). The catalog
- * source is the user's OWN OmniRoute instance, so loopback/private hosts are the
+ * source is the user's OWN Calo instance, so loopback/private hosts are the
  * legitimate default and must stay allowed — we cannot use the public-only guard
  * here. What has NO legitimate use as a catalog source is the cloud-metadata /
  * link-local pivot (169.254.169.254, metadata.google.internal, …): that is the
@@ -134,7 +134,7 @@ export async function fetchOmniRouteCatalog(
       signal: controller.signal,
     });
     if (!response.ok) {
-      throw new Error(`OmniRoute /v1/models returned ${response.status} ${response.statusText}`);
+      throw new Error(`Calo /v1/models returned ${response.status} ${response.statusText}`);
     }
     const body = (await response.json()) as unknown;
     const list: unknown[] = Array.isArray(body)
@@ -494,7 +494,7 @@ export async function generateOpencodeConfig(options: GenerateOpencodeOptions): 
   }
 
   const provider: Record<string, unknown> = {
-    name: existingProvider?.name ?? "OmniRoute",
+    name: existingProvider?.name ?? "Calo",
     npm: existingProvider?.npm ?? "@ai-sdk/openai-compatible",
     options: {
       baseURL,

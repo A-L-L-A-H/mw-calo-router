@@ -31,7 +31,7 @@ const getOpenClawDir = () => path.dirname(getOpenClawSettingsPath());
 // "installed but not configured" instead of a 500 misread as "not installed".
 const readSettings = async () => readJsoncConfig(getOpenClawSettingsPath());
 
-// Check if settings has OmniRoute config
+// Check if settings has Calo config
 const hasOmniRouteConfig = (settings: any) => {
   if (!settings || !settings.models || !settings.models.providers) return false;
   return !!settings.models.providers["omniroute"];
@@ -80,7 +80,7 @@ export async function GET(request: Request) {
   }
 }
 
-// POST - Update OmniRoute settings (merge with existing settings)
+// POST - Update Calo settings (merge with existing settings)
 export async function POST(request: Request) {
   const authError = await requireCliToolsAuth(request);
   if (authError) return authError;
@@ -179,7 +179,7 @@ export async function POST(request: Request) {
   }
 }
 
-// DELETE - Remove OmniRoute settings only (keep other settings)
+// DELETE - Remove Calo settings only (keep other settings)
 export async function DELETE(request: Request) {
   const authError = await requireCliToolsAuth(request);
   if (authError) return authError;
@@ -210,7 +210,7 @@ export async function DELETE(request: Request) {
       throw error;
     }
 
-    // Remove OmniRoute from models.providers
+    // Remove Calo from models.providers
     if (settings.models && settings.models.providers) {
       delete settings.models.providers["omniroute"];
 
@@ -237,7 +237,7 @@ export async function DELETE(request: Request) {
 
     return NextResponse.json({
       success: true,
-      message: "OmniRoute settings removed successfully",
+      message: "Calo settings removed successfully",
     });
   } catch (error) {
     console.log("Error resetting openclaw settings:", error);

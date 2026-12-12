@@ -47,7 +47,7 @@ export function resolveMaxUploadSizeBytes(env: NodeJS.ProcessEnv = process.env):
   return mb * 1024 * 1024;
 }
 
-// Required tables that must exist in a valid OmniRoute database
+// Required tables that must exist in a valid Calo database
 const REQUIRED_TABLES = ["provider_connections", "provider_nodes", "combos", "api_keys"];
 
 const DRY_RUN_TRUE = /^(1|true|yes)$/i;
@@ -127,7 +127,7 @@ type CandidateSummary = ReturnType<typeof summarizeImportCandidate>;
 
 /**
  * Open the uploaded file read-only and validate it: SQLite integrity and the required
- * OmniRoute tables. Returns what a real import would load, or the 400 to send.
+ * Calo tables. Returns what a real import would load, or the 400 to send.
  *
  * Uses the resilient driver factory (better-sqlite3 → node:sqlite → sql.js) rather than a
  * direct `better-sqlite3` import: in the packaged Electron app that native module is absent
@@ -145,7 +145,7 @@ async function inspectCandidate(tmpPath: string): Promise<CandidateSummary | Res
     const tables = getTableNamesFromAdapter(testDb);
     const missingTables = REQUIRED_TABLES.filter((t) => !tables.includes(t));
     if (missingTables.length > 0) {
-      return badRequest(`Invalid OmniRoute database. Missing tables: ${missingTables.join(", ")}`);
+      return badRequest(`Invalid Calo database. Missing tables: ${missingTables.join(", ")}`);
     }
     return summarizeImportCandidate(testDb, tables);
   } catch (e) {

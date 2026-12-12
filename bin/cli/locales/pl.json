@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "Błąd: {message}",
-    "serverOffline": "Serwer OmniRoute jest offline. Uruchom: omniroute serve",
-    "authRequired": "Wymagane uwierzytelnienie. Ustaw OMNIROUTE_API_KEY lub uruchom: omniroute setup",
+    "serverOffline": "Serwer Calo jest offline. Uruchom: omniroute serve",
+    "authRequired": "Wymagane uwierzytelnienie. Ustaw CALO_API_KEY lub uruchom: omniroute setup",
     "rateLimited": "Przekroczono limit żądań. Spróbuj ponownie za {seconds}s.",
     "timeout": "Żądanie przekroczyło czas po {ms}ms.",
     "success": "Gotowe.",
@@ -14,10 +14,10 @@
     "jsonOpt": "Wyjście jako JSON",
     "yesOpt": "Pomiń potwierdzenie",
     "positiveIntegerRequired": "Limit musi być dodatnią liczbą całkowitą.",
-    "starHint": "★ OmniRoute jest bezpłatne. Jeśli pomogło, gwiazda pomaga innym ją znaleźć: {url}"
+    "starHint": "★ Calo jest bezpłatne. Jeśli pomogło, gwiazda pomaga innym ją znaleźć: {url}"
   },
   "setup": {
-    "title": "Konfiguracja OmniRoute",
+    "title": "Konfiguracja Calo",
     "passwordPrompt": "Hasło administratora",
     "providerPrompt": "Domyślny dostawca (pozostaw puste, aby pominąć)",
     "done": "Konfiguracja zakończona",
@@ -32,7 +32,7 @@
     "opencode": "Zainstaluj i skonfiguruj dołączoną wtyczkę @omniroute/opencode-plugin dla OpenCode"
   },
   "doctor": {
-    "title": "Diagnostyka OmniRoute",
+    "title": "Diagnostyka Calo",
     "dbOk": "Baza danych: OK ({path})",
     "dbMissing": "Baza danych: niezainicjowana — uruchom `omniroute setup`",
     "portOk": "Port {port}: dostępny",
@@ -84,7 +84,7 @@
       "providerOpt": "Filtruj według nazwy dostawcy",
       "header": "ID         Dostawca      Nazwa                    Stan wygaśnięcia  Stan testu  Koniec okresu karencji",
       "noData": "Brak dostępnych danych o połączeniach z dostawcami.",
-      "requiresServer": "Polecenie providers status wymaga uruchomionego serwera OmniRoute."
+      "requiresServer": "Polecenie providers status wymaga uruchomionego serwera Calo."
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "Dodaj lub zaktualizuj klucz API dostawcy",
     "listDescription": "Wyświetl wszystkie skonfigurowane klucze API",
     "removeDescription": "Usuń klucz API dostawcy",
-    "regenerateDescription": "Wygeneruj ponownie klucz API OmniRoute",
-    "revokeDescription": "Unieważnij klucz API OmniRoute",
+    "regenerateDescription": "Wygeneruj ponownie klucz API Calo",
+    "revokeDescription": "Unieważnij klucz API Calo",
     "revealDescription": "Pokaż niezamaskowaną wartość klucza API",
     "usageDescription": "Pokaż ostatnie użycie klucza API",
     "usageLimitOpt": "Liczba ostatnich żądań",
@@ -239,7 +239,7 @@
     "noCombo": "Nie znaleziono pasującej kombinacji. Skonfiguruj ją za pomocą: omniroute combo create"
   },
   "chat": {
-    "description": "Wyślij jednorazowy prompt czatu do OmniRoute",
+    "description": "Wyślij jednorazowy prompt czatu do Calo",
     "file": "Wczytaj prompt z pliku",
     "stdin": "Wczytaj prompt ze standardowego wejścia",
     "system": "Prompt systemowy",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "Uruchom serwer OmniRoute (działanie domyślne)",
-    "starting": "Uruchamianie serwera OmniRoute na porcie {port}...",
+    "description": "Uruchom serwer Calo (działanie domyślne)",
+    "starting": "Uruchamianie serwera Calo na porcie {port}...",
     "ready": "Dostępny pod adresem http://localhost:{port}",
     "stopping": "Zatrzymywanie serwera (PID {pid})...",
     "stopped": "Serwer został zatrzymany.",
@@ -270,16 +270,16 @@
     "log": "Wyświetlaj logi serwera bezpośrednio",
     "no_recovery": "Wyłącz automatyczne ponowne uruchamianie po awarii (tryb debugowania)",
     "max_restarts": "Maksymalna liczba ponownych uruchomień po awarii w ciągu 30 s przed rezygnacją (domyślnie: 2)",
-    "headless": "Uruchom tylko silnik proxy: panel wyłączony (404), opcjonalne podsystemy pominięte (ustawia OMNIROUTE_HEADLESS=1)",
+    "headless": "Uruchom tylko silnik proxy: panel wyłączony (404), opcjonalne podsystemy pominięte (ustawia CALO_HEADLESS=1)",
     "tray": "Uruchom w zasobniku systemowym (tylko aplikacja komputerowa, opcjonalnie)",
     "no_tray": "Wyłącz ikonę w zasobniku systemowym",
-    "ready_timeout": "Limit czasu sondy gotowości w ms (również OMNIROUTE_READY_TIMEOUT_MS, domyślnie 60000)",
-    "tls_cert": "Ścieżka do certyfikatu TLS (PEM) do obsługi HTTPS (również OMNIROUTE_TLS_CERT)",
-    "tls_key": "Ścieżka do klucza prywatnego TLS (PEM) do obsługi HTTPS (również OMNIROUTE_TLS_KEY)"
+    "ready_timeout": "Limit czasu sondy gotowości w ms (również CALO_READY_TIMEOUT_MS, domyślnie 60000)",
+    "tls_cert": "Ścieżka do certyfikatu TLS (PEM) do obsługi HTTPS (również CALO_TLS_CERT)",
+    "tls_key": "Ścieżka do klucza prywatnego TLS (PEM) do obsługi HTTPS (również CALO_TLS_KEY)"
   },
   "backup": {
     "title": "Kopia zapasowa",
-    "description": "Utwórz kopię zapasową danych OmniRoute",
+    "description": "Utwórz kopię zapasową danych Calo",
     "creating": "Tworzenie kopii zapasowej...",
     "done": "Kopia zapasowa została zapisana w {path}",
     "noFiles": "Brak plików do utworzenia kopii zapasowej (baza danych nie została zainicjalizowana)",
@@ -291,7 +291,7 @@
     "noBackups": "Nie znaleziono kopii zapasowych.",
     "notFound": "Nie znaleziono kopii zapasowej: {name}",
     "confirmRestore": "Zastąpić bieżące dane kopią zapasową z {ts}?",
-    "createDescription": "Utwórz kopię zapasową danych OmniRoute",
+    "createDescription": "Utwórz kopię zapasową danych Calo",
     "nameOpt": "Niestandardowa nazwa kopii zapasowej",
     "cloudOpt": "Prześlij kopię zapasową do magazynu w chmurze",
     "encryptOpt": "Zaszyfruj kopię zapasową za pomocą AES-256-GCM",
@@ -336,7 +336,7 @@
     "clearFailed": "Nie udało się wyczyścić pamięci podręcznej."
   },
   "redis": {
-    "description": "Uruchom lokalny kontener Redis jednym kliknięciem (Podman lub Docker) do buforowania i śledzenia limitów OmniRoute"
+    "description": "Uruchom lokalny kontener Redis jednym kliknięciem (Podman lub Docker) do buforowania i śledzenia limitów Calo"
   },
   "test": {
     "description": "Przetestuj połączenie z dostawcą",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "Zarządzaj zasadami autoryzacji OmniRoute",
+    "description": "Zarządzaj zasadami autoryzacji Calo",
     "list": {
       "description": "Wyświetl zasady",
       "kind": "Filtruj według rodzaju (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "Skonfiguruj i sprawdź potok kompresji OmniRoute",
+    "description": "Skonfiguruj i sprawdź potok kompresji Calo",
     "status": {
       "description": "Pokaż bieżący stan i ustawienia kompresji"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "Zmienić adres URL tunelu {type}? (zostanie wygenerowany nowy adres URL)"
   },
   "stop": {
-    "description": "Zatrzymaj serwer OmniRoute",
+    "description": "Zatrzymaj serwer Calo",
     "stopping": "Zatrzymywanie serwera (PID {pid})...",
     "stopped": "Serwer zatrzymany.",
     "notRunning": "Żaden serwer nie jest uruchomiony.",
     "portFallback": "Nie znaleziono pliku PID, próba zatrzymania na podstawie portu..."
   },
   "restart": {
-    "description": "Uruchom ponownie serwer OmniRoute",
-    "restarting": "Ponowne uruchamianie serwera OmniRoute..."
+    "description": "Uruchom ponownie serwer Calo",
+    "restarting": "Ponowne uruchamianie serwera Calo..."
   },
   "dashboard": {
-    "description": "Otwórz panel OmniRoute w przeglądarce",
+    "description": "Otwórz panel Calo w przeglądarce",
     "opening": "Otwieranie panelu pod adresem {url}",
     "urlOnly": "Wyświetl adres URL panelu bez otwierania przeglądarki",
     "tui": "Otwórz interaktywny panel TUI (terminalowy interfejs użytkownika, 7 kart)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "Zarządzaj umiejętnościami OmniRoute (sandbox, builtin, custom, hybrid, skillssh)",
+    "description": "Zarządzaj umiejętnościami Calo (sandbox, builtin, custom, hybrid, skillssh)",
     "list": {
       "description": "Wyświetl zainstalowane umiejętności",
       "type": "Filtruj według typu (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "Zarządzaj pamięcią konwersacyjną OmniRoute (FTS5 + wektorową)",
+    "description": "Zarządzaj pamięcią konwersacyjną Calo (FTS5 + wektorową)",
     "search": {
       "description": "Przeszukuj wpisy pamięci za pomocą zapytania semantycznego",
       "type": "Filtruj według typu pamięci (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "Zarządzaj webhookami OmniRoute",
+    "description": "Zarządzaj webhookami Calo",
     "events": {
       "description": "Wyświetl wszystkie dostępne typy zdarzeń webhooków"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — Inteligentny router AI z automatycznym fallbackiem",
+    "description": "Calo — Inteligentny router AI z automatycznym fallbackiem",
     "version": "Wydrukuj wersję i wyjdź",
     "output": "Format wyjścia (table, json, jsonl, csv)",
     "quiet": "Pomiń nieistotne wyjście",
     "no_color": "Wyłącz kolorowe wyjście",
     "timeout": "Limit czasu żądania HTTP w milisekundach",
-    "api_key": "Klucz API dla serwera OmniRoute",
-    "base_url": "Bazowy URL serwera OmniRoute",
+    "api_key": "Klucz API dla serwera Calo",
+    "base_url": "Bazowy URL serwera Calo",
     "context": "Kontekst/profil serwera dla tego polecenia",
-    "lang": "Ustaw język wyświetlania CLI (nadpisuje OMNIROUTE_LANG)"
+    "lang": "Ustaw język wyświetlania CLI (nadpisuje CALO_LANG)"
   },
   "files": {
     "description": "Zarządzaj plikami (przesyłanie, wyświetlanie, pobieranie informacji, pobieranie, usuwanie)",
@@ -968,7 +968,7 @@
       "notRequired": "Radar obecnie nie wymaga gwiazdy GitHub.",
       "forgotten": "Autoryzacja gwiazdy radarowej wyczyszczona.",
       "not_starred": "Nie udało nam się jeszcze znaleźć Twojej gwiazdy. Oznacz repozytorium gwiazdką i sprawdź ponownie.",
-      "recheckHint": "Odwiedź https://github.com/cheaper-inference/OmniRoute, a następnie uruchom omniroute radar star --recheck.",
+      "recheckHint": "Odwiedź https://github.com/cheaper-inference/Calo, a następnie uruchom omniroute radar star --recheck.",
       "expired": "Autoryzacja GitHub wygasła. Uruchom polecenie ponownie.",
       "denied": "Autoryzacja GitHub została odrzucona.",
       "tryLater": "Weryfikacja gwiazd radarowych jest tymczasowo niedostępna. Spróbuj ponownie później.",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "Uzyskaj dostęp do specyfikacji OpenAPI OmniRoute i przetestuj ją",
+    "description": "Uzyskaj dostęp do specyfikacji OpenAPI Calo i przetestuj ją",
     "dump": {
       "description": "Wyślij specyfikację OpenAPI na standardowe wyjście lub zapisz ją do pliku",
       "format": "Format wyjściowy: yaml|json (domyślnie: yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "Otwórz określoną stronę panelu OmniRoute w przeglądarce",
+    "description": "Otwórz określoną stronę panelu Calo w przeglądarce",
     "url": "Wyświetl tylko URL, nie otwieraj przeglądarki"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "Synchronizuj konfigurację między instancjami OmniRoute",
+    "description": "Synchronizuj konfigurację między instancjami Calo",
     "push": {
       "description": "Wyślij konfigurację do chmury lub instancji zdalnej"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "Eksportuj konfigurację jako plik pakietu",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "Importuj plik pakietu",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "Zapisz konfigurację nawet wtedy, gdy OmniRoute działa w kontenerze, a element docelowy nie jest zamontowany z hosta",
+      "allowContainerWriteOpt": "Zapisz konfigurację nawet wtedy, gdy Calo działa w kontenerze, a element docelowy nie jest zamontowany z hosta",
       "unknownTool": "Nieznane narzędzie: {tool}. Obsługiwane: {tools}.",
       "unreadable": "Nie można odczytać {path}: {reason}. Nic nie zostało zmienione. Napraw plik lub edytuj go ręcznie.",
       "failed": "Nie można zaktualizować konfiguracji klienta: {reason}"
@@ -1247,11 +1247,11 @@
       "description": "Zarządzaj kontekstami/profilami serwera (add, use, list, show, remove, rename, export, import)"
     },
     "disconnect": {
-      "description": "Skieruj klienta z powrotem do jego własnego dostawcy bez uruchomionego OmniRoute (Claude Code, Codex)",
-      "alreadyDisconnected": "{tool} nie jest połączona z OmniRoute. Nic do zmiany.",
-      "done": "Odłączono {tool} od OmniRoute. Zaktualizowano: {files}",
-      "noBaseline": "Nie znaleziono kopii zapasowej sprzed OmniRoute, więc ustawienia OmniRoute zostały usunięte, a nie przywrócone.",
-      "direct": "{tool} używa teraz bezpośrednio Twojego własnego klucza logowania lub klucza dostawcy. Jego żądania pomijają budżety OmniRoute, kluczowe zasady i dzienniki żądań i są rozliczane na koncie dostawcy.",
+      "description": "Skieruj klienta z powrotem do jego własnego dostawcy bez uruchomionego Calo (Claude Code, Codex)",
+      "alreadyDisconnected": "{tool} nie jest połączona z Calo. Nic do zmiany.",
+      "done": "Odłączono {tool} od Calo. Zaktualizowano: {files}",
+      "noBaseline": "Nie znaleziono kopii zapasowej sprzed Calo, więc ustawienia Calo zostały usunięte, a nie przywrócone.",
+      "direct": "{tool} używa teraz bezpośrednio Twojego własnego klucza logowania lub klucza dostawcy. Jego żądania pomijają budżety Calo, kluczowe zasady i dzienniki żądań i są rozliczane na koncie dostawcy.",
       "reconnectHint": "Aby przełączyć się z powrotem, uruchom: omniroute config reconnect {tool}"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "Wymagany jest kod języka. Uruchom „omniroute config lang list”, aby zobaczyć dostępne kody.",
       "unknown": "Nieznany kod języka: {code}. Uruchom „omniroute config lang list”, aby zobaczyć dostępne kody.",
       "alreadySet": "Język jest już ustawiony na {code}.",
-      "envHint": "Wskazówka: możesz również ustawić OMNIROUTE_LANG={code} w swoim środowisku."
+      "envHint": "Wskazówka: możesz również ustawić CALO_LANG={code} w swoim środowisku."
     },
     "reconnect": {
-      "description": "Skieruj klienta z powrotem do OmniRoute z ustawieniami zapisanymi podczas połączenia (działa po zatrzymaniu OmniRoute )",
-      "alreadyConnected": "{tool} jest już połączona z OmniRoute. Nic do zmiany.",
-      "noSnapshot": "Nie znaleziono kopii zapasowej {tool} podłączonego do OmniRoute. Połącz go ponownie z pulpitu nawigacyjnego (kod CLI ) lub za pomocą: omniroute config set {toolId}",
-      "done": "Ponownie połączono {tool} z OmniRoute z ustawieniami zapisanymi w {createdAt}. Aktualizacja: {files}",
-      "missingKey": "Nie znaleziono zapisanego klucza OmniRoute dla {tool}. Ustaw OPENAI_API_KEY na klucz OmniRoute API przed jego użyciem.",
-      "startHint": "Uruchom OmniRoute przed użyciem klienta: jego żądania kończą się niepowodzeniem, dopóki brama nie będzie osiągalna."
+      "description": "Skieruj klienta z powrotem do Calo z ustawieniami zapisanymi podczas połączenia (działa po zatrzymaniu Calo )",
+      "alreadyConnected": "{tool} jest już połączona z Calo. Nic do zmiany.",
+      "noSnapshot": "Nie znaleziono kopii zapasowej {tool} podłączonego do Calo. Połącz go ponownie z pulpitu nawigacyjnego (kod CLI ) lub za pomocą: omniroute config set {toolId}",
+      "done": "Ponownie połączono {tool} z Calo z ustawieniami zapisanymi w {createdAt}. Aktualizacja: {files}",
+      "missingKey": "Nie znaleziono zapisanego klucza Calo dla {tool}. Ustaw OPENAI_API_KEY na klucz Calo API przed jego użyciem.",
+      "startHint": "Uruchom Calo przed użyciem klienta: jego żądania kończą się niepowodzeniem, dopóki brama nie będzie osiągalna."
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "Filtruj według poziomu (error,warn,info) — wartości rozdzielone przecinkami",
     "lines": "Liczba wierszy do pobrania",
     "timeout": "Limit czasu połączenia w ms",
-    "baseUrl": "Bazowy adres URL API OmniRoute",
+    "baseUrl": "Bazowy adres URL API Calo",
     "requestId": "Filtruj według identyfikatora żądania",
     "apiKey": "Filtruj według klucza API",
     "combo": "Filtruj według nazwy kombinacji",
@@ -1306,10 +1306,10 @@
     "description": "Steruj ikoną w zasobniku systemowym",
     "show": "Pokaż ikonę w zasobniku systemowym (jeśli serwer działa z opcją --tray)",
     "hide": "Ukryj ikonę w zasobniku systemowym",
-    "quit": "Zakończ OmniRoute za pomocą ikony w zasobniku systemowym"
+    "quit": "Zakończ Calo za pomocą ikony w zasobniku systemowym"
   },
   "autostart": {
-    "description": "Zarządzaj automatycznym uruchamianiem OmniRoute podczas rozruchu (Linux: usługa użytkownika systemd)",
+    "description": "Zarządzaj automatycznym uruchamianiem Calo podczas rozruchu (Linux: usługa użytkownika systemd)",
     "enable": "Włącz automatyczne uruchamianie podczas rozruchu",
     "disable": "Wyłącz automatyczne uruchamianie podczas rozruchu",
     "toggle": "Przełącz automatyczne uruchamianie podczas rozruchu",
@@ -1349,21 +1349,21 @@
     "scaffold": "Wygeneruj szablon nowej wtyczki"
   },
   "launch": {
-    "description": "Uruchom narzędzie AI do programowania skierowane na OmniRoute: omniroute launch <tool> (Claude Code, jeśli nie podano nazwy narzędzia)",
+    "description": "Uruchom narzędzie AI do programowania skierowane na Calo: omniroute launch <tool> (Claude Code, jeśli nie podano nazwy narzędzia)",
     "token": "Token, który klient Claude powinien wysyłać (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "OmniRoute jest nieosiągalny na porcie {port}. Uruchom go poleceniem 'omniroute serve'.",
+    "notRunning": "Calo jest nieosiągalny na porcie {port}. Uruchom go poleceniem 'omniroute serve'.",
     "notFound": "Nie znaleziono CLI 'claude' w PATH.",
     "toolsHelp": "Uruchom narzędzie kodujące (automatycznie uruchamia bramę, listę modeli od podłączonych dostawców): omniroute launch <tool> [opcje] [-- toolArgs...] omniroute launch --list list uruchamialne narzędzia omniroute launch <tool> --help opcje uruchamiania narzędzia (--model, --all-models, ...) Bez nazwy narzędzia launch uruchamia Claude Code z powyższymi opcjami (przestarzałe).",
     "gatewayDescription": "Sprawdź lub kontroluj bramę, od której rozpoczęło się uruchamianie omniroute"
   },
   "run": {
-    "description": "Uruchom obsługiwany docelowy interfejs CLI za pośrednictwem OmniRoute"
+    "description": "Uruchom obsługiwany docelowy interfejs CLI za pośrednictwem Calo"
   },
   "setupClaude": {
-    "description": "Wygeneruj profile Claude Code w ~/.claude/profiles na podstawie katalogu modeli OmniRoute"
+    "description": "Wygeneruj profile Claude Code w ~/.claude/profiles na podstawie katalogu modeli Calo"
   },
   "connect": {
-    "description": "Połącz się ze zdalnym serwerem OmniRoute i przejdź do trybu zdalnego"
+    "description": "Połącz się ze zdalnym serwerem Calo i przejdź do trybu zdalnego"
   },
   "tokens": {
     "description": "Zarządzaj tokenami dostępu CLI o ograniczonym zakresie (tryb zdalny)"
@@ -1372,10 +1372,10 @@
     "description": "Wybierz dostawcę i model z aktywnego serwera oraz skonfiguruj obsługiwany lokalny interfejs CLI"
   },
   "launchCodex": {
-    "description": "Uruchom Codex CLI skonfigurowany do pracy z OmniRoute (lokalnym lub na zdalnym VPS)"
+    "description": "Uruchom Codex CLI skonfigurowany do pracy z Calo (lokalnym lub na zdalnym VPS)"
   },
   "setupCodex": {
-    "description": "Wygeneruj pliki profili w ~/.codex na podstawie aktualnego katalogu modeli OmniRoute"
+    "description": "Wygeneruj pliki profili w ~/.codex na podstawie aktualnego katalogu modeli Calo"
   },
   "packs": {
     "description": "Zarządzaj opcjonalnymi pakietami środowiska uruchomieniowego (ML / automatyzacja przeglądarki)",
@@ -1388,7 +1388,7 @@
     "errUnknown": "nieznany pakiet: {name}",
     "errNoIndex": "nie znaleziono indeksu pakietów; przekaż --source <dir> wskazujące katalog zawierający dane pakietu (w pakietach aplikacji desktopowej znajduje się on obok aplikacji)",
     "installed": "pakiet \"{name}\" został zainstalowany i zweryfikowany w {dir}",
-    "restartHint": "uruchom ponownie serwer OmniRoute (lub aplikację komputerową), aby środowisko uruchomieniowe wykryło pakiet",
+    "restartHint": "uruchom ponownie serwer Calo (lub aplikację komputerową), aby środowisko uruchomieniowe wykryło pakiet",
     "removed": "pakiet „{name}” został usunięty",
     "notInstalled": "pakiet „{name}” nie był zainstalowany",
     "verifyOk": "zweryfikowano wszystkie zainstalowane pakiety",

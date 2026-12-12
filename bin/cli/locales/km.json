@@ -1,8 +1,8 @@
 {
   "common": {
     "error": "កំហុស៖ {message}",
-    "serverOffline": "ម៉ាស៊ីនមេ OmniRoute មិនដំណើរការ។ ចាប់ផ្ដើមវាដោយ៖ omniroute serve",
-    "authRequired": "ទាមទារការផ្ទៀងផ្ទាត់អត្តសញ្ញាណ។ កំណត់ OMNIROUTE_API_KEY ឬដំណើរការ៖ omniroute setup",
+    "serverOffline": "ម៉ាស៊ីនមេ Calo មិនដំណើរការ។ ចាប់ផ្ដើមវាដោយ៖ omniroute serve",
+    "authRequired": "ទាមទារការផ្ទៀងផ្ទាត់អត្តសញ្ញាណ។ កំណត់ CALO_API_KEY ឬដំណើរការ៖ omniroute setup",
     "rateLimited": "បានលើសដែនកំណត់អត្រា។ សាកល្បងម្ដងទៀតក្រោយ {seconds}s។",
     "timeout": "សំណើបានអស់ពេលក្រោយ {ms}ms។",
     "success": "រួចរាល់។",
@@ -14,10 +14,10 @@
     "jsonOpt": "បញ្ចេញលទ្ធផលជា JSON",
     "yesOpt": "រំលងសារស្នើឱ្យបញ្ជាក់",
     "positiveIntegerRequired": "ដែនកំណត់ត្រូវតែជាចំនួនគត់វិជ្ជមាន។",
-    "starHint": "★ OmniRoute គឺឥតគិតថ្លៃ។ ប្រសិនបើវាជួយ ផ្កាយជួយអ្នកផ្សេងរកវា៖ {url}"
+    "starHint": "★ Calo គឺឥតគិតថ្លៃ។ ប្រសិនបើវាជួយ ផ្កាយជួយអ្នកផ្សេងរកវា៖ {url}"
   },
   "setup": {
-    "title": "ការដំឡើង OmniRoute",
+    "title": "ការដំឡើង Calo",
     "passwordPrompt": "ពាក្យសម្ងាត់អ្នកគ្រប់គ្រង",
     "providerPrompt": "អ្នកផ្ដល់សេវាលំនាំដើម (ទុកទទេដើម្បីរំលង)",
     "done": "ការដំឡើងបានបញ្ចប់",
@@ -32,7 +32,7 @@
     "opencode": "ដំឡើង និងកំណត់រចនាសម្ព័ន្ធ @omniroute/opencode-plugin ដែលបានភ្ជាប់មកជាមួយ សម្រាប់ OpenCode"
   },
   "doctor": {
-    "title": "ការវិនិច្ឆ័យ OmniRoute",
+    "title": "ការវិនិច្ឆ័យ Calo",
     "dbOk": "មូលដ្ឋានទិន្នន័យ៖ ដំណើរការល្អ ({path})",
     "dbMissing": "មូលដ្ឋានទិន្នន័យ៖ មិនទាន់បានចាប់ផ្ដើម — ដំណើរការ `omniroute setup`",
     "portOk": "ច្រក {port}៖ អាចប្រើបាន",
@@ -84,7 +84,7 @@
       "providerOpt": "ត្រងតាមឈ្មោះអ្នកផ្តល់សេវា",
       "header": "ID         អ្នកផ្តល់សេវា       ឈ្មោះ                     ស្ថានភាពផុតកំណត់  ស្ថានភាពតេស្ត  រយៈពេលរង់ចាំដល់",
       "noData": "មិនមានទិន្នន័យការតភ្ជាប់របស់អ្នកផ្តល់សេវាទេ។",
-      "requiresServer": "providers status តម្រូវឱ្យម៉ាស៊ីនមេ OmniRoute កំពុងដំណើរការ។"
+      "requiresServer": "providers status តម្រូវឱ្យម៉ាស៊ីនមេ Calo កំពុងដំណើរការ។"
     }
   },
   "keys": {
@@ -92,8 +92,8 @@
     "addDescription": "បន្ថែម ឬធ្វើបច្ចុប្បន្នភាព API key សម្រាប់អ្នកផ្តល់សេវា",
     "listDescription": "រាយ API keys ដែលបានកំណត់រចនាសម្ព័ន្ធទាំងអស់",
     "removeDescription": "លុប API key សម្រាប់អ្នកផ្តល់សេវា",
-    "regenerateDescription": "បង្កើត OmniRoute API key ឡើងវិញ",
-    "revokeDescription": "ដកហូត OmniRoute API key",
+    "regenerateDescription": "បង្កើត Calo API key ឡើងវិញ",
+    "revokeDescription": "ដកហូត Calo API key",
     "revealDescription": "បង្ហាញតម្លៃ API key ដែលមិនបានបិទបាំង",
     "usageDescription": "បង្ហាញការប្រើប្រាស់ថ្មីៗសម្រាប់ API key",
     "usageLimitOpt": "ចំនួនសំណើថ្មីៗ",
@@ -239,7 +239,7 @@
     "noCombo": "រកមិនឃើញ combo ដែលត្រូវគ្នា។ កំណត់រចនាសម្ព័ន្ធមួយដោយប្រើ៖ omniroute combo create"
   },
   "chat": {
-    "description": "ផ្ញើ chat prompt មួយលើកទៅ OmniRoute",
+    "description": "ផ្ញើ chat prompt មួយលើកទៅ Calo",
     "file": "អាន prompt ពីឯកសារ",
     "stdin": "អាន prompt ពី stdin",
     "system": "ប្រូមប្រព័ន្ធ",
@@ -258,8 +258,8 @@
     }
   },
   "serve": {
-    "description": "ចាប់ផ្តើមម៉ាស៊ីនមេ OmniRoute (សកម្មភាពលំនាំដើម)",
-    "starting": "កំពុងចាប់ផ្តើមម៉ាស៊ីនមេ OmniRoute នៅលើ port {port}...",
+    "description": "ចាប់ផ្តើមម៉ាស៊ីនមេ Calo (សកម្មភាពលំនាំដើម)",
+    "starting": "កំពុងចាប់ផ្តើមម៉ាស៊ីនមេ Calo នៅលើ port {port}...",
     "ready": "រួចរាល់នៅ http://localhost:{port}",
     "stopping": "កំពុងបញ្ឈប់ម៉ាស៊ីនមេ (PID {pid})...",
     "stopped": "ម៉ាស៊ីនមេបានឈប់ហើយ។",
@@ -270,16 +270,16 @@
     "log": "បង្ហាញ log របស់ម៉ាស៊ីនមេនៅក្នុងបន្ទាត់",
     "no_recovery": "បិទការចាប់ផ្តើមឡើងវិញដោយស្វ័យប្រវត្តិពេលគាំង (របៀប debugging)",
     "max_restarts": "ចំនួនអតិបរមានៃការចាប់ផ្តើមឡើងវិញបន្ទាប់ពីគាំងក្នុងរយៈពេល 30s មុនពេលបោះបង់ (លំនាំដើម៖ 2)",
-    "headless": "ដំណើរការតែម៉ាស៊ីនប្រូកស៊ីប៉ុណ្ណោះ៖ ផ្ទាំងគ្រប់គ្រងត្រូវបានបិទ (404) ប្រព័ន្ធរងស្រេចចិត្តត្រូវបានរំលង (កំណត់ OMNIROUTE_HEADLESS=1)",
+    "headless": "ដំណើរការតែម៉ាស៊ីនប្រូកស៊ីប៉ុណ្ណោះ៖ ផ្ទាំងគ្រប់គ្រងត្រូវបានបិទ (404) ប្រព័ន្ធរងស្រេចចិត្តត្រូវបានរំលង (កំណត់ CALO_HEADLESS=1)",
     "tray": "ចាប់ផ្ដើមក្នុងថាសប្រព័ន្ធ (សម្រាប់កុំព្យូទ័រលើតុប៉ុណ្ណោះ និងត្រូវជ្រើសរើសបើក)",
     "no_tray": "បិទរូបតំណាងថាសប្រព័ន្ធ",
-    "ready_timeout": "រយៈពេលអស់ពេលនៃការត្រួតពិនិត្យភាពរួចរាល់ គិតជាមិល្លីវិនាទី (ក៏អាចប្រើ OMNIROUTE_READY_TIMEOUT_MS ផងដែរ, លំនាំដើម 60000)",
-    "tls_cert": "ផ្លូវទៅកាន់វិញ្ញាបនបត្រ TLS (PEM) សម្រាប់បម្រើ HTTPS (ក៏ជា OMNIROUTE_TLS_CERT ផងដែរ)",
-    "tls_key": "ផ្លូវទៅកាន់សោឯកជន TLS (PEM) សម្រាប់បម្រើ HTTPS (ក៏ជា OMNIROUTE_TLS_KEY ផងដែរ)"
+    "ready_timeout": "រយៈពេលអស់ពេលនៃការត្រួតពិនិត្យភាពរួចរាល់ គិតជាមិល្លីវិនាទី (ក៏អាចប្រើ CALO_READY_TIMEOUT_MS ផងដែរ, លំនាំដើម 60000)",
+    "tls_cert": "ផ្លូវទៅកាន់វិញ្ញាបនបត្រ TLS (PEM) សម្រាប់បម្រើ HTTPS (ក៏ជា CALO_TLS_CERT ផងដែរ)",
+    "tls_key": "ផ្លូវទៅកាន់សោឯកជន TLS (PEM) សម្រាប់បម្រើ HTTPS (ក៏ជា CALO_TLS_KEY ផងដែរ)"
   },
   "backup": {
     "title": "ការបម្រុងទុក",
-    "description": "បង្កើតច្បាប់ចម្លងបម្រុងទុកនៃទិន្នន័យ OmniRoute",
+    "description": "បង្កើតច្បាប់ចម្លងបម្រុងទុកនៃទិន្នន័យ Calo",
     "creating": "កំពុងបង្កើតច្បាប់ចម្លងបម្រុងទុក...",
     "done": "បានរក្សាទុកច្បាប់ចម្លងបម្រុងទុកទៅ {path}",
     "noFiles": "គ្មានឯកសារសម្រាប់បម្រុងទុកទេ (មូលដ្ឋានទិន្នន័យមិនទាន់ត្រូវបានចាប់ផ្ដើម)",
@@ -291,7 +291,7 @@
     "noBackups": "រកមិនឃើញច្បាប់ចម្លងបម្រុងទុកទេ។",
     "notFound": "រកមិនឃើញច្បាប់ចម្លងបម្រុងទុក៖ {name}",
     "confirmRestore": "សរសេរជាន់លើទិន្នន័យបច្ចុប្បន្នដោយប្រើច្បាប់ចម្លងបម្រុងទុកពី {ts} មែនទេ?",
-    "createDescription": "បង្កើតច្បាប់ចម្លងបម្រុងទុកនៃទិន្នន័យ OmniRoute",
+    "createDescription": "បង្កើតច្បាប់ចម្លងបម្រុងទុកនៃទិន្នន័យ Calo",
     "nameOpt": "ឈ្មោះច្បាប់ចម្លងបម្រុងទុកផ្ទាល់ខ្លួន",
     "cloudOpt": "ផ្ទុកច្បាប់ចម្លងបម្រុងទុកឡើងទៅកន្លែងផ្ទុកលើពពក",
     "encryptOpt": "អ៊ិនគ្រីបច្បាប់ចម្លងបម្រុងទុកដោយប្រើ AES-256-GCM",
@@ -336,7 +336,7 @@
     "clearFailed": "មិនអាចសម្អាតឃ្លាំងសម្ងាត់បានទេ។"
   },
   "redis": {
-    "description": "បើកដំណើរការកុងតឺន័រ Redis មូលដ្ឋានដោយចុចតែម្តង (Podman ឬ Docker) សម្រាប់ឃ្លាំងសម្ងាត់ និងការតាមដានកូតារបស់ OmniRoute"
+    "description": "បើកដំណើរការកុងតឺន័រ Redis មូលដ្ឋានដោយចុចតែម្តង (Podman ឬ Docker) សម្រាប់ឃ្លាំងសម្ងាត់ និងការតាមដានកូតារបស់ Calo"
   },
   "test": {
     "description": "សាកល្បងការតភ្ជាប់ទៅអ្នកផ្តល់សេវា",
@@ -434,7 +434,7 @@
     }
   },
   "policy": {
-    "description": "គ្រប់គ្រងគោលការណ៍ផ្តល់សិទ្ធិរបស់ OmniRoute",
+    "description": "គ្រប់គ្រងគោលការណ៍ផ្តល់សិទ្ធិរបស់ Calo",
     "list": {
       "description": "រាយបញ្ជីគោលការណ៍",
       "kind": "ត្រងតាមប្រភេទ (allow|deny|rate-limit|cost-cap)",
@@ -471,7 +471,7 @@
     }
   },
   "compression": {
-    "description": "កំណត់រចនាសម្ព័ន្ធ និងពិនិត្យបំពង់ដំណើរការបង្ហាប់របស់ OmniRoute",
+    "description": "កំណត់រចនាសម្ព័ន្ធ និងពិនិត្យបំពង់ដំណើរការបង្ហាប់របស់ Calo",
     "status": {
       "description": "បង្ហាញស្ថានភាព និងការកំណត់បង្ហាប់បច្ចុប្បន្ន"
     },
@@ -525,18 +525,18 @@
     "confirmRotate": "ប្ដូរផ្លូវរូងក្រោមដី {type}? (URL ថ្មីនឹងត្រូវបានបង្កើត)"
   },
   "stop": {
-    "description": "បញ្ឈប់ម៉ាស៊ីនមេ OmniRoute",
+    "description": "បញ្ឈប់ម៉ាស៊ីនមេ Calo",
     "stopping": "កំពុងបញ្ឈប់ម៉ាស៊ីនមេ (PID {pid})...",
     "stopped": "បានបញ្ឈប់ម៉ាស៊ីនមេ។",
     "notRunning": "មិនមានម៉ាស៊ីនមេកំពុងដំណើរការទេ។",
     "portFallback": "រកមិនឃើញឯកសារ PID ទេ កំពុងព្យាយាមបញ្ឈប់តាមរយៈច្រក..."
   },
   "restart": {
-    "description": "ចាប់ផ្ដើមម៉ាស៊ីនមេ OmniRoute ឡើងវិញ",
-    "restarting": "កំពុងចាប់ផ្តើមម៉ាស៊ីនមេ OmniRoute ឡើងវិញ..."
+    "description": "ចាប់ផ្ដើមម៉ាស៊ីនមេ Calo ឡើងវិញ",
+    "restarting": "កំពុងចាប់ផ្តើមម៉ាស៊ីនមេ Calo ឡើងវិញ..."
   },
   "dashboard": {
-    "description": "បើកផ្ទាំងគ្រប់គ្រង OmniRoute ក្នុងកម្មវិធីរុករក",
+    "description": "បើកផ្ទាំងគ្រប់គ្រង Calo ក្នុងកម្មវិធីរុករក",
     "opening": "កំពុងបើកផ្ទាំងគ្រប់គ្រងនៅ {url}",
     "urlOnly": "បង្ហាញតែ URL របស់ផ្ទាំងគ្រប់គ្រង ដោយមិនបើកកម្មវិធីរុករក",
     "tui": "បើកផ្ទាំងគ្រប់គ្រង TUI អន្តរកម្ម (ចំណុចប្រទាក់ស្ថានីយ មាន 7 ផ្ទាំង)"
@@ -576,7 +576,7 @@
     }
   },
   "skills": {
-    "description": "គ្រប់គ្រងជំនាញ OmniRoute (sandbox, builtin, custom, hybrid, skillssh)",
+    "description": "គ្រប់គ្រងជំនាញ Calo (sandbox, builtin, custom, hybrid, skillssh)",
     "list": {
       "description": "រាយបញ្ជីជំនាញដែលបានដំឡើង",
       "type": "ត្រងតាមប្រភេទ (sandbox|custom|builtin|hybrid|skillssh)",
@@ -649,7 +649,7 @@
     }
   },
   "memory": {
-    "description": "គ្រប់គ្រងអង្គចងចាំការសន្ទនារបស់ OmniRoute (FTS5 + vector)",
+    "description": "គ្រប់គ្រងអង្គចងចាំការសន្ទនារបស់ Calo (FTS5 + vector)",
     "search": {
       "description": "ស្វែងរកធាតុអង្គចងចាំតាមសំណួរបែបសទិសន័យ",
       "type": "ត្រងតាមប្រភេទអង្គចងចាំ (user|feedback|project|reference)",
@@ -807,7 +807,7 @@
     }
   },
   "webhooks": {
-    "description": "គ្រប់គ្រង webhook របស់ OmniRoute",
+    "description": "គ្រប់គ្រង webhook របស់ Calo",
     "events": {
       "description": "រាយប្រភេទព្រឹត្តិការណ៍ webhook ដែលមានទាំងអស់"
     },
@@ -839,16 +839,16 @@
     }
   },
   "program": {
-    "description": "OmniRoute — រ៉ោតទ័រ AI ឆ្លាតវៃជាមួយការប្ដូរទៅជម្រើសបម្រុងដោយស្វ័យប្រវត្តិ",
+    "description": "Calo — រ៉ោតទ័រ AI ឆ្លាតវៃជាមួយការប្ដូរទៅជម្រើសបម្រុងដោយស្វ័យប្រវត្តិ",
     "version": "បង្ហាញកំណែ ហើយចាកចេញ",
     "output": "ទម្រង់លទ្ធផល (table, json, jsonl, csv)",
     "quiet": "លាក់លទ្ធផលដែលមិនចាំបាច់",
     "no_color": "បិទការបង្ហាញលទ្ធផលជាពណ៌",
     "timeout": "រយៈពេលអស់កំណត់នៃសំណើ HTTP គិតជាមិល្លីវិនាទី",
-    "api_key": "សោ API សម្រាប់ម៉ាស៊ីនមេ OmniRoute",
-    "base_url": "URL មូលដ្ឋានរបស់ម៉ាស៊ីនមេ OmniRoute",
+    "api_key": "សោ API សម្រាប់ម៉ាស៊ីនមេ Calo",
+    "base_url": "URL មូលដ្ឋានរបស់ម៉ាស៊ីនមេ Calo",
     "context": "បរិបទ/ប្រវត្តិរូបម៉ាស៊ីនមេដែលត្រូវប្រើសម្រាប់ពាក្យបញ្ជានេះ",
-    "lang": "កំណត់ភាសាបង្ហាញរបស់ CLI (ជំនួស OMNIROUTE_LANG)"
+    "lang": "កំណត់ភាសាបង្ហាញរបស់ CLI (ជំនួស CALO_LANG)"
   },
   "files": {
     "description": "គ្រប់គ្រងឯកសារ (ផ្ទុកឡើង, រាយបញ្ជី, ទាញយកព័ត៌មាន, ទាញយក, លុប)",
@@ -968,7 +968,7 @@
       "notRequired": "បច្ចុប្បន្នរ៉ាដាមិនតម្រូវឱ្យមានផ្កាយ GitHub ទេ។",
       "forgotten": "ការអនុញ្ញាតផ្កាយរ៉ាដាត្រូវបានសម្អាត។",
       "not_starred": "យើងមិនអាចរកឃើញផ្កាយរបស់អ្នកនៅឡើយទេ។ ដាក់ផ្កាយឃ្លាំង បន្ទាប់មកពិនិត្យម្តងទៀត។",
-      "recheckHint": "ចូលទៅកាន់ https://github.com/cheaper-inference/OmniRoute, បន្ទាប់មកដំណើរការ omniroute radar star --recheck។",
+      "recheckHint": "ចូលទៅកាន់ https://github.com/cheaper-inference/Calo, បន្ទាប់មកដំណើរការ omniroute radar star --recheck។",
       "expired": "ការអនុញ្ញាត GitHub ផុតកំណត់។ ដំណើរការពាក្យបញ្ជាម្តងទៀត។",
       "denied": "ការអនុញ្ញាត GitHub ត្រូវបានបដិសេធ។",
       "tryLater": "ការផ្ទៀងផ្ទាត់ផ្កាយរ៉ាដាគឺមិនមានជាបណ្តោះអាសន្នទេ។ ព្យាយាមម្តងទៀតនៅពេលក្រោយ។",
@@ -1122,7 +1122,7 @@
     }
   },
   "openapi": {
-    "description": "ចូលប្រើ និងសាកល្បងលក្ខណៈបច្ចេកទេស OmniRoute OpenAPI",
+    "description": "ចូលប្រើ និងសាកល្បងលក្ខណៈបច្ចេកទេស Calo OpenAPI",
     "dump": {
       "description": "បញ្ចេញលក្ខណៈបច្ចេកទេស OpenAPI ទៅ stdout ឬឯកសារ",
       "format": "ទម្រង់លទ្ធផល៖ yaml|json (លំនាំដើម៖ yaml)",
@@ -1192,7 +1192,7 @@
     }
   },
   "open": {
-    "description": "បើកទំព័រផ្ទាំងគ្រប់គ្រង OmniRoute ជាក់លាក់មួយនៅក្នុងកម្មវិធីរុករក",
+    "description": "បើកទំព័រផ្ទាំងគ្រប់គ្រង Calo ជាក់លាក់មួយនៅក្នុងកម្មវិធីរុករក",
     "url": "បោះពុម្ពតែ URL ប៉ុណ្ណោះ កុំបើកកម្មវិធីរុករក"
   },
   "telemetry": {
@@ -1209,7 +1209,7 @@
     }
   },
   "sync": {
-    "description": "ធ្វើសមកាលកម្មការកំណត់រចនាសម្ព័ន្ធរវាង instance របស់ OmniRoute",
+    "description": "ធ្វើសមកាលកម្មការកំណត់រចនាសម្ព័ន្ធរវាង instance របស់ Calo",
     "push": {
       "description": "បញ្ជូនការកំណត់រចនាសម្ព័ន្ធទៅ cloud ឬ instance ពីចម្ងាយ"
     },
@@ -1218,7 +1218,7 @@
     },
     "bundle": {
       "description": "នាំចេញការកំណត់រចនាសម្ព័ន្ធជាឯកសារកញ្ចប់",
-      "token": "Sync token (from `sync tokens create`); defaults to OMNIROUTE_SYNC_TOKEN"
+      "token": "Sync token (from `sync tokens create`); defaults to CALO_SYNC_TOKEN"
     },
     "import": {
       "description": "នាំចូលឯកសារកញ្ចប់",
@@ -1238,7 +1238,7 @@
   },
   "config": {
     "connection": {
-      "allowContainerWriteOpt": "សរសេរ config ទោះបីជា OmniRoute ដំណើរការក្នុងកុងតឺន័រ ហើយគោលដៅមិនត្រូវបានម៉ោនពីម៉ាស៊ីនក៏ដោយ។",
+      "allowContainerWriteOpt": "សរសេរ config ទោះបីជា Calo ដំណើរការក្នុងកុងតឺន័រ ហើយគោលដៅមិនត្រូវបានម៉ោនពីម៉ាស៊ីនក៏ដោយ។",
       "unknownTool": "ឧបករណ៍មិនស្គាល់៖ {tool}។ គាំទ្រ៖ {tools}។",
       "unreadable": "មិនអាចអាន {path}: {reason}. គ្មានអ្វីត្រូវបានផ្លាស់ប្តូរទេ។ ជួសជុលឯកសារឬកែសម្រួលដោយដៃ។",
       "failed": "មិនអាចធ្វើបច្ចុប្បន្នភាពការកំណត់រចនាសម្ព័ន្ធម៉ាស៊ីនភ្ញៀវ៖ {reason}"
@@ -1247,11 +1247,11 @@
       "description": "គ្រប់គ្រងបរិបទ/ប្រូហ្វាល់ម៉ាស៊ីនបម្រើ (បន្ថែម ប្រើ រាយបញ្ជី បង្ហាញ លុប ប្ដូរឈ្មោះ នាំចេញ នាំចូល)"
     },
     "disconnect": {
-      "description": "ចង្អុលអតិថិជនត្រឡប់ទៅអ្នកផ្តល់សេវារបស់ខ្លួនវិញដោយមិនចាំបាច់ដំណើរការ OmniRoute (Claude Code, Codex)",
-      "alreadyDisconnected": "{tool} មិនត្រូវបានភ្ជាប់ទៅ OmniRoute ទេ។ គ្មានអ្វីត្រូវផ្លាស់ប្តូរទេ។",
-      "done": "បានផ្តាច់ {tool} ពី OmniRoute។ បានធ្វើបច្ចុប្បន្នភាព៖ {files}",
-      "noBaseline": "គ្មានការបម្រុងទុកពីមុនពេល OmniRoute ត្រូវបានរកឃើញទេ ដូច្នេះការកំណត់ OmniRoute ត្រូវបានដកចេញជាជាងការស្ដារឡើងវិញ។",
-      "direct": "ឥឡូវនេះ{tool} ប្រើការចូល ឬសោអ្នកផ្តល់សេវាផ្ទាល់របស់អ្នកផ្ទាល់។ សំណើរបស់វារំលងថវិកា គោលការណ៍សំខាន់ៗ និងកំណត់ហេតុសំណើរបស់ OmniRoute ហើយត្រូវបានចេញវិក្កយបត្រទៅគណនីអ្នកផ្តល់សេវារបស់អ្នក។",
+      "description": "ចង្អុលអតិថិជនត្រឡប់ទៅអ្នកផ្តល់សេវារបស់ខ្លួនវិញដោយមិនចាំបាច់ដំណើរការ Calo (Claude Code, Codex)",
+      "alreadyDisconnected": "{tool} មិនត្រូវបានភ្ជាប់ទៅ Calo ទេ។ គ្មានអ្វីត្រូវផ្លាស់ប្តូរទេ។",
+      "done": "បានផ្តាច់ {tool} ពី Calo។ បានធ្វើបច្ចុប្បន្នភាព៖ {files}",
+      "noBaseline": "គ្មានការបម្រុងទុកពីមុនពេល Calo ត្រូវបានរកឃើញទេ ដូច្នេះការកំណត់ Calo ត្រូវបានដកចេញជាជាងការស្ដារឡើងវិញ។",
+      "direct": "ឥឡូវនេះ{tool} ប្រើការចូល ឬសោអ្នកផ្តល់សេវាផ្ទាល់របស់អ្នកផ្ទាល់។ សំណើរបស់វារំលងថវិកា គោលការណ៍សំខាន់ៗ និងកំណត់ហេតុសំណើរបស់ Calo ហើយត្រូវបានចេញវិក្កយបត្រទៅគណនីអ្នកផ្តល់សេវារបស់អ្នក។",
       "reconnectHint": "ដើម្បីប្តូរមកវិញ សូមដំណើរការ៖ omniroute config ភ្ជាប់ {tool} ឡើងវិញ"
     },
     "lang": {
@@ -1265,15 +1265,15 @@
       "noCode": "តម្រូវឱ្យមានកូដភាសា។ ដំណើរការ 'omniroute config lang list' ដើម្បីមើលកូដដែលមាន។",
       "unknown": "មិនស្គាល់កូដភាសា៖ {code}។ ដំណើរការ 'omniroute config lang list' ដើម្បីមើលកូដដែលមាន។",
       "alreadySet": "ភាសាត្រូវបានកំណត់ជា {code} រួចហើយ។",
-      "envHint": "គន្លឹះ៖ អ្នកក៏អាចកំណត់ OMNIROUTE_LANG={code} នៅក្នុងបរិស្ថានរបស់អ្នកបានផងដែរ។"
+      "envHint": "គន្លឹះ៖ អ្នកក៏អាចកំណត់ CALO_LANG={code} នៅក្នុងបរិស្ថានរបស់អ្នកបានផងដែរ។"
     },
     "reconnect": {
-      "description": "ចង្អុលអតិថិជនត្រឡប់ទៅ OmniRoute ជាមួយនឹងការកំណត់ដែលបានរក្សាទុកខណៈពេលដែលវាត្រូវបានភ្ជាប់ (ដំណើរការជាមួយ OmniRoute បានបញ្ឈប់)",
-      "alreadyConnected": "{tool} ត្រូវបានភ្ជាប់ទៅ OmniRoute រួចហើយ។ គ្មានអ្វីត្រូវផ្លាស់ប្តូរទេ។",
-      "noSnapshot": "រកមិនឃើញការបម្រុងទុក {tool} ដែលភ្ជាប់ទៅ OmniRoute ទេ។ ភ្ជាប់វាម្តងទៀតពីផ្ទាំងគ្រប់គ្រង (CLI Code) ឬជាមួយ៖ omniroute config set {toolId}",
-      "done": "បានភ្ជាប់ {tool} ទៅ OmniRoute ឡើងវិញជាមួយនឹងការកំណត់ដែលបានរក្សាទុកនៅលើ {createdAt}។ បានធ្វើបច្ចុប្បន្នភាព៖ {files}",
-      "missingKey": "រកមិនឃើញកូនសោ OmniRoute ដែលបានរក្សាទុកសម្រាប់ {tool} ទេ។ កំណត់ OPENAI_API_KEY ទៅ OmniRoute API របស់អ្នកមុនពេលប្រើវា។",
-      "startHint": "ចាប់ផ្តើម OmniRoute មុនពេលប្រើម៉ាស៊ីនភ្ញៀវ៖ សំណើរបស់វាបរាជ័យរហូតដល់ច្រកផ្លូវអាចទៅដល់បាន។"
+      "description": "ចង្អុលអតិថិជនត្រឡប់ទៅ Calo ជាមួយនឹងការកំណត់ដែលបានរក្សាទុកខណៈពេលដែលវាត្រូវបានភ្ជាប់ (ដំណើរការជាមួយ Calo បានបញ្ឈប់)",
+      "alreadyConnected": "{tool} ត្រូវបានភ្ជាប់ទៅ Calo រួចហើយ។ គ្មានអ្វីត្រូវផ្លាស់ប្តូរទេ។",
+      "noSnapshot": "រកមិនឃើញការបម្រុងទុក {tool} ដែលភ្ជាប់ទៅ Calo ទេ។ ភ្ជាប់វាម្តងទៀតពីផ្ទាំងគ្រប់គ្រង (CLI Code) ឬជាមួយ៖ omniroute config set {toolId}",
+      "done": "បានភ្ជាប់ {tool} ទៅ Calo ឡើងវិញជាមួយនឹងការកំណត់ដែលបានរក្សាទុកនៅលើ {createdAt}។ បានធ្វើបច្ចុប្បន្នភាព៖ {files}",
+      "missingKey": "រកមិនឃើញកូនសោ Calo ដែលបានរក្សាទុកសម្រាប់ {tool} ទេ។ កំណត់ OPENAI_API_KEY ទៅ Calo API របស់អ្នកមុនពេលប្រើវា។",
+      "startHint": "ចាប់ផ្តើម Calo មុនពេលប្រើម៉ាស៊ីនភ្ញៀវ៖ សំណើរបស់វាបរាជ័យរហូតដល់ច្រកផ្លូវអាចទៅដល់បាន។"
     }
   },
   "completion": {
@@ -1290,7 +1290,7 @@
     "filter": "ត្រងតាមកម្រិត (error,warn,info) — បំបែកដោយសញ្ញាក្បៀស",
     "lines": "ចំនួនបន្ទាត់ដែលត្រូវទាញយក",
     "timeout": "រយៈពេលអស់កំណត់នៃការតភ្ជាប់គិតជា ms",
-    "baseUrl": "URL មូលដ្ឋានរបស់ OmniRoute API",
+    "baseUrl": "URL មូលដ្ឋានរបស់ Calo API",
     "requestId": "ត្រងតាម ID សំណើ",
     "apiKey": "ត្រងតាម API key",
     "combo": "ត្រងតាមឈ្មោះ combo",
@@ -1306,10 +1306,10 @@
     "description": "គ្រប់គ្រងរូបតំណាងក្នុងថាសប្រព័ន្ធ",
     "show": "បង្ហាញរូបតំណាងក្នុងថាស (ប្រសិនបើម៉ាស៊ីនមេកំពុងដំណើរការជាមួយ --tray)",
     "hide": "លាក់រូបតំណាងក្នុងថាស",
-    "quit": "ចាកចេញពី OmniRoute តាមរយៈថាសប្រព័ន្ធ"
+    "quit": "ចាកចេញពី Calo តាមរយៈថាសប្រព័ន្ធ"
   },
   "autostart": {
-    "description": "គ្រប់គ្រងការចាប់ផ្ដើមដោយស្វ័យប្រវត្តិរបស់ OmniRoute នៅពេលបើកប្រព័ន្ធ (Linux: systemd user service)",
+    "description": "គ្រប់គ្រងការចាប់ផ្ដើមដោយស្វ័យប្រវត្តិរបស់ Calo នៅពេលបើកប្រព័ន្ធ (Linux: systemd user service)",
     "enable": "បើកការចាប់ផ្ដើមដោយស្វ័យប្រវត្តិនៅពេលបើកប្រព័ន្ធ",
     "disable": "បិទការចាប់ផ្ដើមដោយស្វ័យប្រវត្តិនៅពេលបើកប្រព័ន្ធ",
     "toggle": "បិទបើកការចាប់ផ្ដើមដោយស្វ័យប្រវត្តិនៅពេលបើកប្រព័ន្ធ",
@@ -1349,21 +1349,21 @@
     "scaffold": "បង្កើតគ្រោងកូដគំរូដំបូងសម្រាប់កម្មវិធីជំនួយថ្មី"
   },
   "launch": {
-    "description": "បើកដំណើរការឧបករណ៍សរសេរកូដ AI ដែលភ្ជាប់ទៅ OmniRoute៖ omniroute launch <tool> (Claude Code នៅពេលមិនបានបញ្ជាក់ឈ្មោះឧបករណ៍)",
+    "description": "បើកដំណើរការឧបករណ៍សរសេរកូដ AI ដែលភ្ជាប់ទៅ Calo៖ omniroute launch <tool> (Claude Code នៅពេលមិនបានបញ្ជាក់ឈ្មោះឧបករណ៍)",
     "token": "ថូខឹនដែលកម្មវិធី Claude គួរផ្ញើ (ANTHROPIC_AUTH_TOKEN)",
-    "notRunning": "មិនអាចចូលដំណើរការ OmniRoute នៅ {port} បានទេ។ ចាប់ផ្ដើមវាដោយប្រើ 'omniroute serve'។",
+    "notRunning": "មិនអាចចូលដំណើរការ Calo នៅ {port} បានទេ។ ចាប់ផ្ដើមវាដោយប្រើ 'omniroute serve'។",
     "notFound": "រកមិនឃើញ CLI 'claude' នៅក្នុង PATH ទេ។",
     "toolsHelp": "បើកដំណើរការឧបករណ៍សរសេរកូដ (ចាប់ផ្តើមផ្លូវចេញចូលដោយស្វ័យប្រវត្តិ បញ្ជីគំរូពីអ្នកផ្តល់សេវាដែលបានភ្ជាប់របស់អ្នក)៖ omniroute launch <tool> [ជម្រើស] [-- toolArgs...] omniroute launch --list list launchable tools omniroute launch <tool> --help options for a tool launch (--model, --all-models, ... ) ដោយគ្មានឈ្មោះឧបករណ៍ ការបើកដំណើរការ Codec (ខាងលើ)។",
     "gatewayDescription": "ពិនិត្យ ឬគ្រប់គ្រងច្រកចេញចូលដែលបើកដំណើរការ omniroute បានចាប់ផ្តើម"
   },
   "run": {
-    "description": "ដំណើរការគោលដៅ CLI ដែលគាំទ្រតាមរយៈ OmniRoute"
+    "description": "ដំណើរការគោលដៅ CLI ដែលគាំទ្រតាមរយៈ Calo"
   },
   "setupClaude": {
-    "description": "បង្កើតប្រូហ្វាល Claude Code ក្នុង ~/.claude/profiles ពីកាតាឡុកម៉ូដែល OmniRoute"
+    "description": "បង្កើតប្រូហ្វាល Claude Code ក្នុង ~/.claude/profiles ពីកាតាឡុកម៉ូដែល Calo"
   },
   "connect": {
-    "description": "ភ្ជាប់ទៅម៉ាស៊ីនមេ OmniRoute ពីចម្ងាយ ហើយចូលរបៀបពីចម្ងាយ"
+    "description": "ភ្ជាប់ទៅម៉ាស៊ីនមេ Calo ពីចម្ងាយ ហើយចូលរបៀបពីចម្ងាយ"
   },
   "tokens": {
     "description": "គ្រប់គ្រងថូខឹនចូលប្រើ CLI ដែលមានវិសាលភាពកំណត់ (របៀបពីចម្ងាយ)"
@@ -1372,10 +1372,10 @@
     "description": "ជ្រើសរើសអ្នកផ្តល់សេវា+ម៉ូដែលពីម៉ាស៊ីនមេដែលកំពុងសកម្ម ហើយកំណត់រចនាសម្ព័ន្ធ CLI មូលដ្ឋានដែលគាំទ្រ"
   },
   "launchCodex": {
-    "description": "ដំណើរការ Codex CLI ដោយចង្អុលទៅ OmniRoute (VPS មូលដ្ឋាន ឬពីចម្ងាយ)"
+    "description": "ដំណើរការ Codex CLI ដោយចង្អុលទៅ Calo (VPS មូលដ្ឋាន ឬពីចម្ងាយ)"
   },
   "setupCodex": {
-    "description": "បង្កើតឯកសារប្រូហ្វាល ~/.codex ពីកាតាឡុកម៉ូដែលបន្តផ្ទាល់របស់ OmniRoute"
+    "description": "បង្កើតឯកសារប្រូហ្វាល ~/.codex ពីកាតាឡុកម៉ូដែលបន្តផ្ទាល់របស់ Calo"
   },
   "packs": {
     "description": "គ្រប់គ្រងកញ្ចប់ពេលដំណើរការជាជម្រើស (ML / ស្វ័យប្រវត្តិកម្មកម្មវិធីរុករក)",
@@ -1388,7 +1388,7 @@
     "errUnknown": "មិនស្គាល់កញ្ចប់៖ {name}",
     "errNoIndex": "រកមិនឃើញលិបិក្រមកញ្ចប់ទេ; សូមបញ្ជូន --source <dir> ដែលផ្ទុកទិន្នន័យកញ្ចប់ (កញ្ចប់ desktop មានឯកសារនេះភ្ជាប់មកនៅក្បែរកម្មវិធី)",
     "installed": "កញ្ចប់ \"{name}\" ត្រូវបានដំឡើង និងផ្ទៀងផ្ទាត់នៅ {dir}",
-    "restartHint": "ចាប់ផ្ដើមម៉ាស៊ីនមេ OmniRoute (ឬកម្មវិធី desktop) ឡើងវិញ ដើម្បីឱ្យប្រព័ន្ធពេលដំណើរការទទួលស្គាល់កញ្ចប់នេះ",
+    "restartHint": "ចាប់ផ្ដើមម៉ាស៊ីនមេ Calo (ឬកម្មវិធី desktop) ឡើងវិញ ដើម្បីឱ្យប្រព័ន្ធពេលដំណើរការទទួលស្គាល់កញ្ចប់នេះ",
     "removed": "កញ្ចប់ \"{name}\" ត្រូវបានលុប",
     "notInstalled": "កញ្ចប់ \"{name}\" មិនត្រូវបានដំឡើងទេ",
     "verifyOk": "កញ្ចប់ដែលបានដំឡើងទាំងអស់ត្រូវបានផ្ទៀងផ្ទាត់",

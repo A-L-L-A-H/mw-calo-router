@@ -11,7 +11,7 @@ import { readPrivateConfigFile } from "../privateConfigFile";
  * Modern Codex (Rust CLI, v0.137+) reads `~/.codex/config.toml` exclusively;
  * the YAML `~/.codex/config.yaml` this generator used to emit belongs to the
  * legacy npm codex-cli and is silently ignored by current binaries. The shape
- * below matches the documented OmniRoute block
+ * below matches the documented Calo block
  * (docs/guides/CODEX-CLI-CONFIGURATION.md → "Ready-to-paste config.toml").
  *
  * Two deliberate safety properties:
@@ -80,7 +80,7 @@ export async function generateCodexConfig(options: {
     model_providers: {
       ...existingProviders,
       [CODEX_MODEL_PROVIDER_ID]: {
-        name: "OmniRoute",
+        name: "Calo",
         base_url: `${base}/v1`,
         env_key: "OMNIROUTE_API_KEY",
         requires_openai_auth: false,

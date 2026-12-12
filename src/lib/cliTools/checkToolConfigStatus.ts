@@ -17,7 +17,7 @@ import { getRuntimePorts } from "@/lib/runtime/ports";
 
 const { apiPort } = getRuntimePorts();
 
-/** True when `url` is this OmniRoute: a loopback host on the API port. */
+/** True when `url` is this Calo: a loopback host on the API port. */
 function pointsAtThisOmniRoute(url: unknown): boolean {
   if (typeof url !== "string") return false;
   try {
@@ -35,7 +35,7 @@ function pointsAtThisOmniRoute(url: unknown): boolean {
 const entryStatus = (baseUrl: unknown) => (pointsAtThisOmniRoute(baseUrl) ? "configured" : "other");
 
 /**
- * Check if a tool has OmniRoute configured by reading its config file directly.
+ * Check if a tool has Calo configured by reading its config file directly.
  * This replaces the expensive self-referential HTTP calls to /api/cli-tools/*-settings.
  *
  * @param toolId - CLI tool identifier (e.g. "claude", "codex", "cline")
@@ -124,7 +124,7 @@ export async function checkToolConfigStatus(
 
     const config = JSON.parse(content) as Record<string, unknown>;
 
-    // Each tool stores OmniRoute config differently
+    // Each tool stores Calo config differently
     switch (toolId) {
       case "claude": {
         const baseUrl = (config?.env as Record<string, unknown> | undefined)?.ANTHROPIC_BASE_URL;

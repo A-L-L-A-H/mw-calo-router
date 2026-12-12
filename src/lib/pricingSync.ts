@@ -130,9 +130,9 @@ export async function fetchLiteLLMPricing(): Promise<Record<string, LiteLLMModel
 }
 
 /**
- * Transform LiteLLM raw data → OmniRoute PricingByProvider format.
+ * Transform LiteLLM raw data → Calo PricingByProvider format.
  *
- * Conversion: cost_per_token × 1_000_000 → $/1M tokens (OmniRoute format).
+ * Conversion: cost_per_token × 1_000_000 → $/1M tokens (Calo format).
  * Ingests both chat (token) AND non-token modes (image / audio / rerank /
  * video / embedding). Token pricing is scaled to $/1M; non-token fields
  * (per-image, per-second, per-character, search-unit, …) are carried through
@@ -196,7 +196,7 @@ export function transformToOmniRoute(raw: Record<string, LiteLLMModelInfo>): Pri
     const slashIdx = modelKey.indexOf("/");
     const modelName = slashIdx >= 0 ? modelKey.slice(slashIdx + 1) : modelKey;
 
-    // Map to OmniRoute providers
+    // Map to Calo providers
     const litellmProvider = info.litellm_provider || "";
     const omniRouteProviders = LITELLM_PROVIDER_MAP[litellmProvider];
 

@@ -41,7 +41,7 @@ import { refreshWinAutostartCliPath } from "../tray/autostart.mjs";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const _pkg = JSON.parse(readFileSync(join(__dirname, "..", "..", "..", "package.json"), "utf8"));
 
-// URL scheme for the "OmniRoute is running" banner — flipped to https when
+// URL scheme for the "Calo is running" banner — flipped to https when
 // opt-in TLS (#5242) is active. Process-scoped: one `serve` run = one scheme.
 let urlScheme = "http";
 // Headless mode (R0.1): one `serve` run = one mode. Drives the ready banner and
@@ -212,7 +212,7 @@ export async function runServe(opts = {}) {
       tlsCert,
       tlsKey,
     });
-    console.log(`\x1b[32m✔ OmniRoute tray started in background\x1b[0m`);
+    console.log(`\x1b[32m✔ Calo tray started in background\x1b[0m`);
     console.log(`  \x1b[1mDashboard:\x1b[0m  ${urlScheme}://localhost:${port}`);
     return result;
   }
@@ -338,7 +338,7 @@ export async function runServe(opts = {}) {
       DASHBOARD_PORT: String(dashboardPort),
       API_PORT: String(apiPort),
       // #10492: HOSTNAME is standard shell state on Unix-like systems, not an
-      // OmniRoute bind setting. The resolver only keeps its legacy meaning on
+      // Calo bind setting. The resolver only keeps its legacy meaning on
       // Windows; OMNIROUTE_SERVER_HOST is the cross-platform explicit setting.
       HOSTNAME: serverHost,
       NODE_ENV: "production",
@@ -440,7 +440,7 @@ export function reportPortInUse(port, pids = []) {
         : `PIDs ${known.join(", ")}`;
   console.error(`\n\x1b[31m✖ Port ${port} is already in use by ${owner}.\x1b[0m`);
   console.error(
-    `  Another OmniRoute is most likely already serving there, so open` +
+    `  Another Calo is most likely already serving there, so open` +
       ` ${urlScheme}://localhost:${port} before starting a second one.`
   );
   console.error(`  To replace it:    \x1b[36momniroute stop\x1b[0m, then start again`);
@@ -467,7 +467,7 @@ function runDaemon(serverJs, env, memoryLimit, dashboardPort, apiPort) {
   );
   writePidFile("server", server.pid);
   server.unref();
-  console.log(`\x1b[32m✔ OmniRoute started in background (PID: ${server.pid})\x1b[0m`);
+  console.log(`\x1b[32m✔ Calo started in background (PID: ${server.pid})\x1b[0m`);
   console.log(
     `  \x1b[1mDashboard:\x1b[0m  ${serveHeadless ? "disabled (headless)" : `${urlScheme}://localhost:${dashboardPort}`}`
   );
@@ -531,7 +531,7 @@ function runWithoutRecovery(serverJs, env, memoryLimit, dashboardPort, apiPort, 
   const shutdown = () => {
     if (shuttingDown) return;
     shuttingDown = true;
-    console.log("\n\x1b[33m⏹ Shutting down OmniRoute...\x1b[0m");
+    console.log("\n\x1b[33m⏹ Shutting down Calo...\x1b[0m");
     cleanupPidFile("server");
     server.kill("SIGTERM");
     setTimeout(() => {
@@ -734,7 +734,7 @@ async function onReady(dashboardPort, apiPort, noOpen, startedAt) {
       : "0.0";
 
   console.log(`
-  \x1b[32m✔ OmniRoute is running!\x1b[0m \x1b[2m(started in ${elapsed}s)\x1b[0m
+  \x1b[32m✔ Calo is running!\x1b[0m \x1b[2m(started in ${elapsed}s)\x1b[0m
 
   \x1b[1m  Dashboard:\x1b[0m  ${serveHeadless ? "disabled (headless)" : dashboardUrl}
   \x1b[1m  API Base:\x1b[0m   ${apiUrl}/v1

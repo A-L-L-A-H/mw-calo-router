@@ -18,7 +18,7 @@ import { CardSection } from "@/shared/components/Card";
 const CLOUD_URL = process.env.NEXT_PUBLIC_CLOUD_URL;
 
 // (#618) Match any custom:OmniRoute-<i> entry (multi-model).
-const isOmniRouteEntry = (m) => typeof m?.id === "string" && m.id.startsWith("custom:OmniRoute");
+const isOmniRouteEntry = (m) => typeof m?.id === "string" && m.id.startsWith("custom:Calo");
 
 export default function DroidToolCard({
   tool,
@@ -374,7 +374,7 @@ export default function DroidToolCard({
           {!checkingDroid && cliReady && (
             <>
               <div className="flex flex-col gap-2">
-                {/* Current Base URL — first OmniRoute entry, any index (#618) */}
+                {/* Current Base URL — first Calo entry, any index (#618) */}
                 {droidStatus?.settings?.customModels?.find(isOmniRouteEntry)?.baseUrl && (
                   <div className="flex items-center gap-2">
                     <span className="w-32 shrink-0 text-sm font-semibold text-text-main text-right">

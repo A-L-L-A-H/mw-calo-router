@@ -138,7 +138,7 @@ function validatePlan(plan) {
 
 function recoverySteps({ previousVersion, snapshot, port }) {
   const steps = [
-    "Stop OmniRoute: `omniroute stop`.",
+    "Stop Calo: `omniroute stop`.",
     snapshot?.path
       ? `Your data from before the update is preserved at ${snapshot.path}. Move the current DATA_DIR contents aside (do not delete them), then copy that snapshot back into DATA_DIR.`
       : "No data snapshot was taken, so the data was not changed by this update.",
@@ -146,7 +146,7 @@ function recoverySteps({ previousVersion, snapshot, port }) {
       ? `A copy of the previous package is preserved at ${snapshot.packagePath}.`
       : null,
     `Reinstall the previous version if needed: \`npm install -g omniroute@${previousVersion}\`.`,
-    `Start OmniRoute again: \`omniroute serve --daemon${port ? ` --port ${port}` : ""}\`.`,
+    `Start Calo again: \`omniroute serve --daemon${port ? ` --port ${port}` : ""}\`.`,
   ];
   return { steps: steps.filter(Boolean) };
 }
@@ -1081,7 +1081,7 @@ async function waitForExit(pids, timeoutMs, isAlive) {
 }
 
 /**
- * Stops OmniRoute processes by pid. A pid whose command line does not name this install is
+ * Stops Calo processes by pid. A pid whose command line does not name this install is
  * never signalled (the pid may have been reused), and counts as "not stopped".
  */
 async function stopProcesses(pids, packageRoot, { graceMs = 20_000, killMs = 5_000 } = {}) {

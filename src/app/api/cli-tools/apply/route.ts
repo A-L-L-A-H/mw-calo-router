@@ -17,7 +17,7 @@ const applySchema = configRequestSchema.extend({
   dryRun: z.boolean().optional(),
 });
 
-/** The host-side command that does the same job when OmniRoute is containerised. */
+/** The host-side command that does the same job when Calo is containerised. */
 const HOST_SETUP_COMMANDS: Record<string, string> = {
   claude: "omniroute setup-claude",
   codex: "omniroute setup-codex",

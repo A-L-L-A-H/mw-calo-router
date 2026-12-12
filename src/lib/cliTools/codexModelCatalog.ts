@@ -76,9 +76,9 @@ const normalizeModel = (model: CatalogModelInput) => {
 };
 
 /**
- * Build a Codex `model_catalog_json` document listing OmniRoute models.
+ * Build a Codex `model_catalog_json` document listing Calo models.
  *
- * Each OmniRoute model clones the bundled entry whose slug matches the part after the
+ * Each Calo model clones the bundled entry whose slug matches the part after the
  * last "/" (`cx/gpt-5.5` ← `gpt-5.5`), else a default template. Bundled entries are
  * kept but hidden so Codex's internal slugs still resolve.
  */
@@ -109,8 +109,8 @@ export function buildCodexModelCatalog(
     entry.slug = model.id;
     entry.display_name = model.id;
     entry.description = matched
-      ? `${model.id} via OmniRoute`
-      : `${model.id} via OmniRoute (Codex profile: ${defaultTemplate.slug})`;
+      ? `${model.id} via Calo`
+      : `${model.id} via Calo (Codex profile: ${defaultTemplate.slug})`;
     entry.visibility = "list";
     entry.priority = listedEntries.length + 1;
     // Retirement notices point at bare OpenAI slugs; an inherited upgrade would push
@@ -123,7 +123,7 @@ export function buildCodexModelCatalog(
     listedEntries.push(entry);
   }
 
-  // Shift hidden entries past the OmniRoute block, keeping their relative order.
+  // Shift hidden entries past the Calo block, keeping their relative order.
   const offset = listedEntries.length + 1;
   const hiddenBundled = bundled
     .filter((e) => !seen.has(e.slug))

@@ -93,7 +93,7 @@ describe("HomeSystemMetricsCards", () => {
     expect(text).toContain("12.3%");
     expect(text).toContain("25.0%");
     expect(text).toContain("2.0 GB / 8.0 GB");
-    expect(text).toContain("OmniRoute (process)");
+    expect(text).toContain("Calo (process)");
     expect(text).toContain("300 MB (120 MB)");
     expect(text).toContain("Memory");
     expect(element.querySelector("section")?.getAttribute("aria-label")).toBe("System metrics");

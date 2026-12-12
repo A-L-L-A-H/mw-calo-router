@@ -79,11 +79,10 @@ describe("ProviderCard — Kimi (Moonshot AI) founding-friend accent", () => {
     expect(chip?.style.getPropertyValue("--ci-brand")).toBe("#1783ff");
   });
 
-  it("tints the Cheaper Inference card with its own brand, not the catalog fallback", () => {
+  it("does NOT tint the Cheaper Inference card: it is no longer a sponsor", () => {
     const el = renderCard("cheaperinference", "Cheaper Inference");
     const card = el.querySelector<HTMLElement>("[data-slot='card']");
-    expect(card?.classList.contains("ci-brand-tint")).toBe(true);
-    expect(card?.style.getPropertyValue("--ci-brand")).toBe("#31f889");
+    expect(card?.classList.contains("ci-brand-tint")).toBe(false);
   });
 
   it("renders the Founding Friend badge for kimi-web and moonshot too", () => {

@@ -155,7 +155,7 @@ export function verifyTotpCode(
 export function buildOtpAuthUri({
   secret,
   account = "admin",
-  issuer = "OmniRoute",
+  issuer = "Calo",
 }: {
   secret: string;
   account?: string;

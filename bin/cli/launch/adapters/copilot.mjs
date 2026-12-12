@@ -56,7 +56,7 @@ function preflightSpec(ctx) {
     gate: VERSION_GATE,
     tooOld: `Copilot CLI ${ctx.tool.version} is older than ${MIN_VERSION}; a saved providers.json could override the launch env.`,
     tooOldHint: UPGRADE_HINT,
-    noRows: "No OmniRoute model matches the copilot view.",
+    noRows: "No Calo model matches the copilot view.",
     noRowsHint: "Connect a provider with a tool-calling chat model, then retry.",
     noModel: "Copilot CLI needs a model.",
     noModelHint: "use omniroute launch copilot --model <id>",
