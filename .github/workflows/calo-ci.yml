@@ -76,14 +76,22 @@ jobs:
       # The vendored kit carried the Keak wordmark as SVG geometry and rendered
       # "Keak OmniRoute" to users. That asset is a third-party trademark, so the
       # Calo brand module replaced it.
+      #
+      # The three comments that still name the Keak UI Kit are left in place on
+      # purpose: they record where the design tokens came from, they are not
+      # customer-visible, and the kit is still vendored. This gate therefore
+      # looks for the name in code, not in comments.
       - name: The Keak brand module is gone
         run: |
           set -euo pipefail
-          if grep -rn "Keak" src/ packages/ui-kit/src/ --include="*.ts" --include="*.tsx" --include="*.css"; then
-            echo "::error::the vendored Keak brand is still present"
+          hits=$(grep -rn "Keak" src/ packages/ui-kit/src/ --include="*.ts" --include="*.tsx" --include="*.css" \
+            | grep -vE '^[^:]+:[0-9]+:[[:space:]]*(//|\*|/\*)' || true)
+          if [ -n "$hits" ]; then
+            echo "$hits"
+            echo "::error::the vendored Keak brand is still present in code"
             exit 1
           fi
-          echo "the Keak brand module is gone"
+          echo "the Keak brand module is gone from code"
 
       - name: i18n key completeness
         run: node scripts/i18n/check-key-completeness.mjs
