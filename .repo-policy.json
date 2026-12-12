@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "template": "repo-strict/v1",
+  "repoClass": "tracked-upstream-fork",
+  "branches": {
+    "allowed": ["dev", "main"],
+    "default": "dev",
+    "protected": ["main"],
+    "promotion": "dev -> main (PR only, never direct push)"
+  },
+  "worktree": {
+    "allowed": false
+  },
+  "workingTree": {
+    "mustBeCleanOnPush": true,
+    "noUntrackedExcept": []
+  },
+  "commits": {
+    "conventional": true,
+    "atomic": true,
+    "oneLogicalChange": true
+  },
+  "push": {
+    "auto": true,
+    "atomic": true,
+    "afterCommit": true
+  },
+  "ci": {
+    "auto": true,
+    "runner": ["self-hosted", "linux", "X64", "default"],
+    "requiredOn": ["dev"]
+  },
+  "promotion": {
+    "autoMerge": true,
+    "matchHeadSha": true,
+    "gateOnChecks": true,
+    "manualOverride": false
+  },
+  "release": {
+    "engine": "release-please",
+    "autoMergeReleasePr": true,
+    "productionOnMain": true,
+    "deployVia": "coolify",
+    "requireQaPass": true
+  },
+  "overrides": [
+    {
+      "rule": "promotion.autoMerge",
+      "reason": "Vendored upstream fork of OmniRoute (cheaper-inference/omniroute, MIT). Upstream owns the merge flow and this fork never auto-merges. The body keeps the strict default so the repo-policy schema is unchanged; read this override to see the real behaviour.",
+      "expiresAt": "2027-03-10"
+    },
+    {
+      "rule": "release.engine",
+      "reason": "Vendored upstream fork of OmniRoute (cheaper-inference/omniroute, MIT). Releases are cut upstream on release/vX.Y.Z branches, not by release-please in this fork. The body keeps the strict default so the repo-policy schema is unchanged; read this override to see the real behaviour.",
+      "expiresAt": "2027-03-10"
+    }
+  ]
+}
