@@ -45,7 +45,6 @@
     "analytics",
     "breadcrumbs",
     "cache",
-    "cheaperInferenceSponsorBanner",
     "cloudSyncStatus",
     "codexKeyServiceMode",
     "common",
@@ -71,8 +70,7 @@
     "teamCosts",
     "traeAuthModal",
     "trafficInspector",
-    "usage",
-    "vscodeCopilotBanner"
+    "usage"
   ],
   "sections": {
     "a2a": [

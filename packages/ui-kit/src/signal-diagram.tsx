@@ -2,12 +2,12 @@
 
 import { useEffect, useId, useRef, type HTMLAttributes, type ReactNode } from "react";
 import { cn } from "./lib/utils";
-import { KeakMark, ProductIcon, type KeakProduct } from "./keak-brand";
+import { CaloMark } from "./calo-brand";
 
 export interface SignalNode {
   id: string; x: number; y: number; label: string; detail?: string;
   width?: number; mark?: boolean; state?: "active" | "muted" | "blocked";
-  product?: KeakProduct; icon?: ReactNode; interactive?: boolean;
+  product?: never; icon?: ReactNode; interactive?: boolean;
   actionLabel?: string;
   /** Explicit selection/toggle state; null omits it for one-shot actions. */
   pressed?: boolean | null;
@@ -64,7 +64,7 @@ export function SignalDiagram({ label, description, nodes, edges, width = 600, h
       const symbol = node.mark || (node.product && !node.detail);
       const nodeStyle = { left: `${node.x / width * 100}%`, top: `${node.y / height * 100}%`, width: `${(node.width ?? (symbol ? 72 : 136)) / width * 100}%` };
       const content = <><span className="ci-signal-node-content" aria-hidden="true">
-        {node.mark ? <KeakMark /> : node.product ? <ProductIcon product={node.product} /> : node.icon}
+        {node.mark ? <CaloMark /> : node.icon}
         {!symbol && <span><span className="ci-signal-node-label">{node.label}</span>{node.detail && <span className="ci-signal-node-detail">{node.detail}</span>}</span>}
       </span>{node.state === "blocked" && <span className="ci-signal-blocked" aria-hidden="true">×</span>}</>;
       const attributes = { className: "ci-signal-node", style: nodeStyle, "data-state": node.state, "data-symbol": symbol || undefined, "data-product": node.product, "data-has-icon": node.icon ? true : undefined };

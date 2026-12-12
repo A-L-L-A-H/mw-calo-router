@@ -467,11 +467,11 @@ export { LoadingScreen, type LoadingScreenProps, type LoadingMessage } from "./l
 export { SubmitButton, type SubmitButtonProps } from "./submit-button";
 
 export { TableLoadingRegion, TableLoadingState, type TableLoadingRegionProps, type TableLoadingStateProps } from "./table-loading";
-export { KeakMark, KeakLogo, ProductIcon, ProductLockup, ProductSwitcher, EditorialSection, EditorialCard,
-  KEAK_MARK_PATH, KEAK_WORDMARK_PATH, KEAK_WORDMARK_VIEWBOX, keakProductNames,
-  type KeakMarkProps, type KeakLogoProps, type ProductIconProps, type KeakProduct, type ProductLockupProps,
-  type ProductSwitcherItem, type ProductSwitcherProps, type EditorialSectionProps, type EditorialCardProps,
-} from "./keak-brand";
+export { CaloMark, CaloLogo, CaloLockup, EditorialSection, EditorialCard,
+  CALO_MARK_PATH, CALO_WORDMARK_PATH, CALO_WORDMARK_VIEWBOX,
+  type CaloMarkProps, type CaloLogoProps, type CaloLockupProps,
+  type EditorialSectionProps, type EditorialCardProps,
+} from "./calo-brand";
 export { InvoiceDocument, defaultInvoiceDocumentLabels, type InvoiceDocumentLabels, type InvoiceDocumentProps, type InvoiceDocumentParty } from "./invoice-document";
 
 export { IntegrationSetup, IntegrationSetupSteps, defaultIntegrationSetupLabels, type IntegrationSetupLabels, type IntegrationSetupProps, type IntegrationSetupStep, type IntegrationSetupStepsProps } from "./integration-setup";

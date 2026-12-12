@@ -29,10 +29,8 @@ import { getCompatibleProviderIcon } from "@/shared/utils/compatibleProviderIcon
 import { useDevinAgenticAuthStatus } from "../hooks/useDevinAgenticAuthStatus";
 import { CategoryDot } from "./CategoryDot";
 import {
-  CHEAPERINFERENCE_BRAND_COLOR,
   KIMI_BRAND_COLOR,
   SPONSOR_BRAND_COLORS,
-  isCheaperInferenceProviderId,
   isKimiPartnerProviderId,
 } from "../featuredProviders";
 import { useOpenRouterProviderStat } from "../context/openRouterProviderStatsContext";
@@ -391,11 +389,10 @@ const ProviderCard = forwardRef<ProviderCardHandle, ProviderCardProps>(function 
   const isCompatible = isOpenAICompatibleProvider(providerId);
   const isCcCompatible = isClaudeCodeCompatibleProvider(providerId);
   const isAnthropicCompatible = isAnthropicCompatibleProvider(providerId) && !isCcCompatible;
-  // Open Source Friend highlights (Kimi 2026-07, Cheaper Inference 2026-07): UI-only
+  // Open Source Friend highlights (Kimi 2026-07): UI-only
   // accents, see featuredProviders.ts — never affect routing/fallback order.
   const isKimiPartner = isKimiPartnerProviderId(provider.id || providerId);
-  const isCheaperInferencePartner = isCheaperInferenceProviderId(provider.id || providerId);
-  const isSponsorPartner = isKimiPartner || isCheaperInferencePartner;
+  const isSponsorPartner = isKimiPartner;
   const sponsorBrand = SPONSOR_BRAND_COLORS[provider.id || providerId];
   const openRouterStat = useOpenRouterProviderStat(provider.id || providerId);
   const codexServiceTierChip = renderCodexServiceTierChip(providerId, stats.codexServiceTier, t);
@@ -415,24 +412,6 @@ const ProviderCard = forwardRef<ProviderCardHandle, ProviderCardProps>(function 
       )}
     >
       {providerText(t, "kimiOfficialSupporterBadge", "Founding Friend")}
-    </Badge>
-  ) : null;
-
-  // Cheaper Inference Open Source Friend badge.
-  const cheaperInferenceSupporterChip = isCheaperInferencePartner ? (
-    <Badge
-      key="cheaperinference-supporter"
-      size="sm"
-      icon={<Icon name="verified" size={12} />}
-      className={SPONSOR_CHIP_CLASS}
-      style={brandTintVars(CHEAPERINFERENCE_BRAND_COLOR) as CSSProperties}
-      title={providerText(
-        t,
-        "cheaperInferenceSupporterTooltip",
-        "Cheaper Inference backs OmniRoute as an Open Source Friend"
-      )}
-    >
-      {providerText(t, "cheaperInferenceSupporterBadge", "Open Source Friend")}
     </Badge>
   ) : null;
 
@@ -595,7 +574,6 @@ const ProviderCard = forwardRef<ProviderCardHandle, ProviderCardProps>(function 
               Boolean(openRouterStat)) && (
               <div className="flex flex-wrap items-center gap-1">
                 {kimiOfficialSupporterChip}
-                {cheaperInferenceSupporterChip}
                 {openRouterPopularityChip}
                 {provider.serviceKinds?.map((k) => (
                   <Badge key={k} size="sm">

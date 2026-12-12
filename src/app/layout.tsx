@@ -33,8 +33,7 @@ export async function generateMetadata() {
 
   return {
     title: `${instanceName} — AI Gateway for Multi-Provider LLMs`,
-    description:
-      "OmniRoute is an AI gateway for multi-provider LLMs. One endpoint for all your AI providers.",
+    description: `${instanceName} is an AI gateway for multi-provider LLMs. One endpoint for all your AI providers.`,
     manifest: "/manifest.webmanifest",
     applicationName: instanceName,
     appleWebApp: {
@@ -53,7 +52,11 @@ export async function generateMetadata() {
             { url: "/favicon.svg", type: "image/svg+xml" },
             { url: "/icon-512.png", type: "image/png", sizes: "512x512" },
           ],
-      apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+      // The white-label favicon has to serve the apple-touch-icon too, or a
+      // branded install still shows the default mark on iOS.
+      apple: customFaviconUrl
+        ? [{ url: "/api/settings/favicon", sizes: "180x180", type: "image/png" }]
+        : [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
     },
   };
 }

@@ -3,7 +3,7 @@
 import type { ButtonHTMLAttributes, ReactNode } from "react";
 import { ArrowRight, Braces, Layers, MessageSquareText, PanelTop } from "lucide-react";
 import { Button } from "./button";
-import { KeakMark } from "./keak-brand";
+import { CaloMark } from "./calo-brand";
 import { cn } from "./lib/utils";
 
 type FeatureActionVisual = "existing-tool" | "app-api";
@@ -21,8 +21,8 @@ function ConnectionIllustration({ visual, toolIcons }: { visual: FeatureActionVi
       </span>
       <span className="ci-feature-flow__track"><span className="ci-feature-flow__packet" /></span>
       <span className="ci-feature-flow__endpoint">
-        <span className="ci-feature-flow__node ci-feature-flow__node--gateway"><KeakMark /></span>
-        Cheaper Inference
+        <span className="ci-feature-flow__node ci-feature-flow__node--gateway"><CaloMark /></span>
+        Calo
       </span>
       <span className="ci-feature-flow__track ci-feature-flow__track--downstream"><span className="ci-feature-flow__packet" /></span>
       <span className="ci-feature-flow__endpoint">

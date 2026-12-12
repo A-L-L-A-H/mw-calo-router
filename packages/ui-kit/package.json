@@ -3,7 +3,7 @@
   "version": "0.49.1",
   "private": true,
   "license": "UNLICENSED",
-  "description": "Vendored snapshot of @keak/cheaper-inference-ui-kit (see UPSTREAM.md). Source is consumed directly; no build.",
+  "description": "Calo UI kit. The brand module is first-party Calo; the component set is still the vendored @keak/cheaper-inference-ui-kit snapshot (see UPSTREAM.md). Source is consumed directly; no build.",
   "type": "module",
   "sideEffects": [
     "*.css"
@@ -12,7 +12,7 @@
     ".": "./src/index.ts",
     "./styles.css": "./src/ci-styles.css",
     "./tokens.css": "./src/ci-tokens.css",
-    "./brand": "./src/keak-brand.tsx",
+    "./brand": "./src/calo-brand.tsx",
     "./tokens": "./src/tokens.ts"
   },
   "peerDependencies": {

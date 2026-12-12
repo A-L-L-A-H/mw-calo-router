@@ -1,12 +1,14 @@
 import type { MetadataRoute } from "next";
 import { PWA_THEME_COLORS } from "@/shared/constants/pwaThemeColors";
+import { getRootLayoutSettings } from "@/lib/db/rootLayoutSettings";
 
-export default function manifest(): MetadataRoute.Manifest {
+export default async function manifest(): Promise<MetadataRoute.Manifest> {
+  const { instanceName } = await getRootLayoutSettings();
+
   return {
-    name: "OmniRoute AI Gateway",
-    short_name: "OmniRoute",
-    description:
-      "OmniRoute is an AI gateway for multi-provider LLMs. One endpoint for all your AI providers.",
+    name: `${instanceName} AI Gateway`,
+    short_name: instanceName,
+    description: `${instanceName} is an AI gateway for multi-provider LLMs. One endpoint for all your AI providers.`,
     start_url: "/dashboard",
     scope: "/",
     display: "standalone",
@@ -51,7 +53,7 @@ export default function manifest(): MetadataRoute.Manifest {
         sizes: "1280x720",
         type: "image/png",
         form_factor: "wide",
-        label: "OmniRoute Dashboard",
+        label: `${instanceName} Dashboard`,
       },
     ],
   };

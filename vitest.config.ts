@@ -76,7 +76,7 @@ export default defineConfig({
         __dirname,
         "./packages/ui-kit/src/ci-tokens.css"
       ),
-      "@omniroute/ui-kit/brand": path.resolve(__dirname, "./packages/ui-kit/src/keak-brand.tsx"),
+      "@omniroute/ui-kit/brand": path.resolve(__dirname, "./packages/ui-kit/src/calo-brand.tsx"),
       "@omniroute/ui-kit": path.resolve(__dirname, "./packages/ui-kit/src"),
     },
   },
