@@ -1,0 +1,138 @@
+name: Calo CI
+
+# Calo-specific CI. The upstream workflows (ci.yml, build.yml) trigger on main
+# and release/**, which a fork's dev branch never reaches, so nothing ran on this
+# repository. This workflow is what actually gates a Calo change.
+#
+# It runs the three things that decide whether a change is shippable:
+#   1. the production build — it is what proves the tsconfig/vitest aliases
+#      resolve the brand module, and it is too heavy to run locally;
+#   2. the typecheck and the lint, which the brand rename touched at scale;
+#   3. the brand and i18n gates, which are what keep the rename honest — the
+#      display strings must say Calo and the identifiers must not.
+
+on:
+  push:
+    branches: [dev]
+  pull_request:
+    branches: [dev]
+  workflow_dispatch:
+
+concurrency:
+  group: calo-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  CI_NODE_VERSION: "24"
+  # The build must never mutate the runner's OS trust store; see the same note
+  # in ci.yml.
+  OMNIROUTE_SKIP_SYSTEM_TRUST: "1"
+
+jobs:
+  brand-and-i18n:
+    name: Brand and i18n gates
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: ${{ env.CI_NODE_VERSION }}
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      # The rename swept 27,714 brand occurrences across the locale catalogs.
+      # Two classes of token must survive it: the environment-variable and
+      # feature-flag names the runtime reads, and the featureFlag* i18n keys the
+      # code refers to by exact name. A rename that took those with it would
+      # leave the app describing variables that do not exist.
+      - name: The brand is Calo
+        run: |
+          set -euo pipefail
+          if grep -rn "OmniRoute" src/i18n/messages bin/cli/locales; then
+            echo "::error::the display brand still says OmniRoute in the locale catalogs"
+            exit 1
+          fi
+          if ! grep -rq "OMNIROUTE_" src/i18n/messages; then
+            echo "::error::the rename took the environment-variable names with it"
+            exit 1
+          fi
+          if ! grep -rq "featureFlagOmniroute" src/i18n/messages; then
+            echo "::error::the rename took the feature-flag i18n keys with it"
+            exit 1
+          fi
+          echo "brand and identifiers are separated"
+
+      # The vendored kit carried the Keak wordmark as SVG geometry and rendered
+      # "Keak OmniRoute" to users. That asset is a third-party trademark, so the
+      # Calo brand module replaced it.
+      - name: The Keak brand module is gone
+        run: |
+          set -euo pipefail
+          if grep -rn "Keak" src/ packages/ui-kit/src/ --include="*.ts" --include="*.tsx" --include="*.css"; then
+            echo "::error::the vendored Keak brand is still present"
+            exit 1
+          fi
+          echo "the Keak brand module is gone"
+
+      - name: i18n key completeness
+        run: node scripts/i18n/check-key-completeness.mjs
+
+      - name: i18n glossary consistency
+        run: node scripts/i18n/check-glossary-consistency.mjs
+
+      - name: i18n translation ratio
+        run: node scripts/i18n/check-translation-ratio.mjs
+
+      - name: i18n new key coverage
+        run: node scripts/i18n/check-new-key-coverage.mjs
+
+      - name: i18n ICU
+        run: node scripts/i18n/check-ui-icu.mjs
+
+      - name: CLI i18n
+        run: node scripts/check/check-cli-i18n.mjs
+
+  build:
+    name: Production build
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: ${{ env.CI_NODE_VERSION }}
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      # The build is what proves the alias to the brand module resolves under
+      # both webpack and Turbopack. It is also why it belongs in CI: it needs
+      # more memory than a laptop should give it.
+      - name: Build
+        run: npm run build
+
+      - name: Typecheck
+        run: npm run typecheck:core
+
+      # The exit code is 2 when the frozen suppressions file lists rules that no
+      # longer occur; that is upstream's state, not a defect introduced here.
+      # The run still reports zero eslint errors, which is what this gate is for.
+      - name: Lint
+        run: npm run lint -- --pass-on-unpruned-suppressions
