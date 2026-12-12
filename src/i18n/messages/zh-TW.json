@@ -1219,20 +1219,20 @@
     "pageSummary": "{pageCount}的{page}頁面"
   },
   "disabled": "已停用",
-  "featureFlagCaloEmergencyFallbackDescription": "將預算耗盡的請求路由到緊急免費備用提供者/模型。",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "將預算耗盡的請求路由到緊急免費備用提供者/模型。",
   "featureFlagArenaEloSyncEnabledDescription": "啟用定期 Arena AI 排行榜 ELO 同步，用於模型智慧排名。",
   "featureFlagUniversalContextHandoffEnabledDescription": "當組合路由切換模型時，產生並注入對話摘要。停用後，模型切換將各自獨立處理，並防止所有現有及未來的組合發出背景交接請求。",
   "featureFlagReasoningReplayEnabledDescription": "在多輪對話中快取並重播模型推理。停用以停止儲存與重新注入推理。",
   "featureFlagExposeCcDiscoveryAliasesDescription": "在 /v1/models 上廣告 claude/&lt;provider&gt;/&lt;model&gt; 鏡像 ID，以便 Claude Code 閘道模型發現列出非 Claude 模型。警告：當全域啟用時，會為所有客戶端重複目錄條目。",
   "featureFlagNoThinkingAliasEnabledDescription": "no-think/&lt;provider&gt;/&lt;model&gt; 閘道別名的主開關。開啟（預設）：/v1/models 會為每個符合資格且支援思考的 Claude 模型提供不思考變體，而請求中傳送的 no-think/ ID 會解析回實際模型並抑制推理。關閉：不會提供任何變體，且 no-think/ ID 會像其他未知模型 ID 一樣處理。開啟此選項時，每個模型的 ModelSpec.noThinkingAlias 選擇加入／退出設定仍然適用。",
-  "featureFlagChatVirtualLanesEnabledDescription": "為提供者調度啟用按租戶的自適應虛擬准入通道（#9654）：一個租戶的突發流量不再導致另一個租戶收到 503。CALO_CHAT_VIRTUAL_LANES 環境變數優先於此儀表板設定；變更在伺服器重新啟動後生效。",
+  "featureFlagChatVirtualLanesEnabledDescription": "為提供者調度啟用按租戶的自適應虛擬准入通道（#9654）：一個租戶的突發流量不再導致另一個租戶收到 503。OMNIROUTE_CHAT_VIRTUAL_LANES 環境變數優先於此儀表板設定；變更在伺服器重新啟動後生效。",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "儀表板提供者頁面：僅根據提供者明確認可的訊號顯示「免費」徽章——不再對沒有文件說明免費方案的已註冊提供者使用顯示名稱啟發法、非布林值免費欄位及 :free 後綴。關閉時會沿用過往的徽章規則。",
   "featureFlagProxySkipRecentlyFailedDescription": "Proxy 集區以及 opencode 的每帳戶輪替機制，會在每個處理程序的一段期間內，停止再次使用剛失敗的 Proxy（TCP 探測遭拒，或透過該 Proxy 收到 429）。每次重複失敗時，這段期間都會加倍，直到達到上限。不會寫入任何 Proxy 狀態；即使所有候選項目都被暫時擱置，選擇結果仍維持不變。預設開啟；設為 `false` 可恢復一般選擇。",
   "featureFlagProxyPoolSharedEgressOrderDescription": "對於依 egress 位址分配配額的提供者，將與最近被拒絕成員共用已觀測 egress 位址的 pool 成員排在健康成員之後。僅調整順序，絕不排除。需要 PROXY_SKIP_RECENTLY_FAILED，它會產生本功能讀取的拒絕訊號。預設關閉：選擇順序與一般輪替完全相同。",
   "featureFlagProxyPoolEgressObservationDescription": "在儀表板的 Proxy 集區下方，顯示過去 24 小時內觀察到多少個出口 IP 為其成員提供服務、使用這些 IP 的連線數，以及單一 IP 後方觀察到的最高數量。唯讀，根據 Proxy 記錄計算，絕不會用於路由。預設關閉：集區編輯器維持不變，觀察路由會回傳 null。",
   "featureFlagProxyOperatorEgressDescription": "接受每個池成員的運營商推送的已過期觀察地址，並與日誌讀取合併以供顯示和池順序。預設關閉：推送路由回應 404，池讀取行為與之前完全相同。",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "在 Proxy 健康狀態掃描中，讓遭目標拒絕的探測（401/403/429：Proxy 已轉送，但目的地拒絕此出口 IP）能像已提供服務的探測一樣，重設 Proxy 的連續失敗次數。預設關閉：拒絕仍視為中性，並保留目前的連續失敗次數。無論此設定為何，5xx 仍視為無法判定，而且拒絕絕不會移除、停用或重新啟用 Proxy。",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "允許自動清理程序刪除早於 CALO_BATCH_RETENTION_DAYS 且處於最終狀態（已完成／失敗／已取消／已過期）的 Batch API 作業及其逐行檢查點，並清除已超過各自 expires_at 的上傳檔案 BLOB 內容。預設關閉：在操作員選擇啟用前，所有現有安裝都會完全比照以往保留這些資料。無論是否啟用，操作員觸發的 DELETE /api/v1/batches/delete-completed 路由都不受影響——它是獨立且無條件的公開 API 合約。",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "允許自動清理程序刪除早於 OMNIROUTE_BATCH_RETENTION_DAYS 且處於最終狀態（已完成／失敗／已取消／已過期）的 Batch API 作業及其逐行檢查點，並清除已超過各自 expires_at 的上傳檔案 BLOB 內容。預設關閉：在操作員選擇啟用前，所有現有安裝都會完全比照以往保留這些資料。無論是否啟用，操作員觸發的 DELETE /api/v1/batches/delete-completed 路由都不受影響——它是獨立且無條件的公開 API 合約。",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "使用 OAuth bearer token，從 https://api.x.ai/v1/models 擷取 xai-oauth 連線的即時 xAI 模型目錄，而非固定不變的靜態種子。預設關閉：xai-oauth 會繼續提供未變更的靜態種子。發生任何解析錯誤時，探索功能會回退至該種子。",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "伺服器開始接受請求後再執行啟動時的資料庫完整性／健康狀況檢查，而非在檢查完成前阻擋啟動程序。預設關閉：啟動程序會像此變更前一樣等待檢查完成，因此損壞的資料庫仍會在處理第一個請求前被偵測到。",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "完善 /v1/models 上的 claude/ 探索與 functional-gateway 鏡像功能。預設關閉：兩種鏡像處理方式的行為都與先前完全相同。開啟時：claude/ 探索鏡像也會涵蓋列出的推理強度變體（-low/-medium/-high/-xhigh），略過請求路徑無法具現化的內建 auto/* ID，並略過已列出的別名；functional-gateway 鏡像會略過組合與 Calo 合成的 ID（claude/、no-think/），從 owned_by 取得擁有者，絕不將擁有者本身用作其閘道，並略過 blockedProviders 中已停用的閘道，以及不在閘道權威即時目錄中的模型。",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "根據已安裝 Codex 內建的模型目錄寫入 ~/.codex/omniroute-models.json（每個模型約 60 KB）。升級 Codex 後請重新套用。",
     "codexCatalogWarning": "未更新 Codex 的 /model 選擇器：Calo 無法讀取已安裝 Codex 的模型目錄。",
     "codexDesktopRegister": "新增到Codex桌面",
-    "codexDesktopHint": "在Codex桌面環境中設定CALO_API_KEY 。新增提供者會保留您目前的提供者和聊天記錄。",
+    "codexDesktopHint": "在Codex桌面環境中設定OMNIROUTE_API_KEY 。新增提供者會保留您目前的提供者和聊天記錄。",
     "codexDesktopRegistered": "重新啟動Codex Desktop，然後在模型提供者中選擇Calo並選擇一個模型。切換到聊天的原始提供者以恢復聊天。",
     "codexContextWindow": "上下文視窗",
     "codexContextWindowDefault": "型號預設",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "超時（毫秒）",
     "decisionMinConfidenceLabel": "最低置信度",
     "decisionComboModelHint": "此決策使用您的提供者模型之一 (provider/model) 在Calo流程中運行。不接受路由組的名稱。",
-    "decisionCredentialHint": "如果API密鑰允許該連接，則密鑰取自此ID標識的儲存連接，或取自CALO_DECISION_API_KEY環境變數。路由組不儲存密鑰。",
+    "decisionCredentialHint": "如果API密鑰允許該連接，則密鑰取自此ID標識的儲存連接，或取自OMNIROUTE_DECISION_API_KEY環境變數。路由組不儲存密鑰。",
     "decisionDescriptionsLabel": "型號說明",
     "decisionDescriptionsHint": "告訴決策引擎每個模型的優點是什麼。將行留空以使用欄位中顯示的產生的範例文字。",
     "decisionRemoveDescription": "消除",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "沒有符合的訂閱",
         "CORE_CONFIG_NOT_GENERATED": "未產生本機核心設定；已採用的檔案維持不變。請檢查路徑後重新整理。",
         "CORE_CONFIG_NOT_APPLIED": "產生的核心設定無法取代已採用的檔案；因此保留了其旁的副本。",
-        "CORE_RELOAD_UNDECLARED": "未為被取代的核心設定宣告重新載入管道。請宣告其中一種：相容核心上的控制 URL、以 JSON 引數陣列提供的 CALO_PROXY_CORE_RELOAD_COMMAND 變數，或為外部觀察者設定值 external。",
+        "CORE_RELOAD_UNDECLARED": "未為被取代的核心設定宣告重新載入管道。請宣告其中一種：相容核心上的控制 URL、以 JSON 引數陣列提供的 OMNIROUTE_PROXY_CORE_RELOAD_COMMAND 變數，或為外部觀察者設定值 external。",
         "CORE_RELOAD_FAILED": "代理核心重新載入失敗；新的設定檔會保留在原處。請檢查重新載入指令後重新整理。",
         "CORE_CONFIG_ENTRIES_SKIPPED": "產生期間略過了部分項目。請參閱伺服器日誌。"
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "如果無法使用驗證器,每組復原碼可登入一次。之後不會再次顯示。",
     "mfaBackupCodesRemaining": "剩餘復原碼:{count}",
     "mfaDisableDesc": "輸入您的密碼與目前的驗證碼(或復原碼)以關閉雙重驗證。",
-    "mfaRecoveryHint": "裝置遺失時的復原:以 CALO_DISABLE_MFA=true 啟動伺服器,並直接在主機本機上登入。",
-    "mfaRecoverySwitchActive": "已設定 CALO_DISABLE_MFA:從此主機登入會略過第二重驗證。恢復存取後請取消此設定。",
+    "mfaRecoveryHint": "裝置遺失時的復原:以 OMNIROUTE_DISABLE_MFA=true 啟動伺服器,並直接在主機本機上登入。",
+    "mfaRecoverySwitchActive": "已設定 OMNIROUTE_DISABLE_MFA:從此主機登入會略過第二重驗證。恢復存取後請取消此設定。",
     "piiMasking": {
       "title": "個人資料遮蔽",
       "description": "選擇要遮蔽的個人資料類型，並新增你自己的模式。在你開啟下方顯示的功能旗標之前，遮蔽會保持關閉。",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "主動截斷長工具結果",
-        "description": "在輕量壓縮期間截斷過長的工具結果。截斷上限由「最大工具結果長度」欄位決定；該欄位未設定時使用 CALO_LITE_MAX_TOOL_LENGTH。當上下文超過模型預算時，緊急溢出保護仍可能修剪內容。"
+        "description": "在輕量壓縮期間截斷過長的工具結果。截斷上限由「最大工具結果長度」欄位決定；該欄位未設定時使用 OMNIROUTE_LITE_MAX_TOOL_LENGTH。當上下文超過模型預算時，緊急溢出保護仍可能修剪內容。"
       },
       "maxToolLength": {
         "label": "最大工具結果長度",
-        "description": "主動截斷工具結果的字元上限。預設 2000。該欄位未設定時可用 CALO_LITE_MAX_TOOL_LENGTH 覆寫。"
+        "description": "主動截斷工具結果的字元上限。預設 2000。該欄位未設定時可用 OMNIROUTE_LITE_MAX_TOOL_LENGTH 覆寫。"
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "當連線未指定代理時，自動選取第一個可用的註冊表代理。預設為關閉，因為否則一個註冊表代理會成為所有流量的全域備援（#3332）。"
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "當代理可達性檢查失敗時，允許 OAuth 和提供者驗證流程繞過固定代理。預設為關閉，因為這可能變更帳戶的出口 IP。"
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "停用 MITM 代理的 TLS 憑證驗證。"
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "允許指向私有或內部網路的提供者 URL。"
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "允許 localhost、LAN 和私有 IP 範圍的提供者。這是本機 OpenAI 相容模型所需的設定，且預設為啟用。雲端中繼資料端點（如 169.254.169.254）仍維持封鎖。"
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "在將 Responses API 穿透串流轉發至用戶端之前，移除內部註解階段的輸出項目。停用此旗標以接收原始上游註解。"
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "強制執行 MCP 工具存取的作用域限制。"
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "壓縮 MCP 工具描述以減少 token 用量。"
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "在執行時期啟用背景任務處理。"
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "停用所有背景服務，包括配額重新整理和同步。"
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "信任專案層級的 RTK 篩選器而不進行驗證。"
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "在匯入時於回送埠 20132 啟動即時儀表板 WebSocket 伺服器。將旗標設為 0 或 false 以停用。LAN 暴露還需要 LIVE_WS_HOST=0.0.0.0 和 LIVE_WS_ALLOWED_ORIGINS。"
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "允許 Codex 透過 WebSocket 使用 Responses。停用時，Codex 會回退至 HTTP Responses。"
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "將預算耗盡的請求路由至緊急免費備用提供者和模型。"
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "自動同步定價資料。PRICING_SYNC_ENABLED 環境變數也必須為 true。"
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "在提供者-模型同步後，從即時目錄重新產生 ~/.codex/*.config.toml 設定檔。這絕不會更改作用中或預設的 Codex 配置，且預設為關閉。"
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "在提供者-模型同步後，從即時目錄重新產生 ~/.claude/profiles/'<name>'/settings.json 設定檔。這絕不會更改作用中或預設的 Claude 配置，且預設為關閉。"
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "停用本機執行個體的健康檢查端點。"
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "停用權杖驗證的健康檢查。"
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "記錄帳戶 ID 日誌",
         "description": "在 AUTH 日誌行中包含帳戶字首（例如 \"Using '<provider>' account: abc12345...\"）。預設關閉，使帳戶識別符號在共享/多租戶程序日誌中被隱藏。與除錯模式相互獨立；開關除錯模式不會顯示此項。"
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "OIDC 啟用時禁用密碼登入",
         "description": "啟用 OIDC 後禁用密碼登入，使用者只能透過 OIDC 單點登入認證。關閉（預設）時密碼登入和 OIDC 均可用。"
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen 出口 IP 鎖定",
-        "description": "把 OpenCode Zen（opencode-zen）加入預設出口 IP 鎖定家族，一個 Zen 連線上的 429 會同時冷卻共享其出口 IP 的所有兄弟 Zen 連線。預設關閉：Zen 按 key 隔離，各連線各自冷卻，與之前一致。顯式的 CALO_EGRESS_IP_LOCK_PROVIDERS 值始終優先於此標誌。"
+        "description": "把 OpenCode Zen（opencode-zen）加入預設出口 IP 鎖定家族，一個 Zen 連線上的 429 會同時冷卻共享其出口 IP 的所有兄弟 Zen 連線。預設關閉：Zen 按 key 隔離，各連線各自冷卻，與之前一致。顯式的 OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS 值始終優先於此標誌。"
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode 全文錯誤規則",
@@ -15702,7 +15702,7 @@
         "label": "推理重放",
         "description": "在多輪對話間快取並重放模型推理。關閉則停止儲存和重新注入推理內容。"
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex App-Server 傳輸",
         "description": "允許 Codex 使用本地 app-server WebSocket JSON-RPC 傳輸（codexTransport=app-server）。關閉時，選擇了 app-server 的連線回退到 Codex 的其他傳輸。"
       },
@@ -15714,13 +15714,13 @@
         "label": "無思考模類型名",
         "description": "no-think/'<provider>'/'<model>' 閘道器別名的總開關。開（預設）：/v1/models 為每個合格的帶思考能力 Claude 模型公佈一個無思考變體，請求中的 no-think/ id 解析回真實模型並抑制推理。關：不公佈變體，no-think/ id 按未知模型 id 處理。此開關開啟時，每個模型 ModelSpec.noThinkingAlias 的單獨選擇仍然有效。"
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "禁用思考檔位變體",
         "description": "禁止在 /v1/models 目錄中生成思考檔位變體（如 -low、-medium、-high）。"
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "自適應虛擬准入通道",
-        "description": "為提供者派發啟用按租戶自適應的虛擬准入通道（#9654）：一個租戶的突發不再把另一個租戶打到 503。CALO_CHAT_VIRTUAL_LANES 環境變數優先於此儀表盤開關；變更在伺服器重啟後生效。"
+        "description": "為提供者派發啟用按租戶自適應的虛擬准入通道（#9654）：一個租戶的突發不再把另一個租戶打到 503。OMNIROUTE_CHAT_VIRTUAL_LANES 環境變數優先於此儀表盤開關；變更在伺服器重啟後生效。"
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "功能閘道器映象",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Batch 與檔案自動清理",
-        "description": "讓自動清理掃描刪除早於 CALO_BATCH_RETENTION_DAYS 的終態（已完成/失敗/取消/過期）Batch API 作業及其逐行檢查點，並清除超過各自 expires_at 的上傳檔案 BLOB 內容。預設關閉：在運維開啟前，每個現有部署完全保持這些資料不變。運維觸發的 DELETE /api/v1/batches/delete-completed 路由兩種情況下都不受影響——它是獨立、無條件的公開 API 契約。"
+        "description": "讓自動清理掃描刪除早於 OMNIROUTE_BATCH_RETENTION_DAYS 的終態（已完成/失敗/取消/過期）Batch API 作業及其逐行檢查點，並清除超過各自 expires_at 的上傳檔案 BLOB 內容。預設關閉：在運維開啟前，每個現有部署完全保持這些資料不變。運維觸發的 DELETE /api/v1/batches/delete-completed 路由兩種情況下都不受影響——它是獨立、無條件的公開 API 契約。"
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravity 帳戶租用",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth 摘要式思考",
-        "description": "讓請求可讀思考（thinking.display \"summarized\"）的 Claude OAuth 請求去掉 redact-thinking-2026-02-12 這個 Anthropic beta——否則 Anthropic 會返回空的、僅含簽名的思考塊。預設關閉：該 beta 是 Claude Code OAuth 線上指紋的一部分，OAuth 請求保持原樣。API key 的 Claude 請求無此標誌已支援摘要式思考；CALO_REDACT_THINKING=false 也只在此標誌開啟時作用於 OAuth。"
+        "description": "讓請求可讀思考（thinking.display \"summarized\"）的 Claude OAuth 請求去掉 redact-thinking-2026-02-12 這個 Anthropic beta——否則 Anthropic 會返回空的、僅含簽名的思考塊。預設關閉：該 beta 是 Claude Code OAuth 線上指紋的一部分，OAuth 請求保持原樣。API key 的 Claude 請求無此標誌已支援摘要式思考；OMNIROUTE_REDACT_THINKING=false 也只在此標誌開啟時作用於 OAuth。"
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro 工具呼叫修復",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "提供者不支援結構化輸出",
     "contextWindowMismatch": "請求超出提供者上下文窗口"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "停用在 /v1/models 目錄中產生思考層級變體（例如 -low、-medium、-high）。",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "停用在 /v1/models 目錄中產生思考層級變體（例如 -low、-medium、-high）。",
   "featureFlagAgentSessionMessagesEnabledDescription": "捕捉編碼代理會話的簡化對話輪次（使用者提示、助理回應、呼叫的工具），並透過GET /v1/me/sessions/{id}/messages 將它們公開給會話擁有者。預設為關閉：除非啟用此標誌，否則不會捕捉轉彎。從未捕獲noLog API密鑰。",
   "featureFlagStreamLengthContinuationEnabledDescription": "當已交付文本的單選聊天完成流以上游 finish_reason 長度結束時，按住該終端並向同一提供者連接發出ONE額外請求，並預先填充交付的文本，以便可以繼續回答。額外請求是有限的：最多 2048 個額外輸出令牌、30 秒和 64 KiB的保留幀。客戶端仍然收到一個終端和一個 [DONE]，並且它收到的使用量將兩次執行相加（額外的一次再次花費完整提示）。客戶端本身設定的限制（max_tokens、max_completion_tokens、max_output_tokens）永遠不會擴展：當它被消耗時，或者其剩餘部分未知時，沒有額外的請求。工具呼叫、拒絕、多種選擇、音訊或連結會話的輪流永遠不會繼續。如果擴展失敗、停止或不回顯所傳遞文字的結尾，則原始長度終端將保持不變。預設為關閉：關閉標誌後，流幀逐字節保持不變，並且不會發出額外請求。",
   "featureFlagComboReasoningHoldbackEnabledDescription": "讓順序組合保留流聊天完成目標的推理，直到其第一個答案標記到達，而不是在推理開始時提交流。只有在自己的配置中選擇使用`retainReasoningBeforeAnswer: true`的組合才會受到影響；全域組合預設值永遠不會授予它。持有時，最多保留 64 個KiB ，並且目標剩餘的第一輸出預算仍然適用。如果目標在推理過程中被切斷或超時，則組合將移動到下一個目標。只有當目標的提供者列在組合的`reasoningCheckpointProviders`中時，保留的推理文本才會轉發到該目標，並在前導系統訊息中引用為不可信資料；否則下一個目標將收到原始請求。簽名、加密或隱藏的推理永遠不會被轉發。沒有工具、工具歷史記錄或僅限綁定會話的單選請求。預設為關閉：關閉標誌或不選擇組合時，推理會在到達時立即到達客戶端。",

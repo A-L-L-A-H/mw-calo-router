@@ -1219,20 +1219,20 @@
     "pageSummary": "{pageCount} oldal {page}"
   },
   "disabled": "Letiltva",
-  "featureFlagCaloEmergencyFallbackDescription": "A keretet kimerítő kérések átirányítása a vészhelyzeti ingyenes tartalék szolgáltatóhoz/modellhez.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "A keretet kimerítő kérések átirányítása a vészhelyzeti ingyenes tartalék szolgáltatóhoz/modellhez.",
   "featureFlagArenaEloSyncEnabledDescription": "Rendszeres Arena AI ranglista ELO szinkronizáció engedélyezése a modellintelligencia rangsorokhoz.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Beszélgetés-összefoglalók létrehozása és beillesztése, amikor a kombinált útválasztás modellt vált. Tiltsa le, ha a modellváltásokat egymástól függetlenül szeretné kezelni, és meg szeretné akadályozni a háttérben futó átadási kéréseket minden meglévő és jövőbeli kombinációnál.",
   "featureFlagReasoningReplayEnabledDescription": "Gyorsítótárazza és játssza le a modell indoklását a többfordulós beszélgetésekben. Tiltsa le a tárolás és az indoklás újbóli beillesztésének leállításához.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Hirdesse a claude/&lt;provider&gt;/&lt;model&gt; tükör azonosítókat a /v1/models-on, hogy a Claude Code átjáró modell felfedezése nem Claude modelleket is listázzon. Figyelmeztetés: globális engedélyezés esetén megduplázza a katalógus bejegyzéseket minden kliens számára.",
   "featureFlagNoThinkingAliasEnabledDescription": "A no-think/&lt;provider&gt;/&lt;model&gt; átjáróaliasok főkapcsolója. Bekapcsolva (alapértelmezett): a /v1/models minden jogosult, gondolkodásra képes Claude modellhez meghirdet egy gondolkodás nélküli változatot, és a kérésben küldött no-think/ azonosítót feloldja a valódi modellre, az érvelés letiltásával. Kikapcsolva: nem hirdet meg változatokat, és a no-think/ azonosítót ugyanúgy kezeli, mint bármely más ismeretlen modellazonosítót. Modellenként a ModelSpec.noThinkingAlias engedélyezési/letiltási beállítása bekapcsolt állapotban is érvényes.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Tegye lehetővé a bérlőnkénti adaptív virtuális beléptetősávokat a szolgáltatók felé történő továbbításhoz (#9654): az egyik bérlő kiugró terhelése már nem okoz 503-as hibát egy másiknál. Az CALO_CHAT_VIRTUAL_LANES környezeti változó felülírja ezt a vezérlőpult-beállítást; a változtatások a szerver újraindításakor lépnek életbe.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Tegye lehetővé a bérlőnkénti adaptív virtuális beléptetősávokat a szolgáltatók felé történő továbbításhoz (#9654): az egyik bérlő kiugró terhelése már nem okoz 503-as hibát egy másiknál. Az OMNIROUTE_CHAT_VIRTUAL_LANES környezeti változó felülírja ezt a vezérlőpult-beállítást; a változtatások a szerver újraindításakor lépnek életbe.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Irányítópult szolgáltatói oldalai: az Ingyenes jelvény csak a szolgáltató által támogatott jelzések alapján jelenjen meg — figyelmen kívül hagyja a megjelenítési néven alapuló heurisztikát, a nem logikai típusú ingyenességi mezőket és a dokumentált ingyenes szinttel nem rendelkező regisztrált szolgáltatók :free utótagjait. Kikapcsolt állapotban a korábbi jelvényszabály marad érvényben.",
   "featureFlagProxySkipRecentlyFailedDescription": "A proxykészletek és az opencode fiókonkénti rotációja egy folyamatonként meghatározott időszakig nem választja újra az éppen meghibásodott proxyt (elutasított TCP-próba vagy rajta keresztül kapott 429-es válasz); ez az időszak minden ismétlődéskor megduplázódik egy felső korlátig. A proxy állapota nem kerül rögzítésre; ha minden jelölt félre van téve, a választás változatlan marad. Alapértelmezés szerint bekapcsolva; a `false` visszaállítja az egyszerű kiválasztást.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Azoknál a szolgáltatóknál, amelyek kvótája kimenő (egress) cím szerint oszlik meg, a pool azon tagját, amely egy nemrég elutasított tag megfigyelt egress címén osztozik, közvetlenül az egészséges tagok alá sorolja. Csak sorrend, soha nem zár ki. Szükséges hozzá a PROXY_SKIP_RECENTLY_FAILED, amely az általa olvasott elutasítási jelet előállítja. Alapértelmezetten ki: a kiválasztási sorrend pontosan az egyszerű rotáció.",
   "featureFlagProxyPoolEgressObservationDescription": "A vezérlőpulton jelenjen meg egy proxykészlet alatt, hogy az elmúlt 24 órában hány megfigyelt kimenő IP-cím szolgálta ki a tagjait, hány kapcsolat használta ezeket, és legfeljebb hány kapcsolat volt megfigyelhető egyetlen IP-cím mögött. Csak olvasható, a proxynaplóból számított adat, amelyet a rendszer soha nem használ útválasztásra. Alapértelmezés szerint kikapcsolva: a készletszerkesztő változatlan, a megfigyelési útvonal pedig null értékkel válaszol.",
   "featureFlagProxyOperatorEgressDescription": "Operátor által beküldött dátumozott megfigyelt címek elfogadása pool-tagonként, és összevonásuk a naplóolvasással a megjelenítéshez és a pool-sorrendhez. Alapértelmezés szerint kikapcsolva: a push-útvonal 404-gyel válaszol, és a pool-olvasások pontosan úgy viselkednek, mint korábban.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "A proxyk állapotellenőrzése során a cél által elutasított próba (401/403/429: a proxy továbbította a kérést, a cél pedig elutasította ezt a kimenő IP-címet) a kiszolgált próbához hasonlóan nullázza a proxy egymást követő hibáinak számlálóját. Alapértelmezés szerint kikapcsolva: az elutasítás semleges marad, és nem változtatja meg a sorozatot. Az 5xx válasz mindkét esetben eldönthetetlen marad, és egy elutasítás soha nem távolít el, nem tilt le és nem aktivál újra proxyt.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Az automatikus tisztítás törölje az CALO_BATCH_RETENTION_DAYS napnál régebbi, végleges állapotú (befejezett/sikertelen/megszakított/lejárt) Batch API-feladatokat a soronkénti ellenőrzőpontjaikkal együtt, valamint törölje a saját expires_at időpontjukon túli feltöltött fájlok BLOB-tartalmát. Alapértelmezés szerint kikapcsolva: minden meglévő telepítés pontosan ugyanúgy őrzi meg ezeket az adatokat, amíg egy üzemeltető be nem kapcsolja ezt a funkciót. Az üzemeltető által indított DELETE /api/v1/batches/delete-completed útvonal egyik esetben sem változik – ez egy különálló, feltétel nélküli nyilvános API-szerződés.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Az automatikus tisztítás törölje az OMNIROUTE_BATCH_RETENTION_DAYS napnál régebbi, végleges állapotú (befejezett/sikertelen/megszakított/lejárt) Batch API-feladatokat a soronkénti ellenőrzőpontjaikkal együtt, valamint törölje a saját expires_at időpontjukon túli feltöltött fájlok BLOB-tartalmát. Alapértelmezés szerint kikapcsolva: minden meglévő telepítés pontosan ugyanúgy őrzi meg ezeket az adatokat, amíg egy üzemeltető be nem kapcsolja ezt a funkciót. Az üzemeltető által indított DELETE /api/v1/batches/delete-completed útvonal egyik esetben sem változik – ez egy különálló, feltétel nélküli nyilvános API-szerződés.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Az xai-oauth kapcsolatokhoz az élő xAI-modellkatalógus lekérése a https://api.x.ai/v1/models címről az OAuth bearer token használatával, a rögzített statikus alapadatok helyett. Alapértelmezés szerint kikapcsolva: az xai-oauth továbbra is változatlanul a statikus alapadatokat szolgáltatja. Bármilyen feloldási hiba esetén a felderítés visszaáll az alapadatokra.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Az indításkori adatbázis-integritási és állapotellenőrzés futtatása azután, hogy a kiszolgáló elkezdte fogadni a kéréseket, ahelyett, hogy az indítást az ellenőrzés befejezéséig blokkolná. Alapértelmezés szerint kikapcsolva: az indítás pontosan úgy vár az ellenőrzésre, mint e módosítás előtt, így a sérült adatbázist továbbra is az első kérés kiszolgálása előtt észleli a rendszer.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "A claude/ felderítés és a functional-gateway tükrözéseinek finomítása a /v1/models végponton. Alapértelmezés szerint kikapcsolva: mindkét tükrözési menet pontosan ugyanúgy működik, mint korábban. Bekapcsolva: a claude/ felderítési tükrözései a felsorolt reasoning-effort változatokra (-low/-medium/-high/-xhigh) is kiterjednek, kihagyják a beépített auto/* azonosítókat, amelyeket a kérési útvonal nem tud létrehozni, valamint a már felsorolt aliasokat; a functional-gateway tükrözései kihagyják a kombinációkat és az Calo által szintetizált azonosítókat (claude/, no-think/), a tulajdonost az owned_by mezőből veszik, soha nem használják magát a tulajdonost saját átjárójaként, továbbá kihagyják a blockedProviders mezőben letiltott átjárókat és azokat a modelleket, amelyek nem szerepelnek az adott átjáró mérvadó élő katalógusában.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Megírja a(z) ~/.codex/omniroute-models.json fájlt a telepített Codex saját modellkatalógusából (modellenként kb. 60 KB). A Codex frissítése után alkalmazza újra.",
     "codexCatalogWarning": "A Codex /model választója nem frissült: az Calo nem tudta beolvasni a telepített Codex modellkatalógusát.",
     "codexDesktopRegister": "Hozzáadás Codex Desktophoz",
-    "codexDesktopHint": "Állítsa be CALO_API_KEY a Codex Desktop környezetben. A szolgáltató hozzáadása megőrzi jelenlegi szolgáltatóját és csevegési előzményeit.",
+    "codexDesktopHint": "Állítsa be OMNIROUTE_API_KEY a Codex Desktop környezetben. A szolgáltató hozzáadása megőrzi jelenlegi szolgáltatóját és csevegési előzményeit.",
     "codexDesktopRegistered": "Indítsa újra Codex Desktopot, majd válassza Calo lehetőséget a Model Providers menüben, és válasszon egy modellt. A csevegés folytatásához váltson a csevegés eredeti szolgáltatójára.",
     "codexContextWindow": "Kontextus ablak",
     "codexContextWindowDefault": "Modell alapértelmezett",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Időtúllépés (ms)",
     "decisionMinConfidenceLabel": "Minimális önbizalom",
     "decisionComboModelHint": "A döntés a Calo folyamatban fut az egyik szolgáltatói modell (provider/model) használatával. Az útválasztási csoportok neveit nem fogadjuk el.",
-    "decisionCredentialHint": "A kulcsot a ID által azonosított tárolt kapcsolatból veszik, ha ezt a kapcsolatot a API kulcs engedélyezi, vagy a CALO_DECISION_API_KEY környezeti változóból. Az útválasztási csoport nem tárol kulcsot.",
+    "decisionCredentialHint": "A kulcsot a ID által azonosított tárolt kapcsolatból veszik, ha ezt a kapcsolatot a API kulcs engedélyezi, vagy a OMNIROUTE_DECISION_API_KEY környezeti változóból. Az útválasztási csoport nem tárol kulcsot.",
     "decisionDescriptionsLabel": "Modelleírások",
     "decisionDescriptionsHint": "Mondja el a döntési motornak, hogy az egyes modellek mit csinálnak jól. Hagyjon üresen egy sort a mezőben látható generált példaszöveg használatához.",
     "decisionRemoveDescription": "Távolítsa el",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Nincs egyező előfizetés",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "A generált alapkonfiguráció nem tudta helyettesíteni az elfogadott fájlt; helyette a mellette lévő másolat maradt meg.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Néhány bejegyzés kimaradt a generálás során. Lásd a kiszolgáló naplóját."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Mindegyik kód egyszer jelentkezteti be, ha elveszíti a hozzáférést a hitelesítőhöz. Többé nem jelennek meg.",
     "mfaBackupCodesRemaining": "Hátralévő helyreállító kódok: {count}",
     "mfaDisableDesc": "A kétlépcsős azonosítás kikapcsolásához adja meg a jelszavát és egy aktuális kódot (vagy egy helyreállító kódot).",
-    "mfaRecoveryHint": "Elveszett eszköz helyreállítása: indítsa a szervert CALO_DISABLE_MFA=true beállítással, és jelentkezzen be magáról a gazdagépről.",
-    "mfaRecoverySwitchActive": "Az CALO_DISABLE_MFA be van állítva: az erről a gazdagépről történő bejelentkezések kihagyják a második lépést. Törölje, miután újra hozzáfér.",
+    "mfaRecoveryHint": "Elveszett eszköz helyreállítása: indítsa a szervert OMNIROUTE_DISABLE_MFA=true beállítással, és jelentkezzen be magáról a gazdagépről.",
+    "mfaRecoverySwitchActive": "Az OMNIROUTE_DISABLE_MFA be van állítva: az erről a gazdagépről történő bejelentkezések kihagyják a második lépést. Törölje, miután újra hozzáfér.",
     "piiMasking": {
       "title": "Személyes adatok maszkolása",
       "description": "Válassza ki, mely személyesadat-típusokat maszkolja a rendszer, és adjon hozzá saját mintákat. A maszkolás kikapcsolva marad, amíg be nem kapcsolja az alább látható funkciójelzőket.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Proaktívan vágja le a hosszú eszközeredményeket",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Ha nincs proxy rendelve egy kapcsolathoz, automatikusan az első működő regisztrációs proxyt választja ki. Alapértelmezés szerint ki van kapcsolva, mert különben egy regisztrációs proxy globális tartalékká válna az összes forgalom számára (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Az OAuth és a szolgáltató-ellenőrzési folyamatok számára a rögzített proxy megkerülésének engedélyezése, ha a proxy elérhetőségi ellenőrzése meghiúsul. Alapértelmezés szerint ki van kapcsolva, mert ez megváltoztathatja a fiók kimenő IP-címét."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "A TLS-tanúsítvány ellenőrzésének letiltása a MITM proxy esetében."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Privát vagy belső hálózatokra mutató szolgáltatói URL-ek engedélyezése."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Szolgáltatók engedélyezése a localhost, LAN és privát IP-tartományokban. Ez szükséges a helyi OpenAI-kompatibilis modellekhez, és alapértelmezés szerint engedélyezett. A felhő-metaadat végpontok, mint például a 169.254.169.254, továbbra is blokkolva maradnak."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "A belső kommentár-fázis kimeneti elemeinek eltávolítása a Responses API átmenő adatfolyamaiból, mielőtt továbbítaná azokat az ügyfeleknek. Tiltsa le ezt a jelzőt a nyers upstream kommentárok fogadásához."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Hatókör-korlátozások érvényesítése az MCP-eszközök eléréséhez."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Az MCP-eszközök leírásainak tömörítése a tokenhasználat csökkentése érdekében."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Háttérfeladatok feldolgozásának engedélyezése futásidőben."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Minden háttérszolgáltatás letiltása, beleértve a kvótafrissítést és a szinkronizálást is."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Projekt szintű RTK szűrők elfogadása ellenőrzés nélkül."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "A valós idejű irányítópult WebSocket szerverének elindítása importáláskor a 20132-es loopback porton. Állítsa a jelzőt 0-ra vagy false értékre a letiltásához. A LAN-on való közzétételhez a LIVE_WS_HOST=0.0.0.0 és a LIVE_WS_ALLOWED_ORIGINS beállítása is szükséges."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Annak engedélyezése, hogy a Codex a Responses szolgáltatást WebSocketen keresztül használja. Ha le van tiltva, a Codex visszatér a HTTP Responses használatára."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "A költségkeretet túllépő kérések átirányítása a vészhelyzeti ingyenes tartalék szolgáltatóhoz és modellhez."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Árazási adatok automatikus szinkronizálása. A PRICING_SYNC_ENABLED környezeti változónak is true értékűnek kell lennie."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "A szolgáltató-modell szinkronizálás után a ~/.codex/*.config.toml profilok újragenerálása az élő katalógusból. Ez soha nem változtatja meg az aktív vagy alapértelmezett Codex konfigurációt, és alapértelmezés szerint ki van kapcsolva."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "A szolgáltató-modell szinkronizálás után a ~/.claude/profiles/'<name>'/settings.json profilok újragenerálása az élő katalógusból. Ez soha nem változtatja meg az aktív vagy alapértelmezett Claude konfigurációt, és alapértelmezés szerint ki van kapcsolva."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "A helyi példány állapotellenőrző végpontjának letiltása."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "A token-érvényesítési állapotellenőrzés letiltása."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Fiókonkódok naplózása",
         "description": "Az AUTH-naplósorokba kerüljön be az előtagú fiókonkód (pl. \"'<provider>' fiók használata: abc12345...'). Alaphelyzetben kikapcsolva van, így a megosztott/több bérlős folyamatnaplóból a fiókonkódok elrejtett maradnak. Független a Hibakeresési módtól; a Hibakeresési mód bekapcsolása nem jeleníti meg ezt az opciót."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Jelszavas bejelentkezés letiltása OIDC esetén",
         "description": "Ha az OIDC engedélyezve van, letiltja a jelszavas bejelentkezést, így a felhasználók csak OIDC Single Sign-On használatával azonosíthatják magukat. Ha le van tiltva (alapértelmezett), a jelszavas bejelentkezés és az OIDC egyaránt elérhető."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen Egress-IP-zárolás",
-        "description": "Az OpenCode Zen (opencode-zen) hozzáadása az alapértelmezett egress-IP-zárolási családhoz, így az egyik Zen kapcsolaton érkező 429-es hiba minden olyan testvér Zen kapcsolatot is várakoztat, amely osztozik annak egress IP-címén. Alapértelmezés szerint kikapcsolva: a Zen kulcsalapú, és minden kapcsolat külön hűl le, pontosan úgy, mint korábban. A kifejezetten megadott CALO_EGRESS_IP_LOCK_PROVIDERS érték mindig felülbírálja ezt a jelzőt."
+        "description": "Az OpenCode Zen (opencode-zen) hozzáadása az alapértelmezett egress-IP-zárolási családhoz, így az egyik Zen kapcsolaton érkező 429-es hiba minden olyan testvér Zen kapcsolatot is várakoztat, amely osztozik annak egress IP-címén. Alapértelmezés szerint kikapcsolva: a Zen kulcsalapú, és minden kapcsolat külön hűl le, pontosan úgy, mint korábban. A kifejezetten megadott OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS érték mindig felülbírálja ezt a jelzőt."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode teljes szöveges hibaszabályok",
@@ -15702,7 +15702,7 @@
         "label": "Gondolatmenet újrajátszása",
         "description": "A modell gondolatmenetének gyorsítótárazása és újrajátszása többfordulós beszélgetések során. Kapcsolja ki a gondolatmenetek tárolásának és újbóli beillesztésének leállításához."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex App-Server transzport",
         "description": "Engedélyezi a Codex számára a helyi app-szerver WebSocket JSON-RPC transzport használatát (codexTransport=app-server). Kikapcsolt állapotban az app-szervert választó kapcsolatok visszaváltanak a Codex egyéb transzportjaira."
       },
@@ -15714,13 +15714,13 @@
         "label": "Gondolkodás-mentes modell álnevek",
         "description": "A no-think/'<provider>'/'<model>' kapukapui álnevek fő kapcsolója. Be (alapértelmezett): a /v1/models minden alkalmas, gondolkodásra képes Claude-modellhez gondolkodás-mentes variánst is hirdeti, és egy no-think/ azonosítóval beküldött kérés a valódi modellhez kerül át, a gondolkodás elnyomva. Ki: a variánsokat nem hirdetik meg, és egy no-think/ azonosító úgy lesz kezelve, mint bármely más ismeretlen modell azonosító. Amikor be van kapcsolva, a modellenkénti ModelSpec.noThinkingAlias bekapcsolás/kikapcsolás továbbra is érvényben marad."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Gondolkodási szintváltozatok letiltása",
         "description": "A gondolkodási szintváltozatok (pl. -low, -medium, -high) generálásának letiltása a /v1/models katalógusban."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Adaptív virtuális beléptetési sávok",
-        "description": "Bérlőnkénti adaptív virtuális beléptetési sávok engedélyezése a szolgáltatói továbbításhoz (#9654): az egyik bérlő forgalmi csúcsa többé nem okoz 503-as hibát egy másiknál. Az CALO_CHAT_VIRTUAL_LANES környezeti változó felülírja ezt az irányítópultos beállítást; a módosítások a szerver újraindításakor lépnek érvénybe."
+        "description": "Bérlőnkénti adaptív virtuális beléptetési sávok engedélyezése a szolgáltatói továbbításhoz (#9654): az egyik bérlő forgalmi csúcsa többé nem okoz 503-as hibát egy másiknál. Az OMNIROUTE_CHAT_VIRTUAL_LANES környezeti változó felülírja ezt az irányítópultos beállítást; a módosítások a szerver újraindításakor lépnek érvénybe."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Működési kapukapui tükrök",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Batch és fájl automatikus tisztítás",
-        "description": "Engedélyezi az automatikus karbantartási folyamatnak, hogy törölje az CALO_BATCH_RETENTION_DAYS értéknél régebbi végállapotú (completed/failed/cancelled/expired) Batch API feladatokat a soronkénti ellenőrzőpontjaikkal együtt, valamint kiürítse a feltöltött fájlok BLOB tartalmát a saját expires_at idejük lejárta után. Alapértelmezés szerint ki van kapcsolva: minden meglévő telepítés a korábbiaknak megfelelően megőrzi ezeket az adatokat, amíg egy operátor be nem kapcsolja ezt a funkciót. Az operátor által indított DELETE /api/v1/batches/delete-completed útvonalat ez sehogy sem érinti – az egy különálló, feltétel nélküli nyilvános API-szerződés."
+        "description": "Engedélyezi az automatikus karbantartási folyamatnak, hogy törölje az OMNIROUTE_BATCH_RETENTION_DAYS értéknél régebbi végállapotú (completed/failed/cancelled/expired) Batch API feladatokat a soronkénti ellenőrzőpontjaikkal együtt, valamint kiürítse a feltöltött fájlok BLOB tartalmát a saját expires_at idejük lejárta után. Alapértelmezés szerint ki van kapcsolva: minden meglévő telepítés a korábbiaknak megfelelően megőrzi ezeket az adatokat, amíg egy operátor be nem kapcsolja ezt a funkciót. Az operátor által indított DELETE /api/v1/batches/delete-completed útvonalat ez sehogy sem érinti – az egy különálló, feltétel nélküli nyilvános API-szerződés."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravity fiókbérlet",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth összegzett gondolkodás",
-        "description": "Engedélyezi, hogy az olvasható gondolkodást (thinking.display \"summarized\") kérő Claude OAuth kérések elhagyják a redact-thinking-2026-02-12 Anthropic bétát, ami egyébként arra késztetné az Anthropicot, hogy üres, csak aláírást tartalmazó gondolkodási blokkokat adjon vissza. Alapértelmezés szerint ki van kapcsolva: ez a béta része a Claude Code OAuth hálózati ujjlenyomatának, így az OAuth kérések változatlanul hagyják. Az API-kulcsos Claude kérések már ezen kapcsoló nélkül is támogatják az összegzett gondolkodást; az CALO_REDACT_THINKING=false beállítás is csak akkor jut el az OAuth-hoz, ha ez a kapcsoló be van kapcsolva."
+        "description": "Engedélyezi, hogy az olvasható gondolkodást (thinking.display \"summarized\") kérő Claude OAuth kérések elhagyják a redact-thinking-2026-02-12 Anthropic bétát, ami egyébként arra késztetné az Anthropicot, hogy üres, csak aláírást tartalmazó gondolkodási blokkokat adjon vissza. Alapértelmezés szerint ki van kapcsolva: ez a béta része a Claude Code OAuth hálózati ujjlenyomatának, így az OAuth kérések változatlanul hagyják. Az API-kulcsos Claude kérések már ezen kapcsoló nélkül is támogatják az összegzett gondolkodást; az OMNIROUTE_REDACT_THINKING=false beállítás is csak akkor jut el az OAuth-hoz, ha ez a kapcsoló be van kapcsolva."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro eszközhívás-javítás",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "A szolgáltató nem támogatja a strukturált kimenetet",
     "contextWindowMismatch": "A kérés meghaladja a szolgáltató kontextusablakát"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Letiltja a gondolkodási szint szerinti változatok (pl. -low, -medium, -high) létrehozását a /v1/models katalógusban.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Letiltja a gondolkodási szint szerinti változatok (pl. -low, -medium, -high) létrehozását a /v1/models katalógusban.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Rögzítse az egyszerűsített beszélgetési fordulatokat (felhasználói felszólítás, asszisztens válasz, úgynevezett eszközök) a kódolóügynök-munkamenetekhez, és GET /v1/me/sessions/{id}/messages fájlon keresztül tegye közzé őket a munkamenet tulajdonosának. Alapértelmezés szerint kikapcsolva: a kanyarokat a rendszer nem rögzíti, hacsak nincs engedélyezve ez a jelző. Soha nem rögzített noLog API kulcsokhoz.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Amikor egy egyszeres választásos Csevegés befejezései adatfolyam, amely már szöveget szállított, a hosszúság felfelé irányuló finish_reason értékkel végződik, tartsa lenyomva a terminált, és küldjön ONE extra kérelmet ugyanannak a szolgáltatói kapcsolatnak, előre kitöltve a kézbesített szöveggel, hogy a válasz folytatódhasson. Az extra kérés korlátos: legfeljebb 2048 extra kimeneti token, 30 másodperc és 64 KiB megtartott keret. A kliens továbbra is egyetlen terminált és egyetlen [DONE]-t kap, és az általa fogadott használat mindkét végrehajtást összeadja (az extra ismét egy teljes promptba kerül). A kliens által beállított limit (max_tokens, max_completion_tokens, max_output_tokens) soha nem hosszabbodik meg: amikor elhasználták, vagy a maradék ismeretlen, nincs extra kérés. A szerszámhívásokkal, visszautasításokkal, több választási lehetőséggel, hanggal vagy kapcsolt munkamenettel járó fordulatok soha nem folytatódnak. Ha a bővítmény meghibásodik, leáll, vagy nem visszhangozza a kézbesített szöveg végét, az eredeti hosszúságú terminált változatlan formában szállítjuk. Alapértelmezés szerint ki: a jelző kikapcsolásával a stream keretek bájtonként változatlanok, és nem történik további kérés.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Hagyja, hogy egy szekvenciális kombináció visszatartsa a streaming Chat Completions cél érvelését, amíg meg nem érkezik az első válaszjogkivonat, ahelyett, hogy az okoskodás megkezdésének pillanatában lekötné az adatfolyamot. Csak azokat a kombókat érinti, amelyek a saját konfigurációjukban `retainReasoningBeforeAnswer: true` rendelkeznek; a globális kombinált alapértelmezések soha nem adják meg. Tartás közben legfeljebb 64 KiB marad meg, és a cél fennmaradó első kimeneti költségvetése továbbra is érvényes. Ha a célpontot levágják vagy időtúllépés történik az érvelés során, a kombó a következő célpontra lép. A megtartott okfejtési szöveget a rendszer csak akkor továbbítja a célponthoz, mint megbízhatatlan adatot egy vezető rendszerüzenetben, csak akkor, ha a cél szolgáltatója szerepel a kombináció `reasoningCheckpointProviders` jében; ellenkező esetben a következő célpont megkapja az eredeti kérést. Az aláírt, titkosított vagy rejtett indoklás soha nem kerül továbbításra. Egyválasztós kérések eszközök, szerszámelőzmények vagy csak kötött munkamenet nélkül. Alapértelmezés szerint kikapcsolva: kikapcsolt zászló mellett vagy a kombinált feliratkozás nélkül az érvelés a megérkezés pillanatában eljut az ügyfélhez.",

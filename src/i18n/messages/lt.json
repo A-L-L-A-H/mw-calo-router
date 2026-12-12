@@ -1219,20 +1219,20 @@
     "pageSummary": "{page} puslapis iš {pageCount}"
   },
   "disabled": "Išjungta",
-  "featureFlagCaloEmergencyFallbackDescription": "Nukreipti užklausas, kurių biudžetas išnaudotas, į avarinį nemokamą atsarginį teikėją / modelį.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Nukreipti užklausas, kurių biudžetas išnaudotas, į avarinį nemokamą atsarginį teikėją / modelį.",
   "featureFlagArenaEloSyncEnabledDescription": "Įjungti periodinę Arena AI lyderių lentelės ELO sinchronizaciją modelių intelekto reitingams.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Generuoti ir įterpti pokalbio santraukas, kai kombinuoto maršruto parinkimas perjungia modelius. Išjunkite, kad modelių perjungimai būtų vertinami nepriklausomai ir būtų išvengta foninių perdavimo užklausų visoms esamoms ir būsimoms kombinacijoms.",
   "featureFlagReasoningReplayEnabledDescription": "Cache and replay model reasoning across multi-turn conversations. Disable to stop storing and re-injecting reasoning.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Skelbti claude/&lt;provider&gt;/&lt;model&gt; dubliuojamuosius ID per /v1/models, kad Claude Code šliuzo modelių aptikimo funkcija rodytų ne Claude modelius. Įspėjimas: įjungus visuotinai, katalogo įrašų skaičius padvigubėja visiems klientams.",
   "featureFlagNoThinkingAliasEnabledDescription": "Pagrindinis no-think/&lt;provider&gt;/&lt;model&gt; šliuzo alternatyviųjų vardų jungiklis. Įjungta (numatyta): /v1/models skelbia „no-thinking“ variantą kiekvienam tinkamam mąstymo funkciją turinčiam Claude modeliui, o užklausoje pateiktas no-think/ ID susiejamas su tikruoju modeliu išjungus samprotavimą. Išjungta: variantai neskelbiami, o no-think/ ID laikomas tokiu pačiu nežinomu modelio ID kaip ir bet kuris kitas. Kol ši funkcija įjungta, vis tiek taikoma kiekvieno modelio ModelSpec.noThinkingAlias įjungimo arba išjungimo nuostata.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Įjungti kiekvienam nuomotojui pritaikomas adaptyvias virtualias priėmimo juostas teikėjų siuntimui (#9654): vieno nuomotojo srautas nebesukelia 503 klaidos kitam. Aplinkos kintamasis CALO_CHAT_VIRTUAL_LANES turi pirmenybę prieš šį skydelio nustatymą; pakeitimai įsigalioja po serverio paleidimo iš naujo.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Įjungti kiekvienam nuomotojui pritaikomas adaptyvias virtualias priėmimo juostas teikėjų siuntimui (#9654): vieno nuomotojo srautas nebesukelia 503 klaidos kitam. Aplinkos kintamasis OMNIROUTE_CHAT_VIRTUAL_LANES turi pirmenybę prieš šį skydelio nustatymą; pakeitimai įsigalioja po serverio paleidimo iš naujo.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Teikėjų puslapiuose valdymo skydelyje ženklelį „Nemokama“ rodyti tik pagal tuos požymius, kuriuos teikėjas palaiko — nebenaudojama rodomo pavadinimo euristika, ne loginio tipo nemokamumo laukai ir :free priesagos registruotiems teikėjams, neturintiems dokumentuoto nemokamo plano. Išjungus taikoma ankstesnė ženklelio taisyklė.",
   "featureFlagProxySkipRecentlyFailedDescription": "Tarpinių serverių telkiniai ir kiekvienai paskyrai taikoma opencode rotacija pakartotinai nebenaudoja ką tik nesuveikusio tarpinio serverio (atmestas TCP patikrinimas arba per jį gautas 429 atsakymas) konkrečiam procesui taikomą laikotarpį, kuris po kiekvieno pasikartojimo padvigubėja iki nustatytos ribos. Tarpinio serverio būsena neįrašoma; atidėjus visus kandidatus, pasirinkimas nesikeičia. Pagal numatytąsias nuostatas įjungta; `false` atkuria įprastą pasirinkimą.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Tiekėjams, kurių kvota skirstoma pagal išeinantį (egress) adresą, pool narį, besidalijantį neseniai atmesto nario pastebėtu egress adresu, rikiuoja iškart po sveikų narių. Tik eiliškumas, niekada neatmetama. Reikalingas PROXY_SKIP_RECENTLY_FAILED, kuris sukuria jo skaitomą atmetimo signalą. Pagal numatytuosius nustatymus išjungta: pasirinkimo tvarka yra lygiai paprasta rotacija.",
   "featureFlagProxyPoolEgressObservationDescription": "Valdymo skydelyje po tarpinių serverių telkiniu rodyti, kiek stebėtų išeinančių IP adresų per pastarąsias 24 val. aptarnavo jo narius, kiek ryšių juos naudojo ir didžiausią ryšių skaičių, stebėtą už vieno IP adreso. Tik skaitymui, apskaičiuojama pagal tarpinių serverių žurnalą ir niekada nenaudojama maršrutizavimui. Pagal numatytąsias nuostatas išjungta: telkinio redagavimo priemonė nesikeičia, o stebėjimo maršrutas grąžina null.",
   "featureFlagProxyOperatorEgressDescription": "Priimti operatoriaus įstumtas datuotas stebimas adresus kiekvienam baseino nariui ir sujungti juos su žurnalo skaitymu, skirtu rodymui ir baseino tvarkai. Pagal nutylėjimą išjungta: push maršrutas grąžina 404, o baseino skaitymai veikia kaip anksčiau.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Atliekant tarpinių serverių būklės patikrą leisti paskirties vietos atmestam patikrinimui (401/403/429: tarpinis serveris persiuntė užklausą, o paskirties vieta atmetė šį išeinantį IP adresą) iš naujo nustatyti tarpinio serverio nuoseklių nesėkmių seką, kaip ir aptarnauto patikrinimo atveju. Pagal numatytąsias nuostatas išjungta: atmetimas lieka neutralus ir išsaugo seką. 5xx atsakymas abiem atvejais lieka neapibrėžtas, o atmetimas niekada nepašalina, neišjungia ir iš naujo nesuaktyvina tarpinio serverio.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Leisti automatiniam valymui pašalinti galutines būsenas pasiekusias (užbaigtas / nepavykusias / atšauktas / nebegaliojančias) Batch API užduotis, senesnes nei CALO_BATCH_RETENTION_DAYS, kartu su kiekvienos jų eilutės kontroliniais taškais ir išvalyti įkeltų failų, kurių expires_at jau praėjo, BLOB turinį. Pagal numatytąsias nuostatas išjungta: visuose esamuose diegimuose šie duomenys išsaugomi lygiai taip pat kaip anksčiau, kol operatorius šios funkcijos neįjungia. Operatoriaus iškviečiamam maršrutui DELETE /api/v1/batches/delete-completed ši nuostata jokios įtakos neturi – tai atskira, besąlyginė viešosios API sutartis.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Leisti automatiniam valymui pašalinti galutines būsenas pasiekusias (užbaigtas / nepavykusias / atšauktas / nebegaliojančias) Batch API užduotis, senesnes nei OMNIROUTE_BATCH_RETENTION_DAYS, kartu su kiekvienos jų eilutės kontroliniais taškais ir išvalyti įkeltų failų, kurių expires_at jau praėjo, BLOB turinį. Pagal numatytąsias nuostatas išjungta: visuose esamuose diegimuose šie duomenys išsaugomi lygiai taip pat kaip anksčiau, kol operatorius šios funkcijos neįjungia. Operatoriaus iškviečiamam maršrutui DELETE /api/v1/batches/delete-completed ši nuostata jokios įtakos neturi – tai atskira, besąlyginė viešosios API sutartis.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Naudojant OAuth nešėjo prieigos raktą gauti aktualų xAI modelių katalogą, skirtą xai-oauth ryšiams, iš https://api.x.ai/v1/models, užuot naudojus fiksuotą statinį pradinį sąrašą. Pagal numatytuosius nustatymus išjungta: xai-oauth ir toliau be pakeitimų pateikia statinį pradinį sąrašą. Įvykus bet kokiai modelių nustatymo klaidai, aptikimo funkcija grįžta prie pradinio sąrašo.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Paleisti pradinę duomenų bazės vientisumo ir būklės patikrą serveriui pradėjus priimti užklausas, užuot blokavus paleidimą, kol patikra bus baigta. Pagal numatytuosius nustatymus išjungta: paleidimas blokuojamas iki patikros pabaigos lygiai taip pat kaip prieš šį pakeitimą, todėl sugadinta duomenų bazė vis tiek aptinkama prieš apdorojant pirmąją užklausą.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Patobulinkite claude/ aptikimą ir funkcinių šliuzų atspindėjimą /v1/models sąraše. Pagal numatytuosius nustatymus išjungta: abu atspindėjimo etapai veikia lygiai taip pat kaip anksčiau. Įjungus: claude/ aptikimo atspindėjimas taip pat apima sąraše esančius samprotavimo pastangų variantus (-low/-medium/-high/-xhigh), praleidžia integruotus auto/* ID, kurių užklausos kelias negali realizuoti, ir jau sąraše esantį alternatyvųjį pavadinimą; funkcinių šliuzų atspindėjimas praleidžia derinius ir Calo sugeneruotus ID (claude/, no-think/), savininką ima iš owned_by, niekada nenaudoja savininko kaip jo paties šliuzo, praleidžia blockedProviders išjungtus šliuzus ir modelius, kurių nėra autoritetingame aktualiame šliuzo kataloge.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Įrašo ~/.codex/omniroute-models.json iš įdiegto Codex modelių katalogo (apie 60 KB vienam modeliui). Atnaujinę Codex pritaikykite iš naujo.",
     "codexCatalogWarning": "Codex /model parinkiklis neatnaujintas: Calo nepavyko perskaityti įdiegto Codex modelių katalogo.",
     "codexDesktopRegister": "Pridėti prie Codex Desktop",
-    "codexDesktopHint": "Nustatykite CALO_API_KEY Codex Desktop aplinkoje. Pridėjus teikėją išsaugomas dabartinis teikėjas ir pokalbių istorija.",
+    "codexDesktopHint": "Nustatykite OMNIROUTE_API_KEY Codex Desktop aplinkoje. Pridėjus teikėją išsaugomas dabartinis teikėjas ir pokalbių istorija.",
     "codexDesktopRegistered": "Iš naujo paleiskite Codex Desktop, tada modelių teikėjuose pasirinkite Calo ir pasirinkite modelį. Perjunkite į pradinį pokalbio teikėją, kad jį atnaujintumėte.",
     "codexContextWindow": "Konteksto langas",
     "codexContextWindowDefault": "Numatytasis modelis",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Skirtasis laikas (ms)",
     "decisionMinConfidenceLabel": "Minimalus pasitikėjimas",
     "decisionComboModelHint": "Sprendimas vykdomas Calo procese naudojant vieną iš jūsų teikėjo modelių (provider/model). Maršruto grupių pavadinimai nepriimami.",
-    "decisionCredentialHint": "Raktas paimamas iš saugomo ryšio, identifikuoto šiuo ID, jei tą ryšį leidžia raktas API, arba iš CALO_DECISION_API_KEY aplinkos kintamojo. Maršruto parinkimo grupė nesaugo jokio rakto.",
+    "decisionCredentialHint": "Raktas paimamas iš saugomo ryšio, identifikuoto šiuo ID, jei tą ryšį leidžia raktas API, arba iš OMNIROUTE_DECISION_API_KEY aplinkos kintamojo. Maršruto parinkimo grupė nesaugo jokio rakto.",
     "decisionDescriptionsLabel": "Modelių aprašymai",
     "decisionDescriptionsHint": "Pasakykite sprendimų varikliui, ką kiekvienas modelis daro gerai. Palikite eilutę tuščią, kad galėtumėte naudoti lauke rodomą sugeneruotą teksto pavyzdį.",
     "decisionRemoveDescription": "Pašalinti",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Nėra atitinkančios prenumeratos",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "Sugeneruota pagrindinė konfigūracija negalėjo pakeisti priimto failo; vietoj to šalia jo buvo palikta kopija.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Kai kurios įrašai buvo praleisti generuojant. Žr. serverio žurnalą."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Kiekvienas kodas leidžia prisijungti vieną kartą, jei prarasite prieigą prie autentifikavimo programėlės. Jie daugiau nebus rodomi.",
     "mfaBackupCodesRemaining": "Likę atkūrimo kodai: {count}",
     "mfaDisableDesc": "Įveskite slaptažodį ir dabartinį kodą (arba atkūrimo kodą), kad išjungtumėte dviejų veiksnių autentifikavimą.",
-    "mfaRecoveryHint": "Pamesto įrenginio atkūrimas: paleiskite serverį su CALO_DISABLE_MFA=true ir prisijunkite tiesiai iš pagrindinio kompiuterio.",
-    "mfaRecoverySwitchActive": "Nustatytas CALO_DISABLE_MFA: prisijungimai iš šio pagrindinio kompiuterio praleidžia antrąjį veiksnį. Pašalinkite jį, kai vėl prisijungsite.",
+    "mfaRecoveryHint": "Pamesto įrenginio atkūrimas: paleiskite serverį su OMNIROUTE_DISABLE_MFA=true ir prisijunkite tiesiai iš pagrindinio kompiuterio.",
+    "mfaRecoverySwitchActive": "Nustatytas OMNIROUTE_DISABLE_MFA: prisijungimai iš šio pagrindinio kompiuterio praleidžia antrąjį veiksnį. Pašalinkite jį, kai vėl prisijungsite.",
     "piiMasking": {
       "title": "Asmens duomenų maskavimas",
       "description": "Pasirinkite, kokių tipų asmens duomenys maskuojami, ir pridėkite savo šablonų. Maskavimas išjungtas, kol neįjungsite toliau rodomų funkcijų vėliavėlių.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Iš anksto trumpinti ilgus įrankių rezultatus",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Kai ryšiui nepriskirtas tarpinis serveris, automatiškai pasirinkti pirmąjį veikiantį registro tarpinį serverį. Pagal numatytuosius nustatymus išjungta, nes kitu atveju vienas registro tarpinis serveris taptų visuotine atsargine parinktimi visam srautui (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Leisti OAuth ir tiekėjo tikrinimo eigoms apeiti susietą tarpinį serverį, kai nepavyksta tarpinio serverio pasiekiamumo patikros. Pagal numatytuosius nustatymus išjungta, nes tai gali pakeisti paskyros išeinančio srauto IP adresą."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Išjungti MITM tarpinio serverio TLS sertifikato tikrinimą."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Leisti tiekėjų URL, nukreipiančius į privačius arba vidinius tinklus."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Leisti naudoti tiekėjus localhost, LAN ir privačių IP adresų diapazonuose. Tai būtina vietiniams su OpenAI suderinamiems modeliams ir įjungta pagal numatytuosius nustatymus. Debesijos metaduomenų galiniai taškai, pvz., 169.254.169.254, lieka užblokuoti."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Prieš persiunčiant klientams pašalinti vidinius komentarų fazės išvesties elementus iš Responses API tiesioginio perdavimo srautų. Išjunkite šią parinktį, kad gautumėte neapdorotus išorinio tiekėjo komentarus."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Taikyti aprėpčių apribojimus MCP įrankių prieigai."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Glaudinti MCP įrankių aprašus, kad būtų naudojama mažiau žetonų."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Įjungti foninių užduočių apdorojimą vykdymo metu."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Išjungti visas fonines paslaugas, įskaitant kvotų atnaujinimą ir sinchronizavimą."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Pasitikėti projekto lygmens RTK filtrais jų netikrinant."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Importavimo metu paleisti realiojo laiko valdymo skydelio WebSocket serverį grįžtamojo ryšio sąsajos prievade 20132. Norėdami jį išjungti, nustatykite parinktį į 0 arba false. Prieigai per LAN taip pat reikia LIVE_WS_HOST=0.0.0.0 ir LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Leisti Codex naudoti Responses per WebSocket. Kai išjungta, Codex grįžta prie HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Išnaudojus biudžetą, nukreipti užklausas į avarinį nemokamą atsarginį tiekėją ir modelį."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Automatiškai sinchronizuoti kainodaros duomenis. Aplinkos kintamojo PRICING_SYNC_ENABLED reikšmė taip pat turi būti true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Sinchronizavus teikėjų modelius, iš naujo sugeneruoti ~/.codex/*.config.toml profilius pagal aktualų katalogą. Tai niekada nepakeičia aktyvios ar numatytosios Codex konfigūracijos ir pagal numatytuosius nustatymus yra išjungta."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Sinchronizavus teikėjų modelius, iš naujo sugeneruoti ~/.claude/profiles/'<name>'/settings.json profilius pagal aktualų katalogą. Tai niekada nepakeičia aktyvios ar numatytosios Claude konfigūracijos ir pagal numatytuosius nustatymus yra išjungta."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Išjungti vietinio egzemplioriaus būklės patikros galinį tašką."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Išjungti prieigos rakto tikrinimo būklės patikrą."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Įrašyti paskyros ID",
         "description": "Įtraukti paskyros prefiksą į AUTENTIKAVIMO žurnalo eilutes (pvz., „Naudojamas „'<provider>'“ paskyros: abc12345...“). Numatyta, kad paskyrų identifikatoriai nėra rodomi bendra naudojamuose / daugelio nuomininkų procesų žurnaluose. Nepriklauso nuo atsekimo režimo; atsekimo režimo įjungimas to nepadaro."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Išjungti prisijungimą slaptažodžiu naudojant OIDC",
         "description": "Kai OIDC yra įjungtas, išjungti prisijungimą slaptažodžiu, kad naudotojai galėtų autentifikuotis tik per OIDC vienkartinį prisijungimą („Single Sign-On“). Kai išjungta (numatytasis nustatymas), galimas ir prisijungimas slaptažodžiu, ir OIDC."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen išeinančio IP blokavimas",
-        "description": "Pridėti OpenCode Zen (opencode-zen) prie numatytosios išeinančio IP blokavimo grupės, kad 429 klaida viename Zen ryšyje taip pat pristabdytų visus susijusius Zen ryšius, besidalijančius tuo pačiu išeinančiu IP. Pagal numatytuosius nustatymus išjungta: Zen yra nustatomas pagal raktą ir kiekvienas ryšys atvėsta atskirai, lygiai taip pat, kaip ir anksčiau. Aiškiai nurodyta CALO_EGRESS_IP_LOCK_PROVIDERS reikšmė visada turi pirmenybę prieš šią vėliavėlę."
+        "description": "Pridėti OpenCode Zen (opencode-zen) prie numatytosios išeinančio IP blokavimo grupės, kad 429 klaida viename Zen ryšyje taip pat pristabdytų visus susijusius Zen ryšius, besidalijančius tuo pačiu išeinančiu IP. Pagal numatytuosius nustatymus išjungta: Zen yra nustatomas pagal raktą ir kiekvienas ryšys atvėsta atskirai, lygiai taip pat, kaip ir anksčiau. Aiškiai nurodyta OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS reikšmė visada turi pirmenybę prieš šią vėliavėlę."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode viso teksto klaidų taisyklės",
@@ -15702,7 +15702,7 @@
         "label": "Samprotavimo atkūrimas",
         "description": "Išsaugoti talpykloje ir atkurti modelio samprotavimą kelių etapų pokalbiuose. Išjunkite, jei norite sustabdyti samprotavimo saugojimą ir pakartotinį įterpimą."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex App-Server transportas",
         "description": "Leisti „Codex“ naudoti vietinį „app-server“ „WebSocket JSON-RPC“ transportą (codexTransport=app-server). Kai išjungta, ryšiai, pasirinkę „app-server“, persijungia į kitus „Codex“ transportus."
       },
@@ -15714,13 +15714,13 @@
         "label": "Be mąstymo modelio aliased",
         "description": "Pagrindinis jungiklis „no-think/'<provider>'/'<model>'“ vartų aliasams. Įjungta (numatyta): /v1/models reklamuojama be mąstymo versija kiekvienam tinkamam mąstant Klaidos kodų modeliui, o „no-think/“ ID, perduota prašyme, atitinkamai grąžinama atgal į tikrąjį modelį su ribotu mąstymu. Išjungta: versijos nebuvalomos reklamuojamos, o „no-think/“ ID vertinamos kaip bet koks kitas nežinomas modelio ID. Kiekvienam modeliui priskirtas ModelSpec.noThinkingAlias pasirinktinis įjungimas/išjungimas ir toliau taikomas, kol šis jungiklis įjungtas."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Išjungti mąstymo lygio variantus",
         "description": "Išjungti mąstymo lygio variantų (pvz., -low, -medium, -high) generavimą /v1/models kataloge."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Adaptyviosios virtualios priėmimo juostos",
-        "description": "Įjungti kiekvienam nuomininkui taikomas adaptyviąsias virtualias priėmimo juostas teikėjo paskirstymui (#9654): vieno nuomininko apkrovos šuolis nebesukels 503 klaidos kitam. Aplinkos kintamasis CALO_CHAT_VIRTUAL_LANES turi pirmenybę prieš šį valdymo skydelio nustatymą; pakeitimai įsigalioja iš naujo paleidus serverį."
+        "description": "Įjungti kiekvienam nuomininkui taikomas adaptyviąsias virtualias priėmimo juostas teikėjo paskirstymui (#9654): vieno nuomininko apkrovos šuolis nebesukels 503 klaidos kitam. Aplinkos kintamasis OMNIROUTE_CHAT_VIRTUAL_LANES turi pirmenybę prieš šį valdymo skydelio nustatymą; pakeitimai įsigalioja iš naujo paleidus serverį."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Funkciniai vartų veidrodiniai aiškia",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Paketų & Failų Automatinis Valymas",
-        "description": "Leisti automatiniam valymo procesui ištrinti galutines (completed/failed/cancelled/expired) Batch API užduotis, senesnes nei CALO_BATCH_RETENTION_DAYS, kartu su jų kiekvienos eilutės kontroliniais taškais, ir išvalyti įkeltų failų, kurių pačių expires_at jau praėjo, BLOB turinį. Pagal numatytuosius nustatymus išjungta: kiekvienas esamas diegimas saugo šiuos duomenis tiksliai taip, kaip ir anksčiau, kol operatorius to nepasirenka. Operatoriaus inicijuojamas DELETE /api/v1/batches/delete-completed maršrutas bet kuriuo atveju lieka nepaveiktas -- tai yra atskira, besąlyginė viešosios API sutartis."
+        "description": "Leisti automatiniam valymo procesui ištrinti galutines (completed/failed/cancelled/expired) Batch API užduotis, senesnes nei OMNIROUTE_BATCH_RETENTION_DAYS, kartu su jų kiekvienos eilutės kontroliniais taškais, ir išvalyti įkeltų failų, kurių pačių expires_at jau praėjo, BLOB turinį. Pagal numatytuosius nustatymus išjungta: kiekvienas esamas diegimas saugo šiuos duomenis tiksliai taip, kaip ir anksčiau, kol operatorius to nepasirenka. Operatoriaus inicijuojamas DELETE /api/v1/batches/delete-completed maršrutas bet kuriuo atveju lieka nepaveiktas -- tai yra atskira, besąlyginė viešosios API sutartis."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravity Paskyros Nuoma",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth Apibendrintas Mąstymas",
-        "description": "Leisti Claude OAuth užklausai, kuri prašo įskaitomo mąstymo (thinking.display \"summarized\"), pašalinti redact-thinking-2026-02-12 Anthropic beta, dėl kurios priešingu atveju Anthropic grąžina tuščius, tik parašą turinčius mąstymo blokus. Pagal numatytuosius nustatymus išjungta: ši beta yra Claude Code OAuth tinklo atspaudo dalis, todėl OAuth užklausos palieka ją nepakeistą. Claude užklausos su API raktu jau palaiko apibendrintą mąstymą be šios vėliavėlės; CALO_REDACT_THINKING=false taip pat pasiekia OAuth tik tada, kai ši vėliavėlė yra įjungta."
+        "description": "Leisti Claude OAuth užklausai, kuri prašo įskaitomo mąstymo (thinking.display \"summarized\"), pašalinti redact-thinking-2026-02-12 Anthropic beta, dėl kurios priešingu atveju Anthropic grąžina tuščius, tik parašą turinčius mąstymo blokus. Pagal numatytuosius nustatymus išjungta: ši beta yra Claude Code OAuth tinklo atspaudo dalis, todėl OAuth užklausos palieka ją nepakeistą. Claude užklausos su API raktu jau palaiko apibendrintą mąstymą be šios vėliavėlės; OMNIROUTE_REDACT_THINKING=false taip pat pasiekia OAuth tik tada, kai ši vėliavėlė yra įjungta."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro įrankio iškvietimo taisymas",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Teikėjas nepalaiko struktūrizuotos išvesties",
     "contextWindowMismatch": "Užklausa viršija teikėjo konteksto langą"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Išjungti mąstymo lygio variantų (pvz., -low, -medium, -high) generavimą /v1/models kataloge.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Išjungti mąstymo lygio variantų (pvz., -low, -medium, -high) generavimą /v1/models kataloge.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Užfiksuokite supaprastintus pokalbių posūkius (vartotojo raginimą, asistento atsaką, vadinamą įrankiais) kodavimo agento seansams ir atskleiskite juos seanso savininkui per GET /v1/me/sessions/{id}/messages. Išjungta pagal numatytuosius nustatymus: posūkiai nefiksuojami, nebent ši vėliavėlė įjungta. Niekada nebuvo užfiksuota noLog API klavišams.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Kai vieno pasirinkimo pokalbių užbaigimo srautas, kuriame jau buvo pateiktas tekstas, baigiasi ilgio finišo_priežasties verte prieš srautą, laikykite tą terminalą ir ONE papildomą užklausą tam pačiam teikėjo ryšiui, iš anksto užpildytą pateiktu tekstu, kad atsakymas galėtų tęstis. Papildoma užklausa yra ribota: daugiausiai 2048 papildomi išvesties žetonai, 30 sekundžių ir 64 KiB laikomų kadrų. Klientas vis tiek gauna vieną terminalą ir vieną [DONE], o jo gaunamas naudojimas susumuoja abu vykdymus (papildomas vėl kainuoja visą raginimą). Pats kliento nustatytas limitas (max_tokens, max_completion_tokens, max_output_tokens) niekada nepratęsiamas: kai jis buvo sunaudotas arba jo likutis nežinomas, papildomos užklausos nėra. Posūkiai su įrankių iškvietimais, atsisakymais, keliais pasirinkimais, garsu ar susietu seansu niekada nėra tęsiami. Jei plėtinys sugenda, stringa arba neatkartoja pristatyto teksto pabaigos, pradinio ilgio terminalas pristatomas nepakitęs. Išjungta pagal numatytuosius nustatymus: kai vėliavėlė išjungta, srauto kadrai nekeičiami baitais už baitą ir nepateikiama jokia papildoma užklausa.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Leiskite nuosekliam deriniui sulaikyti srautinio pokalbio užbaigimo tikslo samprotavimus, kol bus gautas pirmasis atsakymo prieigos raktas, o ne nutraukti srautą tuo metu, kai pradedamas samprotavimas. Paveikiami tik deriniai, kurių konfigūracija pasirenkama su `retainReasoningBeforeAnswer: true` ; visuotiniai kombinuoti numatytieji nustatymai niekada to nesuteikia. Laikant išlaikomas daugiausia 64 KiB ir vis tiek taikomas likęs tikslinio pirmojo išeigos biudžetas. Jei taikinys yra iškirptas arba pasibaigia laikas samprotavimo metu, kombinacija pereina prie kito tikslo. Sulaikytas samprotavimo tekstas persiunčiamas tam tikslui, cituojamas kaip nepatikimi duomenys pagrindiniame sistemos pranešime, tik tada, kai tikslo teikėjas yra nurodytas kombinacijos `reasoningCheckpointProviders`; kitu atveju kitas tikslas gauna pradinę užklausą. Pasirašyti, užšifruoti ar paslėpti samprotavimai niekada nepersiunčiami. Vieno pasirinkimo užklausos be įrankių, įrankių istorijos arba tik susietos sesijos. Išjungta pagal numatytuosius nustatymus: išjungus vėliavėlę arba be pasirinkimo, argumentai pasiekia klientą iškart, kai jie atvyksta.",

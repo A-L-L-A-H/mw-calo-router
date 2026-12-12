@@ -1219,20 +1219,20 @@
     "pageSummary": "Side {page} af {pageCount}"
   },
   "disabled": "Deaktiveret",
-  "featureFlagCaloEmergencyFallbackDescription": "Diriger budgetudtømte anmodninger til den gratis nød-fallback-udbyder/-model.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Diriger budgetudtømte anmodninger til den gratis nød-fallback-udbyder/-model.",
   "featureFlagArenaEloSyncEnabledDescription": "Aktivér periodisk ELO-synkronisering fra Arena AI-førertavlen til rangering af modelintelligens.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Generér og indsæt samtaleresuméer, når combo-routing skifter model. Deaktiver dette for at behandle modelskift uafhængigt og forhindre baggrundsanmodninger om overdragelse for alle eksisterende og fremtidige comboer.",
   "featureFlagReasoningReplayEnabledDescription": "Cache og afspil modellens ræsonnement på tværs af samtaler med flere ture. Deaktiver for at stoppe lagring og genindsættelse af ræsonnement.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Reklamer claude/&lt;provider&gt;/&lt;model&gt; spejl-id'er på /v1/models, så Claude Code gateway modelopdagelse viser ikke-Claude modeller. Advarsel: fordobler katalogposter for alle klienter, når det er aktiveret globalt.",
   "featureFlagNoThinkingAliasEnabledDescription": "Hovedafbryder for gateway-aliaserne no-think/&lt;provider&gt;/&lt;model&gt;. Til (standard): /v1/models viser en variant uden ræsonnering for hver kvalificeret Claude-model med ræsonneringsfunktion, og et no-think/-id, der sendes i en anmodning, fortolkes som den rigtige model med ræsonnering deaktiveret. Fra: Der vises ingen varianter, og et no-think/-id behandles som ethvert andet ukendt model-id. Til- og fravalget ModelSpec.noThinkingAlias for hver model gælder fortsat, mens dette er slået til.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Aktivér adaptive virtuelle adgangsbaner pr. tenant til providerudlevering (#9654): en tenants burst giver ikke længere en anden 503. Miljøvariablen CALO_CHAT_VIRTUAL_LANES har forrang over denne dashboard-indstilling; ændringer træder i kraft ved genstart af serveren.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Aktivér adaptive virtuelle adgangsbaner pr. tenant til providerudlevering (#9654): en tenants burst giver ikke længere en anden 503. Miljøvariablen OMNIROUTE_CHAT_VIRTUAL_LANES har forrang over denne dashboard-indstilling; ændringer træder i kraft ved genstart af serveren.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Udbydersider i dashboardet: Vis kun Gratis-mærket for signaler, som udbyderen respekterer — dette fjerner heuristikken for visningsnavne, ikke-booleske gratis-felter og :free-suffikser hos registrerede udbydere uden et dokumenteret gratis niveau. Deaktiveret bevarer den tidligere regel for mærket.",
   "featureFlagProxySkipRecentlyFailedDescription": "Proxy-puljer og rotationen pr. konto for opencode undgår i en periode pr. proces, der fordobles ved hver gentagelse op til en øvre grænse, at genbruge en proxy, som netop har fejlet (afvist TCP-probe eller en 429 modtaget gennem den). Der skrives ingen proxy-status; hvis alle kandidater sættes til side, forbliver valget uændret. Aktiveret som standard; `false` gendanner det almindelige valg.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "For udbydere, hvis kvote opdeles efter egress-adresse, rangeres et pool-medlem, der deler den observerede egress-adresse med et nyligt afvist medlem, lige under de sunde medlemmer. Kun rækkefølge, aldrig udelukket. Kræver PROXY_SKIP_RECENTLY_FAILED, som producerer det afvisningssignal, den læser. Slået fra som standard: udvælgelsesrækkefølgen er præcis den almindelige rotation.",
   "featureFlagProxyPoolEgressObservationDescription": "Vis under en proxy-pulje i dashboardet, hvor mange observerede udgående IP-adresser der har betjent dens medlemmer inden for de seneste 24 timer, hvor mange forbindelser der brugte dem, og det højeste antal observeret bag én IP-adresse. Skrivebeskyttet, beregnet ud fra proxy-loggen og aldrig brugt til routing. Deaktiveret som standard: puljeeditoren er uændret, og observationsruten returnerer null.",
   "featureFlagProxyOperatorEgressDescription": "Acceptér operatørtilsendte datoobserverede adresser per poolmedlem og flet dem med journal-læsningen til visning og poolrækkefølge. Slået fra som standard: push-ruten returnerer 404 og pool-læsninger opfører sig præcis som før.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Lad en probe, som målet afviste (401/403/429: proxyen videresendte anmodningen, men destinationen afviste denne udgående IP-adresse), nulstille proxyens række af fortløbende fejl i proxyens helbredskontrol, ligesom en besvaret probe. Deaktiveret som standard: En afvisning forbliver neutral og bevarer rækken. En 5xx forbliver uafklaret i begge tilfælde, og en afvisning fjerner, deaktiverer eller genaktiverer aldrig en proxy.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Lad den automatiske oprydningskørsel slette afsluttede (gennemførte/mislykkede/annullerede/udløbne) Batch API-job, der er ældre end CALO_BATCH_RETENTION_DAYS, sammen med deres kontrolpunkter pr. linje, og rydde BLOB-indholdet i uploadede filer, hvis deres expires_at er overskredet. Slået fra som standard: Alle eksisterende installationer beholder disse data præcis som før, indtil en operatør aktivt slår funktionen til. Den operatørudløste rute DELETE /api/v1/batches/delete-completed påvirkes ikke uanset indstillingen – den er en separat, ubetinget offentlig API-kontrakt.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Lad den automatiske oprydningskørsel slette afsluttede (gennemførte/mislykkede/annullerede/udløbne) Batch API-job, der er ældre end OMNIROUTE_BATCH_RETENTION_DAYS, sammen med deres kontrolpunkter pr. linje, og rydde BLOB-indholdet i uploadede filer, hvis deres expires_at er overskredet. Slået fra som standard: Alle eksisterende installationer beholder disse data præcis som før, indtil en operatør aktivt slår funktionen til. Den operatørudløste rute DELETE /api/v1/batches/delete-completed påvirkes ikke uanset indstillingen – den er en separat, ubetinget offentlig API-kontrakt.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Hent det aktuelle xAI-modelkatalog for xai-oauth-forbindelser fra https://api.x.ai/v1/models ved hjælp af OAuth-bærertokenet i stedet for det fastlåste statiske udgangspunkt. Slået fra som standard: xai-oauth fortsætter uændret med at levere det statiske udgangspunkt. Ved enhver fejl under opslaget falder modelregistreringen tilbage til udgangspunktet.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Kør integritets-/tilstandskontrollen af databasen ved opstart, efter at serveren er begyndt at acceptere anmodninger, i stedet for at blokere opstarten, indtil kontrollen er fuldført. Slået fra som standard: Opstarten blokeres af kontrollen præcis som før denne ændring, så en beskadiget database stadig opdages, før den første anmodning behandles.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Finjuster claude/-registreringen og functional-gateway-spejlingerne på /v1/models. Som standard slået fra: Begge spejlingsforløb fungerer præcis som før. Slået til: claude/-registreringsspejlinger omfatter også de angivne varianter for ræsonneringsindsats (-low/-medium/-high/-xhigh), springer indbyggede auto/*-id'er over, som anmodningsstien ikke kan materialisere, og springer et alias over, der allerede er angivet; functional-gateway-spejlinger springer kombinationer og id'er syntetiseret af Calo over (claude/, no-think/), henter ejeren fra owned_by, bruger aldrig ejeren som sin egen gateway, springer gateways over, der er deaktiveret i blockedProviders, samt modeller, der ikke findes i en gateways autoritative livekatalog.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Skriver ~/.codex/omniroute-models.json ud fra den installerede Codex' egen modelkatalog (ca. 60 KB pr. model). Anvend igen efter opgradering af Codex.",
     "codexCatalogWarning": "Codex' /model-vælger blev ikke opdateret: Calo kunne ikke læse den installerede Codex' modelkatalog.",
     "codexDesktopRegister": "Føj til Codex Desktop",
-    "codexDesktopHint": "Indstil CALO_API_KEY i Codex Desktop-miljøet. Tilføjelse af udbyderen bevarer din nuværende udbyder og chathistorik.",
+    "codexDesktopHint": "Indstil OMNIROUTE_API_KEY i Codex Desktop-miljøet. Tilføjelse af udbyderen bevarer din nuværende udbyder og chathistorik.",
     "codexDesktopRegistered": "Genstart Codex Desktop, vælg derefter Calo i Model Providers og vælg en model. Skift til en chats oprindelige udbyder for at genoptage den.",
     "codexContextWindow": "Kontekstvindue",
     "codexContextWindowDefault": "Model standard",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Timeout (ms)",
     "decisionMinConfidenceLabel": "Minimum tillid",
     "decisionComboModelHint": "Beslutningen kører i Calo processen ved hjælp af en af dine udbydermodeller (provider/model). Navne på routinggrupper accepteres ikke.",
-    "decisionCredentialHint": "Nøglen tages fra den lagrede forbindelse, der er identificeret af denne ID, hvis denne forbindelse er tilladt af API nøglen, eller fra CALO_DECISION_API_KEY miljøvariablen. Routinggruppen gemmer ingen nøgle.",
+    "decisionCredentialHint": "Nøglen tages fra den lagrede forbindelse, der er identificeret af denne ID, hvis denne forbindelse er tilladt af API nøglen, eller fra OMNIROUTE_DECISION_API_KEY miljøvariablen. Routinggruppen gemmer ingen nøgle.",
     "decisionDescriptionsLabel": "Modelbeskrivelser",
     "decisionDescriptionsHint": "Fortæl beslutningsmotoren, hvad hver model gør godt. Lad en række stå tom for at bruge den genererede eksempeltekst vist i feltet.",
     "decisionRemoveDescription": "Fjerne",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Intet matchende abonnement",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "Den genererede kernekonfiguration kunne ikke erstatte den adopterede fil; kopien ved siden af blev i stedet bevaret.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Nogle poster blev sprunget over under generering. Se serverloggen."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Hver kode logger dig ind én gang, hvis du mister adgangen til din godkendelsesapp. De vises ikke igen.",
     "mfaBackupCodesRemaining": "Resterende gendannelseskoder: {count}",
     "mfaDisableDesc": "Indtast din adgangskode og en aktuel kode (eller en gendannelseskode) for at slå totrinsgodkendelse fra.",
-    "mfaRecoveryHint": "Gendannelse ved mistet enhed: start serveren med CALO_DISABLE_MFA=true, og log ind fra selve værten.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA er sat: logins fra denne vært springer det andet trin over. Fjern den, når du er inde igen.",
+    "mfaRecoveryHint": "Gendannelse ved mistet enhed: start serveren med OMNIROUTE_DISABLE_MFA=true, og log ind fra selve værten.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA er sat: logins fra denne vært springer det andet trin over. Fjern den, når du er inde igen.",
     "piiMasking": {
       "title": "PII-maskering",
       "description": "Vælg, hvilke typer personoplysninger der maskeres, og tilføj dine egne mønstre. Maskeringen er slået fra, indtil du aktiverer de funktionsflag, der vises nedenfor.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Proaktivt afkort lange værktøjsresultater",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Når der ikke er tildelt en proxy til en forbindelse, vælges den første fungerende registreringsproxy automatisk. Deaktiveret som standard, da én registreringsproxy ellers bliver en global fallback for al trafik (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Tillad OAuth- og udbyder-valideringsflows at omgå en fastgjort proxy, når kontroller af proxytilgængelighed mislykkes. Deaktiveret som standard, da dette kan ændre kontoens udgående IP-adresse."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Deaktivér verifikation af TLS-certifikater for MITM-proxyen."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Tillad udbyder-URL'er, der peger på private eller interne netværk."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Tillad udbydere på localhost, LAN og private IP-områder. Dette er påkrævet for lokale OpenAI-kompatible modeller og aktiveret som standard. Slutpunkter for cloud-metadata såsom 169.254.169.254 forbliver blokerede."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Fjern interne outputelementer fra kommentarfase fra Responses API-passthrough-streams, før de videresendes til klienter. Deaktivér dette flag for at modtage rå upstream-kommentarer."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Håndhæv omfangsbegrænsninger for MCP-værktøjsadgang."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Komprimer MCP-værktøjsbeskrivelser for at reducere tokenforbrug."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Aktivér behandling af baggrundsopgaver under kørsel."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Deaktivér alle baggrundstjenester, herunder kvotaopdatering og synkronisering."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Hav tillid til RTK-filtre på projektniveau uden validering."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Start WebSocket-serveren til realtidsdashboardet ved import på loopback-port 20132. Sæt flaget til 0 eller false for at deaktivere den. LAN-eksponering kræver også LIVE_WS_HOST=0.0.0.0 og LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Tillad Codex at bruge Responses over WebSocket. Når den er deaktiveret, falder Codex tilbage til HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Omdiriger anmodninger med opbrugt budget til den gratis nød-fallback-udbyder og -model."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Synkroniser prisdata automatisk. Miljøvariablen PRICING_SYNC_ENABLED skal også være true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Efter udbyder-model-synkronisering regenereres ~/.codex/*.config.toml-profiler fra det aktive katalog. Dette ændrer aldrig den aktive eller standardmæssige Codex-konfiguration og er deaktiveret som standard."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Efter udbyder-model-synkronisering regenereres ~/.claude/profiles/'<name>'/settings.json-profiler fra det aktive katalog. Dette ændrer aldrig den aktive eller standardmæssige Claude-konfiguration og er deaktiveret som standard."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Deaktivér slutpunktet for den lokale instans' tilstandstjek."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Deaktivér tilstandstjekket for tokenvalidering."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Logger kontoid",
         "description": "Inkluder kontoprefiks i AUTH-loglinjer (f.eks. \"Bruger '<provider>'-konto: abc12345...\"). Deaktiveret som standard, så kontoidentifierer redderes fra faldende/multitenant processlogs. Uafhængigt af Fejlfindings Tilstand; at slå Fejlfindings Tilstand til/afrækker ikke dette."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Deaktiver adgangskodelogin med OIDC",
         "description": "Når OIDC er aktiveret, deaktiveres login med adgangskode, så brugere kun kan godkendes via OIDC Single Sign-On. Når den er deaktiveret (standard), er både login med adgangskode og OIDC tilgængelige."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen egress-IP-lockout",
-        "description": "Føj OpenCode Zen (opencode-zen) til standardfamilien for egress-IP-lockout, så en 429 på én Zen-forbindelse også nedkøler enhver søskende-Zen-forbindelse, der deler dens egress-IP. Slået fra som standard: Zen er keyed, og hver forbindelse køler ned for sig selv, præcis som før. En eksplicit CALO_EGRESS_IP_LOCK_PROVIDERS-værdi har altid forrang over dette flag."
+        "description": "Føj OpenCode Zen (opencode-zen) til standardfamilien for egress-IP-lockout, så en 429 på én Zen-forbindelse også nedkøler enhver søskende-Zen-forbindelse, der deler dens egress-IP. Slået fra som standard: Zen er keyed, og hver forbindelse køler ned for sig selv, præcis som før. En eksplicit OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS-værdi har altid forrang over dette flag."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode fuldtekstfejlregler",
@@ -15702,7 +15702,7 @@
         "label": "Genafspilning af ræsonnement",
         "description": "Cache og genafspil modellens ræsonnement på tværs af multi-turn-samtaler. Deaktiver for at stoppe med at lagre og genindsætte ræsonnement."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex app-server-transport",
         "description": "Tillad Codex at bruge den lokale app-server WebSocket JSON-RPC-transport (codexTransport=app-server). Når den er slået fra, falder forbindelser, der har tilvalgt app-server, tilbage på Codex' andre transporter."
       },
@@ -15714,13 +15714,13 @@
         "label": "Alias for modeller uden tankeproces",
         "description": "Master-omskutter til gateway-aliasene no-think/'<provider>'/'<model>'. På (standard): /v1/models annoncerer en tankefrit variant for alle egnede tankeevnerige Claude-modeller, og en no-think/-id sendt i en anmodning løses tilbage til den faktiske model med undertrykt grundlægning. Af: Ingen varianter annonces og en no-think/-id behandles som andre ukendte model-ids. Det per-model ModelSpec.noThinkingAlias opt-in/opt-out gælder stadig, mens dette er tændt."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Deaktiver varianter af tænkeniveau",
         "description": "Deaktiver genereringen af tænkeniveau-varianter (f.eks. -low, -medium, -high) i /v1/models-kataloget."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Adaptive virtuelle adgangsbaner",
-        "description": "Aktivér adaptive virtuelle adgangsbaner pr. lejer til provider-dispatch (#9654): én lejers spidsbelastning udløser ikke længere 503-fejl for en anden. Miljøvariablen CALO_CHAT_VIRTUAL_LANES har forrang over denne dashboard-tilsidesættelse; ændringer træder i kraft ved servergenstart."
+        "description": "Aktivér adaptive virtuelle adgangsbaner pr. lejer til provider-dispatch (#9654): én lejers spidsbelastning udløser ikke længere 503-fejl for en anden. Miljøvariablen OMNIROUTE_CHAT_VIRTUAL_LANES har forrang over denne dashboard-tilsidesættelse; ændringer træder i kraft ved servergenstart."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Funktionelle Gateway-spejl",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Automatisk batch- og filoprydning",
-        "description": "Lad den automatiske oprydningskørsel slette terminale (fuldførte/fejlede/annullerede/udløbne) Batch API-job, der er ældre end CALO_BATCH_RETENTION_DAYS, sammen med deres checkpoints pr. linje, og rydde BLOB-indholdet i uploadede filer, der har overskredet deres expires_at. Deaktiveret som standard: Alle eksisterende installationer beholder disse data nøjagtigt som før, indtil en operatør tilvælger det. Den operatørudløste DELETE /api/v1/batches/delete-completed-rute påvirkes ikke uanset hvad – det er en separat, betingelsesløs offentlig API-kontrakt."
+        "description": "Lad den automatiske oprydningskørsel slette terminale (fuldførte/fejlede/annullerede/udløbne) Batch API-job, der er ældre end OMNIROUTE_BATCH_RETENTION_DAYS, sammen med deres checkpoints pr. linje, og rydde BLOB-indholdet i uploadede filer, der har overskredet deres expires_at. Deaktiveret som standard: Alle eksisterende installationer beholder disse data nøjagtigt som før, indtil en operatør tilvælger det. Den operatørudløste DELETE /api/v1/batches/delete-completed-rute påvirkes ikke uanset hvad – det er en separat, betingelsesløs offentlig API-kontrakt."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravity-kontoleasing",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth opsummeret tænkning",
-        "description": "Lad en Claude OAuth-anmodning, der beder om læsbar tænkning (thinking.display \"summarized\"), udelade redact-thinking-2026-02-12 Anthropic-betaen, som ellers får Anthropic til at returnere tomme tænkningsblokke, der kun indeholder en signatur. Deaktiveret som standard: Denne beta er en del af Claude Code OAuth-wire-fingeraftrykket, så OAuth-anmodninger bevarer den uændret. Claude-anmodninger med API-nøgle respekterer allerede opsummeret tænkning uden dette flag; CALO_REDACT_THINKING=false når også kun frem til OAuth, når dette flag er slået til."
+        "description": "Lad en Claude OAuth-anmodning, der beder om læsbar tænkning (thinking.display \"summarized\"), udelade redact-thinking-2026-02-12 Anthropic-betaen, som ellers får Anthropic til at returnere tomme tænkningsblokke, der kun indeholder en signatur. Deaktiveret som standard: Denne beta er en del af Claude Code OAuth-wire-fingeraftrykket, så OAuth-anmodninger bevarer den uændret. Claude-anmodninger med API-nøgle respekterer allerede opsummeret tænkning uden dette flag; OMNIROUTE_REDACT_THINKING=false når også kun frem til OAuth, når dette flag er slået til."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro Tool Call-reparation",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Udbyderen understøtter ikke struktureret output",
     "contextWindowMismatch": "Anmodningen overskrider udbyderens kontekstvindue"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Deaktivér genereringen af varianter af tænkeniveau (f.eks. -low, -medium, -high) i /v1/models-kataloget.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Deaktivér genereringen af varianter af tænkeniveau (f.eks. -low, -medium, -high) i /v1/models-kataloget.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Optag forenklede samtalevendinger (brugerprompt, assistentsvar, kaldet værktøjer) til kodningsagentsessioner og eksponer dem gennem GET /v1/me/sessions/{id}/messages til sessionsejeren. Deaktiveret som standard: drejninger registreres ikke, medmindre dette flag er aktiveret. Aldrig fanget for noLog API nøgler.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Når en enkeltvalgs-chatafslutningsstrøm, der allerede har leveret tekst, slutter med en opstrøms finish_reason of length, hold den terminal og lav ONE ekstra anmodning til den samme udbyderforbindelse, forudfyldt med den leverede tekst, så svaret kan fortsætte. Den ekstra anmodning er begrænset: højst 2048 ekstra output-tokens, 30 sekunder og 64 KiB af holdte frames. Klienten modtager stadig en enkelt terminal og en enkelt [DONE], og den brug, den modtager, lægger op til begge eksekveringer (den ekstra koster en fuld prompt igen). En grænse, som klienten selv satte (max_tokens, max_completion_tokens, max_output_tokens) forlænges aldrig: når den blev forbrugt, eller resten er ukendt, er der ingen ekstra anmodning. Drej med værktøjsopkald, afslag, flere valg, lyd eller en sammenkædet session fortsættes aldrig. Hvis forlængelsen svigter, går i stå eller ikke giver genlyd i slutningen af den leverede tekst, leveres den originale længdeterminal uændret. Deaktiveret som standard: med flaget slået fra er streamframes byte-for-byte uændret, og der foretages ingen ekstra anmodning.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Lad en sekventiel combo holde et streaming Chat-fuldførelsesmåls ræsonnement tilbage, indtil dets første svartoken ankommer, i stedet for at begå streamen i det øjeblik, ræsonnementet starter. Kun kombinationer, der tilmelder sig med `retainReasoningBeforeAnswer: true` i deres egen konfiguration, er berørt; de globale kombinationsstandarder giver det aldrig. Mens det holdes, beholdes højst 64 KiB, og målets resterende first-output-budget gælder stadig. Hvis målet skæres ud eller timeout under ræsonnementet, flytter kombinationen til det næste mål. Den tilbageholdte begrundelsestekst videresendes kun til dette mål, citeret som upålidelige data i en førende systemmeddelelse, når målets udbyder er angivet i kombinationens `reasoningCheckpointProviders`; ellers modtager det næste mål den oprindelige anmodning. Signeret, krypteret eller skjult begrundelse videresendes aldrig. Enkeltvalgsanmodninger uden værktøjer, værktøjshistorik eller kun en bundet session. Deaktiveret som standard: med flaget slået fra eller uden kombinationsopt-in, når ræsonnementet kunden i det øjeblik, det ankommer.",

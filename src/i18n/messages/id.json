@@ -1219,20 +1219,20 @@
     "pageSummary": "Halaman {page} dari {pageCount}"
   },
   "disabled": "Dinonaktifkan",
-  "featureFlagCaloEmergencyFallbackDescription": "Arahkan permintaan yang kehabisan anggaran ke penyedia/model fallback gratis darurat.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Arahkan permintaan yang kehabisan anggaran ke penyedia/model fallback gratis darurat.",
   "featureFlagArenaEloSyncEnabledDescription": "Aktifkan sinkronisasi ELO papan peringkat Arena AI berkala untuk peringkat kecerdasan model.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Buat dan sisipkan ringkasan percakapan ketika perutean kombo beralih model. Nonaktifkan untuk memperlakukan peralihan model secara terpisah dan mencegah permintaan serah terima latar belakang untuk semua kombo yang ada maupun yang akan dibuat.",
   "featureFlagReasoningReplayEnabledDescription": "Cache dan putar ulang penalaran model di percakapan multi-giliran. Nonaktifkan untuk berhenti menyimpan dan menyuntikkan ulang penalaran.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Iklankan claude/&lt;provider&gt;/&lt;model&gt; mirror ids di /v1/models sehingga daftar penemuan model gateway Claude Code mencantumkan model non-Claude. Peringatan: menggandakan entri katalog untuk semua klien saat diaktifkan secara global.",
   "featureFlagNoThinkingAliasEnabledDescription": "Sakelar utama untuk alias gateway no-think/&lt;provider&gt;/&lt;model&gt;. Aktif (bawaan): /v1/models menampilkan varian tanpa penalaran untuk setiap model Claude yang memenuhi syarat dan mendukung penalaran, serta id no-think/ yang dikirim dalam permintaan akan diarahkan kembali ke model sebenarnya dengan penalaran dinonaktifkan. Nonaktif: tidak ada varian yang ditampilkan dan id no-think/ diperlakukan seperti id model lain yang tidak dikenal. Opsi ikut serta/tidak ikut serta ModelSpec.noThinkingAlias per model tetap berlaku saat fitur ini aktif.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Aktifkan jalur penerimaan virtual adaptif per-tenant untuk pengiriman penyedia (#9654): lonjakan satu tenant tidak lagi mengembalikan 503 ke tenant lain. Variabel lingkungan CALO_CHAT_VIRTUAL_LANES menang atas pengaturan dasbor ini; perubahan berlaku setelah server dimulai ulang.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Aktifkan jalur penerimaan virtual adaptif per-tenant untuk pengiriman penyedia (#9654): lonjakan satu tenant tidak lagi mengembalikan 503 ke tenant lain. Variabel lingkungan OMNIROUTE_CHAT_VIRTUAL_LANES menang atas pengaturan dasbor ini; perubahan berlaku setelah server dimulai ulang.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Halaman penyedia di dasbor: tampilkan lencana Gratis hanya berdasarkan sinyal yang dipenuhi oleh penyedia — abaikan heuristik nama tampilan, kolom gratis non-boolean, dan akhiran :free pada penyedia terdaftar tanpa tingkat gratis yang terdokumentasi. Jika dinonaktifkan, aturan lencana lama tetap digunakan.",
   "featureFlagProxySkipRecentlyFailedDescription": "Pool proxy dan rotasi per akun opencode berhenti menyajikan kembali proxy yang baru saja gagal (probe TCP ditolak atau respons 429 diterima melaluinya) selama periode per proses yang berlipat ganda setiap kali kegagalan berulang, hingga batas maksimum. Status proxy tidak ditulis; jika setiap kandidat disisihkan, pilihannya tetap tidak berubah. Aktif secara default; `false` memulihkan pemilihan biasa.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Untuk penyedia yang kuotanya dibagi berdasarkan alamat egress, menempatkan anggota pool yang berbagi alamat egress teramati dari anggota yang baru saja ditolak tepat di bawah anggota yang sehat. Hanya urutan, tidak pernah dikecualikan. Memerlukan PROXY_SKIP_RECENTLY_FAILED, yang menghasilkan sinyal penolakan yang dibacanya. Nonaktif secara default: urutan pemilihan persis rotasi biasa.",
   "featureFlagProxyPoolEgressObservationDescription": "Tampilkan, di bawah pool proxy pada dasbor, jumlah IP keluar yang teramati melayani anggotanya selama 24 jam terakhir, jumlah koneksi yang menggunakannya, dan jumlah koneksi terbanyak yang terlihat di balik satu IP. Hanya-baca, dihitung dari log proxy, dan tidak pernah digunakan untuk perutean. Nonaktif secara default: editor pool tidak berubah dan rute observasi memberikan jawaban null.",
   "featureFlagProxyOperatorEgressDescription": "Terima alamat yang diberi tanggal oleh operator per anggota pool dan gabungkan dengan bacaan jurnal untuk tampilan dan urutan pool. Matikan secara default: rute push mengembalikan 404 dan bacaan pool berperilaku sama seperti sebelumnya.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Dalam pemeriksaan kesehatan proxy, izinkan probe yang ditolak oleh target (401/403/429: proxy meneruskan, tetapi tujuan menolak IP keluar ini) mereset rentetan kegagalan berturut-turut proxy, seperti probe yang berhasil dilayani. Nonaktif secara default: penolakan tetap netral dan mempertahankan rentetan tersebut. Respons 5xx tetap tidak meyakinkan dalam kedua kasus, dan penolakan tidak pernah menghapus, menonaktifkan, atau mengaktifkan kembali proxy.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Izinkan pembersihan otomatis menghapus tugas Batch API berstatus akhir (selesai/gagal/dibatalkan/kedaluwarsa) yang lebih lama dari CALO_BATCH_RETENTION_DAYS, beserta titik pemeriksaan per barisnya, serta menghapus konten BLOB dari file yang diunggah setelah melewati expires_at masing-masing. Nonaktif secara default: setiap instalasi yang ada tetap menyimpan data ini persis seperti sebelumnya hingga operator mengaktifkannya. Rute DELETE /api/v1/batches/delete-completed yang dipicu operator tidak terpengaruh dalam kondisi apa pun — rute tersebut merupakan kontrak API publik terpisah yang berlaku tanpa syarat.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Izinkan pembersihan otomatis menghapus tugas Batch API berstatus akhir (selesai/gagal/dibatalkan/kedaluwarsa) yang lebih lama dari OMNIROUTE_BATCH_RETENTION_DAYS, beserta titik pemeriksaan per barisnya, serta menghapus konten BLOB dari file yang diunggah setelah melewati expires_at masing-masing. Nonaktif secara default: setiap instalasi yang ada tetap menyimpan data ini persis seperti sebelumnya hingga operator mengaktifkannya. Rute DELETE /api/v1/batches/delete-completed yang dipicu operator tidak terpengaruh dalam kondisi apa pun — rute tersebut merupakan kontrak API publik terpisah yang berlaku tanpa syarat.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Ambil katalog model xAI langsung untuk koneksi xai-oauth dari https://api.x.ai/v1/models menggunakan token bearer OAuth, bukan seed statis yang dibekukan. Nonaktif secara default: xai-oauth tetap menyajikan seed statis tanpa perubahan. Jika terjadi kesalahan resolusi, penemuan akan kembali menggunakan seed.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Jalankan pemeriksaan integritas/kesehatan basis data saat startup setelah server mulai menerima permintaan, bukan memblokir startup hingga pemeriksaan selesai. Nonaktif secara default: startup tetap diblokir selama pemeriksaan persis seperti sebelum perubahan ini, sehingga basis data yang rusak masih terdeteksi sebelum permintaan pertama dilayani.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Sempurnakan pencerminan penemuan claude/ dan functional-gateway di /v1/models. Nonaktif secara default: kedua proses pencerminan berperilaku persis seperti sebelumnya. Saat aktif: pencerminan penemuan claude/ juga mencakup varian tingkat upaya penalaran yang tercantum (-low/-medium/-high/-xhigh), melewati ID bawaan auto/* yang tidak dapat diwujudkan oleh jalur permintaan, dan melewati alias yang sudah tercantum; pencerminan functional-gateway melewati kombinasi dan ID yang disintesis oleh Calo (claude/, no-think/), mengambil pemilik dari owned_by, tidak pernah menggunakan pemilik sebagai gateway-nya sendiri, serta melewati gateway yang dinonaktifkan di blockedProviders dan model yang tidak terdapat dalam katalog aktif otoritatif gateway.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Menulis ~/.codex/omniroute-models.json dari katalog model milik Codex yang terpasang (sekitar 60 KB per model). Terapkan ulang setelah memperbarui Codex.",
     "codexCatalogWarning": "Pemilih /model Codex tidak diperbarui: Calo tidak dapat membaca katalog model Codex yang terpasang.",
     "codexDesktopRegister": "Tambahkan ke Codex Desktop",
-    "codexDesktopHint": "Atur CALO_API_KEY di lingkungan Desktop Codex. Menambahkan penyedia akan menyimpan penyedia dan riwayat obrolan Anda saat ini.",
+    "codexDesktopHint": "Atur OMNIROUTE_API_KEY di lingkungan Desktop Codex. Menambahkan penyedia akan menyimpan penyedia dan riwayat obrolan Anda saat ini.",
     "codexDesktopRegistered": "Mulai ulang Codex Desktop, lalu pilih Calo di Penyedia Model dan pilih model. Beralih ke penyedia asli obrolan untuk melanjutkannya.",
     "codexContextWindow": "Jendela konteks",
     "codexContextWindowDefault": "Standar model",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Batas waktu (md)",
     "decisionMinConfidenceLabel": "Keyakinan minimal",
     "decisionComboModelHint": "Keputusan berjalan dalam proses Calo menggunakan salah satu model penyedia Anda (provider/model). Nama grup perutean tidak diterima.",
-    "decisionCredentialHint": "Kunci diambil dari koneksi tersimpan yang diidentifikasi oleh ID ini, jika koneksi tersebut diizinkan oleh kunci API, atau dari variabel lingkungan CALO_DECISION_API_KEY. Grup perutean tidak menyimpan kunci.",
+    "decisionCredentialHint": "Kunci diambil dari koneksi tersimpan yang diidentifikasi oleh ID ini, jika koneksi tersebut diizinkan oleh kunci API, atau dari variabel lingkungan OMNIROUTE_DECISION_API_KEY. Grup perutean tidak menyimpan kunci.",
     "decisionDescriptionsLabel": "Deskripsi model",
     "decisionDescriptionsHint": "Beritahu mesin pengambilan keputusan mengenai kinerja masing-masing model dengan baik. Biarkan satu baris kosong untuk menggunakan contoh teks yang dihasilkan yang ditampilkan di bidang.",
     "decisionRemoveDescription": "Menghapus",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Tidak ada langganan yang cocok",
         "CORE_CONFIG_NOT_GENERATED": "Konfigurasi inti lokal tidak dibuat; file yang diadopsi tidak berubah. Periksa jalur lalu segarkan.",
         "CORE_CONFIG_NOT_APPLIED": "Konfigurasi inti yang dihasilkan tidak dapat mengganti file yang diadopsi; salinan di sebelahnya malah disimpan.",
-        "CORE_RELOAD_UNDECLARED": "Tidak ada kanal muat ulang yang dideklarasikan untuk konfigurasi inti yang diganti. Deklarasikan salah satu: URL kontrol pada inti yang kompatibel, variabel CALO_PROXY_CORE_RELOAD_COMMAND sebagai larik argumen JSON, atau nilai external untuk pengamat eksternal.",
+        "CORE_RELOAD_UNDECLARED": "Tidak ada kanal muat ulang yang dideklarasikan untuk konfigurasi inti yang diganti. Deklarasikan salah satu: URL kontrol pada inti yang kompatibel, variabel OMNIROUTE_PROXY_CORE_RELOAD_COMMAND sebagai larik argumen JSON, atau nilai external untuk pengamat eksternal.",
         "CORE_RELOAD_FAILED": "Muat ulang inti proxy gagal; file konfigurasi baru tetap berada di tempatnya. Periksa perintah muat ulang, lalu segarkan.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Beberapa entri dilewati selama pembagian. Lihat log server."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Setiap kode memungkinkan Anda masuk satu kali jika kehilangan akses ke autentikator. Kode tidak akan ditampilkan lagi.",
     "mfaBackupCodesRemaining": "Sisa kode pemulihan: {count}",
     "mfaDisableDesc": "Masukkan kata sandi dan kode saat ini (atau kode pemulihan) untuk menonaktifkan autentikasi dua faktor.",
-    "mfaRecoveryHint": "Pemulihan perangkat hilang: jalankan server dengan CALO_DISABLE_MFA=true dan masuk langsung dari host.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA diatur: proses masuk dari host ini melewati faktor kedua. Hapus setelah Anda kembali masuk.",
+    "mfaRecoveryHint": "Pemulihan perangkat hilang: jalankan server dengan OMNIROUTE_DISABLE_MFA=true dan masuk langsung dari host.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA diatur: proses masuk dari host ini melewati faktor kedua. Hapus setelah Anda kembali masuk.",
     "piiMasking": {
       "title": "Penyamaran data pribadi",
       "description": "Pilih jenis data pribadi yang disamarkan dan tambahkan pola Anda sendiri. Penyamaran tetap nonaktif sampai Anda mengaktifkan feature flag yang ditampilkan di bawah.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Secara proaktif memotong hasil alat yang panjang",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Saat tidak ada proksi yang ditetapkan ke koneksi, pilih proksi registri pertama yang berfungsi secara otomatis. Nonaktif secara default karena jika tidak, satu proksi registri akan menjadi fallback global untuk semua lalu lintas (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Izinkan alur OAuth dan validasi penyedia untuk melewati proksi yang disematkan saat pemeriksaan keterjangkauan proksi gagal. Nonaktif secara default karena ini dapat mengubah IP egress akun."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Nonaktifkan verifikasi sertifikat TLS untuk proksi MITM."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Izinkan URL penyedia yang mengarah ke jaringan privat atau internal."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Izinkan penyedia di localhost, LAN, dan rentang IP privat. Ini diperlukan untuk model lokal yang kompatibel dengan OpenAI dan diaktifkan secara default. Titik akhir metadata cloud seperti 169.254.169.254 tetap diblokir."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Hapus item output fase komentar internal dari streaming passthrough Responses API sebelum meneruskannya ke klien. Nonaktifkan flag ini untuk menerima komentar upstream mentah."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Terapkan pembatasan cakupan untuk akses alat MCP."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Kompres deskripsi alat MCP untuk mengurangi penggunaan token."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Aktifkan pemrosesan tugas latar belakang saat runtime."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Nonaktifkan semua layanan latar belakang, termasuk pembaruan kuota dan sinkronisasi."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Percayai filter RTK tingkat proyek tanpa validasi."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Mulai server WebSocket dasbor real-time saat impor pada port loopback 20132. Atur flag ke 0 atau false untuk menonaktifkannya. Eksposur LAN juga memerlukan LIVE_WS_HOST=0.0.0.0 dan LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Izinkan Codex menggunakan Responses melalui WebSocket. Saat dinonaktifkan, Codex beralih kembali ke HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Arahkan permintaan yang kehabisan anggaran ke penyedia dan model fallback gratis darurat."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Sinkronkan data harga secara otomatis. Variabel lingkungan PRICING_SYNC_ENABLED juga harus bernilai true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Setelah sinkronisasi model penyedia, buat ulang profil ~/.codex/*.config.toml dari katalog langsung. Ini tidak pernah mengubah konfigurasi Codex yang aktif atau default dan nonaktif secara default."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Setelah sinkronisasi model penyedia, buat ulang profil ~/.claude/profiles/'<name>'/settings.json dari katalog langsung. Ini tidak pernah mengubah konfigurasi Claude yang aktif atau default dan nonaktif secara default."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Nonaktifkan titik akhir health-check instans lokal."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Nonaktifkan health check validasi token."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "ID Akun Log",
         "description": "Sertakan prefiks akun di baris log AUTH (mis. \"Menggunakan akun '<provider>': abc12345...\"). Nonaktif secara default sehingga identifikasi akun disamarkan dari log proses bersama/multi-tenant. Independen dari Mode Debug; mengubah Mode Debug tidak akan mengungkap ini."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Nonaktifkan Login Kata Sandi dengan OIDC",
         "description": "Saat OIDC diaktifkan, nonaktifkan login kata sandi sehingga pengguna hanya dapat mengautentikasi melalui OIDC Single Sign-On. Saat dinonaktifkan (default), login kata sandi dan OIDC keduanya tersedia."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "Penguncian IP Egress OpenCode Zen",
-        "description": "Tambahkan OpenCode Zen (opencode-zen) ke kelompok penguncian IP egress default, sehingga 429 pada satu koneksi Zen juga menenangkan setiap koneksi Zen terkait yang berbagi IP egress yang sama. Nonaktif secara default: Zen diberi kunci tersendiri dan setiap koneksi mengalami masa jeda secara mandiri, persis seperti sebelumnya. Nilai CALO_EGRESS_IP_LOCK_PROVIDERS yang eksplisit selalu diprioritaskan di atas flag ini."
+        "description": "Tambahkan OpenCode Zen (opencode-zen) ke kelompok penguncian IP egress default, sehingga 429 pada satu koneksi Zen juga menenangkan setiap koneksi Zen terkait yang berbagi IP egress yang sama. Nonaktif secara default: Zen diberi kunci tersendiri dan setiap koneksi mengalami masa jeda secara mandiri, persis seperti sebelumnya. Nilai OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS yang eksplisit selalu diprioritaskan di atas flag ini."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "Aturan Error Teks Lengkap OpenCode",
@@ -15702,7 +15702,7 @@
         "label": "Pemutaran Ulang Penalaran",
         "description": "Simpan di cache dan putar ulang penalaran model di seluruh percakapan multi-turn. Nonaktifkan untuk berhenti menyimpan dan menyisipkan kembali penalaran."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Transport App-Server Codex",
         "description": "Izinkan Codex menggunakan transport WebSocket JSON-RPC app-server lokal (codexTransport=app-server). Saat nonaktif, koneksi yang memilih app-server akan dialihkan kembali ke transport Codex lainnya."
       },
@@ -15714,13 +15714,13 @@
         "label": "Alias Model Tanpa-Pemikiran",
         "description": "Saklar master untuk alias gerbang no-think/'<provider>'/'<model>'. Aktif (default): /v1/models mengiklankan varian tanpa-pemikiran untuk setiap model Claude yang mendukung kemampuan berpikir dan memenuhi syarat, dan ID no-think/ yang dikirim dalam permintaan akan diselesaikan kembali ke model asli dengan penalaran yang diredam. Nonaktif: tidak ada varian yang diiklankan dan ID no-think/ diperlakukan seperti ID model tidak dikenal lainnya. Opt-in/opt-out ModelSpec.noThinkingAlias per model tetap berlaku selama ini aktif."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Nonaktifkan Varian Thinking Level",
         "description": "Nonaktifkan pembuatan varian thinking level (misalnya -low, -medium, -high) di katalog /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Jalur Penerimaan Virtual Adaptif",
-        "description": "Aktifkan jalur penerimaan virtual adaptif per-tenant untuk dispatch provider (#9654): lonjakan satu tenant tidak lagi menyebabkan galat 503 pada tenant lainnya. Variabel lingkungan CALO_CHAT_VIRTUAL_LANES lebih diprioritaskan daripada pengaturan dasbor ini; perubahan berlaku setelah server dimulai ulang."
+        "description": "Aktifkan jalur penerimaan virtual adaptif per-tenant untuk dispatch provider (#9654): lonjakan satu tenant tidak lagi menyebabkan galat 503 pada tenant lainnya. Variabel lingkungan OMNIROUTE_CHAT_VIRTUAL_LANES lebih diprioritaskan daripada pengaturan dasbor ini; perubahan berlaku setelah server dimulai ulang."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Cermin Gerbang Fungsional",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Pembersihan Otomatis Batch & File",
-        "description": "Izinkan proses pembersihan otomatis menghapus tugas Batch API berstatus terminal (completed/failed/cancelled/expired) yang lebih lama dari CALO_BATCH_RETENTION_DAYS, beserta checkpoint per barisnya, dan membersihkan konten BLOB dari file terunggah yang telah melewati expires_at masing-masing. Nonaktif secara default: setiap instalasi yang ada mempertahankan data ini persis seperti sebelumnya hingga operator memilih untuk mengaktifkannya. Rute DELETE /api/v1/batches/delete-completed yang dipicu operator tidak terpengaruh dalam hal apa pun -- ini merupakan kontrak API publik terpisah yang bersifat tanpa syarat."
+        "description": "Izinkan proses pembersihan otomatis menghapus tugas Batch API berstatus terminal (completed/failed/cancelled/expired) yang lebih lama dari OMNIROUTE_BATCH_RETENTION_DAYS, beserta checkpoint per barisnya, dan membersihkan konten BLOB dari file terunggah yang telah melewati expires_at masing-masing. Nonaktif secara default: setiap instalasi yang ada mempertahankan data ini persis seperti sebelumnya hingga operator memilih untuk mengaktifkannya. Rute DELETE /api/v1/batches/delete-completed yang dipicu operator tidak terpengaruh dalam hal apa pun -- ini merupakan kontrak API publik terpisah yang bersifat tanpa syarat."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Lease Akun Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Ringkasan Pemikiran OAuth Claude",
-        "description": "Izinkan permintaan OAuth Claude yang meminta pemikiran yang dapat dibaca (thinking.display \"summarized\") untuk menghapus beta Anthropic redact-thinking-2026-02-12, yang jika tidak akan membuat Anthropic mengembalikan blok pemikiran kosong yang hanya berisi tanda tangan. Nonaktif secara default: beta tersebut merupakan bagian dari wire fingerprint OAuth Claude Code, sehingga permintaan OAuth membiarkannya tidak berubah. Permintaan Claude berbasis API-key sudah mendukung ringkasan pemikiran tanpa flag ini; CALO_REDACT_THINKING=false juga hanya diterapkan ke OAuth saat flag ini aktif."
+        "description": "Izinkan permintaan OAuth Claude yang meminta pemikiran yang dapat dibaca (thinking.display \"summarized\") untuk menghapus beta Anthropic redact-thinking-2026-02-12, yang jika tidak akan membuat Anthropic mengembalikan blok pemikiran kosong yang hanya berisi tanda tangan. Nonaktif secara default: beta tersebut merupakan bagian dari wire fingerprint OAuth Claude Code, sehingga permintaan OAuth membiarkannya tidak berubah. Permintaan Claude berbasis API-key sudah mendukung ringkasan pemikiran tanpa flag ini; OMNIROUTE_REDACT_THINKING=false juga hanya diterapkan ke OAuth saat flag ini aktif."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Perbaikan Tool Call Kiro",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Penyedia tidak mendukung keluaran terstruktur",
     "contextWindowMismatch": "Permintaan melebihi jendela konteks penyedia"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Nonaktifkan pembuatan varian tingkat pemikiran (misalnya -low, -medium, -high) dalam katalog /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Nonaktifkan pembuatan varian tingkat pemikiran (misalnya -low, -medium, -high) dalam katalog /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Tangkap pergantian percakapan yang disederhanakan (perintah pengguna, respons asisten, yang disebut alat) untuk sesi agen pengkodean dan paparkan melalui GET /v1/me/sessions/{id}/messages ke pemilik sesi. Mati secara default: belokan tidak diambil kecuali tanda ini diaktifkan. Tidak pernah diambil untuk kunci noLog API.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Ketika aliran Penyelesaian Obrolan pilihan tunggal yang telah mengirimkan teks diakhiri dengan panjang finish_reason upstream, tahan terminal tersebut dan buat permintaan tambahan ONE ke koneksi penyedia yang sama, yang telah diisi sebelumnya dengan teks yang dikirimkan, sehingga jawabannya dapat dilanjutkan. Permintaan tambahan dibatasi: paling banyak 2048 token keluaran tambahan, 30 detik, dan 64 KiB frame ditahan. Klien masih menerima satu terminal dan satu [DONE], dan penggunaan yang diterimanya menambahkan kedua eksekusi (yang tambahan memerlukan biaya prompt penuh lagi). Batas yang ditetapkan klien sendiri (max_tokens, max_completion_tokens, max_output_tokens) tidak pernah diperpanjang: ketika sudah dikonsumsi, atau sisanya tidak diketahui, tidak ada permintaan tambahan. Putaran dengan panggilan alat, penolakan, beberapa pilihan, audio atau sesi terkait tidak pernah dilanjutkan. Jika ekstensi gagal, terhenti, atau tidak menggemakan akhir teks yang dikirimkan, terminal panjang asli dikirimkan tanpa perubahan. Nonaktif secara default: dengan flag off, frame streaming byte-demi-byte tidak berubah dan tidak ada permintaan tambahan yang dibuat.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Biarkan kombo berurutan menahan alasan target Penyelesaian Obrolan streaming hingga token jawaban pertamanya tiba, alih-alih melakukan streaming saat alasan dimulai. Hanya kombo yang ikut serta dengan `retainReasoningBeforeAnswer: true` di konfigurasinya sendiri yang terpengaruh; default kombo global tidak pernah memberikannya. Selama ditahan, paling banyak 64 KiB dipertahankan dan sisa anggaran keluaran pertama target masih berlaku. Jika target terpotong atau habis waktu selama penalaran, kombo berpindah ke target berikutnya. Teks alasan yang ditahan diteruskan ke target tersebut, dikutip sebagai data tidak tepercaya dalam pesan sistem utama, hanya jika penyedia target tercantum dalam `reasoningCheckpointProviders` kombo; jika tidak, target berikutnya akan menerima permintaan awal. Alasan yang ditandatangani, dienkripsi, atau disembunyikan tidak pernah diteruskan. Permintaan pilihan tunggal tanpa alat, riwayat alat, atau sesi terikat saja. Nonaktif secara default: dengan flag nonaktif, atau tanpa opsi kombo, penalaran akan sampai ke klien saat ia tiba.",

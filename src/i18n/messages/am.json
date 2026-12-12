@@ -1219,20 +1219,20 @@
     "pageSummary": "ገጽ {page} of {pageCount}"
   },
   "disabled": "ተሰናክሏል",
-  "featureFlagCaloEmergencyFallbackDescription": "በጀታቸው ያለቀባቸውን ጥያቄዎች ወደ ድንገተኛው ነፃ ተተኪ አቅራቢ/ሞዴል ያዛውሩ።",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "በጀታቸው ያለቀባቸውን ጥያቄዎች ወደ ድንገተኛው ነፃ ተተኪ አቅራቢ/ሞዴል ያዛውሩ።",
   "featureFlagArenaEloSyncEnabledDescription": "ለሞዴል ብልህነት ደረጃዎች የArena AI የደረጃ ሰንጠረዥ ELO በየጊዜው እንዲመሳሰል ያንቁ።",
   "featureFlagUniversalContextHandoffEnabledDescription": "የጥምር ማዘዋወሪያ ሞዴሎችን ሲቀይር የውይይት ማጠቃለያዎችን ያመንጩ እና ያስገቡ። የሞዴል ለውጦችን በተናጥል ለመያዝ እና ለሁሉም ነባርና ወደፊት ለሚፈጠሩ ጥምረቶች የጀርባ ርክክብ ጥያቄዎችን ለመከልከል ያሰናክሉት።",
   "featureFlagReasoningReplayEnabledDescription": "Cache and replay model reasoning across multi-turn conversations. Disable to stop storing and re-injecting reasoning.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "የClaude Code ጌትዌይ ሞዴል ፍለጋ Claude ያልሆኑ ሞዴሎችን እንዲዘረዝር፣ የclaude/&lt;provider&gt;/&lt;model&gt; መስታወት መለያዎችን በ/v1/models ላይ ያስተዋውቁ። ማስጠንቀቂያ፦ በዓለም አቀፍ ደረጃ ሲነቃ ለሁሉም ደንበኞች የካታሎግ ግቤቶችን በእጥፍ ያደርጋል።",
   "featureFlagNoThinkingAliasEnabledDescription": "ለno-think/&lt;provider&gt;/&lt;model&gt; ጌትዌይ ተለዋጭ ስሞች ዋና ማብሪያ/ማጥፊያ። ሲበራ (ነባሪ)፦ /v1/models ለእያንዳንዱ ብቁ የማሰብ ችሎታ ያለው Claude ሞዴል የማያስብ ልዩነትን ያስተዋውቃል፤ እንዲሁም በጥያቄ የተላከ no-think/ መለያ የማመዛዘን ባህሪው ታፍኖ ወደ እውነተኛው ሞዴል ይመለሳል። ሲጠፋ፦ ምንም ልዩነቶች አይተዋወቁም፣ እና no-think/ መለያ እንደ ማንኛውም ሌላ ያልታወቀ የሞዴል መለያ ይቆጠራል። ይህ ሲበራም የእያንዳንዱ ሞዴል ModelSpec.noThinkingAlias የመርጦ መግባት/መውጣት ቅንብር እንደተገበረ ይቆያል።",
-  "featureFlagChatVirtualLanesEnabledDescription": "ለአቅራቢ ማሰራጨት በተከራይ ደረጃ የሚላመዱ ምናባዊ የመቀበያ መስመሮችን ያንቁ (#9654)፦ የአንድ ተከራይ ድንገተኛ ጭማሪ ከእንግዲህ በሌላው ላይ 503 ስህተት አያስከትልም። የCALO_CHAT_VIRTUAL_LANES የአካባቢ ተለዋዋጭ ከዚህ የዳሽቦርድ ማሻሻያ ቅድሚያ ይኖረዋል፤ ለውጦች አገልጋዩ ዳግም ሲጀመር ተግባራዊ ይሆናሉ።",
+  "featureFlagChatVirtualLanesEnabledDescription": "ለአቅራቢ ማሰራጨት በተከራይ ደረጃ የሚላመዱ ምናባዊ የመቀበያ መስመሮችን ያንቁ (#9654)፦ የአንድ ተከራይ ድንገተኛ ጭማሪ ከእንግዲህ በሌላው ላይ 503 ስህተት አያስከትልም። የOMNIROUTE_CHAT_VIRTUAL_LANES የአካባቢ ተለዋዋጭ ከዚህ የዳሽቦርድ ማሻሻያ ቅድሚያ ይኖረዋል፤ ለውጦች አገልጋዩ ዳግም ሲጀመር ተግባራዊ ይሆናሉ።",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "የዳሽቦርድ አቅራቢ ገጾች፦ ነፃ ባጁን አቅራቢው በሚያከብራቸው ምልክቶች ላይ ብቻ ያሳዩ — የማሳያ ስም ግምታዊ ደንብን፣ ቡሊያን ያልሆኑ የነፃ መስኮችን እና ሰነድ የተደረገለት ነፃ ደረጃ በሌላቸው የተመዘገቡ አቅራቢዎች ላይ ያሉ :free ቅጥያዎችን ያስወግዳል። ማጥፋት ታሪካዊውን የባጅ ደንብ ይጠብቃል።",
   "featureFlagProxySkipRecentlyFailedDescription": "የፕሮክሲ ፑሎች እና የ opencode የየመለያው ዙር ምርጫ፣ አሁን ያልተሳካውን ፕሮክሲ (ውድቅ የተደረገ TCP ሙከራ ወይም በእሱ በኩል የተቀበለ 429) በድጋሚ እንዳያቀርቡ ያደርጋሉ፤ ይህም በእያንዳንዱ ድግግሞሽ እስከ ከፍተኛው ገደብ ድረስ በእጥፍ ለሚጨምር የየሂደቱ ጊዜ ነው። ምንም የፕሮክሲ ሁኔታ አይጻፍም፤ እያንዳንዱ እጩ ወደ ጎን ሲቀመጥ ምርጫው አይለወጥም። በነባሪ በርቷል፤ `false` ተራውን ምርጫ ይመልሳል።",
   "featureFlagProxyPoolSharedEgressOrderDescription": "ኮታቸው በegress አድራሻ ለሚከፋፈል አቅራቢዎች፣ በቅርቡ ውድቅ የተደረገ አባል የታየውን egress አድራሻ የሚጋራ የpool አባልን ከጤናማ አባላት በታች ብቻ ያስቀምጣል። ቅደም ተከተልን ብቻ ይቀይራል፣ በፍጹም አያስወግድም። PROXY_SKIP_RECENTLY_FAILED ያስፈልገዋል፤ እሱ የሚያነበውን የውድቅ ምልክት የሚያመነጨው እሱ ነው። በነባሪ ጠፍቷል፦ የምርጫ ቅደም ተከተሉ ልክ እንደ ተራው ዙር ነው።",
   "featureFlagProxyPoolEgressObservationDescription": "በዳሽቦርዱ ውስጥ ከፕሮክሲ ፑል ሥር፣ ባለፉት 24 ሰዓታት ምን ያህል የታዩ የመውጫ IPዎች አባላቱን እንዳገለገሉ፣ ምን ያህል ግንኙነቶች እንደተጠቀሙባቸው እና ከአንድ IP ጀርባ የታየውን ከፍተኛ ቁጥር አሳይ። ለንባብ ብቻ ነው፣ ከፕሮክሲ ሎጉ ይሰላል፣ ለማዞሪያም ፈጽሞ ጥቅም ላይ አይውልም። በነባሪ ጠፍቷል፦ የፑሉ አርታዒ አይለወጥም፣ የምልከታ መስመሩም null ይመልሳል።",
   "featureFlagProxyOperatorEgressDescription": "የኦፕሬተር የገጠመውን ቀን ያለው የተገኘ አድራሻዎችን በፖል አባል እያንዳንዱ ተቀብሎ ለማሳያና ለፖል ሥርዓት ከጂርናል ንባብ ጋር ያዋህዳል. ነባሪ ሁኔታ ላይ አይደለም: የፓሽ ረውት 404 መልስ ይሰጣል እና የፖል ንባቦች እንደ ቀድሞው በትክክል ይሠራሉ.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "በፕሮክሲ ጤና ፍተሻ ውስጥ፣ ዒላማው ውድቅ ያደረገው ሙከራ (401/403/429፦ ፕሮክሲው አስተላልፏል፣ መዳረሻው ግን ይህን የመውጫ IP ውድቅ አድርጓል) ልክ እንደተሳካ ሙከራ የፕሮክሲውን ተከታታይ የውድቀት ቆጠራ ዳግም እንዲጀምር ፍቀድ። በነባሪ ጠፍቷል፦ ውድቅ መደረጉ ገለልተኛ ሆኖ ይቆያል እና ቆጠራውን እንዳለ ያቆያል። 5xx በሁለቱም ሁኔታ የማያረጋግጥ ሆኖ ይቆያል፣ እና ውድቅ መደረግ ፕሮክሲን ፈጽሞ አያስወግድም፣ አያሰናክልም ወይም ዳግም አያነቃም።",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "ራስ-ሰር የማጽዳት ሂደቱ ከCALO_BATCH_RETENTION_DAYS በላይ የቆዩ የተጠናቀቁ (completed/failed/cancelled/expired) Batch API ሥራዎችን ከየመስመራቸው ማረጋገጫ ነጥቦች ጋር እንዲሰርዝ እና የራሳቸው expires_at ያለፈባቸው የተሰቀሉ ፋይሎችን BLOB ይዘት እንዲያጸዳ ይፍቀዱ። በነባሪ የተሰናከለ ነው፦ ኦፕሬተር እስኪያነቃው ድረስ እያንዳንዱ ነባር ጭነት ይህን ውሂብ ልክ እንደበፊቱ ያቆያል። በኦፕሬተር የሚጀመረው DELETE /api/v1/batches/delete-completed መስመር በሁለቱም ሁኔታ አይነካም -- ይህ የተለየ፣ ቅድመ ሁኔታ የሌለው ይፋዊ API ውል ነው።",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "ራስ-ሰር የማጽዳት ሂደቱ ከOMNIROUTE_BATCH_RETENTION_DAYS በላይ የቆዩ የተጠናቀቁ (completed/failed/cancelled/expired) Batch API ሥራዎችን ከየመስመራቸው ማረጋገጫ ነጥቦች ጋር እንዲሰርዝ እና የራሳቸው expires_at ያለፈባቸው የተሰቀሉ ፋይሎችን BLOB ይዘት እንዲያጸዳ ይፍቀዱ። በነባሪ የተሰናከለ ነው፦ ኦፕሬተር እስኪያነቃው ድረስ እያንዳንዱ ነባር ጭነት ይህን ውሂብ ልክ እንደበፊቱ ያቆያል። በኦፕሬተር የሚጀመረው DELETE /api/v1/batches/delete-completed መስመር በሁለቱም ሁኔታ አይነካም -- ይህ የተለየ፣ ቅድመ ሁኔታ የሌለው ይፋዊ API ውል ነው።",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "የቆመውን የማይለወጥ የመነሻ ዝርዝር ከመጠቀም ይልቅ፣ የOAuth bearer tokenን በመጠቀም ለxai-oauth ግንኙነቶች ቀጥታውን የxAI ሞዴል ካታሎግ ከhttps://api.x.ai/v1/models ያምጡ። በነባሪ የተሰናከለ ነው፦ xai-oauth ያልተለወጠውን የማይለወጥ የመነሻ ዝርዝር ማቅረቡን ይቀጥላል። በማንኛውም የመፍታት ስህተት ጊዜ፣ ግኝቱ ወደ መነሻ ዝርዝሩ ይመለሳል።",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "አገልጋዩ ጥያቄዎችን መቀበል ከጀመረ በኋላ የማስጀመሪያውን የውሂብ ጎታ ታማኝነት/ጤና ምርመራ ያስኪዱ፤ እስኪጠናቀቅ ድረስ ማስጀመርን አያግዱ። በነባሪ የተሰናከለ ነው፦ ማስጀመር ከዚህ ለውጥ በፊት እንደነበረው ልክ ምርመራውን ይጠብቃል፤ ስለዚህ የተበላሸ የውሂብ ጎታ የመጀመሪያው ጥያቄ ከመስተናገዱ በፊት አሁንም ይገኛል።",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "በ/v1/models ላይ ያሉትን የclaude/ ግኝት እና functional-gateway ማንጸባረቂያዎች ያሻሽሉ። በነባሪነት ጠፍቷል፦ ሁለቱም የማንጸባረቅ ዙሮች ልክ እንደበፊቱ ይሠራሉ። ሲበራ፦ የclaude/ ግኝት ማንጸባረቂያዎች የተዘረዘሩትን የreasoning-effort ልዩነቶች (-low/-medium/-high/-xhigh) ያካትታሉ፤ የጥያቄው ዱካ ሊፈጥራቸው የማይችላቸውን አብሮገነብ auto/* መለያዎችን እና አስቀድሞ የተዘረዘረ alias ይዘላሉ፤ የfunctional-gateway ማንጸባረቂያዎች combos እና በCalo የተቀናበሩ መለያዎችን (claude/፣ no-think/) ይዘላሉ፣ ባለቤቱን ከowned_by ይወስዳሉ፣ ባለቤቱን እንደራሱ gateway ፈጽሞ አይጠቀሙም፣ በblockedProviders ውስጥ የተሰናከሉ gateways እና ከአንድ gateway ሥልጣን ካለው የቀጥታ catalog ውጭ ያሉ models ይዘላሉ።",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "ከተጫነው Codex የራሱ የሞዴል ካታሎግ ~/.codex/omniroute-models.json ይጽፋል (በአንድ ሞዴል 60 KB ገደማ)። Codexን ካሻሻሉ በኋላ እንደገና ይተግብሩ።",
     "codexCatalogWarning": "የCodex /model መምረጫ አልዘመነም፦ Calo የተጫነውን የCodex ሞዴል ካታሎግ ማንበብ አልቻለም።",
     "codexDesktopRegister": "ወደ Codex ዴስክቶፕ አክል",
-    "codexDesktopHint": "CALO_API_KEY በ Codex ዴስክቶፕ አካባቢ ያቀናብሩ። አቅራቢውን ማከል የአሁኑን አቅራቢዎን እና የውይይት ታሪክዎን ያቆያል።",
+    "codexDesktopHint": "OMNIROUTE_API_KEY በ Codex ዴስክቶፕ አካባቢ ያቀናብሩ። አቅራቢውን ማከል የአሁኑን አቅራቢዎን እና የውይይት ታሪክዎን ያቆያል።",
     "codexDesktopRegistered": "Codex ዴስክቶፕን እንደገና ያስጀምሩ፣ከሞዴል አቅራቢዎች ውስጥ Calo ይምረጡ እና ሞዴል ይምረጡ። ከቆመበት ለመቀጠል ወደ መጀመሪያው የውይይት አቅራቢ ይቀይሩ።",
     "codexContextWindow": "የአውድ መስኮት",
     "codexContextWindowDefault": "የሞዴል ነባሪ",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "ጊዜው ያለፈበት (ሚሴ)",
     "decisionMinConfidenceLabel": "ዝቅተኛ በራስ መተማመን",
     "decisionComboModelHint": "ውሳኔው ከአቅራቢዎ ሞዴሎች አንዱን (provider/model) በመጠቀም በ Calo ሂደት ውስጥ ይሰራል። የማዞሪያ ቡድኖች ስሞች ተቀባይነት የላቸውም።",
-    "decisionCredentialHint": "ቁልፉ የሚወሰደው በዚህ ID ተለይቶ ከተቀመጠው ግንኙነት ነው፣ ያ ግንኙነት በ API ቁልፍ ከተፈቀደ ወይም ከ CALO_DECISION_API_KEY አካባቢ ተለዋዋጭ። የማዞሪያ ቡድኑ ምንም ቁልፍ አያከማችም።",
+    "decisionCredentialHint": "ቁልፉ የሚወሰደው በዚህ ID ተለይቶ ከተቀመጠው ግንኙነት ነው፣ ያ ግንኙነት በ API ቁልፍ ከተፈቀደ ወይም ከ OMNIROUTE_DECISION_API_KEY አካባቢ ተለዋዋጭ። የማዞሪያ ቡድኑ ምንም ቁልፍ አያከማችም።",
     "decisionDescriptionsLabel": "የሞዴል መግለጫዎች",
     "decisionDescriptionsHint": "እያንዳንዱ ሞዴል ጥሩ የሚያደርገውን የውሳኔ ሞተር ይንገሩት. በመስክ ላይ የሚታየውን የመነጨ ምሳሌ ጽሑፍ ለመጠቀም ረድፍ ባዶ ይተውት።",
     "decisionRemoveDescription": "አስወግድ",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "የሚዛመድ ምዝገባ የለም",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "የተፈጠረው ዋና ዋና ውሂብ አሰልጣኝ ተቀባይን ወርቀ ሊይዘው አልቻለም፤ ከዚያ በኋላ ያለው ቅጂ ተቀብሏል።",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "ገንዘቦች አልገቡም። የአገልጋይ መዝገብን ይመልከቱ።"
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "የማረጋገጫ መተግበሪያዎን መድረስ ካልቻሉ እያንዳንዱ ኮድ አንድ ጊዜ ያስገባዎታል። ዳግም አይታዩም።",
     "mfaBackupCodesRemaining": "የቀሩ የመልሶ ማግኛ ኮዶች፦ {count}",
     "mfaDisableDesc": "ባለሁለት ደረጃ ማረጋገጫን ለማጥፋት የይለፍ ቃልዎን እና የአሁኑን ኮድ (ወይም የመልሶ ማግኛ ኮድ) ያስገቡ።",
-    "mfaRecoveryHint": "የጠፋ መሣሪያ መልሶ ማግኛ፦ አገልጋዩን በ CALO_DISABLE_MFA=true ያስጀምሩ እና ከራሱ አስተናጋጅ ይግቡ።",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA ተቀናብሯል፦ ከዚህ አስተናጋጅ የሚደረጉ መግቢያዎች ሁለተኛውን ደረጃ ይዘላሉ። ተመልሰው ከገቡ በኋላ ያስወግዱት።",
+    "mfaRecoveryHint": "የጠፋ መሣሪያ መልሶ ማግኛ፦ አገልጋዩን በ OMNIROUTE_DISABLE_MFA=true ያስጀምሩ እና ከራሱ አስተናጋጅ ይግቡ።",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA ተቀናብሯል፦ ከዚህ አስተናጋጅ የሚደረጉ መግቢያዎች ሁለተኛውን ደረጃ ይዘላሉ። ተመልሰው ከገቡ በኋላ ያስወግዱት።",
     "piiMasking": {
       "title": "የግል መረጃ መደበቅ",
       "description": "የትኞቹ የግል መረጃ ዓይነቶች እንደሚደበቁ ይምረጡ እና የራስዎን ቅጦች ያክሉ። ከታች የሚታዩትን የባህሪ ባንዲራዎች እስኪያበሩ ድረስ መደበቁ ጠፍቶ ይቆያል።",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "ረጅም የመሣሪያ ውጤቶችን አስቀድሞ ቆርጥ",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "ለአንድ ግንኙነት ፕሮክሲ ካልተመደበ፣ በራስ-ሰር የመጀመሪያውን የሚሠራ የመዝገብ ፕሮክሲ ምረጥ። አለበለዚያ አንድ የመዝገብ ፕሮክሲ ለሁሉም ትራፊክ ዓለም አቀፍ መጠባበቂያ ስለሚሆን፣ በነባሪ ጠፍቷል (#3332)።"
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "የፕሮክሲ ተደራሽነት ፍተሻዎች ሲወድቁ፣ OAuth እና የአቅራቢ ማረጋገጫ ፍሰቶች የተቸከለ ፕሮክሲን እንዲያልፉ ፍቀድ። ይህ የመለያውን የወጪ IP ሊለውጥ ስለሚችል፣ በነባሪ ጠፍቷል።"
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "ለMITM ፕሮክሲው የTLS ሰርቲፊኬት ማረጋገጫን አሰናክል።"
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "ወደ ግል ወይም ውስጣዊ አውታረ መረቦች የሚያመለክቱ የአቅራቢ URL-ዎችን ፍቀድ።"
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "በlocalhost፣ LAN እና በግል IP ክልሎች ላይ ያሉ አቅራቢዎችን ፍቀድ። ይህ ለአካባቢያዊ OpenAI-ተኳኋኝ ሞዴሎች ያስፈልጋል እና በነባሪ ነቅቷል። እንደ 169.254.169.254 ያሉ የደመና ሜታዳታ መዳረሻዎች እንደታገዱ ይቆያሉ።"
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "ወደ ደንበኞች ከመተላለፋቸው በፊት ውስጣዊ የcommentary ደረጃ የውጤት ንጥሎችን ከResponses API ማለፊያ ዥረቶች አስወግድ። ጥሬ የምንጭ commentary ለመቀበል ይህን ጠቋሚ አሰናክል።"
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "ለMCP መሣሪያ መዳረሻ የፈቃድ ወሰን ገደቦችን አስፈጽም።"
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "የቶከን አጠቃቀምን ለመቀነስ የMCP መሣሪያ መግለጫዎችን ጨምቅ።"
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "በአሂድ ጊዜ የበስተጀርባ ተግባራትን ማስኬድ አንቃ።"
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "የኮታ ማደስን እና ማመሳሰልን ጨምሮ ሁሉንም የበስተጀርባ አገልግሎቶች አሰናክል።"
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "የፕሮጀክት ደረጃ RTK ማጣሪያዎችን ያለማረጋገጫ እመን።"
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "በማስመጣት ጊዜ የቀጥታ ጊዜ ዳሽቦርድ WebSocket አገልጋይን በloopback ወደብ 20132 ላይ አስጀምር። ለማሰናከል ጠቋሚውን ወደ 0 ወይም false ያዘጋጁ። ለLAN ተደራሽነት LIVE_WS_HOST=0.0.0.0 እና LIVE_WS_ALLOWED_ORIGINS ያስፈልጋሉ።"
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Codex Responsesን በWebSocket እንዲጠቀም ፍቀድ። ሲሰናከል Codex ወደ HTTP Responses ይመለሳል።"
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "በጀታቸው ያለቀ ጥያቄዎችን ወደ ድንገተኛ ነፃ መጠባበቂያ አቅራቢ እና ሞዴል ላክ።"
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "የዋጋ መረጃን በራስ-ሰር አመሳስል። የPRICING_SYNC_ENABLED የአካባቢ ተለዋዋጭም true መሆን አለበት።"
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "ከአቅራቢ-ሞዴል ማመሳሰል በኋላ፣ የ~/.codex/*.config.toml መገለጫዎችን ከቀጥታ ካታሎጉ እንደገና ፍጠር። ይህ ንቁውን ወይም ነባሪውን የCodex ውቅር ፈጽሞ አይቀይርም፣ በነባሪም ጠፍቷል።"
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "ከአቅራቢ-ሞዴል ማመሳሰል በኋላ፣ የ~/.claude/profiles/'<name>'/settings.json መገለጫዎችን ከቀጥታ ካታሎጉ እንደገና ፍጠር። ይህ ንቁውን ወይም ነባሪውን የClaude ውቅር ፈጽሞ አይቀይርም፣ በነባሪም ጠፍቷል።"
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "የአካባቢያዊውን ኢንስታንስ የጤና ፍተሻ መዳረሻ ነጥብ አሰናክል።"
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "የቶከን ማረጋገጫ የጤና ፍተሻን አሰናክል።"
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "የመለያ መታወቂያዎችን መዝግብ",
         "description": "በAUTH ምዝግብ መስመሮች ውስጥ የመለያ ቅድመ-ቅጥያን ያካትቱ (ለምሳሌ \"'<provider>' መለያን በመጠቀም: abc12345...\"). በነባሪነት ጠፍቷል፣ በዚህም የመለያ መታወቂያዎች ከተጋሩ/ባለብዙ ተከራይ የሂደት ምዝግቦች ይደበቃሉ። ከDebug Mode ነጻ ነው፤ Debug Modeን መቀየር ይህንን አይገልጠውም።"
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "በOIDC የይለፍ ቃል መግቢያን አሰናክል",
         "description": "OIDC ሲነቃ፣ ተጠቃሚዎች በOIDC Single Sign-On ብቻ ማረጋገጥ እንዲችሉ የይለፍ ቃል መግቢያን ያሰናክሉ። ሲሰናከል (ነባሪ)፣ ሁለቱም የይለፍ ቃል መግቢያ እና OIDC ይገኛሉ።"
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "የOpenCode Zen Egress-IP እገዳ",
-        "description": "OpenCode Zen (opencode-zen)ን ወደ ነባሪው የegress-IP እገዳ ቤተሰብ ያክሉ፤ በዚህም በአንድ Zen ግንኙነት ላይ የሚፈጠር 429 የእሱን egress IP የሚጋሩ ማናቸውንም አጋር የZen ግንኙነቶች ያበርዳል። በነባሪነት ጠፍቷል፦ Zen በቁልፍ የሚለይ ሲሆን እያንዳንዱ ግንኙነት ልክ እንደበፊቱ በራሱ ይበርዳል። ግልጽ የCALO_EGRESS_IP_LOCK_PROVIDERS እሴት ሁልጊዜም ከዚህ ባንዲራ ይቀድማል።"
+        "description": "OpenCode Zen (opencode-zen)ን ወደ ነባሪው የegress-IP እገዳ ቤተሰብ ያክሉ፤ በዚህም በአንድ Zen ግንኙነት ላይ የሚፈጠር 429 የእሱን egress IP የሚጋሩ ማናቸውንም አጋር የZen ግንኙነቶች ያበርዳል። በነባሪነት ጠፍቷል፦ Zen በቁልፍ የሚለይ ሲሆን እያንዳንዱ ግንኙነት ልክ እንደበፊቱ በራሱ ይበርዳል። ግልጽ የOMNIROUTE_EGRESS_IP_LOCK_PROVIDERS እሴት ሁልጊዜም ከዚህ ባንዲራ ይቀድማል።"
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "የOpenCode ሙሉ-ጽሑፍ የስህተት ደንቦች",
@@ -15702,7 +15702,7 @@
         "label": "የአመክንዮ ድጋሚ ማጫወት",
         "description": "በበርካታ ዙር ውይይቶች ውስጥ የሞዴል አመክንዮን ያሸጉጡ እና መልሰው ያጫውቱ። አመክንዮን ማከማቸት እና ዳግም ማስገባትን ለማቆም ያሰናክሉ።"
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "የCodex App-Server ትራንስፖርት",
         "description": "Codex የአካባቢውን app-server WebSocket JSON-RPC ትራንስፖርት (codexTransport=app-server) እንዲጠቀም ይፍቀዱ። ሲጠፋ፣ ወደ app-server የተመረጡ ግንኙነቶች ወደ ሌሎች የCodex ትራንስፖርቶች ይመለሳሉ።"
       },
@@ -15714,13 +15714,13 @@
         "label": "የመላካያ ሞዴል ቅጽል መለያዎች",
         "description": "Master switch for the no-think/'<provider>'/'<model>' gateway aliases. On (default): /v1/models advertises a no-thinking variant for every eligible thinking-capable Claude model, and a no-think/ id sent on a request resolves back to the real model with reasoning suppressed. Off: no variants are advertised and a no-think/ id is treated like any other unknown model id. The per-model ModelSpec.noThinkingAlias opt-in/opt-out still applies while this is on."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "የማሰብ ደረጃ ተለዋጮችን አሰናክል",
         "description": "በ /v1/models ካታሎግ ውስጥ የማሰብ ደረጃ ተለዋጮች (ለምሳሌ -low, -medium, -high) ማመንጨትን አሰናክል።"
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "ተጣጣሚ ምናባዊ የመግቢያ መስመሮች",
-        "description": "ለአቅራቢ ስርጭት በየተከራዩ ተጣጣሚ ምናባዊ የመግቢያ መስመሮችን አንቃ (#9654)፦ የአንድ ተከራይ ድንገተኛ ጭነት ሌላውን 503 አያደርግም። የ CALO_CHAT_VIRTUAL_LANES env var ከዚህ የዳሽቦርድ መሻሪያ ቅድሚያ ያገኛል፤ ለውጦች አገልጋዩ ዳግም ሲነሳ ተግባራዊ ይሆናሉ።"
+        "description": "ለአቅራቢ ስርጭት በየተከራዩ ተጣጣሚ ምናባዊ የመግቢያ መስመሮችን አንቃ (#9654)፦ የአንድ ተከራይ ድንገተኛ ጭነት ሌላውን 503 አያደርግም። የ OMNIROUTE_CHAT_VIRTUAL_LANES env var ከዚህ የዳሽቦርድ መሻሪያ ቅድሚያ ያገኛል፤ ለውጦች አገልጋዩ ዳግም ሲነሳ ተግባራዊ ይሆናሉ።"
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Functional Gateway Mirrors",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "የBatch እና ፋይል ራስ-ሰር ጽዳት",
-        "description": "ራስ-ሰር ጽዳቱ ከCALO_BATCH_RETENTION_DAYS በላይ የቆዩ የመጨረሻ ደረጃ ላይ የደረሱ (የተጠናቀቁ/ያልተሳኩ/የተሰረዙ/ጊዜያቸው ያለፈባቸው) የBatch API ስራዎችን ከእያንዳንዱ-መስመር የፍተሻ ነጥቦቻቸው ጋር እንዲሰርዝ፣ እና ከተሰቀሉ ፋይሎች የራሳቸው expires_at ካለፈባቸው በኋላ የBLOB ይዘታቸውን እንዲያጸዳ ያድርጉ። በነባሪነት ጠፍቷል፡ አንድ ኦፕሬተር እስካልመረጠ ድረስ እያንዳንዱ ነባር ጭነት ይህንን ውሂብ ልክ እንደ ቀድሞው ይይዛል። በኦፕሬተር የሚቀሰቀሰው የDELETE /api/v1/batches/delete-completed ራውት በየትኛውም መንገድ አይነካም -- እሱ የተለየ እና ቅድመ-ሁኔታ የሌለው ይፋዊ የAPI ውል ነው።"
+        "description": "ራስ-ሰር ጽዳቱ ከOMNIROUTE_BATCH_RETENTION_DAYS በላይ የቆዩ የመጨረሻ ደረጃ ላይ የደረሱ (የተጠናቀቁ/ያልተሳኩ/የተሰረዙ/ጊዜያቸው ያለፈባቸው) የBatch API ስራዎችን ከእያንዳንዱ-መስመር የፍተሻ ነጥቦቻቸው ጋር እንዲሰርዝ፣ እና ከተሰቀሉ ፋይሎች የራሳቸው expires_at ካለፈባቸው በኋላ የBLOB ይዘታቸውን እንዲያጸዳ ያድርጉ። በነባሪነት ጠፍቷል፡ አንድ ኦፕሬተር እስካልመረጠ ድረስ እያንዳንዱ ነባር ጭነት ይህንን ውሂብ ልክ እንደ ቀድሞው ይይዛል። በኦፕሬተር የሚቀሰቀሰው የDELETE /api/v1/batches/delete-completed ራውት በየትኛውም መንገድ አይነካም -- እሱ የተለየ እና ቅድመ-ሁኔታ የሌለው ይፋዊ የAPI ውል ነው።"
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "የAntigravity መለያ ኪራይ",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "የClaude OAuth የተጠቃለለ የማሰብ ሂደት",
-        "description": "ሊነበብ የሚችል የማሰብ ሂደት (thinking.display \"summarized\") የሚጠይቅ የClaude OAuth ጥያቄ የredact-thinking-2026-02-12 Anthropic ቤታን እንዲያስቀር ይፍቀዱ፤ ይህ ካልሆነ Anthropic ባዶ እና ፊርማ ብቻ ያላቸውን thinking blocks እንዲመልስ ያደርገዋል። በነባሪነት ጠፍቷል፦ ያ ቤታ የClaude Code OAuth wire fingerprint አካል ነው፣ ስለዚህ የOAuth ጥያቄዎች ሳይለውጡ ያቆዩታል። በAPI ቁልፍ የሚደረጉ የClaude ጥያቄዎች ያለዚህ flag የተጠቃለለ የማሰብ ሂደትን አስቀድመው ያከብራሉ፤ CALO_REDACT_THINKING=false ወደ OAuth የሚደርሰው ይህ flag ሲበራ ብቻ ነው።"
+        "description": "ሊነበብ የሚችል የማሰብ ሂደት (thinking.display \"summarized\") የሚጠይቅ የClaude OAuth ጥያቄ የredact-thinking-2026-02-12 Anthropic ቤታን እንዲያስቀር ይፍቀዱ፤ ይህ ካልሆነ Anthropic ባዶ እና ፊርማ ብቻ ያላቸውን thinking blocks እንዲመልስ ያደርገዋል። በነባሪነት ጠፍቷል፦ ያ ቤታ የClaude Code OAuth wire fingerprint አካል ነው፣ ስለዚህ የOAuth ጥያቄዎች ሳይለውጡ ያቆዩታል። በAPI ቁልፍ የሚደረጉ የClaude ጥያቄዎች ያለዚህ flag የተጠቃለለ የማሰብ ሂደትን አስቀድመው ያከብራሉ፤ OMNIROUTE_REDACT_THINKING=false ወደ OAuth የሚደርሰው ይህ flag ሲበራ ብቻ ነው።"
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "የKiro Tool Call ጥገና",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "አቅራቢው የተዋቀረ ውፅዓትን አይደግፍም",
     "contextWindowMismatch": "ጥያቄው ከአቅራቢው የአውድ መስኮት ይበልጣል"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "በ/v1/models ካታሎግ ውስጥ የአስተሳሰብ ደረጃ ተለዋጮችን (ለምሳሌ -low, -medium, -high) ማመንጨትን አሰናክል።",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "በ/v1/models ካታሎግ ውስጥ የአስተሳሰብ ደረጃ ተለዋጮችን (ለምሳሌ -low, -medium, -high) ማመንጨትን አሰናክል።",
   "featureFlagAgentSessionMessagesEnabledDescription": "ለኮዲንግ-ወኪል ክፍለ ጊዜዎች ቀለል ያሉ ምልልሶችን (የተጠቃሚ መጠየቂያ፣ የረዳት ምላሽ፣ መሳሪያዎች ተብለው ይጠራሉ) ይቅረጹ እና በ GET /v1/me/sessions/{id}/መልእክቶች ለክፍለ-ጊዜው ባለቤት ያጋልጧቸው። በነባሪ ጠፍቷል፡ ይህ ጥቆማ ካልነቃ በስተቀር ማዞሪያዎች አይያዙም። ለ noLog API ቁልፎች በጭራሽ አልተያዙም።",
   "featureFlagStreamLengthContinuationEnabledDescription": "የነጠላ ምርጫ የውይይት ማጠናቀቂያ ዥረት ቀደም ሲል ጽሁፍ ያደረሰው በጅረት የማጠናቀቂያ_ምክንያት ርዝመት ሲጨርስ፣ ያንን ተርሚናል በመያዝ ONE ለተመሳሳይ የአቅራቢ ግንኙነት ተጨማሪ ጥያቄ ያቅርቡ፣ በቀረበው ጽሑፍ ቀድሞ ተሞልቶ፣ መልሱ እንዲቀጥል ያድርጉ። ተጨማሪው ጥያቄ የተገደበ ነው፡ ቢበዛ 2048 ተጨማሪ የውጤት ቶከኖች፣ 30 ሰከንድ እና 64 KiB የተያዙ ክፈፎች። ደንበኛው አሁንም አንድ ነጠላ ተርሚናል እና አንድ [DONE] ይቀበላል፣ እና የሚቀበለው አጠቃቀም ሁለቱንም ግድያዎች ይጨምራል (ተጨማሪው እንደገና ሙሉ ጥያቄ ያስከፍላል)። ደንበኛው በራሱ ያስቀመጠው ገደብ (max_tokens፣max_completion_tokens፣max_output_tokens) በጭራሽ አይራዘምም፡ ሲበላ ወይም ቀሪው የማይታወቅ፣ ምንም ተጨማሪ ጥያቄ የለም። በመሳሪያ ጥሪዎች፣ እምቢታዎች፣ በርካታ ምርጫዎች፣ ኦዲዮ ወይም የተገናኘ ክፍለ ጊዜ መዞሪያዎች አይቀጥሉም። ቅጥያው ካልተሳካ፣ ከቆመ ወይም የተላከውን ጽሑፍ መጨረሻ ካላስተጋባ፣ ዋናው የርዝመት ተርሚናል ሳይለወጥ ይደርሳል። በነባሪ ጠፍቷል፡ ባንዲራ ከዥረቱ ላይ ክፈፎች ባይት ለባይት አልተለወጡም እና ምንም ተጨማሪ ጥያቄ አልቀረበም።",
   "featureFlagComboReasoningHoldbackEnabledDescription": "ተከታታይ ጥምር ዥረት የሚለቀቅ የውይይት ማጠናቀቂያ ዒላማ ማመዛዘን የመጀመሪያ የመልስ ማስመሰያው እስኪመጣ ድረስ ይመልስ፣ ዥረቱን ከመፈፀም ይልቅ ማመዛዘን የሚጀምረው። በራሳቸው ውቅር ከ `retainReasoningBeforeAnswer: true` ጋር መርጠው የገቡ ጥንብሮች ብቻ ናቸው የሚነኩት። የአለምአቀፍ ጥምር ነባሪዎች በጭራሽ አይሰጡትም። በመያዝ ላይ፣ ቢበዛ 64 KiB ይቀመጣል እና የዒላማው ቀሪ የመጀመሪያ-ውጤት ባጀት አሁንም ተፈጻሚ ነው። በምክንያት ወቅት ኢላማው ከተቆረጠ ወይም ጊዜው ካለፈ፣ ጥምርው ወደ ቀጣዩ ኢላማው ይሄዳል። የተያዘው የማመዛዘን ጽሑፍ ወደ ዒላማው ይተላለፋል፣ በዋና የስርዓት መልእክት ውስጥ እንደ ታማኝ ያልሆነ መረጃ ተጠቅሷል፣ የዒላማው አቅራቢ በኮምቦ `reasoningCheckpointProviders` ውስጥ ሲዘረዝር ብቻ ነው። አለበለዚያ ቀጣዩ ኢላማ ዋናውን ጥያቄ ይቀበላል. የተፈረመ፣ የተመሰጠረ ወይም የተደበቀ ምክንያት በጭራሽ አይተላለፍም። የነጠላ ምርጫ ጥያቄዎች ያለመሳሪያዎች፣ የመሳሪያ ታሪክ ወይም የታሰረ ክፍለ ጊዜ ብቻ። በነባሪነት ጠፍቷል፡ ባንዲራ ከጠፋ፣ ወይም ያለ ጥምር መርጦ መግባት፣ ምክንያታዊነት ለደንበኛው በደረሰ ጊዜ ይደርሳል።",

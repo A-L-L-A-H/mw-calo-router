@@ -1219,20 +1219,20 @@
     "pageSummary": "Page {page} of {pageCount}"
   },
   "disabled": "Disabled",
-  "featureFlagCaloEmergencyFallbackDescription": "Route budget-exhausted requests to the emergency free fallback provider/model.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Route budget-exhausted requests to the emergency free fallback provider/model.",
   "featureFlagArenaEloSyncEnabledDescription": "Enable periodic Arena AI leaderboard ELO sync for model intelligence rankings.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Generate and inject conversation summaries when combo routing switches models. Disable to treat model switches independently and prevent background handoff requests for all existing and future combos.",
   "featureFlagReasoningReplayEnabledDescription": "Cache and replay model reasoning across multi-turn conversations. Disable to stop storing and re-injecting reasoning.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Advertise claude/&lt;provider&gt;/&lt;model&gt; mirror ids on /v1/models so Claude Code gateway model discovery lists non-Claude models. Warning: doubles catalog entries for all clients when enabled globally.",
   "featureFlagNoThinkingAliasEnabledDescription": "Master switch for the no-think/&lt;provider&gt;/&lt;model&gt; gateway aliases. On (default): /v1/models advertises a no-thinking variant for every eligible thinking-capable Claude model, and a no-think/ id sent on a request resolves back to the real model with reasoning suppressed. Off: no variants are advertised and a no-think/ id is treated like any other unknown model id. The per-model ModelSpec.noThinkingAlias opt-in/opt-out still applies while this is on.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Enable per-tenant adaptive virtual admission lanes for provider dispatch (#9654): one tenant's burst no longer 503s another. The CALO_CHAT_VIRTUAL_LANES env var wins over this dashboard override; changes take effect at server restart.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Enable per-tenant adaptive virtual admission lanes for provider dispatch (#9654): one tenant's burst no longer 503s another. The OMNIROUTE_CHAT_VIRTUAL_LANES env var wins over this dashboard override; changes take effect at server restart.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Dashboard provider pages: show the Free badge only on signals the provider honors — drops the display-name heuristic, non-boolean free fields and :free suffixes on registered providers without a documented free tier. Off keeps the historical badge rule.",
   "featureFlagProxySkipRecentlyFailedDescription": "Proxy pools and the per-account rotation of opencode stop re-serving a proxy that just failed (refused TCP probe, or a 429 received through it) for a per-process period that doubles on each repeat, up to a cap. No proxy status is written; with every candidate set aside the choice is unchanged. On by default; `false` restores plain selection.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "For providers whose quota is bucketed by egress address, rank a pool member sharing a recently refused member's observed egress address just below healthy members. Order only, never excluded. Needs PROXY_SKIP_RECENTLY_FAILED, which produces the refusal signal it reads. Off by default: selection order is exactly the plain rotation.",
   "featureFlagProxyPoolEgressObservationDescription": "Show, under a proxy pool in the dashboard, how many observed egress IPs served its members over the last 24 h, how many connections used them and the most seen behind one IP. Read-only, computed from the proxy log, never used for routing. Off by default: the pool editor is unchanged and the observation route answers null.",
   "featureFlagProxyOperatorEgressDescription": "Accept operator-pushed dated observed addresses per pool member and merge them with the journal read for display and pool order. Off by default: the push route answers 404 and pool reads behave exactly as before.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "In the proxy health sweep, let a probe the target refused (401/403/429: the proxy relayed, the destination refused this egress IP) reset the consecutive-failure streak of the proxy, like a served probe. Off by default: a refusal stays neutral and keeps the streak. A 5xx stays inconclusive either way, and a refusal never removes, disables or re-activates a proxy.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Let the automatic cleanup sweep delete terminal (completed/failed/cancelled/expired) Batch API jobs older than CALO_BATCH_RETENTION_DAYS, along with their per-line checkpoints, and clear the BLOB content of uploaded files past their own expires_at. Off by default: every existing install keeps this data exactly as before until an operator opts in. The operator-triggered DELETE /api/v1/batches/delete-completed route is unaffected either way -- it is a separate, unconditional public API contract.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Let the automatic cleanup sweep delete terminal (completed/failed/cancelled/expired) Batch API jobs older than OMNIROUTE_BATCH_RETENTION_DAYS, along with their per-line checkpoints, and clear the BLOB content of uploaded files past their own expires_at. Off by default: every existing install keeps this data exactly as before until an operator opts in. The operator-triggered DELETE /api/v1/batches/delete-completed route is unaffected either way -- it is a separate, unconditional public API contract.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Fetch the live xAI model catalog for xai-oauth connections from https://api.x.ai/v1/models using the OAuth bearer token, instead of the frozen static seed. Off by default: xai-oauth keeps serving the static seed unchanged. On any resolution error, discovery falls back to the seed.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Run the startup database integrity/health check after the server starts accepting requests instead of blocking startup until it completes. Off by default: startup blocks on the check exactly like before this change, so a corrupt database is still caught before the first request is served.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Refine the claude/ discovery and functional-gateway mirrors on /v1/models. Off by default: both mirror passes behave exactly as before. On: claude/ discovery mirrors also cover listed reasoning-effort variants (-low/-medium/-high/-xhigh), skip built-in auto/* ids the request path cannot materialize and skip an alias already listed; functional-gateway mirrors skip combos and Calo-synthesized ids (claude/, no-think/), take the owner from owned_by, never use the owner as its own gateway, skip gateways disabled in blockedProviders and models outside a gateway's authoritative live catalog.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Writes ~/.codex/omniroute-models.json from your installed Codex's own model catalog (about 60 KB per model). Re-apply after upgrading Codex.",
     "codexCatalogWarning": "Codex's /model picker was not updated: Calo could not read the installed Codex model catalog.",
     "codexDesktopRegister": "Add to Codex Desktop",
-    "codexDesktopHint": "Set CALO_API_KEY in the Codex Desktop environment. Adding the provider keeps your current provider and chat history.",
+    "codexDesktopHint": "Set OMNIROUTE_API_KEY in the Codex Desktop environment. Adding the provider keeps your current provider and chat history.",
     "codexDesktopRegistered": "Restart Codex Desktop, then choose Calo in Model Providers and select a model. Switch to a chat's original provider to resume it.",
     "codexContextWindow": "Context window",
     "codexContextWindowDefault": "Model default",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Timeout (ms)",
     "decisionMinConfidenceLabel": "Minimum confidence",
     "decisionComboModelHint": "The decision runs in process on one of your provider models (provider/model). Combo names are refused.",
-    "decisionCredentialHint": "The key comes from the stored connection with this ID (within the API key's allowed connections) or from the CALO_DECISION_API_KEY environment variable. No key is stored in the combo.",
+    "decisionCredentialHint": "The key comes from the stored connection with this ID (within the API key's allowed connections) or from the OMNIROUTE_DECISION_API_KEY environment variable. No key is stored in the combo.",
     "decisionDescriptionsLabel": "Model descriptions",
     "decisionDescriptionsHint": "Tell the decider what each model is good at. Leave a row empty to send the generated text shown as placeholder.",
     "decisionRemoveDescription": "Remove",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "No matching subscription",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "The generated core configuration could not replace the adopted file; the beside copy was kept instead.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Some entries were skipped during generation. See the server log."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Each code signs you in once if you lose access to your authenticator. They will not be shown again.",
     "mfaBackupCodesRemaining": "Recovery codes left: {count}",
     "mfaDisableDesc": "Enter your password and a current code (or a recovery code) to turn two-factor authentication off.",
-    "mfaRecoveryHint": "Lost-device recovery: start the server with CALO_DISABLE_MFA=true and sign in from the host itself.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA is set: sign-ins from this host skip the second factor. Unset it once you are back in.",
+    "mfaRecoveryHint": "Lost-device recovery: start the server with OMNIROUTE_DISABLE_MFA=true and sign in from the host itself.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA is set: sign-ins from this host skip the second factor. Unset it once you are back in.",
     "piiMasking": {
       "title": "PII masking",
       "description": "Choose which kinds of personal data are masked and add your own patterns. Masking stays off until you turn on the feature flags shown below.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Proactively truncate long tool results",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -12334,7 +12334,7 @@
     "privacyDataUsageLogsDesc": "request counts, token usage, model names, timestamps, and response times. By default the content of each request and response is also saved, as files in the call_logs folder of the data directory, and deleted after 7 days (see section 6)",
     "privacyDataApplicationSettingsDesc": "theme preferences, routing strategy, and combo configurations",
     "privacySection3Title": "3. Telemetry and Outbound Connections",
-    "privacySection3Text": "Calo does not send analytics, telemetry, or crash reports to us. Without any optional feature turned on, it still makes some outbound requests on its own. These include: checking the npm registry and GitHub for new versions and release announcements; downloading a public model ranking (the Arena leaderboard, with Hugging Face as a fallback source); downloading public provider statistics from OpenRouter; downloading the public list of image models from AI Horde, a free provider that is available without an account, when the model list is built; and, when you open the built-in documentation in a language other than English, downloading that page from GitHub. These requests do not contain your prompts, responses, API keys, or configuration; like any internet request, they show your IP address to the service that receives them. The ranking and statistics downloads can be turned off with the environment variables ARENA_ELO_SYNC_ENABLED=false and OPENROUTER_PROVIDER_STATS_ENABLED=false, and the version check of the server and CLI with CALO_NO_UPDATE_NOTIFIER=1. The desktop app checks GitHub for updates when it starts.",
+    "privacySection3Text": "Calo does not send analytics, telemetry, or crash reports to us. Without any optional feature turned on, it still makes some outbound requests on its own. These include: checking the npm registry and GitHub for new versions and release announcements; downloading a public model ranking (the Arena leaderboard, with Hugging Face as a fallback source); downloading public provider statistics from OpenRouter; downloading the public list of image models from AI Horde, a free provider that is available without an account, when the model list is built; and, when you open the built-in documentation in a language other than English, downloading that page from GitHub. These requests do not contain your prompts, responses, API keys, or configuration; like any internet request, they show your IP address to the service that receives them. The ranking and statistics downloads can be turned off with the environment variables ARENA_ELO_SYNC_ENABLED=false and OPENROUTER_PROVIDER_STATS_ENABLED=false, and the version check of the server and CLI with OMNIROUTE_NO_UPDATE_NOTIFIER=1. The desktop app checks GitHub for updates when it starts.",
     "privacySection4Title": "4. Third-Party AI Providers",
     "privacySection4Text": "When you make API calls through Calo, your requests are forwarded to the AI providers you use (for example: OpenAI, Anthropic, Google). These providers have their own privacy policies that govern how they handle your data. When a request contains an image or audio that the model you chose cannot process, or an image for a model whose image support Calo cannot confirm, Calo by default sends that image or audio to another model that your connections give access to, and continues with the resulting description or transcript. By default, it also sends up to the first 500 characters of your latest message along with an image, so the description focuses on what you asked. In some cases, for example when you use automatic model selection, the whole request is sent to a model that can read images instead. Either way, the content can reach a provider other than the one you selected. You can turn these bridges off in the settings. Please review:",
     "privacyOpenAiPolicy": "OpenAI Privacy Policy",
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "When no proxy is assigned to a connection, automatically select the first working registry proxy. Off by default because otherwise one registry proxy becomes a global fallback for all traffic (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Allow OAuth and provider-validation flows to bypass a pinned proxy when proxy reachability checks fail. Off by default because this can change the account egress IP."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Disable TLS certificate verification for the MITM proxy."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Allow provider URLs that point to private or internal networks."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Allow providers on localhost, LAN, and private IP ranges. This is required for local OpenAI-compatible models and enabled by default. Cloud-metadata endpoints such as 169.254.169.254 remain blocked."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Remove internal commentary-phase output items from Responses API passthrough streams before forwarding them to clients. Disable this flag to receive raw upstream commentary."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Enforce scope restrictions for MCP tool access."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Compress MCP tool descriptions to reduce token usage."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Enable background-task processing at runtime."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Disable all background services, including quota refresh and synchronization."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Trust project-level RTK filters without validation."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Start the real-time dashboard WebSocket server on import at loopback port 20132. Set the flag to 0 or false to disable it. LAN exposure also requires LIVE_WS_HOST=0.0.0.0 and LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Allow Codex to use Responses over WebSocket. When disabled, Codex falls back to HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Route budget-exhausted requests to the emergency free fallback provider and model."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Synchronize pricing data automatically. The PRICING_SYNC_ENABLED environment variable must also be true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "After provider-model synchronization, regenerate ~/.codex/*.config.toml profiles from the live catalog. This never changes the active or default Codex configuration and is off by default."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "After provider-model synchronization, regenerate ~/.claude/profiles/'<name>'/settings.json profiles from the live catalog. This never changes the active or default Claude configuration and is off by default."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Disable the local instance health-check endpoint."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Disable the token-validation health check."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Log Account IDs",
         "description": "Include account prefix in AUTH log lines (e.g. \"Using '<provider>' account: abc12345...\"). Disabled by default so account identifiers are redacted from shared/multi-tenant process logs. Independent from Debug Mode; flipping Debug Mode does not reveal this."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Disable Password Login With OIDC",
         "description": "When OIDC is enabled, disable password login so users can only authenticate via OIDC Single Sign-On. When disabled (default), both password login and OIDC are available."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen Egress-IP Lockout",
-        "description": "Add OpenCode Zen (opencode-zen) to the default egress-IP lockout family, so a 429 on one Zen connection also cools every sibling Zen connection that shares its egress IP. Off by default: Zen is keyed and each connection cools down on its own, exactly as before. An explicit CALO_EGRESS_IP_LOCK_PROVIDERS value always wins over this flag."
+        "description": "Add OpenCode Zen (opencode-zen) to the default egress-IP lockout family, so a 429 on one Zen connection also cools every sibling Zen connection that shares its egress IP. Off by default: Zen is keyed and each connection cools down on its own, exactly as before. An explicit OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS value always wins over this flag."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode Full-Text Error Rules",
@@ -15702,7 +15702,7 @@
         "label": "Reasoning Replay",
         "description": "Cache and replay model reasoning across multi-turn conversations. Disable to stop storing and re-injecting reasoning."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex App-Server Transport",
         "description": "Allow Codex to use the local app-server WebSocket JSON-RPC transport (codexTransport=app-server). When off, connections opted into app-server fall back to Codex's other transports."
       },
@@ -15714,13 +15714,13 @@
         "label": "No-Thinking Model Aliases",
         "description": "Master switch for the no-think/'<provider>'/'<model>' gateway aliases. On (default): /v1/models advertises a no-thinking variant for every eligible thinking-capable Claude model, and a no-think/ id sent on a request resolves back to the real model with reasoning suppressed. Off: no variants are advertised and a no-think/ id is treated like any other unknown model id. The per-model ModelSpec.noThinkingAlias opt-in/opt-out still applies while this is on."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Disable Thinking Level Variants",
         "description": "Disable the generation of thinking level variants (e.g. -low, -medium, -high) in the /v1/models catalog."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Adaptive Virtual Admission Lanes",
-        "description": "Enable per-tenant adaptive virtual admission lanes for provider dispatch (#9654): one tenant's burst no longer 503s another. The CALO_CHAT_VIRTUAL_LANES env var wins over this dashboard override; changes take effect at server restart."
+        "description": "Enable per-tenant adaptive virtual admission lanes for provider dispatch (#9654): one tenant's burst no longer 503s another. The OMNIROUTE_CHAT_VIRTUAL_LANES env var wins over this dashboard override; changes take effect at server restart."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Functional Gateway Mirrors",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Batch & File Auto-Cleanup",
-        "description": "Let the automatic cleanup sweep delete terminal (completed/failed/cancelled/expired) Batch API jobs older than CALO_BATCH_RETENTION_DAYS, along with their per-line checkpoints, and clear the BLOB content of uploaded files past their own expires_at. Off by default: every existing install keeps this data exactly as before until an operator opts in. The operator-triggered DELETE /api/v1/batches/delete-completed route is unaffected either way -- it is a separate, unconditional public API contract."
+        "description": "Let the automatic cleanup sweep delete terminal (completed/failed/cancelled/expired) Batch API jobs older than OMNIROUTE_BATCH_RETENTION_DAYS, along with their per-line checkpoints, and clear the BLOB content of uploaded files past their own expires_at. Off by default: every existing install keeps this data exactly as before until an operator opts in. The operator-triggered DELETE /api/v1/batches/delete-completed route is unaffected either way -- it is a separate, unconditional public API contract."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravity Account Lease",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth Summarized Thinking",
-        "description": "Let a Claude OAuth request that asks for readable thinking (thinking.display \"summarized\") drop the redact-thinking-2026-02-12 Anthropic beta, which otherwise makes Anthropic return empty, signature-only thinking blocks. Off by default: that beta is part of the Claude Code OAuth wire fingerprint, so OAuth requests keep it unchanged. API-key Claude requests already honor summarized thinking without this flag; CALO_REDACT_THINKING=false also reaches OAuth only when this flag is on."
+        "description": "Let a Claude OAuth request that asks for readable thinking (thinking.display \"summarized\") drop the redact-thinking-2026-02-12 Anthropic beta, which otherwise makes Anthropic return empty, signature-only thinking blocks. Off by default: that beta is part of the Claude Code OAuth wire fingerprint, so OAuth requests keep it unchanged. API-key Claude requests already honor summarized thinking without this flag; OMNIROUTE_REDACT_THINKING=false also reaches OAuth only when this flag is on."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro Tool Call Repair",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Provider does not support structured output",
     "contextWindowMismatch": "Request exceeds provider context window"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Disable the generation of thinking level variants (e.g. -low, -medium, -high) in the /v1/models catalog.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Disable the generation of thinking level variants (e.g. -low, -medium, -high) in the /v1/models catalog.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Capture simplified conversation turns (user prompt, assistant response, called tools) for coding-agent sessions and expose them through GET /v1/me/sessions/{id}/messages to the session owner. Off by default: turns are not captured unless this flag is enabled. Never captured for noLog API keys.",
   "featureFlagStreamLengthContinuationEnabledDescription": "When a single-choice Chat Completions stream that already delivered text ends with an upstream finish_reason of length, hold that terminal and make ONE extra request to the same provider connection, prefilled with the delivered text, so the answer can continue. The extra request is bounded: at most 2048 extra output tokens, 30 seconds and 64 KiB of held frames. The client still receives a single terminal and a single [DONE], and the usage it receives adds up both executions (the extra one costs a full prompt again). A limit the client set itself (max_tokens, max_completion_tokens, max_output_tokens) is never extended: when it was consumed, or its remainder is unknown, there is no extra request. Turns with tool calls, refusals, several choices, audio or a linked session are never continued. If the extension fails, stalls, or does not echo the end of the delivered text, the original length terminal is delivered unchanged. Off by default: with the flag off the stream frames are byte-for-byte unchanged and no extra request is made.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Let a sequential combo hold a streaming Chat Completions target's reasoning back until its first answer token arrives, instead of committing the stream the moment reasoning starts. Only combos that opt in with `retainReasoningBeforeAnswer: true` in their own config are affected; the global combo defaults never grant it. While holding, at most 64 KiB is kept and the target's remaining first-output budget still applies. If the target is cut or times out during reasoning, the combo moves to its next target. The held reasoning text is forwarded to that target, quoted as untrusted data in a leading system message, only when the target's provider is listed in the combo's `reasoningCheckpointProviders`; otherwise the next target receives the original request. Signed, encrypted or hidden reasoning is never forwarded. Single-choice requests without tools, tool history or a bound session only. Off by default: with the flag off, or without the combo opt-in, reasoning reaches the client the moment it arrives.",

@@ -1219,20 +1219,20 @@
     "pageSummary": "Paġna {page} ta’ {pageCount}"
   },
   "disabled": "Diżattivat",
-  "featureFlagCaloEmergencyFallbackDescription": "Idderieġi t-talbiet li eżawrew il-baġit lejn il-fornitur/mudell ta' riżerva bla ħlas għall-emerġenzi.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Idderieġi t-talbiet li eżawrew il-baġit lejn il-fornitur/mudell ta' riżerva bla ħlas għall-emerġenzi.",
   "featureFlagArenaEloSyncEnabledDescription": "Ippermetti s-sinkronizzazzjoni perjodika tal-ELO mil-leaderboard ta' Arena AI għall-klassifiki tal-intelliġenza tal-mudelli.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Iġġenera u daħħal sommarji tal-konversazzjonijiet meta r-routing tal-kombinazzjonijiet jaqleb bejn il-mudelli. Iddiżattiva din l-għażla biex il-bidliet bejn il-mudelli jiġu ttrattati b'mod indipendenti u biex tipprevjeni talbiet ta' trasferiment fl-isfond għall-kombinazzjonijiet kollha eżistenti u futuri.",
   "featureFlagReasoningReplayEnabledDescription": "Aħżen fil-cache u erġa’ uża r-raġunament tal-mudell f’konversazzjonijiet b’ħafna dawriet. Itfih biex tieqaf taħżen u terġa’ ddaħħal ir-raġunament.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Uri l-IDs mera claude/&lt;provider&gt;/&lt;model&gt; fuq /v1/models sabiex l-iskoperta tal-mudelli mill-gateway ta' Claude Code telenka mudelli mhux ta' Claude. Twissija: meta din l-għażla tkun attivata globalment, tirdoppja l-entrati fil-katalgu għall-klijenti kollha.",
   "featureFlagNoThinkingAliasEnabledDescription": "Swiċċ ewlieni għall-aliases tal-gateway no-think/&lt;provider&gt;/&lt;model&gt;. Mixgħul (predefinit): /v1/models juri varjant mingħajr ħsieb għal kull mudell Claude eliġibbli li kapaċi jaħseb, u ID no-think/ mibgħut f'talba jiġi riżolt lura għall-mudell reali bir-raġunament imrażżan. Mitfi: ma jintwera l-ebda varjant u ID no-think/ jiġi ttrattat bħal kull ID ieħor ta' mudell mhux magħruf. L-għażla ta' inklużjoni/esklużjoni ModelSpec.noThinkingAlias għal kull mudell tibqa' tapplika waqt li din l-għażla tkun mixgħula.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Ippermetti korsiji virtwali adattivi tad-dħul għal kull tenant għad-dispaċċ tal-fornituri (#9654): żieda f'daqqa fit-traffiku ta' tenant wieħed ma tibqax tikkawża żball 503 għal ieħor. Il-varjabbli tal-ambjent CALO_CHAT_VIRTUAL_LANES tieħu preċedenza fuq din is-sovraskrittura tad-dashboard; il-bidliet jidħlu fis-seħħ meta jerġa' jinbeda s-server.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Ippermetti korsiji virtwali adattivi tad-dħul għal kull tenant għad-dispaċċ tal-fornituri (#9654): żieda f'daqqa fit-traffiku ta' tenant wieħed ma tibqax tikkawża żball 503 għal ieħor. Il-varjabbli tal-ambjent OMNIROUTE_CHAT_VIRTUAL_LANES tieħu preċedenza fuq din is-sovraskrittura tad-dashboard; il-bidliet jidħlu fis-seħħ meta jerġa' jinbeda s-server.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Paġni tal-fornituri fid-dashboard: uri l-badge B’Xejn biss abbażi ta’ indikazzjonijiet li l-fornitur jirrikonoxxi — ineħħi l-ewristika tal-isem muri, il-kampijiet mhux Boolejani dwar l-użu bla ħlas u s-suffissi :free fuq fornituri rreġistrati mingħajr livell bla ħlas dokumentat. Meta jkun Mitfi, tinżamm ir-regola storika tal-badge.",
   "featureFlagProxySkipRecentlyFailedDescription": "Il-pools tal-proxy u r-rotazzjoni għal kull kont ta’ opencode jieqfu jerġgħu jservu proxy li jkun għadu kemm falla (sonda TCP miċħuda, jew 429 riċevut permezz tiegħu) għal perjodu għal kull proċess li jirdoppja ma’ kull ripetizzjoni, sa limitu massimu. Ma jinkiteb ebda status tal-proxy; meta kull kandidat jitwarrab, l-għażla tibqa’ l-istess. Mixgħul b’mod awtomatiku; `false` jerġa’ jġib l-għażla sempliċi.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Għall-fornituri li l-kwota tagħhom hija maqsuma skont l-indirizz tal-egress, jikklassifika membru tal-pool li jaqsam l-indirizz tal-egress osservat ta' membru li ġie rrifjutat reċentement eżatt taħt il-membri f'saħħithom. L-ordni biss, qatt ma jiġi eskluż. Jeħtieġ PROXY_SKIP_RECENTLY_FAILED, li jipproduċi s-sinjal ta' rifjut li jaqra. Mitfi b'mod predefinit: l-ordni tal-għażla hija eżattament ir-rotazzjoni sempliċi.",
   "featureFlagProxyPoolEgressObservationDescription": "Uri, taħt pool tal-proxy fid-dashboard, kemm-il IP ta’ ħruġ osservat serva lill-membri tiegħu matul l-aħħar 24 siegħa, kemm-il konnessjoni użathom u l-ogħla għadd osservat wara IP wieħed. Għall-qari biss, ikkalkulat mil-log tal-proxy, u qatt ma jintuża għar-routing. Mitfi b’mod awtomatiku: l-editur tal-pool ma jinbidilx u r-rotta tal-osservazzjoni twieġeb null.",
   "featureFlagProxyOperatorEgressDescription": "Aċċetta l-indirizzi osservati b'data pushjati mill-operatur għal kull membru tal-pool u mergjahom mal-qari tal-ġurnal għar-ur u l-ordni tal-pool. Mhux attiv b'difault: ir-rotta tal-push tirrispondi 404 u l-qari tal-pool jiffunzjonaw eżattament kif qabel.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Fl-iskennjar tas-saħħa tal-proxy, ħalli sonda li l-mira tkun irrifjutat (401/403/429: il-proxy għadda t-talba, iżda d-destinazzjoni rrifjutat dan l-IP ta’ ħruġ) tirrisettja s-sensiela ta’ fallimenti konsekuttivi tal-proxy, bħal sonda moqdija. Mitfi b’mod awtomatiku: rifjut jibqa’ newtrali u jżomm is-sensiela. 5xx jibqa’ inkonklussiv fiż-żewġ każijiet, u rifjut qatt ma jneħħi, jiddiżattiva jew jerġa’ jattiva proxy.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Ħalli t-tindif awtomatiku jħassar il-kompiti terminali (ikkompletati/falluti/ikkanċellati/skaduti) tal-Batch API li jkunu eqdem minn CALO_BATCH_RETENTION_DAYS, flimkien mal-punti ta’ kontroll tagħhom għal kull linja, u jneħħi l-kontenut BLOB tal-fajls imtellgħin li jkunu qabżu l-expires_at tagħhom. Diżattivat b’mod awtomatiku: kull installazzjoni eżistenti żżomm din id-data eżattament bħal qabel sakemm operatur jagħżel li jattivah. Ir-rotta DELETE /api/v1/batches/delete-completed attivata mill-operatur ma tiġix affettwata fiż-żewġ każijiet — dan huwa kuntratt separat u inkundizzjonat tal-API pubblika.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Ħalli t-tindif awtomatiku jħassar il-kompiti terminali (ikkompletati/falluti/ikkanċellati/skaduti) tal-Batch API li jkunu eqdem minn OMNIROUTE_BATCH_RETENTION_DAYS, flimkien mal-punti ta’ kontroll tagħhom għal kull linja, u jneħħi l-kontenut BLOB tal-fajls imtellgħin li jkunu qabżu l-expires_at tagħhom. Diżattivat b’mod awtomatiku: kull installazzjoni eżistenti żżomm din id-data eżattament bħal qabel sakemm operatur jagħżel li jattivah. Ir-rotta DELETE /api/v1/batches/delete-completed attivata mill-operatur ma tiġix affettwata fiż-żewġ każijiet — dan huwa kuntratt separat u inkundizzjonat tal-API pubblika.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Ġib il-katalgu attwali tal-mudelli xAI għall-konnessjonijiet xai-oauth minn https://api.x.ai/v1/models billi tuża t-token bearer OAuth, minflok is-seed statiku ffriżat. Diżattivat b’mod awtomatiku: xai-oauth jibqa’ jservi s-seed statiku mingħajr tibdil. F’każ ta’ kwalunkwe żball fir-riżoluzzjoni, l-iskoperta terġa’ lura għas-seed.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Ħaddem il-kontroll tal-integrità/tas-saħħa tad-database tal-istartjar wara li s-server jibda jaċċetta t-talbiet, minflok ma timblokka l-istartjar sakemm jitlesta. Diżattivat b’mod awtomatiku: l-istartjar jibqa’ mblukkat sakemm jitlesta l-kontroll eżattament bħal qabel din il-bidla, għalhekk database korrotta xorta tinqabad qabel ma tiġi moqdija l-ewwel talba.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Irfina l-iskoperta ta’ claude/ u l-mirja tal-functional-gateway fuq /v1/models. Mitfija b’mod awtomatiku: iż-żewġ proċessi ta’ riflessjoni jaħdmu eżattament bħal qabel. Meta mixgħula: il-mirja tal-iskoperta ta’ claude/ jkopru wkoll il-varjanti elenkati tal-livell ta’ raġunament (-low/-medium/-high/-xhigh), jaqbżu l-IDs inkorporati auto/* li l-passaġġ tat-talba ma jistax joħloq u jaqbżu alias li jkun diġà elenkat; il-mirja tal-functional-gateway jaqbżu l-kombinazzjonijiet u l-IDs iġġenerati minn Calo (claude/, no-think/), jieħdu lis-sid minn owned_by, qatt ma jużaw lis-sid bħala l-gateway tiegħu stess, jaqbżu l-gateways diżattivati fi blockedProviders u l-mudelli li mhumiex fil-katalgu dirett awtorevoli ta’ gateway.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Jikteb ~/.codex/omniroute-models.json mill-katalgu tal-mudelli tal-Codex installat innifsu (madwar 60 KB għal kull mudell). Erġa' applika wara li taġġorna Codex.",
     "codexCatalogWarning": "L-għażla /model ta' Codex ma ġietx aġġornata: Calo ma setax jaqra l-katalgu tal-mudelli tal-Codex installat.",
     "codexDesktopRegister": "Żid ma Codex Desktop",
-    "codexDesktopHint": "Issettja CALO_API_KEY -ambjent tad-Desktop Codex. Iż-żieda tal-fornitur iżżomm il-fornitur attwali tiegħek u l-istorja taċ-chat.",
+    "codexDesktopHint": "Issettja OMNIROUTE_API_KEY -ambjent tad-Desktop Codex. Iż-żieda tal-fornitur iżżomm il-fornitur attwali tiegħek u l-istorja taċ-chat.",
     "codexDesktopRegistered": "Ibda mill-ġdid Codex Desktop, imbagħad agħżel Calo fil-Fornituri tal-Mudell u agħżel mudell. Aqleb għall-fornitur oriġinali ta' chat biex terġa' tibda.",
     "codexContextWindow": "Tieqa tal-kuntest",
     "codexContextWindowDefault": "Inadempjenza tal-mudell",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Timeout (ms)",
     "decisionMinConfidenceLabel": "Kunfidenza minima",
     "decisionComboModelHint": "Id-deċiżjoni tmur fil-proċess Calo billi tuża wieħed mill-mudelli tal-fornitur tiegħek (provider/model). L-ismijiet tal-gruppi tar-rotot mhumiex aċċettati.",
-    "decisionCredentialHint": "Iċ-ċavetta tittieħed mill-konnessjoni maħżuna identifikata minn din ID, jekk dik il-konnessjoni hija permessa miċ-ċavetta API, jew mill-varjabbli tal-ambjent CALO_DECISION_API_KEY. Il-grupp tar-routing ma jaħżen l-ebda ċavetta.",
+    "decisionCredentialHint": "Iċ-ċavetta tittieħed mill-konnessjoni maħżuna identifikata minn din ID, jekk dik il-konnessjoni hija permessa miċ-ċavetta API, jew mill-varjabbli tal-ambjent OMNIROUTE_DECISION_API_KEY. Il-grupp tar-routing ma jaħżen l-ebda ċavetta.",
     "decisionDescriptionsLabel": "Deskrizzjonijiet tal-mudell",
     "decisionDescriptionsHint": "Għid lill-magna tad-deċiżjoni dak li kull mudell jagħmel tajjeb. Ħalli ringiela vojta biex tuża t-test eżempju ġġenerat muri fil-qasam.",
     "decisionRemoveDescription": "Neħħi",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Ebda abbonament li jikkoinċidi",
         "CORE_CONFIG_NOT_GENERATED": "Il-konfigurazzjoni local-core ma ġietx iġġenerata; il-fajl adottat ma nbidilx. Iċċekkja l-mogħdija u aġġorna.",
         "CORE_CONFIG_NOT_APPLIED": "Il-konfigurazzjoni ċentrali mġenerata ma setgħetx tissostitixxi l-fajl adottat; in-nies kopja mit-taħt ġiet miżmuma minflok.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "L-ittellgħar mill-ġdid tal-proxy core falla; il-fajl il-ġdid tal-konfigurazzjoni jibqa’ f’postu. Iċċekkja l-kmand tar-reload, imbagħad aġġorna.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Xi entrati ġew injorati matul il-ġenerazzjoni. Ara l-log tal-server."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Kull kodiċi jdaħħlek darba waħda jekk titlef l-aċċess għall-awtentikatur tiegħek. Mhumiex se jintwerew mill-ġdid.",
     "mfaBackupCodesRemaining": "Kodiċijiet ta' rkupru li fadal: {count}",
     "mfaDisableDesc": "Daħħal il-password tiegħek u kodiċi kurrenti (jew kodiċi ta' rkupru) biex titfi l-awtentikazzjoni b'żewġ fatturi.",
-    "mfaRecoveryHint": "Irkupru ta' apparat mitluf: ibda s-server b'CALO_DISABLE_MFA=true u idħol mill-host innifsu.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA huwa ssettjat: id-dħul minn dan il-host jaqbeż it-tieni fattur. Neħħih ladarba terġa' tidħol.",
+    "mfaRecoveryHint": "Irkupru ta' apparat mitluf: ibda s-server b'OMNIROUTE_DISABLE_MFA=true u idħol mill-host innifsu.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA huwa ssettjat: id-dħul minn dan il-host jaqbeż it-tieni fattur. Neħħih ladarba terġa' tidħol.",
     "piiMasking": {
       "title": "Mascherament tad-data personali",
       "description": "Agħżel liema tipi ta' data personali jiġu mgħottija u żid il-mudelli tiegħek. Il-mascherament jibqa' mitfi sakemm tixgħel il-feature flags murija hawn taħt.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Qassar b'mod proattiv ir-riżultati twal tal-għodda",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Tul massimu tar-riżultat tal-għodda",
-        "description": "Limitu ta’ karattri għat-tqassir proattiv tar-riżultati tal-għodod. Predefinit 2000. Ibdlu b’CALO_LITE_MAX_TOOL_LENGTH meta dan il-qasam ma jkunx issettjat."
+        "description": "Limitu ta’ karattri għat-tqassir proattiv tar-riżultati tal-għodod. Predefinit 2000. Ibdlu b’OMNIROUTE_LITE_MAX_TOOL_LENGTH meta dan il-qasam ma jkunx issettjat."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Meta ma jkun assenjat l-ebda proxy lil konnessjoni, agħżel awtomatikament l-ewwel proxy tar-reġistru li jkun qed jaħdem. Mitfi b’mod awtomatiku għax inkella proxy wieħed tar-reġistru jsir riżerva globali għat-traffiku kollu (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Ħalli l-flussi ta’ OAuth u tal-validazzjoni tal-fornitur jaqbżu proxy fiss meta l-kontrolli dwar jekk il-proxy jistax jintlaħaq ifallu. Mitfi b’mod awtomatiku għax dan jista’ jibdel l-indirizz IP tal-ħruġ tal-kont."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Iddiżattiva l-verifika taċ-ċertifikat TLS għall-proxy MITM."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Ħalli URLs tal-fornituri li jippuntaw lejn netwerks privati jew interni."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Ħalli fornituri fuq localhost, LAN, u meded ta’ indirizzi IP privati. Dan huwa meħtieġ għal mudelli lokali kompatibbli ma’ OpenAI u huwa attivat b’mod awtomatiku. Endpoints tal-metadata tal-cloud bħal 169.254.169.254 jibqgħu mblukkati."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Neħħi l-elementi interni tal-output tal-fażi tal-kummentarju mill-flussi passthrough tal-Responses API qabel ma tgħaddihom lill-klijenti. Iddiżattiva din il-bandiera biex tirċievi l-kummentarju mhux ipproċessat mill-upstream."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Infurza restrizzjonijiet tal-ambitu għall-aċċess għall-għodod MCP."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Ikkompressa d-deskrizzjonijiet tal-għodod MCP biex tnaqqas l-użu tat-tokens."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Attiva l-ipproċessar tal-kompiti fl-isfond waqt it-tħaddim."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Iddiżattiva s-servizzi kollha fl-isfond, inklużi l-aġġornament tal-kwota u s-sinkronizzazzjoni."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Afda l-filtri RTK fil-livell tal-proġett mingħajr validazzjoni."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Ibda s-server WebSocket tal-pannell ta’ kontroll f’ħin reali waqt l-importazzjoni fuq il-port loopback 20132. Issettja l-bandiera għal 0 jew false biex tiddiżattivah. L-esponiment għal-LAN jeħtieġ ukoll LIVE_WS_HOST=0.0.0.0 u LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Ħalli lil Codex juża Responses permezz ta’ WebSocket. Meta jkun diżattivat, Codex jaqleb għal HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Idderieġi talbiet li jkunu eżawrew il-baġit lejn il-fornitur u l-mudell ta’ riżerva bla ħlas għall-emerġenzi."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Issinkronizza d-data tal-prezzijiet awtomatikament. Il-varjabbli tal-ambjent PRICING_SYNC_ENABLED trid tkun ukoll true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Wara s-sinkronizzazzjoni bejn il-fornituri u l-mudelli, iġġenera mill-ġdid il-profili ~/.codex/*.config.toml mill-katalgu attwali. Dan qatt ma jbiddel il-konfigurazzjoni Codex attiva jew predefinita u huwa diżattivat awtomatikament."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Wara s-sinkronizzazzjoni bejn il-fornituri u l-mudelli, iġġenera mill-ġdid il-profili ~/.claude/profiles/'<name>'/settings.json mill-katalgu attwali. Dan qatt ma jbiddel il-konfigurazzjoni Claude attiva jew predefinita u huwa diżattivat awtomatikament."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Iddiżattiva l-endpoint tal-kontroll tas-saħħa tal-istanza lokali."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Iddiżattiva l-kontroll tas-saħħa għall-validazzjoni tat-token."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Reġistra l-IDs tal-Kontijiet",
         "description": "Inkludi l-prefix tal-kont fil-linji tal-log tal-AUTH (eż. \"Għaddi l-kont ta '<provider>': abc12345...\"). Mitfi b'mod awtomatiku biex l-identifikaturi tal-kontijiet jiġu rrifjutati mill-log ta' proċessi kondiviżi/multi-tenant. Indipendenti minn Debug Mode; il-bidla ta' Debug Mode ma tagħżilx dan."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Iddiżattiva l-Login bil-Password b'OIDC",
         "description": "Meta OIDC ikun attivat, iddiżattiva l-login bil-password sabiex l-utenti jkunu jistgħu jawtentikaw biss permezz ta' OIDC Single Sign-On. Meta jkun iddiżattivat (awtomatiku), kemm il-login bil-password kif ukoll OIDC ikunu disponibbli."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "Lockout tal-Egress-IP ta' OpenCode Zen",
-        "description": "Żid OpenCode Zen (opencode-zen) mal-familja awtomatika tal-lockout tal-egress-IP, sabiex 429 fuq konnessjoni Zen waħda tkessaħ ukoll kull konnessjoni Zen oħra li taqsam l-egress IP tagħha. Mitfi b'mod awtomatiku: Zen huwa keyed u kull konnessjoni tiksaħ għaliha nfisha, eżattament bħal qabel. Valur espliċitu ta' CALO_EGRESS_IP_LOCK_PROVIDERS dejjem jieħu preċedenza fuq din il-flag."
+        "description": "Żid OpenCode Zen (opencode-zen) mal-familja awtomatika tal-lockout tal-egress-IP, sabiex 429 fuq konnessjoni Zen waħda tkessaħ ukoll kull konnessjoni Zen oħra li taqsam l-egress IP tagħha. Mitfi b'mod awtomatiku: Zen huwa keyed u kull konnessjoni tiksaħ għaliha nfisha, eżattament bħal qabel. Valur espliċitu ta' OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS dejjem jieħu preċedenza fuq din il-flag."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "Regoli tal-Iżbalji Full-Text ta' OpenCode",
@@ -15702,7 +15702,7 @@
         "label": "Replay tar-Raġunament",
         "description": "Aħżen fil-cache u rriproduċi r-raġunament tal-mudell f'konversazzjonijiet multi-turn. Iddiżattiva biex twaqqaf il-ħażna u l-injezzjoni mill-ġdid tar-raġunament."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Trasport tal-App-Server ta' Codex",
         "description": "Ippermetti lil Codex juża t-trasport lokali tal-app-server WebSocket JSON-RPC (codexTransport=app-server). Meta jkun mitfi, konnessjonijiet li għażlu l-app-server jaqilbu lura għat-trasporti l-oħra ta' Codex."
       },
@@ -15714,13 +15714,13 @@
         "label": "Aliases ta' Mudelli Bla-Fekir",
         "description": "Intiċ ġenerali għal aliases ta gateway ta no-think/'<provider>'/'<model>'. Mixgħul (awtomatiku): /v1/models xjajr jiddikjaraw varjant bla-fekir għal kull mudell Claude li jista jiġi żviluppat bħala raċoċkjan, u ID ta no-think/ mibgħut f'reċiż jirrilu lura għall-mudell veru b'reċoċjoni suppressed. Mitfi: varjanti mhumiex muddi, u ID ta' no-think/ jittrattat bħala kwalunkwe ID ta' mudell mhux magħruf ieħor. L-intiċ ta' ModelSpec.noThinkingAlias għal kull mudell japplika għall-intiċ/intiċ minn dan filwaqt li dan mixgħul."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Iddiżattiva l-Varjanti tal-Livell tal-Ħsieb",
         "description": "Iddiżattiva l-ġenerazzjoni ta' varjanti tal-livell tal-ħsieb (eż. -low, -medium, -high) fil-katalgu ta' /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Korsiji Virtwali Adattivi tal-Ammissjoni",
-        "description": "Ippermetti korsiji virtwali adattivi tal-ammissjoni għal kull tenant għad-dispaċċ tal-fornitur (#9654): żieda f'daqqa fit-traffiku ta' tenant wieħed ma tibqax tikkawża żbalji 503 lil ieħor. Il-varjabbli tal-ambjent CALO_CHAT_VIRTUAL_LANES għandha preċedenza fuq din il-bidla fid-dashboard; il-bidliet jidħlu fis-seħħ meta jerġa' jinbeda s-server."
+        "description": "Ippermetti korsiji virtwali adattivi tal-ammissjoni għal kull tenant għad-dispaċċ tal-fornitur (#9654): żieda f'daqqa fit-traffiku ta' tenant wieħed ma tibqax tikkawża żbalji 503 lil ieħor. Il-varjabbli tal-ambjent OMNIROUTE_CHAT_VIRTUAL_LANES għandha preċedenza fuq din il-bidla fid-dashboard; il-bidliet jidħlu fis-seħħ meta jerġa' jinbeda s-server."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Mirrors ta' Gateway Funzjonali",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Tindif Awtomatiku ta' Batch u Fajls",
-        "description": "Ħalli l-proċess tat-tindif awtomatiku jħassar xogħlijiet terminali (completed/failed/cancelled/expired) tal-Batch API li huma eqdem minn CALO_BATCH_RETENTION_DAYS, flimkien maċ-checkpoints tagħhom għal kull linja, u jneħħi l-kontenut BLOB ta' fajls imtella' li qabżu l-expires_at tagħhom. Mitfija b'mod awtomatiku: kull installazzjoni eżistenti żżomm din id-dejta eżattament bħal qabel sakemm operatur jagħżel li jattivaha. Ir-rotta DELETE /api/v1/batches/delete-completed mibdija mill-operatur mhijiex affettwata bl-ebda mod -- hija kuntratt tal-API pubbliku separat u inkondizzjonat."
+        "description": "Ħalli l-proċess tat-tindif awtomatiku jħassar xogħlijiet terminali (completed/failed/cancelled/expired) tal-Batch API li huma eqdem minn OMNIROUTE_BATCH_RETENTION_DAYS, flimkien maċ-checkpoints tagħhom għal kull linja, u jneħħi l-kontenut BLOB ta' fajls imtella' li qabżu l-expires_at tagħhom. Mitfija b'mod awtomatiku: kull installazzjoni eżistenti żżomm din id-dejta eżattament bħal qabel sakemm operatur jagħżel li jattivaha. Ir-rotta DELETE /api/v1/batches/delete-completed mibdija mill-operatur mhijiex affettwata bl-ebda mod -- hija kuntratt tal-API pubbliku separat u inkondizzjonat."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Lease tal-Kont ta' Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Summarized Thinking ta' Claude OAuth",
-        "description": "Ħalli talba ta' Claude OAuth li titlob thinking li jinqara (thinking.display \"summarized\") twaqqa' l-beta redact-thinking-2026-02-12 ta' Anthropic, li mod ieħor iġġiegħel lil Anthropic tirritorna blokki ta' thinking vojta u b'firma biss. Mitfija b'mod awtomatiku: dik il-beta hija parti mill-wire fingerprint ta' Claude Code OAuth, għalhekk it-talbiet ta' OAuth iħalluha kif inhi. Talbiet ta' Claude b'ċavetta API diġà jirrispettaw summarized thinking mingħajr din il-flag; CALO_REDACT_THINKING=false japplika wkoll għal OAuth biss meta din il-flag tkun mixgħula."
+        "description": "Ħalli talba ta' Claude OAuth li titlob thinking li jinqara (thinking.display \"summarized\") twaqqa' l-beta redact-thinking-2026-02-12 ta' Anthropic, li mod ieħor iġġiegħel lil Anthropic tirritorna blokki ta' thinking vojta u b'firma biss. Mitfija b'mod awtomatiku: dik il-beta hija parti mill-wire fingerprint ta' Claude Code OAuth, għalhekk it-talbiet ta' OAuth iħalluha kif inhi. Talbiet ta' Claude b'ċavetta API diġà jirrispettaw summarized thinking mingħajr din il-flag; OMNIROUTE_REDACT_THINKING=false japplika wkoll għal OAuth biss meta din il-flag tkun mixgħula."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Tiswija ta' Tool Call ta' Kiro",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Il-fornitur ma jappoġġjax output strutturat",
     "contextWindowMismatch": "It-talba taqbeż it-tieqa tal-kuntest tal-fornitur"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Itfi l-ġenerazzjoni ta’ varjanti tal-livell ta’ ħsieb (eż. -low, -medium, -high) fil-katalgu /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Itfi l-ġenerazzjoni ta’ varjanti tal-livell ta’ ħsieb (eż. -low, -medium, -high) fil-katalgu /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Aqbad dawriet ta' konversazzjoni simplifikati (pront għall-utent, rispons ta' assistent, għodda msejħa) għal sessjonijiet ta' aġent ta' kodifikazzjoni u esponihom permezz ta GET /v1/me/sessions/{id}/messages lis-sid tas-sessjoni. Mitfi b'mod awtomatiku: dawriet ma jinqabdux sakemm din il-bandiera ma tkunx attivata. Qatt ma nqabad għal ċwievet noLog API.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Meta fluss ta 'Chat Completions b'għażla waħda li test diġà kkonsenjat jispiċċa b'upstream finish_reason ta' tul, żomm dak it-terminal u agħmel ONE talba żejda lill-istess konnessjoni tal-fornitur, mimlija minn qabel bit-test ikkunsinnat, sabiex it-tweġiba tkun tista' tkompli. It-talba żejda hija limitata: l-aktar 2048 tokens tal-output żejda, 30 sekonda u 64 KiB ta 'frejms miżmuma. Il-klijent għadu jirċievi terminal wieħed u [DONE] wieħed, u l-użu li jirċievi jżid iż-żewġ eżekuzzjonijiet (dik żejda tiswa pront sħiħ mill-ġdid). Limitu li ssettja l-klijent innifsu (max_tokens, max_completion_tokens, max_output_tokens) qatt ma jiġi estiż: meta ġie kkunsmat, jew il-bqija tiegħu mhux magħruf, m'hemm l-ebda talba żejda. Dawriet b'sejħiet ta' għodda, rifjuti, diversi għażliet, awdjo jew sessjoni konnessa qatt ma jitkomplew. Jekk l-estensjoni tfalli, twaqqaf, jew ma tirrepetix it-tmiem tat-test ikkunsinnat, it-terminal tat-tul oriġinali jiġi kkunsinnat mhux mibdul. Mitfi b'mod awtomatiku: bil-bandiera mitfija l-frejms tan-nixxiegħa huma byte għal byte mhux mibdula u ma ssir l-ebda talba żejda.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Ħalli combo sekwenzjali żżomm ir-raġunament tal-mira ta' Tlestija ta' Chat ta' streaming lura sakemm jasal it-token ta' l-ewwel tweġiba tagħha, minflok tikkommetti l-fluss fil-mument li jibda r-raġunament. Combos biss li jagħżlu `retainReasoningBeforeAnswer: true` fil-konfigurazzjoni tagħhom stess huma affettwati; in-nuqqasijiet globali combo qatt ma jagħtuh. Filwaqt li jinżamm, jinżamm l-iktar 64 KiB u l-baġit tal-ewwel output li jifdal tal-mira għadu japplika. Jekk il-mira tinqata 'jew tispiċċa waqt ir-raġunament, il-combo timxi għall-mira li jmiss tagħha. It-test tar-raġunament miżmum jintbagħat lil dik il-mira, ikkwotat bħala data mhux affidabbli f'messaġġ ewlieni tas-sistema, biss meta l-fornitur tal-mira jkun elenkat fiż- `reasoningCheckpointProviders` tal-combo; inkella l-mira li jmiss tirċievi t-talba oriġinali. Ir-raġunament iffirmat, encrypted jew moħbi qatt ma jintbagħat. Talbiet b'għażla waħda mingħajr għodda, storja ta' għodda jew sessjoni marbuta biss. Mitfi b'mod awtomatiku: bil-bandiera mitfija, jew mingħajr il-combo opt-in, ir-raġunament jasal għand il-klijent fil-mument li jasal.",

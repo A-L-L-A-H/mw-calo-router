@@ -1219,20 +1219,20 @@
     "pageSummary": "Page {page} of {pageCount}"
   },
   "disabled": "An Kashe",
-  "featureFlagCaloEmergencyFallbackDescription": "Tura buƙatun da kasafin kuɗinsu ya ƙare zuwa provider/model na gaggawa mai kyauta.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Tura buƙatun da kasafin kuɗinsu ya ƙare zuwa provider/model na gaggawa mai kyauta.",
   "featureFlagArenaEloSyncEnabledDescription": "Kunna daidaita ELO na jadawalin jagorancin Arena AI lokaci-lokaci domin martabar ƙwarewar samfura.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Ƙirƙira da shigar da taƙaitattun tattaunawa lokacin da tsarin tura haɗe-haɗe ya sauya samfura. Kashe wannan domin ɗaukar sauyin samfura daban-daban da kuma hana buƙatun miƙa aiki na bayan fage ga duk haɗe-haɗe na yanzu da na gaba.",
   "featureFlagReasoningReplayEnabledDescription": "Cache and replay model reasoning across multi-turn conversations. Disable to stop storing and re-injecting reasoning.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Bayyana ID na madubi na claude/&lt;provider&gt;/&lt;model&gt; a /v1/models domin gano samfuran gateway na Claude Code ya jera samfuran da ba na Claude ba. Gargadi: idan aka kunna wannan a ko’ina, zai ninka shigarwar kundin ga duk abokan ciniki.",
   "featureFlagNoThinkingAliasEnabledDescription": "Babban maɓalli na aliases na gateway na no-think/&lt;provider&gt;/&lt;model&gt;. Kunne (tsoho): /v1/models yana bayyana nau'in da ba ya yin tunani ga kowane samfurin Claude mai ikon tunani da ya cancanta, kuma ID na no-think/ da aka aika cikin buƙata yana komawa ga ainihin samfurin tare da hana yin nazari. Kashe: ba a bayyana kowane nau'i, kuma ana ɗaukar ID na no-think/ kamar kowane ID na samfurin da ba a sani ba. Zaɓin shiga/fita na ModelSpec.noThinkingAlias na kowane samfurin yana ci gaba da aiki yayin da wannan yake kunne.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Kunna layukan karɓa na kama-da-wane masu daidaitawa ga kowane tenant domin aika buƙatu zuwa provider (#9654): yawaitar buƙatun tenant ɗaya ba za ta sake jawo wa wani kuskuren 503 ba. Env var na CALO_CHAT_VIRTUAL_LANES yana da fifiko kan wannan sauyin dashboard; sauye-sauye za su fara aiki bayan sake kunna server.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Kunna layukan karɓa na kama-da-wane masu daidaitawa ga kowane tenant domin aika buƙatu zuwa provider (#9654): yawaitar buƙatun tenant ɗaya ba za ta sake jawo wa wani kuskuren 503 ba. Env var na OMNIROUTE_CHAT_VIRTUAL_LANES yana da fifiko kan wannan sauyin dashboard; sauye-sauye za su fara aiki bayan sake kunna server.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Shafukan masu samarwa na Dashboard: nuna alamar Kyauta kawai bisa alamomin da mai samarwar ya tabbatar — wannan yana watsi da dabarar hasashen sunan nuni, filayen kyauta marasa ƙimar boolean, da kari na :free a kan masu samarwa da aka yi wa rajista waɗanda ba su da matakin kyauta da aka rubuta. Idan an Kashe, ana ci gaba da amfani da tsohuwar ƙa’idar alamar.",
   "featureFlagProxySkipRecentlyFailedDescription": "Rukunin proxy da juyawar opencode ta kowane asusu suna daina sake amfani da proxy da ya gaza kwanan nan (ya ƙi gwajin TCP, ko aka karɓi 429 ta cikinsa) na wani lokaci na kowane tsari wanda ke ninkuwa a duk lokacin da gazawar ta sake faruwa, har zuwa iyaka. Ba a rubuta matsayin proxy; idan aka ware dukkan waɗanda za a iya zaɓa, zaɓin ba ya canzawa. A kunne yake ta tsohuwa; `false` yana dawo da zaɓi na yau da kullum.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Ga masu samarwa waɗanda ake raba adadin amfaninsu bisa adireshin egress, yana sanya memban pool da ke raba adireshin egress da aka lura na memban da aka ƙi kwanan nan a ƙasa da membobi masu lafiya kawai. Tsari kawai, ba a taɓa cirewa ba. Yana buƙatar PROXY_SKIP_RECENTLY_FAILED, wanda ke samar da siginar ƙin da yake karantawa. A kashe ta tsoho: tsarin zaɓi daidai yake da juyawa na yau da kullum.",
   "featureFlagProxyPoolEgressObservationDescription": "A ƙarƙashin rukunin proxy a dashboard, nuna adadin IPs na fita da aka lura sun yi wa membobinsa hidima a cikin awanni 24 da suka gabata, adadin haɗin da suka yi amfani da su, da mafi yawan adadin da aka gani a bayan IP guda. Na karantawa kawai ne, ana lissafa shi daga kundin proxy, kuma ba a taɓa amfani da shi wajen routing. A kashe yake ta tsohuwa: editan rukuni ba ya canzawa kuma hanyar lura tana amsa null.",
   "featureFlagProxyOperatorEgressDescription": "Sabi adira wanda ya kawo kafin gudan pool na operator da kafin jurnal kafin kawo suna da kawo. Kafin default: suna da 404 da kafin jurnal kafin kawo suna da kawo kamar da kawo.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "A yayin binciken lafiyar proxy, bari gwajin da manufa ta ƙi (401/403/429: proxy ya isar, amma wurin da ake nufi ya ƙi wannan IP na fita) ya sake saita jerin gazawar proxy masu jere, kamar gwajin da aka yi wa hidima. A kashe yake ta tsohuwa: ƙin amincewa yana kasancewa tsaka-tsaki kuma yana riƙe da jerin gazawar. 5xx yana kasancewa mara tabbas a kowane hali, kuma ƙin amincewa ba ya taɓa cirewa, kashewa ko sake kunna proxy.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Bari aikin sharewa ta atomatik ya goge ayyukan Batch API da suka ƙare (an kammala/an gaza/an soke/lokaci ya ƙare) waɗanda suka girmi CALO_BATCH_RETENTION_DAYS, tare da wuraren ci-gaban kowane layinsu, sannan ya share abun cikin BLOB na fayilolin da aka ɗora waɗanda lokacinsu na expires_at ya wuce. A kashe yake ta tsohuwa: duk shigarwar da ake da ita za ta ci gaba da riƙe wannan bayanin daidai kamar da har sai mai gudanarwa ya kunna shi. Hanyar DELETE /api/v1/batches/delete-completed da mai gudanarwa ke jawowa ba ta canzawa a kowane hali — wata yarjejeniyar API ta jama'a ce daban wadda ba ta da sharaɗi.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Bari aikin sharewa ta atomatik ya goge ayyukan Batch API da suka ƙare (an kammala/an gaza/an soke/lokaci ya ƙare) waɗanda suka girmi OMNIROUTE_BATCH_RETENTION_DAYS, tare da wuraren ci-gaban kowane layinsu, sannan ya share abun cikin BLOB na fayilolin da aka ɗora waɗanda lokacinsu na expires_at ya wuce. A kashe yake ta tsohuwa: duk shigarwar da ake da ita za ta ci gaba da riƙe wannan bayanin daidai kamar da har sai mai gudanarwa ya kunna shi. Hanyar DELETE /api/v1/batches/delete-completed da mai gudanarwa ke jawowa ba ta canzawa a kowane hali — wata yarjejeniyar API ta jama'a ce daban wadda ba ta da sharaɗi.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Ɗauko kundin samfuran xAI na kai tsaye don haɗin xai-oauth daga https://api.x.ai/v1/models ta amfani da OAuth bearer token, maimakon tsayayyen seed da ba ya sabuntawa. A kashe yake ta tsohuwa: xai-oauth zai ci gaba da amfani da tsayayyen seed ba tare da canji ba. Idan an samu kowane kuskuren tantancewa, aikin ganowa zai koma amfani da seed.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Gudanar da gwajin inganci/lafiyar ma'ajiyar bayanai na farawa bayan uwar garken ta fara karɓar buƙatu, maimakon hana farawa har sai gwajin ya kammala. A kashe yake ta tsohuwa: farawa zai jira gwajin daidai kamar kafin wannan canjin, don haka har yanzu za a gano lalatacciyar ma'ajiyar bayanai kafin a amsa buƙata ta farko.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Inganta madubin ganowa na claude/ da functional-gateway a kan /v1/models. A kashe ta tsohuwa: duk zagayen madubi biyun suna aiki daidai kamar da. Idan an kunna: maduban ganowa na claude/ suna kuma haɗa bambance-bambancen reasoning-effort da aka jera (-low/-medium/-high/-xhigh), suna tsallake ginannun ID na auto/* waɗanda hanyar buƙatar ba za ta iya ƙirƙirawa ba, kuma suna tsallake alias da aka riga aka jera; maduban functional-gateway suna tsallake combos da ID da Calo ya ƙirƙira (claude/, no-think/), suna ɗaukar mai shi daga owned_by, ba sa taɓa amfani da mai shi a matsayin gateway nasa, suna tsallake gateways da aka kashe a blockedProviders da kuma models da ba sa cikin ingantaccen kasidar kai-tsaye ta gateway.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Yana rubuta ~/.codex/omniroute-models.json daga kundin samfuran Codex da aka shigar (kusan 60 KB kowane samfuri). Sake aiwatarwa bayan haɓaka Codex.",
     "codexCatalogWarning": "Ba a sabunta mai zaɓin /model na Codex ba: Calo ya kasa karanta kundin samfuran Codex da aka shigar.",
     "codexDesktopRegister": "Ƙara zuwa Desktop Codex",
-    "codexDesktopHint": "Saita CALO_API_KEY a cikin yanayin Desktop na Codex. Ƙara mai bada sabis yana kiyaye mai ba da sabis na yanzu da tarihin taɗi.",
+    "codexDesktopHint": "Saita OMNIROUTE_API_KEY a cikin yanayin Desktop na Codex. Ƙara mai bada sabis yana kiyaye mai ba da sabis na yanzu da tarihin taɗi.",
     "codexDesktopRegistered": "Sake kunna Desktop ɗin Codex, sannan zaɓi Calo a cikin Samfuran Samfura kuma zaɓi samfuri. Canja zuwa ainihin mai bada taɗi don ci gaba da ita.",
     "codexContextWindow": "Tagar yanayi",
     "codexContextWindowDefault": "Tsohuwar samfurin",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Lokacin ƙarewa (ms)",
     "decisionMinConfidenceLabel": "Mafi ƙarancin amincewa",
     "decisionComboModelHint": "Shawarar tana gudana a cikin tsarin Calo ta amfani da ɗayan samfuran mai ba da ku (provider/model). Ba a karɓi sunayen ƙungiyoyin tuƙi.",
-    "decisionCredentialHint": "Ana ɗaukar maɓalli daga haɗin da aka adana ta wannan ID, idan wannan haɗin yana ba da izinin maɓallin API, ko daga ma'aunin yanayin CALO_DECISION_API_KEY. Ƙungiya mai tuƙi ba ta adana maɓalli.",
+    "decisionCredentialHint": "Ana ɗaukar maɓalli daga haɗin da aka adana ta wannan ID, idan wannan haɗin yana ba da izinin maɓallin API, ko daga ma'aunin yanayin OMNIROUTE_DECISION_API_KEY. Ƙungiya mai tuƙi ba ta adana maɓalli.",
     "decisionDescriptionsLabel": "Bayanin samfuri",
     "decisionDescriptionsHint": "Faɗa injin yanke shawara abin da kowane samfurin yayi kyau. Bar jere babu komai don amfani da rubutun misali da aka ƙirƙiro wanda aka nuna a filin.",
     "decisionRemoveDescription": "Cire",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Babu biyan kuɗi da ya dace",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "An tsarin da aka ƙirƙira ba zai iya maye gurbin fayil ɗin da aka karɓa ba; ma'anonin da ke gefen shi ne aka riƙe a mahaqu.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Wasu shigarwa an wuce su wani lokacin samarwa. Duba jarin sarfa."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Kowace lamba tana shigar da kai sau ɗaya idan ka rasa damar shiga manhajar tantancewarka. Ba za a sake nuna su ba.",
     "mfaBackupCodesRemaining": "Lambobin dawowa da suka rage: {count}",
     "mfaDisableDesc": "Shigar da kalmar sirrinka da lamba ta yanzu (ko lambar dawowa) don kashe tantancewa ta mataki biyu.",
-    "mfaRecoveryHint": "Dawo da na'urar da aka rasa: fara sabar da CALO_DISABLE_MFA=true kuma ka shiga daga mai masaukin kansa.",
-    "mfaRecoverySwitchActive": "An saita CALO_DISABLE_MFA: shiga daga wannan mai masaukin yana tsallake mataki na biyu. Cire shi da zarar ka sake samun damar shiga.",
+    "mfaRecoveryHint": "Dawo da na'urar da aka rasa: fara sabar da OMNIROUTE_DISABLE_MFA=true kuma ka shiga daga mai masaukin kansa.",
+    "mfaRecoverySwitchActive": "An saita OMNIROUTE_DISABLE_MFA: shiga daga wannan mai masaukin yana tsallake mataki na biyu. Cire shi da zarar ka sake samun damar shiga.",
     "piiMasking": {
       "title": "Ɓoye bayanan sirri",
       "description": "Zaɓi irin bayanan sirri da za a ɓoye kuma ka ƙara naka tsarin. Ɓoyewa za ta kasance a kashe har sai ka kunna tutocin fasali da aka nuna a ƙasa.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Datse dogayen sakamakon kayan aiki tun da wuri",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Idan ba a sanya proxy ga haɗi ba, zaɓi proxy na registry na farko da ke aiki ta atomatik. A kashe yake ta tsohuwa domin idan ba haka ba, proxy ɗaya na registry zai zama madadin gama-gari ga duk zirga-zirga (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Ba hanyoyin OAuth da na tabbatar da mai bayarwa damar ƙetare proxy da aka ɗaure idan gwajin isa ga proxy ya gaza. A kashe yake ta tsohuwa domin wannan na iya canza IP ɗin da asusun ke amfani da shi wajen fita."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Kashe tabbatar da takardar shaidar TLS ga MITM proxy."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Ba da izinin URLs na masu bayarwa waɗanda ke nuni zuwa cibiyoyin sadarwa masu zaman kansu ko na cikin gida."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Ba da izinin masu bayarwa a localhost, LAN, da kewayon IP masu zaman kansu. Ana buƙatar wannan don samfurorin gida masu jituwa da OpenAI, kuma an kunna shi ta tsohuwa. Ana ci gaba da toshe endpoints na cloud-metadata kamar 169.254.169.254."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Cire abubuwan fitarwa na matakin commentary na cikin gida daga rafukan passthrough na Responses API kafin a tura su ga abokan ciniki. Kashe wannan tutar don karɓar commentary na upstream ba tare da sarrafawa ba."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Tilasta ƙuntatawar scope don samun damar kayan aikin MCP."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Matse bayanan kayan aikin MCP don rage amfani da token."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Kunna sarrafa ayyukan bango a lokacin runtime."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Kashe duk ayyukan bango, ciki har da sabunta quota da synchronization."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Amince da filters na RTK na matakin project ba tare da validation ba."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Fara uwar garken WebSocket na dashboard na ainihin lokaci yayin import a loopback port 20132. Saita tutar zuwa 0 ko false don kashe shi. Bayyanawa ga LAN kuma yana buƙatar LIVE_WS_HOST=0.0.0.0 da LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Ba Codex damar amfani da Responses ta WebSocket. Idan an kashe, Codex zai koma amfani da HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Tura buƙatun da kasafinsu ya ƙare zuwa mai bayarwa da samfurin madadin gaggawa na kyauta."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Daidaita bayanan farashi ta atomatik. Dole ne ma canjin mahalli na PRICING_SYNC_ENABLED ya kasance true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Bayan daidaita mai bayarwa da samfurin, sake ƙirƙirar bayanan martaba na ~/.codex/*.config.toml daga kundin da ke aiki. Wannan ba ya taɓa canza saitin Codex mai aiki ko na asali, kuma a kashe yake ta tsohuwa."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Bayan daidaita mai bayarwa da samfurin, sake ƙirƙirar bayanan martaba na ~/.claude/profiles/'<name>'/settings.json daga kundin da ke aiki. Wannan ba ya taɓa canza saitin Claude mai aiki ko na asali, kuma a kashe yake ta tsohuwa."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Kashe endpoint ɗin duba lafiyar instance na cikin gida."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Kashe duba lafiyar tabbatar da token."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Ayyana ID na Asusun Kai",
         "description": "Haɗa shafin asusun kai a layukan log na AUTH (misali \"Ana amfani da asusun kai na '<provider>': abc12345...\"). A kashe yake ta tsohuwa don fayyada ma'ana na asusun kai daga log na tsaro da tsarin masu amfani da tsaki. Ba ya dogara da Yakin Gwajima; shigar da Yakin Gwajima ba ya shawarwa wannan."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Kashe Shiga da Kalmar Sirri Tare da OIDC",
         "description": "Idan an kunna OIDC, kashe shiga da kalmar sirri domin masu amfani su iya tantancewa kawai ta hanyar OIDC Single Sign-On. Idan an kashe shi (tsarin asali), duka shiga da kalmar sirri da OIDC suna nan a buɗe."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "Kullen Egress-IP na OpenCode Zen",
-        "description": "Ƙara OpenCode Zen (opencode-zen) zuwa rukunin kullen egress-IP na asali, ta yadda 429 a kan haɗin Zen guda ɗaya zai sanyaya kowace haɗin Zen 'yar'uwa da ke raba egress IP ɗin tare. A kashe take bisa asali: Zen tana da mabuɗi kuma kowace haɗi tana ɗaukar lokacin sanyi da kanta, daidai kamar yadda take a baya. Ƙimar CALO_EGRESS_IP_LOCK_PROVIDERS da aka bayyana a sarari koyaushe tana da fifiko a kan wannan tuta."
+        "description": "Ƙara OpenCode Zen (opencode-zen) zuwa rukunin kullen egress-IP na asali, ta yadda 429 a kan haɗin Zen guda ɗaya zai sanyaya kowace haɗin Zen 'yar'uwa da ke raba egress IP ɗin tare. A kashe take bisa asali: Zen tana da mabuɗi kuma kowace haɗi tana ɗaukar lokacin sanyi da kanta, daidai kamar yadda take a baya. Ƙimar OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS da aka bayyana a sarari koyaushe tana da fifiko a kan wannan tuta."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "Dokokin Kuskure na Cikakken Rubutu na OpenCode",
@@ -15702,7 +15702,7 @@
         "label": "Sake Kunna Tunani",
         "description": "Ajiye a cache da sake kunna tunanin samfuri a cikin tattaunawa mai zagaye da yawa. Kashe domin dakatar da adanawa da sake saka tunani."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Sufurin App-Server na Codex",
         "description": "Ba wa Codex damar amfani da hanyar sufuri ta WebSocket JSON-RPC ta app-server na gida (codexTransport=app-server). Lokacin da aka kashe, haɗe-haɗen da aka zaɓa don app-server za su koma kan sauran hanyoyin sufuri na Codex."
       },
@@ -15714,13 +15714,13 @@
         "label": "Adal na Maƙani Marasa Farkawa",
         "description": "Ayyakakin babban tsarin no-think/'<provider>'/'<model>' gwajima adal. A kunne (asali): /v1/models yana ayyana kungiyar mara shirin farkowa ga duk yanayin Claude da akwai kungiyar shirin, kuma id na no-think/ da aka aika a bukatar yana kuskure kan ainihin yanayi da aka ɓoye hira. A kashe: babu kungiyar da aka ayyana, kuma id na no-think/ ana daukarsa kamar wani insha yanayi id. Yawan yanayin ModelSpec.noThinkingAlias ya zubar/kashe harin ya wuce yayin da wannan ke buɗe."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Kashe Nau'o'in Matakin Tunani",
         "description": "Kashe samar da nau'o'in matakin tunani (misali -low, -medium, -high) a cikin kundin /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Hanyoyin Shiga na Kama-da-wane Masu Daidaita Kansu",
-        "description": "Kunna hanyoyin shiga na kama-da-wane masu daidaita kansu ga kowane tenant don tura buƙatun mai ba da sabis (#9654): ƙaruwar buƙatu kwatsam ta wani tenant ba za ta sake haifar da kuskuren 503 ga wani ba. Canjin yanayi na CALO_CHAT_VIRTUAL_LANES ya fi wannan zaɓi na dashboard ƙarfi; canje-canje za su fara aiki bayan sake kunna uwar garke."
+        "description": "Kunna hanyoyin shiga na kama-da-wane masu daidaita kansu ga kowane tenant don tura buƙatun mai ba da sabis (#9654): ƙaruwar buƙatu kwatsam ta wani tenant ba za ta sake haifar da kuskuren 503 ga wani ba. Canjin yanayi na OMNIROUTE_CHAT_VIRTUAL_LANES ya fi wannan zaɓi na dashboard ƙarfi; canje-canje za su fara aiki bayan sake kunna uwar garke."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Gwajimin Ajunansu Na Aikacewa",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Tsaftace Batch & Fayil Ta Atomatik",
-        "description": "Bada damar sharan tsaftacewa ta atomatik ta goge ayyukan Batch API na ƙarshe (completed/failed/cancelled/expired) waɗanda suka wuce CALO_BATCH_RETENTION_DAYS, tare da shingayen binciken layinsu, da kuma share abin da ke cikin BLOB na fayilolin da aka ɗora waɗanda suka wuce expires_at nasu. A kashe ta asali: kowane shigarwa da ke akwai yana ajiye wannan bayani daidai kamar dā har sai mai sarrafawa ya zaɓa. Hanyar DELETE /api/v1/batches/delete-completed da mai sarrafawa ke tayarwa ba ta shafu ta kowace hanya ba -- yarjejeniya ce ta API ta jama'a ta daban kuma marar sharaɗi."
+        "description": "Bada damar sharan tsaftacewa ta atomatik ta goge ayyukan Batch API na ƙarshe (completed/failed/cancelled/expired) waɗanda suka wuce OMNIROUTE_BATCH_RETENTION_DAYS, tare da shingayen binciken layinsu, da kuma share abin da ke cikin BLOB na fayilolin da aka ɗora waɗanda suka wuce expires_at nasu. A kashe ta asali: kowane shigarwa da ke akwai yana ajiye wannan bayani daidai kamar dā har sai mai sarrafawa ya zaɓa. Hanyar DELETE /api/v1/batches/delete-completed da mai sarrafawa ke tayarwa ba ta shafu ta kowace hanya ba -- yarjejeniya ce ta API ta jama'a ta daban kuma marar sharaɗi."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Hayar Asusun Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Taƙaitaccen Tunani na Claude OAuth",
-        "description": "Bada damar buƙatar Claude OAuth wacce ke neman tunani mai karantawa (thinking.display \"summarized\") ta jefar da beta na Anthropic na redact-thinking-2026-02-12, wanda in ba haka ba zai sa Anthropic ya dawo da ɓangarorin tunani marasa komai, na sa hannu kawai. A kashe ta asali: wannan beta wani ɓangare ne na sawun kebul na Claude Code OAuth (wire fingerprint), don haka buƙatun OAuth suna riƙe shi ba tare da sauyi ba. Buƙatun Claude na maɓallin API sun riga sun karɓi taƙaitaccen tunani ba tare da wannan alamar ba; CALO_REDACT_THINKING=false kuma yana isa ga OAuth ne kawai lokacin da aka kunna wannan alamar."
+        "description": "Bada damar buƙatar Claude OAuth wacce ke neman tunani mai karantawa (thinking.display \"summarized\") ta jefar da beta na Anthropic na redact-thinking-2026-02-12, wanda in ba haka ba zai sa Anthropic ya dawo da ɓangarorin tunani marasa komai, na sa hannu kawai. A kashe ta asali: wannan beta wani ɓangare ne na sawun kebul na Claude Code OAuth (wire fingerprint), don haka buƙatun OAuth suna riƙe shi ba tare da sauyi ba. Buƙatun Claude na maɓallin API sun riga sun karɓi taƙaitaccen tunani ba tare da wannan alamar ba; OMNIROUTE_REDACT_THINKING=false kuma yana isa ga OAuth ne kawai lokacin da aka kunna wannan alamar."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Gyaran Tool Call na Kiro",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Mai bayarwa ba ya goyon bayan fitarwa mai tsari",
     "contextWindowMismatch": "Buƙatar ta wuce iyakar mahallin mai bayarwa"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Kashe samar da nau'ikan matakan tunani (misali -low, -medium, -high) a cikin kundin /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Kashe samar da nau'ikan matakan tunani (misali -low, -medium, -high) a cikin kundin /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Ɗauki sauƙaƙan zance yana juya (gaggawar mai amfani, amsa mataimaki, da ake kira kayan aiki) don zaman-kodi da fallasa su ta hanyar GET /v1/me/sessions/{id}/saƙonni ga mai zaman. Kashe ta tsohuwa: ba a kama juyi sai in an kunna wannan tuta. Ba a taɓa ɗaukar maɓallan noLog API.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Lokacin da rafin Ƙirar Ƙirar Taɗi guda ɗaya wanda ya riga ya isar da rubutu ya ƙare tare da tsayin tsayin ƙarewa, riƙe wannan tashar kuma yi ƙarin buƙatun ONE zuwa haɗin mai bayarwa iri ɗaya, cike da rubutun da aka aika, don haka za a iya ci gaba da amsa. Ana daure ƙarin buƙatar: aƙalla ƙarin alamun fitarwa 2048, daƙiƙa 30 da 64 KiB na firam ɗin rikodi. Har yanzu abokin ciniki yana karɓar tashoshi guda ɗaya da [DONE] ɗaya, kuma amfanin da yake karba yana ƙara aiwatar da duka biyun (ƙarin ɗayan yana sake kashewa gabaɗaya). Iyakar da abokin ciniki ya saita kansa (max_tokens, max_completion_tokens, max_output_tokens) ba a taɓa ƙarawa: lokacin da aka cinye shi, ko kuma ba a san ragowar sa ba, babu ƙarin buƙata. Juyawa tare da kiran kayan aiki, ƙi, zaɓi da yawa, mai jiwuwa ko zaman haɗin gwiwa ba a taɓa ci gaba da yin hakan ba. Idan tsawo ya gaza, ya tsaya, ko bai amsa ƙarshen rubutun da aka aika ba, ana isar da tasha tsawon asali baya canzawa. Kashe ta tsohuwa: tare da tuta a kashe firam ɗin rafi ba su canza byte-for-byte kuma ba a yi ƙarin buƙatu ba.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Bari haduwar jeri-jere ta riƙe manufar Ƙarshen Taɗi mai yawo har sai alamar amsa ta farko ta zo, maimakon aikata rafi lokacin da tunani ya fara. Ƙungiyoyin da suka shiga tare da `retainReasoningBeforeAnswer: true` a cikin tsarin nasu kawai abin ya shafa; Kasafin hada-hadar hada-hadar kudi na duniya ba zai taba ba da shi ba. Yayin riƙewa, aƙalla 64 KiB ana kiyaye shi kuma sauran kasafin fitar da farko na manufa har yanzu yana aiki. Idan an yanke maƙasudin ko lokuta ya ƙare yayin tunani, haɗin gwiwar yana motsawa zuwa manufa ta gaba. Rubutun tunani ana tura shi zuwa waccan manufa, wanda aka nakalto a matsayin bayanan da ba a amince da su ba a cikin saƙon tsarin jagora, kawai lokacin da aka jera mai ba da manufa a cikin haɗaɗɗen `reasoningCheckpointProviders`; in ba haka ba manufa ta gaba tana karɓar buƙatun asali. Sa hannu, rufaffen ko ɓoyayyiyar dalili ba a taɓa turawa ba. Buƙatun zaɓi ɗaya ba tare da kayan aiki ba, tarihin kayan aiki ko zaman ɗaure kawai. A kashe ta tsohuwa: tare da kashe tuta, ko ba tare da shigar da haɗin gwiwa ba, tunani yana kaiwa abokin ciniki lokacin da ya iso.",

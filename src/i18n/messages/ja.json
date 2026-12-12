@@ -1219,20 +1219,20 @@
     "pageSummary": "{pageCount}の{page}ページ"
   },
   "disabled": "無効",
-  "featureFlagCaloEmergencyFallbackDescription": "予算を使い果たしたリクエストを、緊急用の無料フォールバックプロバイダー/モデルにルーティングします。",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "予算を使い果たしたリクエストを、緊急用の無料フォールバックプロバイダー/モデルにルーティングします。",
   "featureFlagArenaEloSyncEnabledDescription": "モデルのインテリジェンスランキング向けに、定期的な Arena AI リーダーボード ELO 同期を有効にします。",
   "featureFlagUniversalContextHandoffEnabledDescription": "コンボルーティングでモデルが切り替わる際に、会話の要約を生成して挿入します。無効にすると、モデルの切り替えが個別に処理され、既存および今後作成されるすべてのコンボでバックグラウンドの引き継ぎリクエストが行われなくなります。",
   "featureFlagReasoningReplayEnabledDescription": "複数ターンの会話にわたってモデルの推論をキャッシュして再生します。推論の保存と再注入を停止するには無効にしてください。",
   "featureFlagExposeCcDiscoveryAliasesDescription": "/v1/models で Claude Code ゲートウェイのモデル発見リストに非 Claude モデルを表示するために、claude/&lt;provider&gt;/&lt;model&gt; ミラー ID を広告します。警告: グローバルに有効にすると、すべてのクライアントのカタログエントリが重複します。",
   "featureFlagNoThinkingAliasEnabledDescription": "no-think/&lt;provider&gt;/&lt;model&gt; ゲートウェイエイリアスのマスタースイッチです。オン（デフォルト）の場合、/v1/models は、対象となる思考機能対応の各 Claude モデルについて思考なしのバリアントを提示し、リクエストで送信された no-think/ ID は実際のモデルに解決され、推論が抑制されます。オフの場合、バリアントは提示されず、no-think/ ID は他の不明なモデル ID と同様に扱われます。オンの場合でも、モデルごとの ModelSpec.noThinkingAlias によるオプトイン／オプトアウトが適用されます。",
-  "featureFlagChatVirtualLanesEnabledDescription": "プロバイダーへのディスパッチ用に、テナントごとの適応型仮想受付レーンを有効にします（#9654）：あるテナントのバーストが他のテナントに503を返さなくなります。CALO_CHAT_VIRTUAL_LANES環境変数はこのダッシュボード設定より優先されます。変更はサーバー再起動時に反映されます。",
+  "featureFlagChatVirtualLanesEnabledDescription": "プロバイダーへのディスパッチ用に、テナントごとの適応型仮想受付レーンを有効にします（#9654）：あるテナントのバーストが他のテナントに503を返さなくなります。OMNIROUTE_CHAT_VIRTUAL_LANES環境変数はこのダッシュボード設定より優先されます。変更はサーバー再起動時に反映されます。",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "ダッシュボードのプロバイダーページ：プロバイダーが正式に対応していることを示すシグナルに対してのみ「Free」バッジを表示します。表示名による推測、ブール値ではない無料フィールド、および無料枠が文書化されていない登録済みプロバイダーの「:free」サフィックスは使用しません。オフにすると、従来のバッジ判定ルールが適用されます。",
   "featureFlagProxySkipRecentlyFailedDescription": "プロキシプールと、アカウントごとのopencodeローテーションで、直前に失敗したプロキシ（TCPプローブが拒否された、またはそのプロキシ経由で429を受信したもの）の再使用を、同一プロセス内で一定期間停止します。この期間は失敗を繰り返すたびに倍増し、上限があります。プロキシのステータスは書き込まれません。すべての候補が除外された場合、選択は変更されません。デフォルトではオンです。`false` にすると通常の選択に戻ります。",
   "featureFlagProxyPoolSharedEgressOrderDescription": "egress アドレス単位でクォータが割り当てられるプロバイダーでは、最近拒否されたメンバーの観測済み egress アドレスを共有する pool メンバーを、正常なメンバーのすぐ下に並べます。順序のみで、除外は決してしません。読み取る拒否シグナルを生成する PROXY_SKIP_RECENTLY_FAILED が必要です。既定ではオフ: 選択順序は通常のローテーションそのままです。",
   "featureFlagProxyPoolEgressObservationDescription": "ダッシュボードのプロキシプールの下に、過去24時間にそのメンバーに使用されたことが観測された送信元IPの数、それらを使用した接続数、および1つのIPの背後で観測された最多のメンバー数を表示します。読み取り専用で、プロキシログから算出され、ルーティングには使用されません。デフォルトではオフです。プールエディターは変更されず、観測ルートはnullを返します。",
   "featureFlagProxyOperatorEgressDescription": "プールメンバーごとにオペレーターがプッシュした日付付き観測アドレスを受け入れ、表示とプール順序用にジャーナル読み取り結果とマージします。デフォルトではオフです：プッシュルートは404を返し、プールの読み取りは以前と全く同じ動作となります。",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "プロキシのヘルススイープで、ターゲットに拒否されたプローブ（401/403/429：プロキシは中継したが、宛先がこの送信元IPを拒否したもの）が、正常に処理されたプローブと同様に、プロキシの連続失敗回数をリセットできるようにします。デフォルトではオフです。拒否は中立のままで、連続失敗回数は維持されます。どちらの場合も5xxは判定不能のままであり、拒否によってプロキシが削除、無効化、または再有効化されることはありません。",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "自動クリーンアップ処理で、CALO_BATCH_RETENTION_DAYS より古い終了済み（完了／失敗／キャンセル／期限切れ）の Batch API ジョブを行ごとのチェックポイントとともに削除し、それぞれの expires_at を過ぎたアップロード済みファイルの BLOB コンテンツを消去します。デフォルトではオフです。オペレーターが明示的に有効化するまで、既存のすべてのインストール環境では従来どおりデータが保持されます。オペレーターが実行する DELETE /api/v1/batches/delete-completed ルートは、設定の有効／無効にかかわらず影響を受けません。これは独立した無条件の公開 API 契約です。",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "自動クリーンアップ処理で、OMNIROUTE_BATCH_RETENTION_DAYS より古い終了済み（完了／失敗／キャンセル／期限切れ）の Batch API ジョブを行ごとのチェックポイントとともに削除し、それぞれの expires_at を過ぎたアップロード済みファイルの BLOB コンテンツを消去します。デフォルトではオフです。オペレーターが明示的に有効化するまで、既存のすべてのインストール環境では従来どおりデータが保持されます。オペレーターが実行する DELETE /api/v1/batches/delete-completed ルートは、設定の有効／無効にかかわらず影響を受けません。これは独立した無条件の公開 API 契約です。",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "xai-oauth 接続では、固定された静的シードの代わりに、OAuth ベアラートークンを使用して https://api.x.ai/v1/models から最新の xAI モデルカタログを取得します。デフォルトではオフです。オフの場合、xai-oauth は従来どおり静的シードを提供します。解決エラーが発生した場合、ディスカバリーはシードにフォールバックします。",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "起動時のデータベース整合性／ヘルスチェックが完了するまで起動をブロックする代わりに、サーバーがリクエストの受け付けを開始した後でチェックを実行します。デフォルトではオフです。オフの場合、この変更前とまったく同様に、チェックが完了するまで起動がブロックされるため、破損したデータベースは引き続き最初のリクエストが処理される前に検出されます。",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "/v1/models における claude/ ディスカバリーと functional-gateway ミラーを改善します。デフォルトでは無効です。無効時は、どちらのミラー処理も従来とまったく同じように動作します。有効時は、claude/ ディスカバリーミラーの対象に、一覧に含まれる推論労力バリアント（-low/-medium/-high/-xhigh）も追加します。また、リクエストパスで具現化できない組み込みの auto/* ID と、すでに一覧に含まれているエイリアスはスキップします。functional-gateway ミラーでは、コンボと Calo が合成した ID（claude/、no-think/）をスキップし、owned_by から所有者を取得します。所有者自体をその所有者のゲートウェイとして使用することはありません。また、blockedProviders で無効化されているゲートウェイと、ゲートウェイの正式なライブカタログに含まれないモデルをスキップします。",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "インストール済み Codex 自身のモデルカタログから ~/.codex/omniroute-models.json を書き出します（1 モデルあたり約 60 KB）。Codex を更新したら再適用してください。",
     "codexCatalogWarning": "Codex の /model ピッカーは更新されませんでした: Calo がインストール済み Codex のモデルカタログを読み取れませんでした。",
     "codexDesktopRegister": "Codexデスクトップに追加",
-    "codexDesktopHint": "Codex Desktop環境でCALO_API_KEY設定します。プロバイダーを追加すると、現在のプロバイダーとチャット履歴が保持されます。",
+    "codexDesktopHint": "Codex Desktop環境でOMNIROUTE_API_KEY設定します。プロバイダーを追加すると、現在のプロバイダーとチャット履歴が保持されます。",
     "codexDesktopRegistered": "Codex Desktop を再起動し、モデル プロバイダーでCaloを選択し、モデルを選択します。チャットを再開するには、チャットの元のプロバイダーに切り替えます。",
     "codexContextWindow": "コンテキストウィンドウ",
     "codexContextWindowDefault": "モデルのデフォルト",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "タイムアウト (ミリ秒)",
     "decisionMinConfidenceLabel": "最小の信頼度",
     "decisionComboModelHint": "この決定は、プロバイダー モデル (provider/model) の 1 つを使用してCaloプロセスで実行されます。ルーティング グループの名前は受け入れられません。",
-    "decisionCredentialHint": "キーは、このIDによって識別される保存された接続 (その接続がAPIキーによって許可されている場合)、またはCALO_DECISION_API_KEY環境変数から取得されます。ルーティング グループにはキーが保存されません。",
+    "decisionCredentialHint": "キーは、このIDによって識別される保存された接続 (その接続がAPIキーによって許可されている場合)、またはOMNIROUTE_DECISION_API_KEY環境変数から取得されます。ルーティング グループにはキーが保存されません。",
     "decisionDescriptionsLabel": "モデルの説明",
     "decisionDescriptionsHint": "各モデルがどのような点で優れているのかを意思決定エンジンに伝えます。フィールドに表示される生成されたサンプル テキストを使用するには、行を空のままにしておきます。",
     "decisionRemoveDescription": "取り除く",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "一致するサブスクリプションがありません",
         "CORE_CONFIG_NOT_GENERATED": "ローカルコアの設定が生成されませんでした。採用済みのファイルは変更されていません。パスを確認して更新してください。",
         "CORE_CONFIG_NOT_APPLIED": "生成されたコア設定を採用済みファイルに置き換えることができませんでした。代わりに、隣のコピーが保持されました。",
-        "CORE_RELOAD_UNDECLARED": "置き換えたコア設定のリロード手段が宣言されていません。次のいずれかを宣言してください: 互換コアの制御 URL、JSON の引数配列としての CALO_PROXY_CORE_RELOAD_COMMAND 変数、または外部の監視側に任せる場合は値 external。",
+        "CORE_RELOAD_UNDECLARED": "置き換えたコア設定のリロード手段が宣言されていません。次のいずれかを宣言してください: 互換コアの制御 URL、JSON の引数配列としての OMNIROUTE_PROXY_CORE_RELOAD_COMMAND 変数、または外部の監視側に任せる場合は値 external。",
         "CORE_RELOAD_FAILED": "プロキシコアのリロードに失敗しました。新しい設定ファイルはそのまま残ります。リロードコマンドを確認してから更新してください。",
         "CORE_CONFIG_ENTRIES_SKIPPED": "生成中にいくつかのエントリがスキップされました。サーバーログを確認してください。"
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "認証アプリにアクセスできなくなった場合、各コードで 1 回サインインできます。再表示されません。",
     "mfaBackupCodesRemaining": "残りのリカバリーコード: {count}",
     "mfaDisableDesc": "二要素認証をオフにするには、パスワードと現在のコード(またはリカバリーコード)を入力してください。",
-    "mfaRecoveryHint": "デバイス紛失時の復旧: CALO_DISABLE_MFA=true でサーバーを起動し、ホスト自体からサインインしてください。",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA が設定されています: このホストからのサインインでは第 2 要素が省略されます。アクセスを回復したら解除してください。",
+    "mfaRecoveryHint": "デバイス紛失時の復旧: OMNIROUTE_DISABLE_MFA=true でサーバーを起動し、ホスト自体からサインインしてください。",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA が設定されています: このホストからのサインインでは第 2 要素が省略されます。アクセスを回復したら解除してください。",
     "piiMasking": {
       "title": "個人情報のマスキング",
       "description": "マスクする個人データの種類を選び、独自のパターンを追加します。下に表示されている機能フラグを有効にするまで、マスキングはオフのままです。",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "長いツールの結果を積極的に切り詰める",
-        "description": "Lite圧縮中に長いツール結果を切り捨てます。上限は「最大ツール結果長」フィールド（未設定時は CALO_LITE_MAX_TOOL_LENGTH）で決まります。コンテキストがモデルの予算を超えると、緊急オーバーフロープロテクションがコンテンツをトリムする場合があります。"
+        "description": "Lite圧縮中に長いツール結果を切り捨てます。上限は「最大ツール結果長」フィールド（未設定時は OMNIROUTE_LITE_MAX_TOOL_LENGTH）で決まります。コンテキストがモデルの予算を超えると、緊急オーバーフロープロテクションがコンテンツをトリムする場合があります。"
       },
       "maxToolLength": {
         "label": "最大ツール結果長",
-        "description": "ツール結果の先行切り捨て文字数上限。デフォルト 2000。未設定時は CALO_LITE_MAX_TOOL_LENGTH で上書きできます。"
+        "description": "ツール結果の先行切り捨て文字数上限。デフォルト 2000。未設定時は OMNIROUTE_LITE_MAX_TOOL_LENGTH で上書きできます。"
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "接続にプロキシが割り当てられていない場合、最初に動作するレジストリプロキシを自動的に選択します。そうしないと、1つのレジストリプロキシがすべてのトラフィックのグローバルフォールバックになってしまうため、デフォルトではオフになっています（#3332）。"
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "プロキシの到達性チェックが失敗したときに、OAuthおよびプロバイダー検証フローがピン留めされたプロキシをバイパスできるようにします。アカウントのエグレスIPが変更される可能性があるため、デフォルトではオフになっています。"
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "MITMプロキシのTLS証明書検証を無効にします。"
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "プライベートネットワークまたは内部ネットワークを指すプロバイダーURLを許可します。"
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "localhost、LAN、プライベートIP範囲上のプロバイダーを許可します。これはローカルのOpenAI互換モデルに必要であり、デフォルトで有効です。169.254.169.254などのクラウドメタデータエンドポイントは引き続きブロックされます。"
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Responses APIのパススルーストリームから内部のcommentaryフェーズの出力項目を削除してからクライアントに転送します。未加工のアップストリームcommentaryを受信するには、このフラグを無効にしてください。"
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "MCPツールへのアクセスにスコープ制限を適用します。"
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "MCPツールの説明を圧縮してトークン使用量を削減します。"
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "実行時のバックグラウンドタスク処理を有効にします。"
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "クォータの更新や同期を含む、すべてのバックグラウンドサービスを無効にします。"
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "プロジェクトレベルのRTKフィルターを検証せずに信頼します。"
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "インポート時に、ループバックポート20132でリアルタイムダッシュボードのWebSocketサーバーを起動します。無効にするには、フラグを0またはfalseに設定します。LANに公開するには、LIVE_WS_HOST=0.0.0.0およびLIVE_WS_ALLOWED_ORIGINSも必要です。"
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "CodexがWebSocket経由でResponsesを使用できるようにします。無効にすると、CodexはHTTP Responsesにフォールバックします。"
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "予算を使い果たしたリクエストを、緊急用の無料フォールバックプロバイダーおよびモデルにルーティングします。"
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "料金データを自動的に同期します。環境変数PRICING_SYNC_ENABLEDもtrueである必要があります。"
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "プロバイダーとモデルの同期後、ライブカタログから~/.codex/*.config.tomlプロファイルを再生成します。現在アクティブなCodex設定やデフォルトのCodex設定が変更されることはなく、デフォルトでは無効です。"
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "プロバイダーとモデルの同期後、ライブカタログから~/.claude/profiles/'<name>'/settings.jsonプロファイルを再生成します。現在アクティブなClaude設定やデフォルトのClaude設定が変更されることはなく、デフォルトでは無効です。"
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "ローカルインスタンスのヘルスチェックエンドポイントを無効にします。"
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "トークン検証のヘルスチェックを無効にします。"
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Log Account IDs",
         "description": "AUTH ログ行にアカウントのプレフィックスを含めます (例: \"Using '<provider>' account: abc12345...\")。共有/マルチテナントのプロセスログからアカウント識別子を伏せるため、デフォルトでは無効です。デバッグモードとは独立しており、デバッグモードを切り替えてもこれは表示されません。"
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "OIDC有効時のパスワードログインを無効化",
         "description": "OIDCが有効な場合にパスワードログインを無効化し、ユーザーがOIDCシングルサインオン経由でのみ認証できるようにします。無効（デフォルト）の場合、パスワードログインとOIDCの両方が利用可能です。"
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen Egress IP ロックアウト",
-        "description": "OpenCode Zen (opencode-zen) をデフォルトの Egress IP ロックアウトファミリーに追加し、1つの Zen 接続で 429 が発生した場合に、同じ Egress IP を共有するすべての兄弟 Zen 接続もクールダウンするようにします。デフォルトは無効：Zen はキー指定され、各接続は従来どおり個別にクールダウンします。明示的な CALO_EGRESS_IP_LOCK_PROVIDERS の値は常にこのフラグより優先されます。"
+        "description": "OpenCode Zen (opencode-zen) をデフォルトの Egress IP ロックアウトファミリーに追加し、1つの Zen 接続で 429 が発生した場合に、同じ Egress IP を共有するすべての兄弟 Zen 接続もクールダウンするようにします。デフォルトは無効：Zen はキー指定され、各接続は従来どおり個別にクールダウンします。明示的な OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS の値は常にこのフラグより優先されます。"
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode フルテキストエラールール",
@@ -15702,7 +15702,7 @@
         "label": "推論リプレイ",
         "description": "複数ターンの会話にわたってモデルの推論をキャッシュし、リプレイします。無効にすると、推論の保存および再挿入が停止されます。"
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex App-Server トランスポート",
         "description": "Codex がローカルの app-server WebSocket JSON-RPC トランスポート（codexTransport=app-server）を使用できるようにします。オフの場合、app-server を選択した接続は Codex の他のトランスポートにフォールバックします。"
       },
@@ -15714,13 +15714,13 @@
         "label": "ノースインキングモデルエイリアス",
         "description": "no-think/'<provider>'/'<model>' ゲートウェイエイリアスのマスタースイッチです。ON（デフォルト）: 資格のある思考機能が対応するすべての Claude モデルについて、/v1/models がノースインキング変種を公開し、リクエストで送信された no-think/ ID は、推論が抑制された実際のモデルに解決されます。OFF: 変種は公開されず、no-think/ ID はその他の不明なモデル ID と同様に扱われます。これが ON の場合でも、モデルごとの ModelSpec.noThinkingAlias のオプトイン/オプトアウトは引き続き適用されます。"
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "思考レベルバリアントの無効化",
         "description": "/v1/models カタログ内での思考レベルバリアント（例: -low、-medium、-high）の生成を無効にします。"
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "アダプティブ仮想アドミッションレーン",
-        "description": "プロバイダーディスパッチ用のテナントごとのアダプティブ仮想アドミッションレーンを有効にします（#9654）。あるテナントの急増（バースト）が別のテナントで 503 エラーを引き起こすことがなくなります。CALO_CHAT_VIRTUAL_LANES 環境変数はこのダッシュボードの上書き設定よりも優先されます。変更はサーバー再起動時に有効になります。"
+        "description": "プロバイダーディスパッチ用のテナントごとのアダプティブ仮想アドミッションレーンを有効にします（#9654）。あるテナントの急増（バースト）が別のテナントで 503 エラーを引き起こすことがなくなります。OMNIROUTE_CHAT_VIRTUAL_LANES 環境変数はこのダッシュボードの上書き設定よりも優先されます。変更はサーバー再起動時に有効になります。"
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "機能的ゲートウェイミラー",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "バッチとファイルの自動クリーンアップ",
-        "description": "自動クリーンアップスイープにより、CALO_BATCH_RETENTION_DAYSより古い終端状態（completed/failed/cancelled/expired）のBatch APIジョブを行ごとのチェックポイントとともに削除し、expires_atを過ぎたアップロードファイルのBLOBコンテンツを消去します。デフォルトは無効：オペレーターがオプトインするまで、既存のすべての環境はこのデータを従来とまったく同様に保持します。オペレーターによってトリガーされる DELETE /api/v1/batches/delete-completed ルートにはいずれの場合も影響しません。これは独立した無条件の公開APIコントラクトです。"
+        "description": "自動クリーンアップスイープにより、OMNIROUTE_BATCH_RETENTION_DAYSより古い終端状態（completed/failed/cancelled/expired）のBatch APIジョブを行ごとのチェックポイントとともに削除し、expires_atを過ぎたアップロードファイルのBLOBコンテンツを消去します。デフォルトは無効：オペレーターがオプトインするまで、既存のすべての環境はこのデータを従来とまったく同様に保持します。オペレーターによってトリガーされる DELETE /api/v1/batches/delete-completed ルートにはいずれの場合も影響しません。これは独立した無条件の公開APIコントラクトです。"
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravityアカウントのリース",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth 要約思考",
-        "description": "人間が読める思考（thinking.display \"summarized\"）を要求するClaude OAuthリクエストから、redact-thinking-2026-02-12 Anthropicベータを削除できるようにします。このベータが残っていると、Anthropicは空の署名のみの思考ブロックを返します。デフォルトは無効：このベータはClaude Code OAuthの通信フィンガープリントの一部であるため、OAuthリクエストでは変更されずに保持されます。APIキーを使用するClaudeリクエストはこのフラグがなくてもすでに要約思考に対応しています。CALO_REDACT_THINKING=false も、このフラグが有効な場合にのみOAuthに適用されます。"
+        "description": "人間が読める思考（thinking.display \"summarized\"）を要求するClaude OAuthリクエストから、redact-thinking-2026-02-12 Anthropicベータを削除できるようにします。このベータが残っていると、Anthropicは空の署名のみの思考ブロックを返します。デフォルトは無効：このベータはClaude Code OAuthの通信フィンガープリントの一部であるため、OAuthリクエストでは変更されずに保持されます。APIキーを使用するClaudeリクエストはこのフラグがなくてもすでに要約思考に対応しています。OMNIROUTE_REDACT_THINKING=false も、このフラグが有効な場合にのみOAuthに適用されます。"
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro ツールコール修復",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "プロバイダーは構造化出力をサポートしていません",
     "contextWindowMismatch": "リクエストがプロバイダーのコンテキストウィンドウを超えています"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "/v1/modelsカタログで思考レベルのバリアント（例：-low、-medium、-high）を生成しないようにします。",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "/v1/modelsカタログで思考レベルのバリアント（例：-low、-medium、-high）を生成しないようにします。",
   "featureFlagAgentSessionMessagesEnabledDescription": "コーディング エージェント セッションの簡略化された会話ターン (ユーザー プロンプト、アシスタントの応答、呼び出されたツール) をキャプチャし、それらをGET /v1/me/sessions/{id}/messages を通じてセッション所有者に公開します。デフォルトではオフ: このフラグが有効でない限り、ターンはキャプチャされません。 noLog APIキーでは決してキャプチャされません。",
   "featureFlagStreamLengthContinuationEnabledDescription": "すでにテキストが配信されている単一選択のチャット完了ストリームが上流のfinish_reason の長さで終了する場合、その端末を保持し、配信されたテキストが事前に入力された同じプロバイダー接続に対してONE追加リクエストを実行して、回答を続行できるようにします。追加のリクエストには制限があります。最大 2048 個の追加出力トークン、30 秒、および 64 KiBの保持フレームです。クライアントは依然として 1 つの端末と 1 つの [DONE] を受信し、受信する使用量によって両方の実行が合計されます (追加の実行には、再び完全なプロンプトがかかります)。クライアント自体が設定した制限 (max_tokens、max_completion_tokens、max_output_tokens) は決して拡張されません。制限が消費された場合、または残りが不明な場合、追加のリクエストは発生しません。ツールの呼び出し、拒否、いくつかの選択肢、オーディオ、またはリンクされたセッションを伴うターンは継続されません。拡張が失敗するか、停止するか、配信されたテキストの終わりをエコーしない場合は、元の長さのターミナルが変更されずに配信されます。デフォルトではオフ: フラグをオフにすると、ストリーム フレームはバイトごとに変更されず、追加のリクエストは行われません。",
   "featureFlagComboReasoningHoldbackEnabledDescription": "推論が開始された瞬間にストリームをコミットするのではなく、シーケンシャル コンボにより、最初の応答トークンが到着するまでストリーミング チャット完了ターゲットの推論を保留させます。独自の設定で`retainReasoningBeforeAnswer: true`をオプトインしたコンボのみが影響を受けます。グローバル コンボのデフォルトではそれが許可されません。保持している間、最大 64 KiB保持され、ターゲットの残りの最初の出力バジェットが引き続き適用されます。推論中にターゲットがカットされるかタイムアウトになると、コンボは次のターゲットに移動します。保持された推論テキストは、ターゲットのプロバイダーがコンボの`reasoningCheckpointProviders`にリストされている場合にのみ、先頭のシステム メッセージ内で信頼できないデータとして引用されて、そのターゲットに転送されます。それ以外の場合は、次のターゲットが元のリクエストを受け取ります。署名、暗号化、または隠蔽された推論は転送されません。ツール、ツール履歴、またはバインドされたセッションのみを含まない単一選択リクエスト。デフォルトではオフ: フラグがオフの場合、またはコンボ オプトインなしの場合、推論は到着した瞬間にクライアントに到達します。",

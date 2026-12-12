@@ -1219,20 +1219,20 @@
     "pageSummary": "Lehekülg {page} ja {pageCount}"
   },
   "disabled": "Keelatud",
-  "featureFlagCaloEmergencyFallbackDescription": "Suunake ammendunud eelarvega päringud tasuta hädaolukorra varupakkuja/-mudeli juurde.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Suunake ammendunud eelarvega päringud tasuta hädaolukorra varupakkuja/-mudeli juurde.",
   "featureFlagArenaEloSyncEnabledDescription": "Lubage mudelite intelligentsuse paremusjärjestuste jaoks Arena AI edetabeli ELO perioodiline sünkroonimine.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Looge ja sisestage vestluste kokkuvõtted, kui kombomarsruutimine vahetab mudelit. Keelake see, et käsitleda mudelivahetusi sõltumatult ja takistada taustal üleandmispäringuid kõigi olemasolevate ja tulevaste kombode puhul.",
   "featureFlagReasoningReplayEnabledDescription": "Cache and replay model reasoning across multi-turn conversations. Disable to stop storing and re-injecting reasoning.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Avaldage claude/&lt;provider&gt;/&lt;model&gt; peegel-ID-d lõpp-punktis /v1/models, et Claude Code'i lüüsi mudeliotsing loetleks ka mitte-Claude'i mudelid. Hoiatus: globaalsel lubamisel kahekordistab see kõigi klientide kataloogikirjete arvu.",
   "featureFlagNoThinkingAliasEnabledDescription": "Lüüsi no-think/&lt;provider&gt;/&lt;model&gt; aliaste pealüliti. Sisse lülitatud (vaikimisi): /v1/models avaldab iga sobiliku mõtlemisvõimelise Claude'i mudeli jaoks mõtlemiseta variandi ning päringus saadetud no-think/ ID lahendatakse tagasi tegelikuks mudeliks, mille arutluskäik on maha surutud. Välja lülitatud: variante ei avaldata ja no-think/ ID-d käsitletakse nagu mis tahes muud tundmatut mudeli-ID-d. Kui see on sisse lülitatud, kehtib endiselt mudelipõhine ModelSpec.noThinkingAlias lubamis- või keelamisvalik.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Lubage pakkujale edastamiseks rentnikupõhised kohanduvad virtuaalsed vastuvõturajad (#9654): ühe rentniku koormushoog ei põhjusta enam teisele tõrget 503. Keskkonnamuutuja CALO_CHAT_VIRTUAL_LANES alistab selle juhtpaneeli sätte; muudatused jõustuvad serveri taaskäivitamisel.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Lubage pakkujale edastamiseks rentnikupõhised kohanduvad virtuaalsed vastuvõturajad (#9654): ühe rentniku koormushoog ei põhjusta enam teisele tõrget 503. Keskkonnamuutuja OMNIROUTE_CHAT_VIRTUAL_LANES alistab selle juhtpaneeli sätte; muudatused jõustuvad serveri taaskäivitamisel.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Juhtpaneeli teenusepakkujate lehed: kuva märk „Tasuta” ainult nende tunnuste puhul, mida teenusepakkuja arvestab — loobu kuvatava nime heuristikast, mitte-tõeväärtuslikest tasuta kasutust tähistavatest väljadest ja järelliidetest :free registreeritud teenusepakkujate puhul, kellel puudub dokumenteeritud tasuta pakett. Väljalülitamisel kasutatakse varasemat märgi kuvamise reeglit.",
   "featureFlagProxySkipRecentlyFailedDescription": "Puhverserverite kogumid ja opencode'i kontopõhine roteerimine väldivad äsja nurjunud puhverserveri (TCP-proovist keelduti või selle kaudu saadi vastus 429) uuesti kasutamist protsessipõhise ajavahemiku jooksul, mis iga korduva tõrke korral kahekordistub kuni ülempiirini. Puhverserveri olekut ei salvestata; kui kõik kandidaadid kõrvale jäetakse, valik ei muutu. Vaikimisi sees; `false` taastab tavalise valiku.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Teenusepakkujate puhul, kelle kvoot jagatakse väljuva (egress) aadressi järgi, paigutab pooli liikme, kes jagab hiljuti tagasi lükatud liikme täheldatud egress-aadressi, kohe tervete liikmete alla. Ainult järjestus, kunagi ei välistata. Vajab PROXY_SKIP_RECENTLY_FAILED-i, mis tekitab loetava keeldumissignaali. Vaikimisi väljas: valikujärjestus on täpselt tavaline rotatsioon.",
   "featureFlagProxyPoolEgressObservationDescription": "Kuva juhtpaneelil puhverserverite kogumi all, mitu vaadeldud väljuvat IP-aadressi teenindas selle liikmeid viimase 24 tunni jooksul, mitu ühendust neid kasutas ja kui palju ühendusi täheldati enim ühe IP-aadressi taga. Kirjutuskaitstud, arvutatakse puhverserveri logist ja seda ei kasutata kunagi marsruutimiseks. Vaikimisi väljas: kogumi redaktor ei muutu ja vaatlusmarsruut tagastab null.",
   "featureFlagProxyOperatorEgressDescription": "Aktsepteeri operaatori saadetud dateeritud vaadeldud aadressid iga hoidla liikme kohta ja ühenda need ajaloost loetud andmetega kuvamiseks ja hoidla järjestuse jaoks. Vaikimisi väljas: saatmisruut tagastab 404 ja hoidla lugemised käituvad täpselt nii nagu enne.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Luba puhverserveri seisundi kontrollimisel sihtkoha poolt tagasi lükatud proovil (401/403/429: puhverserver vahendas päringu, sihtkoht keeldus sellest väljuvast IP-aadressist) lähtestada puhverserveri järjestikuste tõrgete jada nagu teenindatud proovi korral. Vaikimisi väljas: tagasilükkamine jääb neutraalseks ja säilitab jada. 5xx jääb mõlemal juhul ebaselgeks ning tagasilükkamine ei eemalda, keela ega taasaktiveeri kunagi puhverserverit.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Luba automaatsel puhastusel kustutada lõplikus olekus (lõpetatud/ebaõnnestunud/tühistatud/aegunud) Batch API tööd, mis on vanemad kui CALO_BATCH_RETENTION_DAYS, koos nende reapõhiste kontrollpunktidega, ning kustutada oma expires_at tähtaja ületanud üleslaaditud failide BLOB-sisu. Vaikimisi väljas: kõik olemasolevad paigaldused säilitavad neid andmeid täpselt nagu varem, kuni operaator selle funktsiooni sisse lülitab. Operaatori käivitatavat marsruuti DELETE /api/v1/batches/delete-completed see valik ei mõjuta — tegemist on eraldiseisva ja tingimusteta avaliku API lepinguga.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Luba automaatsel puhastusel kustutada lõplikus olekus (lõpetatud/ebaõnnestunud/tühistatud/aegunud) Batch API tööd, mis on vanemad kui OMNIROUTE_BATCH_RETENTION_DAYS, koos nende reapõhiste kontrollpunktidega, ning kustutada oma expires_at tähtaja ületanud üleslaaditud failide BLOB-sisu. Vaikimisi väljas: kõik olemasolevad paigaldused säilitavad neid andmeid täpselt nagu varem, kuni operaator selle funktsiooni sisse lülitab. Operaatori käivitatavat marsruuti DELETE /api/v1/batches/delete-completed see valik ei mõjuta — tegemist on eraldiseisva ja tingimusteta avaliku API lepinguga.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Hangi xai-oauth ühenduste reaalajas xAI mudelikataloog aadressilt https://api.x.ai/v1/models, kasutades OAuthi kandjaluba, mitte fikseeritud staatilist algandmestikku. Vaikimisi väljas: xai-oauth jätkab staatilise algandmestiku muutmata kujul pakkumist. Mis tahes lahendamistõrke korral kasutatakse mudelite avastamisel algandmestikku.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Käivita andmebaasi terviklikkuse ja seisundi kontroll pärast seda, kui server on hakanud päringuid vastu võtma, selle asemel et käivitamist kontrolli lõpulejõudmiseni blokeerida. Vaikimisi väljas: käivitamine blokeeritakse kontrolli ajaks täpselt nagu enne seda muudatust, nii et rikutud andmebaas tuvastatakse endiselt enne esimese päringu teenindamist.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Täpsusta claude/ tuvastamist ja functional-gateway peegeldusi lõpp-punktil /v1/models. Vaikimisi väljas: mõlemad peegeldusetapid toimivad täpselt nagu varem. Sisselülitatuna hõlmavad claude/ tuvastuspeegeldused ka loetletud arutluspõhise pingutuse variante (-low/-medium/-high/-xhigh), jätavad vahele sisseehitatud auto/* ID-d, mida päringutee ei saa materialiseerida, ning juba loetletud aliase; functional-gateway peegeldused jätavad vahele kombinatsioonid ja Calo’i sünteesitud ID-d (claude/, no-think/), võtavad omaniku väljast owned_by, ei kasuta omanikku kunagi tema enda lüüsina, jätavad vahele blockedProvidersis keelatud lüüsid ja mudelid, mis ei kuulu lüüsi autoriteetsesse aktiivsesse kataloogi.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Kirjutab ~/.codex/omniroute-models.json paigaldatud Codexi enda mudelikataloogist (umbes 60 KB mudeli kohta). Rakenda uuesti pärast Codexi uuendamist.",
     "codexCatalogWarning": "Codexi /model valijat ei uuendatud: Calo ei saanud paigaldatud Codexi mudelikataloogi lugeda.",
     "codexDesktopRegister": "Lisa Codex töölauale",
-    "codexDesktopHint": "Määrake CALO_API_KEY töölauakeskkonnas Codex. Pakkuja lisamine säilitab teie praeguse teenusepakkuja ja vestluste ajaloo.",
+    "codexDesktopHint": "Määrake OMNIROUTE_API_KEY töölauakeskkonnas Codex. Pakkuja lisamine säilitab teie praeguse teenusepakkuja ja vestluste ajaloo.",
     "codexDesktopRegistered": "Taaskäivitage Codex Desktop, seejärel valige Model Providersis Calo ja valige mudel. Vestluse jätkamiseks lülituge vestluse algsele pakkujale.",
     "codexContextWindow": "Konteksti aken",
     "codexContextWindowDefault": "Mudeli vaikeseade",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Aegumine (ms)",
     "decisionMinConfidenceLabel": "Minimaalne enesekindlus",
     "decisionComboModelHint": "Otsus tehakse Calo protsessis, kasutades ühte teie pakkuja mudelitest (provider/model). Marsruutimisrühmade nimesid ei aktsepteerita.",
-    "decisionCredentialHint": "Võti võetakse salvestatud ühendusest, mida tuvastab see ID, kui see ühendus on API klahviga lubatud, või CALO_DECISION_API_KEY keskkonnamuutujast. Marsruutimisrühm ei salvesta võtit.",
+    "decisionCredentialHint": "Võti võetakse salvestatud ühendusest, mida tuvastab see ID, kui see ühendus on API klahviga lubatud, või OMNIROUTE_DECISION_API_KEY keskkonnamuutujast. Marsruutimisrühm ei salvesta võtit.",
     "decisionDescriptionsLabel": "Mudelite kirjeldused",
     "decisionDescriptionsHint": "Öelge otsustusmootorile, mida iga mudel hästi teeb. Väljal kuvatava loodud näidisteksti kasutamiseks jätke rida tühjaks.",
     "decisionRemoveDescription": "Eemalda",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Sobiv tellimus puudub",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "Genereeritud põhikonfiguratsioon ei suutnud vastuvõetud faili asendada; selle asemel jäeti kõrvalolev koopia alles.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Mõned kirjed jäid genereerimisel vahele. Vaata serverilogi."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Iga kood logib teid ühe korra sisse, kui kaotate juurdepääsu autentimisrakendusele. Neid ei kuvata uuesti.",
     "mfaBackupCodesRemaining": "Järelejäänud taastekoodid: {count}",
     "mfaDisableDesc": "Kaheastmelise autentimise väljalülitamiseks sisestage oma parool ja kehtiv kood (või taastekood).",
-    "mfaRecoveryHint": "Kaotatud seadme taastamine: käivitage server sättega CALO_DISABLE_MFA=true ja logige sisse otse hostist.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA on määratud: sellest hostist sisselogimised jätavad teise teguri vahele. Eemaldage see, kui olete taas sees.",
+    "mfaRecoveryHint": "Kaotatud seadme taastamine: käivitage server sättega OMNIROUTE_DISABLE_MFA=true ja logige sisse otse hostist.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA on määratud: sellest hostist sisselogimised jätavad teise teguri vahele. Eemaldage see, kui olete taas sees.",
     "piiMasking": {
       "title": "Isikuandmete maskeerimine",
       "description": "Valige, milliseid isikuandmeid maskeeritakse, ja lisage oma mustrid. Maskeerimine on välja lülitatud, kuni lülitate sisse allpool näidatud funktsioonilipud.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Kärbi pikad tööriistatulemused ennetavalt",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Kui ühendusele pole puhverserverit määratud, vali automaatselt registrist esimene töötav puhverserver. Vaikimisi väljas, sest muidu muutub üks registri puhverserver kogu liikluse globaalseks varuvariandiks (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Luba OAuthi ja teenusepakkuja valideerimise voogudel kinnistatud puhverserverist mööda minna, kui puhverserveri kättesaadavuse kontroll ebaõnnestub. Vaikimisi väljas, sest see võib muuta konto väljaminevat IP-aadressi."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Keela MITM-puhverserveri TLS-sertifikaadi kontrollimine."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Luba teenusepakkujate URL-id, mis viitavad privaatsetele või sisemistele võrkudele."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Luba teenusepakkujad localhost'is, kohtvõrgus ja privaatsetes IP-vahemikes. See on vajalik kohalike OpenAI-ga ühilduvate mudelite jaoks ja on vaikimisi lubatud. Pilve metaandmete lõpp-punktid, nagu 169.254.169.254, jäävad blokeerituks."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Eemalda Responses API läbivooluvoogudest sisemised kommentaarifaasi väljundüksused enne nende klientidele edastamist. Toore ülesvoolu kommentaari saamiseks keela see lipp."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Jõusta MCP-tööriistade juurdepääsu ulatuspiirangud."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Tihenda MCP-tööriistade kirjeldusi, et vähendada tokenite kasutust."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Luba käitusajal taustülesannete töötlemine."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Keela kõik taustteenused, sealhulgas kvoodi värskendamine ja sünkroonimine."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Usalda projektitaseme RTK-filtreid ilma valideerimiseta."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Käivita importimisel reaalajas töölaua WebSocket-server loopback-pordil 20132. Selle keelamiseks määra lipu väärtuseks 0 või false. Kohtvõrgus avaldamiseks on vaja ka LIVE_WS_HOST=0.0.0.0 ja LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Luba Codexil kasutada Responses API-t WebSocketi kaudu. Kui see on keelatud, kasutab Codex varuvariandina HTTP Responses API-t."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Suuna eelarve ammendanud päringud tasuta hädaolukorra varuteenusepakkujale ja -mudelile."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Sünkrooni hinnakujunduse andmed automaatselt. Keskkonnamuutuja PRICING_SYNC_ENABLED väärtus peab samuti olema true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Pärast teenusepakkujate ja mudelite sünkroonimist loo profiilid ~/.codex/*.config.toml aktiivse kataloogi põhjal uuesti. See ei muuda kunagi Codex aktiivset ega vaikekonfiguratsiooni ning on vaikimisi välja lülitatud."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Pärast teenusepakkujate ja mudelite sünkroonimist loo profiilid ~/.claude/profiles/'<name>'/settings.json aktiivse kataloogi põhjal uuesti. See ei muuda kunagi Claude aktiivset ega vaikekonfiguratsiooni ning on vaikimisi välja lülitatud."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Keela kohaliku eksemplari seisundikontrolli lõpp-punkt."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Keela tokeni valideerimise seisundikontroll."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Logi konto ID-d",
         "description": "Kaasa konto eesliide AUTH logirindadesse (nt \"Kasutatakse '<provider>' kontot: abc12345...\"). Vaikimisi keelustatud, et konto identifikaatorid jääks jagatud/mitme tenanti protsessilogidest varjatud. Sõltumatu Debug režiimist; Debug režiimi lülitamine seda ei avalda."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Keela parooliga sisselogimine OIDC puhul",
         "description": "Kui OIDC on lubatud, keela parooliga sisselogimine, et kasutajad saaksid autentida ainult OIDC ühekordse sisselogimise (Single Sign-On) kaudu. Kui see on välja lülitatud (vaikimisi), on saadaval nii parooliga sisselogimine kui ka OIDC."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen egress-IP lukustus",
-        "description": "Lisa OpenCode Zen (opencode-zen) vaikimisi egress-IP lukustusperekonda, nii et 429 ühel Zen-ühendusel jahutab maha ka kõik sama egress-IP-d jagavad Zen-sõsarühendused. Vaikimisi väljas: Zen on võtmestatud ja iga ühendus jahtub eraldi, täpselt nagu varem. Sõnaselge CALO_EGRESS_IP_LOCK_PROVIDERS väärtus on alati selle lipu suhtes ülimuslik."
+        "description": "Lisa OpenCode Zen (opencode-zen) vaikimisi egress-IP lukustusperekonda, nii et 429 ühel Zen-ühendusel jahutab maha ka kõik sama egress-IP-d jagavad Zen-sõsarühendused. Vaikimisi väljas: Zen on võtmestatud ja iga ühendus jahtub eraldi, täpselt nagu varem. Sõnaselge OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS väärtus on alati selle lipu suhtes ülimuslik."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode'i täisteksti veareeglid",
@@ -15702,7 +15702,7 @@
         "label": "Arutluskäigu taasesitus",
         "description": "Puhverda ja taasesita mudeli arutluskäiku mitmevoorulistes vestlustes. Keela, et peatada arutluskäigu salvestamine ja uuesti lisamine."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex App-Serveri transport",
         "description": "Luba Codexil kasutada kohalikku app-serveri WebSocket JSON-RPC transporti (codexTransport=app-server). Väljalülitatuna langevad app-serveri valinud ühendused tagasi Codexi muudele transpordiviisidele."
       },
@@ -15714,13 +15714,13 @@
         "label": "No-Thinking mudeliliased",
         "description": "Pealülitus no-think/'<provider>'/'<model>' värava aliaste jaoks. Sisse (vaikimisi): /v1/models avaldab iga sobiva mõtlemisvõimega Claude mudeli jaoks variandi ilma mõtlemiseta, ja no-think/ ID, mis saadetakse taotluses, lahendatakse tagasi tegeliku mudelini, kust on mõtlemis välja lülitatud. Väljas: variante ei avaldata ja no-think/ ID käsitletakse nagu iganaine tundmatu mudeli ID. Iga mudeli individuaalne ModelSpec.noThinkingAlias lubamine/keelamine kehtib, kuni see on sisse."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Keela mõtlemistaseme variandid",
         "description": "Keela mõtlemistaseme variantide (nt -low, -medium, -high) genereerimine kataloogis /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Adaptiivsed virtuaalsed vastuvõturajad",
-        "description": "Luba rentnikupõhised adaptiivsed virtuaalsed vastuvõturajad teenusepakkuja edastusele (#9654): ühe rentniku koormuspuhang ei põhjusta enam teisele 503-viga. Keskkonnamuutuja CALO_CHAT_VIRTUAL_LANES on selle juhtpaneeli alistuse suhtes ülimuslik; muudatused jõustuvad serveri taaskäivitamisel."
+        "description": "Luba rentnikupõhised adaptiivsed virtuaalsed vastuvõturajad teenusepakkuja edastusele (#9654): ühe rentniku koormuspuhang ei põhjusta enam teisele 503-viga. Keskkonnamuutuja OMNIROUTE_CHAT_VIRTUAL_LANES on selle juhtpaneeli alistuse suhtes ülimuslik; muudatused jõustuvad serveri taaskäivitamisel."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Funktsionaalsed värava peeglid",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Pakettide ja failide automaatne puhastus",
-        "description": "Lubab automaatsel puhastusel kustutada lõppolekus (completed/failed/cancelled/expired) Batch API tööd, mis on vanemad kui CALO_BATCH_RETENTION_DAYS, koos nende realepõhiste kontrollpunktidega ning tühjendada üleslaaditud failide BLOB-sisu pärast nende expires_at aega. Vaikimisi väljas: iga olemasolev paigaldus säilitab need andmed täpselt nagu varem, kuni operaator selle funktsiooni lubab. Operaatori käivitatud marsruuti DELETE /api/v1/batches/delete-completed see kummalgi juhul ei mõjuta – see on eraldiseisev, tingimusteta avalik API-leping."
+        "description": "Lubab automaatsel puhastusel kustutada lõppolekus (completed/failed/cancelled/expired) Batch API tööd, mis on vanemad kui OMNIROUTE_BATCH_RETENTION_DAYS, koos nende realepõhiste kontrollpunktidega ning tühjendada üleslaaditud failide BLOB-sisu pärast nende expires_at aega. Vaikimisi väljas: iga olemasolev paigaldus säilitab need andmed täpselt nagu varem, kuni operaator selle funktsiooni lubab. Operaatori käivitatud marsruuti DELETE /api/v1/batches/delete-completed see kummalgi juhul ei mõjuta – see on eraldiseisev, tingimusteta avalik API-leping."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravity konto rent",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuthi kokkuvõtlik mõtlemine",
-        "description": "Võimaldab Claude OAuthi päringul, mis küsib loetavat mõtlemist (thinking.display \"summarized\"), loobuda Anthropicu beetast redact-thinking-2026-02-12, mis muidu paneb Anthropicu tagastama tühje, ainult allkirjaga mõtlemisplokke. Vaikimisi väljas: see beeta on osa Claude Code'i OAuthi võrgutaseme sõrmejäljest (wire fingerprint), mistõttu OAuth-päringud jätavad selle muutmata. API-võtmega Claude'i päringud toetavad kokkuvõtlikku mõtlemist juba ilma selle liputa; CALO_REDACT_THINKING=false jõuab OAuthi samuti ainult siis, kui see lipp on sees."
+        "description": "Võimaldab Claude OAuthi päringul, mis küsib loetavat mõtlemist (thinking.display \"summarized\"), loobuda Anthropicu beetast redact-thinking-2026-02-12, mis muidu paneb Anthropicu tagastama tühje, ainult allkirjaga mõtlemisplokke. Vaikimisi väljas: see beeta on osa Claude Code'i OAuthi võrgutaseme sõrmejäljest (wire fingerprint), mistõttu OAuth-päringud jätavad selle muutmata. API-võtmega Claude'i päringud toetavad kokkuvõtlikku mõtlemist juba ilma selle liputa; OMNIROUTE_REDACT_THINKING=false jõuab OAuthi samuti ainult siis, kui see lipp on sees."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro tööriistakutse parandus",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Teenusepakkuja ei toeta struktureeritud väljundit",
     "contextWindowMismatch": "Päring ületab teenusepakkuja kontekstiakna"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Keela mõtlemistaseme variantide (nt -low, -medium, -high) loomine /v1/models kataloogis.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Keela mõtlemistaseme variantide (nt -low, -medium, -high) loomine /v1/models kataloogis.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Jäädvustage kodeerimisagendi seansside jaoks lihtsustatud vestluspöörded (kasutaja viip, assistendi vastus, mida nimetatakse tööriistadeks) ja avaldage need seansi omanikule GET /v1/me/sessions/{id}/messages kaudu. Vaikimisi väljas: pöördeid ei jäädvusta, kui see lipp pole lubatud. Pole kunagi jäädvustatud noLog API klahvide jaoks.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Kui ühe valikuga vestluse lõpuleviimise voog, mille tekst on juba edastatud, lõpeb pikkusega ülesvoolu finish_reason, hoidke seda terminali all ja tehke sama teenusepakkuja ühendusele ONE lisataotlus, mis on eeltäidetud edastatud tekstiga, et vastus saaks jätkuda. Lisataotlus on piiratud: maksimaalselt 2048 täiendavat väljundmärki, 30 sekundit ja 64 KiB hoitud kaadreid. Klient saab endiselt ühe terminali ja ühe [DONE] ning saadud kasutus liidab mõlemad täitmised (lisa üks maksab jälle täieliku viipa). Kliendi enda seatud limiiti (max_tokens, max_completion_tokens, max_output_tokens) ei pikendata kunagi: kui see tarbiti või selle jääk on teadmata, pole lisataotlust. Tööriistakutsete, keeldumiste, mitme valiku, heli või lingitud seansiga pöördeid ei jätkata kunagi. Kui laiendus ebaõnnestub, seiskub või ei kaja tarnitud teksti lõppu, tarnitakse algse pikkusega terminal muutmata kujul. Vaikimisi väljas: kui lipp on välja lülitatud, ei muudeta voo kaadreid bait-baidi kaupa ja lisataotlusi ei esitata.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Laske järjestikusel kombinatsioonil hoida voogesituse vestluse lõpuleviimise sihtmärgi arutluskäiku tagasi kuni selle esimese vastuse tunnuse saabumiseni, selle asemel et voogu siduda arutluskäigu alguses. Mõjutatud on ainult need kombinatsioonid, mille konfiguratsioonis on `retainReasoningBeforeAnswer: true` ; globaalsed kombineeritud vaikeseaded ei anna seda kunagi. Hoides hoitakse maksimaalselt 64 KiB ja sihtmärgi allesjäänud esimese väljundi eelarve kehtib endiselt. Kui arutlemise ajal sihtmärk lõigatakse või aegub, liigub kombinatsioon järgmise sihtmärgi juurde. Peetav arutlustekst edastatakse sellele sihtmärgile, tsiteeritud kui ebausaldusväärsed andmed juhtsüsteemi sõnumis, ainult siis, kui sihtmärgi pakkuja on loetletud kombinatsiooni `reasoningCheckpointProviders`; vastasel juhul saab järgmine sihtmärk algse päringu. Allkirjastatud, krüptitud või peidetud põhjendusi ei edastata kunagi. Ühe valikuga päringud ilma tööriistade, tööriista ajaloo või ainult seotud seansita. Vaikimisi väljas: kui lipp on välja lülitatud või ilma kombineeritud lubamiseta, jõuab arutluskäik kliendini kohe, kui see saabub.",

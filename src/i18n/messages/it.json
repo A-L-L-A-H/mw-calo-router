@@ -1219,20 +1219,20 @@
     "pageSummary": "Pagina {page} di {pageCount}"
   },
   "disabled": "Disabilitato",
-  "featureFlagCaloEmergencyFallbackDescription": "Indirizza le richieste con budget esaurito al provider/modello di fallback gratuito di emergenza.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Indirizza le richieste con budget esaurito al provider/modello di fallback gratuito di emergenza.",
   "featureFlagArenaEloSyncEnabledDescription": "Abilita la sincronizzazione periodica dell'ELO della classifica Arena AI per le graduatorie di intelligenza dei modelli.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Genera e inserisce riepiloghi delle conversazioni quando il routing combinato cambia modello. Disabilita questa opzione per gestire i cambi di modello in modo indipendente e impedire richieste di passaggio in background per tutte le combinazioni esistenti e future.",
   "featureFlagReasoningReplayEnabledDescription": "Memorizza in cache e riproduce il ragionamento del modello nelle conversazioni a più turni. Disattiva per interrompere archiviazione e reimmissione del ragionamento.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Mostra gli id specchio claude/&lt;provider&gt;/&lt;model&gt; su /v1/models in modo che la scoperta dei modelli gateway di Claude Code elenchi i modelli non-Claude. Attenzione: raddoppia le voci nel catalogo per tutti i client quando abilitato globalmente.",
   "featureFlagNoThinkingAliasEnabledDescription": "Interruttore principale per gli alias del gateway no-think/&lt;provider&gt;/&lt;model&gt;. Attivo (impostazione predefinita): /v1/models mostra una variante senza ragionamento per ogni modello Claude idoneo con funzionalità di ragionamento e un ID no-think/ inviato in una richiesta viene ricondotto al modello reale con il ragionamento disattivato. Disattivo: non viene mostrata alcuna variante e un ID no-think/ viene trattato come qualsiasi altro ID modello sconosciuto. L'abilitazione/disabilitazione per singolo modello ModelSpec.noThinkingAlias continua ad applicarsi quando questa opzione è attiva.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Attiva corsie di ammissione virtuali adattive per tenant per l'invio ai provider (#9654): il picco di un tenant non restituisce più 503 a un altro. La variabile d'ambiente CALO_CHAT_VIRTUAL_LANES ha la precedenza su questa impostazione della dashboard; le modifiche hanno effetto al riavvio del server.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Attiva corsie di ammissione virtuali adattive per tenant per l'invio ai provider (#9654): il picco di un tenant non restituisce più 503 a un altro. La variabile d'ambiente OMNIROUTE_CHAT_VIRTUAL_LANES ha la precedenza su questa impostazione della dashboard; le modifiche hanno effetto al riavvio del server.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Pagine dei provider nella dashboard: mostra il badge Gratis solo in base agli indicatori riconosciuti dal provider — elimina l'euristica del nome visualizzato, i campi relativi alla gratuità non booleani e i suffissi :free per i provider registrati senza un piano gratuito documentato. Se disattivato, mantiene la regola storica del badge.",
   "featureFlagProxySkipRecentlyFailedDescription": "I pool di proxy e la rotazione per account di opencode smettono temporaneamente di riproporre un proxy che ha appena avuto un errore (sonda TCP rifiutata o risposta 429 ricevuta tramite il proxy) per un periodo per processo che raddoppia a ogni ripetizione, fino a un limite massimo. Non viene registrato alcuno stato del proxy; se tutti i candidati vengono messi da parte, la scelta rimane invariata. Attivato per impostazione predefinita; `false` ripristina la selezione normale.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Per i provider la cui quota è ripartita per indirizzo di egress, colloca un membro del pool che condivide l'indirizzo di egress osservato di un membro rifiutato di recente subito sotto i membri sani. Solo ordinamento, mai escluso. Richiede PROXY_SKIP_RECENTLY_FAILED, che produce il segnale di rifiuto che legge. Disattivato per impostazione predefinita: l'ordine di selezione è esattamente la rotazione semplice.",
   "featureFlagProxyPoolEgressObservationDescription": "Mostra, sotto un pool di proxy nella dashboard, quanti IP di uscita osservati hanno servito i suoi membri nelle ultime 24 ore, quante connessioni li hanno utilizzati e il numero massimo di connessioni osservate dietro un singolo IP. In sola lettura, calcolato dal log dei proxy e mai utilizzato per l'instradamento. Disattivato per impostazione predefinita: l'editor dei pool rimane invariato e la route di osservazione restituisce null.",
   "featureFlagProxyOperatorEgressDescription": "Accetta gli indirizzi osservati inviati dall'operatore per ogni membro del pool e uniscili alla lettura del registro per la visualizzazione e l'ordinamento del pool. Disattivato per impostazione predefinita: le risposte della route di invio restituiscono 404 e le letture del pool si comportano esattamente come prima.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Durante la scansione dello stato dei proxy, consente a una sonda rifiutata dalla destinazione (401/403/429: il proxy ha inoltrato la richiesta, ma la destinazione ha rifiutato questo IP di uscita) di azzerare la serie di errori consecutivi del proxy, come una sonda completata con successo. Disattivato per impostazione predefinita: un rifiuto rimane neutro e mantiene la serie. Una risposta 5xx rimane inconcludente in entrambi i casi e un rifiuto non rimuove, disabilita o riattiva mai un proxy.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Consenti alla pulizia automatica di eliminare i processi Batch API terminati (completati/non riusciti/annullati/scaduti) più vecchi di CALO_BATCH_RETENTION_DAYS, insieme ai relativi checkpoint per riga, e di cancellare il contenuto BLOB dei file caricati che hanno superato il proprio expires_at. Disattivata per impostazione predefinita: ogni installazione esistente conserva questi dati esattamente come prima finché un operatore non abilita l'opzione. La route DELETE /api/v1/batches/delete-completed attivata dall'operatore non è interessata in alcun caso: è un contratto API pubblico distinto e incondizionato.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Consenti alla pulizia automatica di eliminare i processi Batch API terminati (completati/non riusciti/annullati/scaduti) più vecchi di OMNIROUTE_BATCH_RETENTION_DAYS, insieme ai relativi checkpoint per riga, e di cancellare il contenuto BLOB dei file caricati che hanno superato il proprio expires_at. Disattivata per impostazione predefinita: ogni installazione esistente conserva questi dati esattamente come prima finché un operatore non abilita l'opzione. La route DELETE /api/v1/batches/delete-completed attivata dall'operatore non è interessata in alcun caso: è un contratto API pubblico distinto e incondizionato.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Recupera il catalogo live dei modelli xAI per le connessioni xai-oauth da https://api.x.ai/v1/models utilizzando il token bearer OAuth, anziché il seed statico invariabile. Disattivata per impostazione predefinita: xai-oauth continua a fornire il seed statico senza modifiche. In caso di errore di risoluzione, il rilevamento ripiega sul seed.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Esegui il controllo di integrità/stato del database all'avvio dopo che il server ha iniziato ad accettare richieste, anziché bloccare l'avvio fino al suo completamento. Disattivata per impostazione predefinita: l'avvio resta bloccato durante il controllo esattamente come prima di questa modifica, quindi un database danneggiato viene comunque rilevato prima che sia gestita la prima richiesta.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Perfeziona il rilevamento claude/ e le repliche functional-gateway su /v1/models. Disattivate per impostazione predefinita: entrambe le procedure di replica si comportano esattamente come prima. Se attivate: le repliche del rilevamento claude/ includono anche le varianti elencate del livello di ragionamento (-low/-medium/-high/-xhigh), ignorano gli ID auto/* integrati che il percorso della richiesta non può materializzare e gli alias già elencati; le repliche functional-gateway ignorano le combinazioni e gli ID sintetizzati da Calo (claude/, no-think/), ricavano il proprietario da owned_by, non usano mai il proprietario come proprio gateway, ignorano i gateway disabilitati in blockedProviders e i modelli che non fanno parte del catalogo live autorevole di un gateway.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Scrive ~/.codex/omniroute-models.json a partire dal catalogo modelli del Codex installato (circa 60 KB per modello). Riapplica dopo aver aggiornato Codex.",
     "codexCatalogWarning": "Il selettore /model di Codex non è stato aggiornato: Calo non è riuscito a leggere il catalogo modelli del Codex installato.",
     "codexDesktopRegister": "Aggiungi a Codex Desktop",
-    "codexDesktopHint": "Imposta CALO_API_KEY nell'ambiente desktop Codex. L'aggiunta del provider mantiene il provider attuale e la cronologia della chat.",
+    "codexDesktopHint": "Imposta OMNIROUTE_API_KEY nell'ambiente desktop Codex. L'aggiunta del provider mantiene il provider attuale e la cronologia della chat.",
     "codexDesktopRegistered": "Riavvia Codex Desktop, quindi scegli Calo in Model Provider e seleziona un modello. Passa al provider originale di una chat per riprenderla.",
     "codexContextWindow": "Finestra di contesto",
     "codexContextWindowDefault": "Predefinito del modello",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Timeout (ms)",
     "decisionMinConfidenceLabel": "Confidenza minima",
     "decisionComboModelHint": "La decisione viene eseguita nel processo Calo utilizzando uno dei modelli del provider (provider/model). I nomi dei gruppi di routing non sono accettati.",
-    "decisionCredentialHint": "La chiave viene presa dalla connessione memorizzata identificata da questo ID, se tale connessione è consentita dalla chiave API, o dalla variabile di ambiente CALO_DECISION_API_KEY. Il gruppo di routing non memorizza alcuna chiave.",
+    "decisionCredentialHint": "La chiave viene presa dalla connessione memorizzata identificata da questo ID, se tale connessione è consentita dalla chiave API, o dalla variabile di ambiente OMNIROUTE_DECISION_API_KEY. Il gruppo di routing non memorizza alcuna chiave.",
     "decisionDescriptionsLabel": "Descrizioni dei modelli",
     "decisionDescriptionsHint": "Indica al motore decisionale cosa fa bene ogni modello. Lascia una riga vuota per utilizzare il testo di esempio generato mostrato nel campo.",
     "decisionRemoveDescription": "Rimuovere",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Nessun abbonamento corrispondente",
         "CORE_CONFIG_NOT_GENERATED": "La configurazione del core locale non è stata generata; il file adottato è invariato. Controlla il percorso e aggiorna.",
         "CORE_CONFIG_NOT_APPLIED": "La configurazione di base generata non ha potuto sostituire il file adottato; è stata mantenuta invece la copia affiancata.",
-        "CORE_RELOAD_UNDECLARED": "Nessun canale di ricaricamento è dichiarato per la configurazione del core sostituita. Dichiarane uno: un URL di controllo su un core compatibile, la variabile CALO_PROXY_CORE_RELOAD_COMMAND come array JSON di argomenti, oppure il valore external per un osservatore esterno.",
+        "CORE_RELOAD_UNDECLARED": "Nessun canale di ricaricamento è dichiarato per la configurazione del core sostituita. Dichiarane uno: un URL di controllo su un core compatibile, la variabile OMNIROUTE_PROXY_CORE_RELOAD_COMMAND come array JSON di argomenti, oppure il valore external per un osservatore esterno.",
         "CORE_RELOAD_FAILED": "Il ricaricamento del core del proxy non è riuscito; il nuovo file di configurazione resta al suo posto. Controlla il comando di ricaricamento, poi aggiorna.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Alcune voci sono state ignorate durante la generazione. Consulta il log del server."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Ogni codice consente un solo accesso se perdi l'accesso al tuo autenticatore. Non verranno mostrati di nuovo.",
     "mfaBackupCodesRemaining": "Codici di recupero rimanenti: {count}",
     "mfaDisableDesc": "Inserisci la password e un codice attuale (o un codice di recupero) per disattivare l'autenticazione a due fattori.",
-    "mfaRecoveryHint": "Recupero in caso di dispositivo perso: avvia il server con CALO_DISABLE_MFA=true e accedi dall'host stesso.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA è impostata: gli accessi da questo host saltano il secondo fattore. Rimuovila una volta rientrato.",
+    "mfaRecoveryHint": "Recupero in caso di dispositivo perso: avvia il server con OMNIROUTE_DISABLE_MFA=true e accedi dall'host stesso.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA è impostata: gli accessi da questo host saltano il secondo fattore. Rimuovila una volta rientrato.",
     "piiMasking": {
       "title": "Mascheramento PII",
       "description": "Scegli quali tipi di dati personali mascherare e aggiungi i tuoi pattern. Il mascheramento resta disattivato finché non attivi i feature flag mostrati qui sotto.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Truncare proattivamente i risultati degli strumenti lunghi",
-        "description": "Tronca i risultati lunghi degli strumenti durante la compressione Lite. Il tetto è impostato dal campo Lunghezza massima del risultato strumento (o CALO_LITE_MAX_TOOL_LENGTH se vuoto). La protezione di overflow di emergenza può comunque tagliare il contenuto quando il contesto supera il budget del modello."
+        "description": "Tronca i risultati lunghi degli strumenti durante la compressione Lite. Il tetto è impostato dal campo Lunghezza massima del risultato strumento (o OMNIROUTE_LITE_MAX_TOOL_LENGTH se vuoto). La protezione di overflow di emergenza può comunque tagliare il contenuto quando il contesto supera il budget del modello."
       },
       "maxToolLength": {
         "label": "Lunghezza massima del risultato strumento",
-        "description": "Limite di caratteri per il troncamento proattivo. Predefinito 2000. Sovrascrivibile con CALO_LITE_MAX_TOOL_LENGTH se il campo è vuoto."
+        "description": "Limite di caratteri per il troncamento proattivo. Predefinito 2000. Sovrascrivibile con OMNIROUTE_LITE_MAX_TOOL_LENGTH se il campo è vuoto."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Quando a una connessione non è assegnato alcun proxy, seleziona automaticamente il primo proxy di registro funzionante. Disattivato per impostazione predefinita perché altrimenti un proxy di registro diventa un fallback globale per tutto il traffico (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Consenti ai flussi OAuth e di convalida del provider di ignorare un proxy associato quando i controlli di raggiungibilità del proxy falliscono. Disattivato per impostazione predefinita perché ciò può modificare l'IP di uscita dell'account."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Disabilita la verifica del certificato TLS per il proxy MITM."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Consenti gli URL del provider che puntano a reti private o interne."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Consenti provider su localhost, LAN e intervalli di IP privati. Questa opzione è richiesta per i modelli locali compatibili con OpenAI ed è abilitata per impostazione predefinita. Gli endpoint di metadati cloud come 169.254.169.254 rimangono bloccati."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Rimuovi gli elementi di output interni della fase di commento dai flussi passthrough dell'API Responses prima di inoltrarli ai client. Disabilita questo flag per ricevere i commenti upstream non elaborati."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Applica le restrizioni di ambito per l'accesso agli strumenti MCP."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Comprimi le descrizioni degli strumenti MCP per ridurre l'utilizzo dei token."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Abilita l'elaborazione delle attività in background a runtime."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Disabilita tutti i servizi in background, inclusi l'aggiornamento delle quote e la sincronizzazione."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Considera attendibili i filtri RTK a livello di progetto senza convalida."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Avvia il server WebSocket della dashboard in tempo reale all'importazione sulla porta di loopback 20132. Imposta il flag su 0 o false per disabilitarlo. L'esposizione su LAN richiede anche LIVE_WS_HOST=0.0.0.0 e LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Consenti a Codex di utilizzare Responses su WebSocket. Quando disabilitato, Codex ricorre a HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Instrada le richieste con budget esaurito verso il provider e il modello di fallback gratuiti di emergenza."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Sincronizza automaticamente i dati sui prezzi. Anche la variabile di ambiente PRICING_SYNC_ENABLED deve essere true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Dopo la sincronizzazione provider-modello, rigenera i profili ~/.codex/*.config.toml dal catalogo live. Questa operazione non modifica mai la configurazione attiva o predefinita di Codex ed è disattivata per impostazione predefinita."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Dopo la sincronizzazione provider-modello, rigenera i profili ~/.claude/profiles/'<name>'/settings.json dal catalogo live. Questa operazione non modifica mai la configurazione attiva o predefinita di Claude ed è disattivata per impostazione predefinita."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Disabilita l'endpoint di health check dell'istanza locale."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Disabilita l'health check di convalida del token."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "ID account di log",
         "description": "Includi il prefisso dellaccount nelle righe di log AUTH (ad es. \"Utilizzo account '<provider>': abc12345...\"). Disabilitato di default in modo che gli identificatori degli account vengano oscurati dai log di processo condivisi/multi-tenant. Indipendente dalla Modalità Debug; lattivazione della Modalità Debug non rivela questa opzione."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Disabilita accesso con password con OIDC",
         "description": "Quando OIDC è abilitato, disabilita l'accesso con password in modo che gli utenti possano autenticarsi solo tramite OIDC Single Sign-On. Quando disabilitato (impostazione predefinita), sia l'accesso con password sia OIDC sono disponibili."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "Blocco egress-IP di OpenCode Zen",
-        "description": "Aggiunge OpenCode Zen (opencode-zen) alla famiglia predefinita di blocco egress-IP, in modo che un 429 su una connessione Zen metta in cooldown anche tutte le connessioni Zen correlate che condividono lo stesso egress IP. Disattivato per impostazione predefinita: Zen è associato a una chiave e ciascuna connessione entra in cooldown autonomamente, esattamente come prima. Un valore esplicito di CALO_EGRESS_IP_LOCK_PROVIDERS ha sempre la priorità rispetto a questo flag."
+        "description": "Aggiunge OpenCode Zen (opencode-zen) alla famiglia predefinita di blocco egress-IP, in modo che un 429 su una connessione Zen metta in cooldown anche tutte le connessioni Zen correlate che condividono lo stesso egress IP. Disattivato per impostazione predefinita: Zen è associato a una chiave e ciascuna connessione entra in cooldown autonomamente, esattamente come prima. Un valore esplicito di OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS ha sempre la priorità rispetto a questo flag."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "Regole di errore full-text di OpenCode",
@@ -15702,7 +15702,7 @@
         "label": "Replay del ragionamento",
         "description": "Memorizza nella cache e riproduci il ragionamento del modello nelle conversazioni a più turni. Disabilita per interrompere la memorizzazione e il reinserimento del ragionamento."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Trasporto Codex App-Server",
         "description": "Consenti a Codex di utilizzare il trasporto WebSocket JSON-RPC dell'app-server locale (codexTransport=app-server). Quando disattivato, le connessioni configurate per app-server effettuano il fallback sugli altri trasporti di Codex."
       },
@@ -15714,13 +15714,13 @@
         "label": "Alias per modelli senza ragionamento",
         "description": "Interruttore principale per gli alias gateway no-think/'<provider>'/'<model>'. Attivo (default): /v1/models pubblicizza una variante senza ragionamento per ogni modello Claude idoneo con capacità di ragionamento e un ID no-think/ inviato su una richiesta viene risolto nel modello reale con il ragionamento soppresso. Disattivato: nessuna variante viene pubblicizzata e un ID no-think/ viene trattato come qualsiasi altro ID modello sconosciuto. L'opt-in/opt-out per modello ModelSpec.noThinkingAlias si applica ancora durante l'attivazione di questa opzione."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Disabilita varianti del livello di thinking",
         "description": "Disabilita la generazione delle varianti del livello di thinking (es. -low, -medium, -high) nel catalogo /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Corsie di ammissione virtuali adattive",
-        "description": "Abilita corsie di ammissione virtuali adattive per tenant per il dispatch dei provider (#9654): il picco di traffico di un tenant non causa più errori 503 a un altro. La variabile d'ambiente CALO_CHAT_VIRTUAL_LANES ha la priorità rispetto a questo override della dashboard; le modifiche hanno effetto al riavvio del server."
+        "description": "Abilita corsie di ammissione virtuali adattive per tenant per il dispatch dei provider (#9654): il picco di traffico di un tenant non causa più errori 503 a un altro. La variabile d'ambiente OMNIROUTE_CHAT_VIRTUAL_LANES ha la priorità rispetto a questo override della dashboard; le modifiche hanno effetto al riavvio del server."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Specchi gateway funzionali",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Pulizia automatica batch e file",
-        "description": "Consente al ciclo di pulizia automatica di eliminare i job Batch API in stato terminale (completati/non riusciti/annullati/scaduti) più vecchi di CALO_BATCH_RETENTION_DAYS, insieme ai relativi checkpoint per riga, e di cancellare il contenuto BLOB dei file caricati oltre il rispettivo expires_at. Disattivato per impostazione predefinita: ogni installazione esistente conserva questi dati esattamente come prima finché un operatore non attiva l'opzione. La route DELETE /api/v1/batches/delete-completed attivata dall'operatore non è influenzata in alcun caso: si tratta di un contratto API pubblico separato e incondizionato."
+        "description": "Consente al ciclo di pulizia automatica di eliminare i job Batch API in stato terminale (completati/non riusciti/annullati/scaduti) più vecchi di OMNIROUTE_BATCH_RETENTION_DAYS, insieme ai relativi checkpoint per riga, e di cancellare il contenuto BLOB dei file caricati oltre il rispettivo expires_at. Disattivato per impostazione predefinita: ogni installazione esistente conserva questi dati esattamente come prima finché un operatore non attiva l'opzione. La route DELETE /api/v1/batches/delete-completed attivata dall'operatore non è influenzata in alcun caso: si tratta di un contratto API pubblico separato e incondizionato."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Lease dell'account Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Thinking riepilogato Claude OAuth",
-        "description": "Consente a una richiesta Claude OAuth che richiede un thinking leggibile (thinking.display \"summarized\") di omettere la funzionalità beta redact-thinking-2026-02-12 di Anthropic, che altrimenti farebbe restituire ad Anthropic blocchi di thinking vuoti con la sola firma. Disattivato per impostazione predefinita: tale beta fa parte del wire fingerprint di Claude Code OAuth, quindi le richieste OAuth la mantengono invariata. Le richieste Claude con chiave API rispettano già il thinking riepilogato senza questo flag; inoltre, CALO_REDACT_THINKING=false ha effetto su OAuth solo quando questo flag è attivo."
+        "description": "Consente a una richiesta Claude OAuth che richiede un thinking leggibile (thinking.display \"summarized\") di omettere la funzionalità beta redact-thinking-2026-02-12 di Anthropic, che altrimenti farebbe restituire ad Anthropic blocchi di thinking vuoti con la sola firma. Disattivato per impostazione predefinita: tale beta fa parte del wire fingerprint di Claude Code OAuth, quindi le richieste OAuth la mantengono invariata. Le richieste Claude con chiave API rispettano già il thinking riepilogato senza questo flag; inoltre, OMNIROUTE_REDACT_THINKING=false ha effetto su OAuth solo quando questo flag è attivo."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Riparazione tool call Kiro",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Il provider non supporta l'output strutturato",
     "contextWindowMismatch": "La richiesta supera la finestra di contesto del fornitore"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Disabilita la generazione delle varianti del livello di ragionamento (ad es. -low, -medium, -high) nel catalogo /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Disabilita la generazione delle varianti del livello di ragionamento (ad es. -low, -medium, -high) nel catalogo /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Acquisisci turni di conversazione semplificati (prompt dell'utente, risposta dell'assistente, chiamati strumenti) per le sessioni dell'agente di codifica ed esponili tramite GET /v1/me/sessions/{id}/messages al proprietario della sessione. Disattivato per impostazione predefinita: le svolte non vengono acquisite a meno che questo flag non sia abilitato. Mai catturato per le chiavi noLog API.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Quando un flusso di Completamenti chat a scelta singola che ha già consegnato testo termina con un fine_reason di lunghezza upstream, mantieni quel terminale ed effettua una richiesta aggiuntiva ONE alla stessa connessione del provider, precompilata con il testo consegnato, in modo che la risposta possa continuare. La richiesta extra è limitata: al massimo 2048 token di output extra, 30 secondi e 64 KiB di frame mantenuti. Il client riceve comunque un singolo terminale e un singolo [DONE], e l'utilizzo che riceve somma entrambe le esecuzioni (quella extra costa di nuovo un prompt completo). Un limite impostato dal client stesso (max_tokens, max_completion_tokens, max_output_tokens) non viene mai esteso: quando è stato consumato, o il suo resto è sconosciuto, non vi è alcuna richiesta aggiuntiva. I turni con chiamate di strumenti, rifiuti, scelte multiple, audio o una sessione collegata non vengono mai proseguiti. Se l'estensione fallisce, si blocca o non fa eco alla fine del testo consegnato, il terminale della lunghezza originale viene consegnato invariato. Disattivato per impostazione predefinita: con il flag disattivato i frame del flusso rimangono invariati byte per byte e non viene effettuata alcuna richiesta aggiuntiva.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Lascia che una combo sequenziale mantenga il ragionamento di un target di Completamenti chat in streaming fino all'arrivo del suo primo token di risposta, invece di impegnare lo streaming nel momento in cui inizia il ragionamento. Sono interessate solo le combo che attivano `retainReasoningBeforeAnswer: true` nella propria configurazione; le impostazioni predefinite della combinazione globale non lo concedono mai. Durante il periodo di mantenimento si manterranno al massimo 64 KiB e si applicherà ancora il restante budget di primo output dell'obiettivo. Se il bersaglio viene tagliato o va in timeout durante il ragionamento, la combo si sposta al bersaglio successivo. Il testo del ragionamento trattenuto viene inoltrato a quella destinazione, citato come dati non attendibili in un messaggio di sistema principale, solo quando il provider della destinazione è elencato nello `reasoningCheckpointProviders` della combo; altrimenti la destinazione successiva riceve la richiesta originale. Le motivazioni firmate, crittografate o nascoste non vengono mai inoltrate. Richieste a scelta singola senza strumenti, cronologia degli strumenti o solo sessione vincolata. Disattivato per impostazione predefinita: con il flag disattivato, o senza l'opt-in combinato, il ragionamento arriva al cliente nel momento in cui arriva.",

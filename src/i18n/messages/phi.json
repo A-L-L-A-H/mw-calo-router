@@ -1219,20 +1219,20 @@
     "pageSummary": "Pahina {page} ng {pageCount}"
   },
   "disabled": "Naka-disable",
-  "featureFlagCaloEmergencyFallbackDescription": "I-route ang mga request na naubusan ng budget sa emergency free fallback provider/model.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "I-route ang mga request na naubusan ng budget sa emergency free fallback provider/model.",
   "featureFlagArenaEloSyncEnabledDescription": "I-enable ang pana-panahong Arena AI leaderboard ELO sync para sa mga ranking ng intelligence ng modelo.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Bumuo at awtomatikong maglagay ng mga buod ng pag-uusap kapag nagpapalit ng mga modelo ang combo routing. I-disable upang ituring nang hiwalay ang mga pagpapalit ng modelo at pigilan ang mga kahilingan sa paglipat sa background para sa lahat ng kasalukuyan at hinaharap na combo.",
   "featureFlagReasoningReplayEnabledDescription": "I-cache at i-replay ang reasoning ng modelo sa mga usapang maraming turn. I-disable para ihinto ang pag-store at muling pag-inject ng reasoning.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "I-anunsyo ang claude/&lt;provider&gt;/&lt;model&gt; mirror ids sa /v1/models upang ang Claude Code gateway model discovery ay maglista ng mga non-Claude models. Babala: nagdodoble ng catalog entries para sa lahat ng kliyente kapag pinagana nang globally.",
   "featureFlagNoThinkingAliasEnabledDescription": "Pangunahing switch para sa mga gateway alias na no-think/&lt;provider&gt;/&lt;model&gt;. Naka-on (default): nag-aanunsyo ang /v1/models ng variant na walang pag-iisip para sa bawat kwalipikadong Claude model na may kakayahang mag-isip, at ang no-think/ id na ipinadala sa isang kahilingan ay ibinabalik sa tunay na modelo nang naka-suppress ang reasoning. Naka-off: walang mga variant na inaanunsyo at ang no-think/ id ay itinuturing tulad ng anumang ibang hindi kilalang model id. Nalalapat pa rin ang opt-in/opt-out na ModelSpec.noThinkingAlias ng bawat modelo habang naka-on ito.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Paganahin ang adaptive virtual admission lanes para sa bawat tenant sa pagpapadala ng provider (#9654): ang pag-akyat ng trapiko ng isang tenant ay hindi na nagbibigay ng 503 sa iba. Ang environment variable na CALO_CHAT_VIRTUAL_LANES ay mas nangingibabaw sa setting na ito sa dashboard; magkakabisa ang mga pagbabago sa pag-restart ng server.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Paganahin ang adaptive virtual admission lanes para sa bawat tenant sa pagpapadala ng provider (#9654): ang pag-akyat ng trapiko ng isang tenant ay hindi na nagbibigay ng 503 sa iba. Ang environment variable na OMNIROUTE_CHAT_VIRTUAL_LANES ay mas nangingibabaw sa setting na ito sa dashboard; magkakabisa ang mga pagbabago sa pag-restart ng server.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Mga page ng provider sa Dashboard: ipakita lamang ang Libre na badge sa mga signal na kinikilala ng provider — inaalis nito ang heuristic ng display-name, mga non-boolean na free field, at mga :free suffix sa mga nakarehistrong provider na walang dokumentadong libreng tier. Kapag naka-off, pinananatili ang dating panuntunan sa badge.",
   "featureFlagProxySkipRecentlyFailedDescription": "Pinipigilan ng mga proxy pool at ng pag-ikot ng opencode sa bawat account na muling gumamit ng proxy na kabibigo lang (tinanggihan ang TCP probe, o nakatanggap ng 429 sa pamamagitan nito) sa loob ng isang panahon para sa bawat proseso na dumodoble sa bawat pag-ulit, hanggang sa itinakdang limitasyon. Walang isinusulat na status ng proxy; kapag isinantabi ang lahat ng kandidato, hindi nagbabago ang pagpili. Naka-on bilang default; ibinabalik ng `false` ang karaniwang pagpili.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Para sa mga provider na ang quota ay hinahati ayon sa egress address, inilalagay ang isang miyembro ng pool na kapareho ng naobserbahang egress address ng isang kamakailang tinanggihang miyembro sa ibaba mismo ng malulusog na miyembro. Pagkakasunod-sunod lamang, hindi kailanman inaalis. Kailangan ang PROXY_SKIP_RECENTLY_FAILED, na lumilikha ng signal ng pagtanggi na binabasa nito. Naka-off bilang default: ang pagkakasunod-sunod ng pagpili ay eksaktong ang karaniwang rotation.",
   "featureFlagProxyPoolEgressObservationDescription": "Ipakita sa ilalim ng isang proxy pool sa dashboard kung ilang naobserbahang egress IP ang ginamit ng mga miyembro nito sa nakalipas na 24 h, kung ilang koneksyon ang gumamit sa mga ito, at ang pinakamataas na bilang na nakita sa likod ng isang IP. Read-only, kinukuwenta mula sa proxy log, at hindi kailanman ginagamit sa pagruruta. Naka-off bilang default: hindi nagbabago ang editor ng pool at null ang isinasagot ng route ng obserbasyon.",
   "featureFlagProxyOperatorEgressDescription": "Tanggapin ang mga address na naobserbahan na may petsa na itinulak ng operator para sa bawat miyembro ng pool at pagsamahin ang mga ito sa binasang journal para sa pagpapakita at pagkakasunod-sunod ng pool. Naka-off bilang default: ang push route ay sumasagot ng 404 at ang mga pagbasa ng pool ay kumikilos nang eksaktong tulad dati.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Sa pagsusuri sa kalagayan ng proxy, hayaan ang isang probe na tinanggihan ng target (401/403/429: ipinasa ito ng proxy, ngunit tinanggihan ng destinasyon ang egress IP na ito) na i-reset ang sunod-sunod na pagkabigo ng proxy, tulad ng isang naihatid na probe. Naka-off bilang default: nananatiling neutral ang pagtanggi at hindi nito binabago ang sunod-sunod na pagkabigo. Nananatiling walang tiyak na resulta ang isang 5xx sa alinmang paraan, at ang pagtanggi ay hindi kailanman nag-aalis, nagdi-disable, o muling nag-a-activate ng proxy.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Payagan ang awtomatikong cleanup sweep na burahin ang mga terminal (completed/failed/cancelled/expired) na Batch API job na mas luma kaysa CALO_BATCH_RETENTION_DAYS, kasama ang kanilang mga checkpoint sa bawat linya, at i-clear ang BLOB content ng mga na-upload na file na lumampas na sa sarili nilang expires_at. Naka-off bilang default: pananatilihin ng bawat kasalukuyang install ang data na ito nang eksaktong gaya ng dati hanggang sa mag-opt in ang isang operator. Hindi maaapektuhan sa alinmang paraan ang route na DELETE /api/v1/batches/delete-completed na pinapagana ng operator -- isa itong hiwalay at walang-kondisyong pampublikong API contract.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Payagan ang awtomatikong cleanup sweep na burahin ang mga terminal (completed/failed/cancelled/expired) na Batch API job na mas luma kaysa OMNIROUTE_BATCH_RETENTION_DAYS, kasama ang kanilang mga checkpoint sa bawat linya, at i-clear ang BLOB content ng mga na-upload na file na lumampas na sa sarili nilang expires_at. Naka-off bilang default: pananatilihin ng bawat kasalukuyang install ang data na ito nang eksaktong gaya ng dati hanggang sa mag-opt in ang isang operator. Hindi maaapektuhan sa alinmang paraan ang route na DELETE /api/v1/batches/delete-completed na pinapagana ng operator -- isa itong hiwalay at walang-kondisyong pampublikong API contract.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Kunin ang live na catalog ng modelo ng xAI para sa mga koneksyong xai-oauth mula sa https://api.x.ai/v1/models gamit ang OAuth bearer token, sa halip na ang hindi nagbabagong static seed. Naka-off bilang default: patuloy na ihahatid ng xai-oauth ang static seed nang walang pagbabago. Kapag may anumang error sa resolution, babalik ang discovery sa seed.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Patakbuhin ang database integrity/health check sa startup pagkatapos magsimulang tumanggap ng mga request ang server, sa halip na harangan ang startup hanggang sa matapos ito. Naka-off bilang default: haharangin ng startup ang check nang eksaktong gaya noong bago ang pagbabagong ito, kaya matutukoy pa rin ang sirang database bago maihatid ang unang request.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Pinuhin ang pagtuklas sa claude/ at mga mirror ng functional-gateway sa /v1/models. Naka-off bilang default: parehong proseso ng pagmi-mirror ay gumagana nang eksakto tulad ng dati. Kapag naka-on: sinasaklaw din ng mga mirror ng pagtuklas sa claude/ ang mga nakalistang variant ng reasoning-effort (-low/-medium/-high/-xhigh), nilalaktawan ang mga built-in na auto/* id na hindi mabubuo ng path ng request at ang alias na nakalista na; nilalaktawan ng mga mirror ng functional-gateway ang mga kombinasyon at mga id na ginawa ng Calo (claude/, no-think/), kinukuha ang may-ari mula sa owned_by, hindi kailanman ginagamit ang may-ari bilang sarili nitong gateway, at nilalaktawan ang mga gateway na naka-disable sa blockedProviders at ang mga modelong wala sa awtoritatibong live catalog ng gateway.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Isinusulat ang ~/.codex/omniroute-models.json mula sa sariling katalogo ng model ng naka-install na Codex (mga 60 KB bawat model). Ilapat muli pagkatapos i-upgrade ang Codex.",
     "codexCatalogWarning": "Hindi na-update ang /model picker ng Codex: hindi nabasa ng Calo ang katalogo ng model ng naka-install na Codex.",
     "codexDesktopRegister": "Idagdag sa Codex Desktop",
-    "codexDesktopHint": "Itakda ang CALO_API_KEY sa Codex Desktop environment. Ang pagdaragdag ng provider ay nagpapanatili sa iyong kasalukuyang provider at kasaysayan ng chat.",
+    "codexDesktopHint": "Itakda ang OMNIROUTE_API_KEY sa Codex Desktop environment. Ang pagdaragdag ng provider ay nagpapanatili sa iyong kasalukuyang provider at kasaysayan ng chat.",
     "codexDesktopRegistered": "I-restart Codex Desktop, pagkatapos ay piliin Calo sa Mga Provider ng Modelo at pumili ng modelo. Lumipat sa orihinal na provider ng chat para ipagpatuloy ito.",
     "codexContextWindow": "window ng konteksto",
     "codexContextWindowDefault": "Default ng modelo",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Timeout (ms)",
     "decisionMinConfidenceLabel": "Minimum na kumpiyansa",
     "decisionComboModelHint": "Ang desisyon ay tumatakbo sa proseso Calo gamit ang isa sa iyong mga modelo ng provider (provider/model). Ang mga pangalan ng mga pangkat sa pagruruta ay hindi tinatanggap.",
-    "decisionCredentialHint": "Ang susi ay kinuha mula sa nakaimbak na koneksyon na tinukoy ng ID na ito, kung ang koneksyon na iyon ay pinahihintulutan ng API key, o mula sa CALO_DECISION_API_KEY environment variable. Walang susi ang iniimbak ng pangkat sa pagruruta.",
+    "decisionCredentialHint": "Ang susi ay kinuha mula sa nakaimbak na koneksyon na tinukoy ng ID na ito, kung ang koneksyon na iyon ay pinahihintulutan ng API key, o mula sa OMNIROUTE_DECISION_API_KEY environment variable. Walang susi ang iniimbak ng pangkat sa pagruruta.",
     "decisionDescriptionsLabel": "Mga paglalarawan ng modelo",
     "decisionDescriptionsHint": "Sabihin sa makina ng pagpapasya kung ano ang mahusay na ginagawa ng bawat modelo. Mag-iwan ng row na walang laman upang magamit ang nabuong halimbawang text na ipinapakita sa field.",
     "decisionRemoveDescription": "Alisin",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Walang tumutugmang subscription",
         "CORE_CONFIG_NOT_GENERATED": "Hindi nabuo ang config ng local-core; hindi nabago ang ginagamit na file. Suriin ang path at i-refresh.",
         "CORE_CONFIG_NOT_APPLIED": "Hindi maipapalit ng nabuo na core configuration ang inadopt na file; halip, itinabi ang kopya sa tabi nito.",
-        "CORE_RELOAD_UNDECLARED": "Walang idineklarang channel sa pag-reload para sa pinalitang core config. Magdeklara ng isa: isang control URL sa isang compatible na core, ang variable na CALO_PROXY_CORE_RELOAD_COMMAND bilang array ng mga argumentong JSON, o ang value na external para sa isang tagamasid sa labas.",
+        "CORE_RELOAD_UNDECLARED": "Walang idineklarang channel sa pag-reload para sa pinalitang core config. Magdeklara ng isa: isang control URL sa isang compatible na core, ang variable na OMNIROUTE_PROXY_CORE_RELOAD_COMMAND bilang array ng mga argumentong JSON, o ang value na external para sa isang tagamasid sa labas.",
         "CORE_RELOAD_FAILED": "Nabigo ang pag-reload ng proxy core; mananatili ang bagong config file. Suriin ang command sa pag-reload, pagkatapos ay i-refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "May mga entry na nilaktawan habang nagbibigay. Tingnan ang log ng server."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Bawat code ay magpapa-sign in sa iyo nang isang beses kung mawalan ka ng access sa iyong authenticator. Hindi na muling ipapakita ang mga ito.",
     "mfaBackupCodesRemaining": "Natitirang recovery code: {count}",
     "mfaDisableDesc": "Ilagay ang iyong password at kasalukuyang code (o recovery code) para i-off ang two-factor na pagpapatotoo.",
-    "mfaRecoveryHint": "Pagbawi kapag nawala ang device: simulan ang server gamit ang CALO_DISABLE_MFA=true at mag-sign in mula mismo sa host.",
-    "mfaRecoverySwitchActive": "Naka-set ang CALO_DISABLE_MFA: nilalaktawan ng mga sign-in mula sa host na ito ang pangalawang factor. Alisin ito kapag nakapasok ka na ulit.",
+    "mfaRecoveryHint": "Pagbawi kapag nawala ang device: simulan ang server gamit ang OMNIROUTE_DISABLE_MFA=true at mag-sign in mula mismo sa host.",
+    "mfaRecoverySwitchActive": "Naka-set ang OMNIROUTE_DISABLE_MFA: nilalaktawan ng mga sign-in mula sa host na ito ang pangalawang factor. Alisin ito kapag nakapasok ka na ulit.",
     "piiMasking": {
       "title": "Pagtatakip ng personal na datos",
       "description": "Piliin kung aling uri ng personal na datos ang tatakpan at magdagdag ng sarili mong mga pattern. Mananatiling naka-off ang pagtatakip hangga't hindi mo ini-on ang mga feature flag na nakikita sa ibaba.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Proaktibong putulin ang mahahabang resulta ng tool",
-        "description": "Pinuputol ang mahahabang resulta ng tool habang ginagawa ang Lite compression. Itinatakda ng field na Maximum tool-result length (o CALO_LITE_MAX_TOOL_LENGTH kapag hindi nakatakda ang field na iyon) ang limitasyon. Maaari pa ring magbawas ng content ang proteksyon laban sa emergency overflow kapag lumampas ang context sa budget ng modelo."
+        "description": "Pinuputol ang mahahabang resulta ng tool habang ginagawa ang Lite compression. Itinatakda ng field na Maximum tool-result length (o OMNIROUTE_LITE_MAX_TOOL_LENGTH kapag hindi nakatakda ang field na iyon) ang limitasyon. Maaari pa ring magbawas ng content ang proteksyon laban sa emergency overflow kapag lumampas ang context sa budget ng modelo."
       },
       "maxToolLength": {
         "label": "Maximum na haba ng resulta ng tool",
-        "description": "Limitasyon ng character para sa maagap na pagputol ng resulta ng tool. Default ay 2000. I-override gamit ang CALO_LITE_MAX_TOOL_LENGTH kapag hindi nakatakda ang field na ito."
+        "description": "Limitasyon ng character para sa maagap na pagputol ng resulta ng tool. Default ay 2000. I-override gamit ang OMNIROUTE_LITE_MAX_TOOL_LENGTH kapag hindi nakatakda ang field na ito."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Kapag walang proxy na nakatalaga sa isang koneksyon, awtomatikong piliin ang unang gumaganang registry proxy. Naka-off bilang default dahil kung hindi ay magiging global fallback ang isang registry proxy para sa lahat ng traffic (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Payagan ang mga OAuth at provider-validation flow na i-bypass ang isang naka-pin na proxy kapag nabigo ang mga pagsusuri sa reachability ng proxy. Naka-off bilang default dahil maaari nitong baguhin ang egress IP ng account."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "I-disable ang pag-verify ng TLS certificate para sa MITM proxy."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Payagan ang mga URL ng provider na tumuturo sa mga pribado o panloob na network."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Payagan ang mga provider sa localhost, LAN, at mga pribadong saklaw ng IP. Kinakailangan ito para sa mga lokal na modelong compatible sa OpenAI at naka-enable bilang default. Mananatiling naka-block ang mga cloud-metadata endpoint tulad ng 169.254.169.254."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Alisin ang mga panloob na output item ng commentary-phase mula sa mga passthrough stream ng Responses API bago ipasa ang mga ito sa mga client. I-disable ang flag na ito upang makatanggap ng raw upstream commentary."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Ipatupad ang mga paghihigpit sa saklaw para sa pag-access sa MCP tool."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "I-compress ang mga paglalarawan ng MCP tool upang mabawasan ang paggamit ng token."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "I-enable ang pagpoproseso ng background-task sa runtime."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "I-disable ang lahat ng serbisyo sa background, kabilang ang pag-refresh ng quota at pag-synchronize."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Pagtiwalaan ang mga RTK filter sa antas ng proyekto nang walang pag-validate."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Simulan ang real-time dashboard WebSocket server sa pag-import sa loopback port 20132. Itakda ang flag sa 0 o false upang i-disable ito. Ang pag-expose sa LAN ay nangangailangan din ng LIVE_WS_HOST=0.0.0.0 at LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Payagan ang Codex na gumamit ng Responses sa WebSocket. Kapag naka-disable, babalik ang Codex sa HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "I-route ang mga kahilingang naubos na ang badyet sa emergency na libreng fallback provider at modelo."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Awtomatikong i-synchronize ang data ng pagpepresyo. Dapat ding true ang environment variable na PRICING_SYNC_ENABLED."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Pagkatapos ng pag-synchronize ng provider-model, muling buuin ang mga profile ng ~/.codex/*.config.toml mula sa live catalog. Hindi nito kailanman binabago ang aktibo o default na configuration ng Codex at naka-off bilang default."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Pagkatapos ng pag-synchronize ng provider-model, muling buuin ang mga profile ng ~/.claude/profiles/'<name>'/settings.json mula sa live catalog. Hindi nito kailanman binabago ang aktibo o default na configuration ng Claude at naka-off bilang default."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "I-disable ang health-check endpoint ng lokal na instance."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "I-disable ang health check ng token-validation."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Mga ID ng Account sa Log",
         "description": "Kasama ang prefix ng account sa mga linya ng AUTH log (hal. \"Ginagamit ang account ni '<provider>': abc12345...\"). Disabled sa default upang ang mga identifier ng account ay nakatago sa mga log ng process na nakahati o multi-tenant. Hiwalay sa Debug Mode; ang pagpapalit sa Debug Mode ay hindi ipapakita ito."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "I-disable ang Password Login Kapag May OIDC",
         "description": "Kapag naka-enable ang OIDC, i-disable ang password login upang makapag-authenticate lamang ang mga user sa pamamagitan ng OIDC Single Sign-On. Kapag naka-disable (default), parehong magagamit ang password login at OIDC."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "Egress-IP Lockout ng OpenCode Zen",
-        "description": "Idagdag ang OpenCode Zen (opencode-zen) sa default na egress-IP lockout family, upang ang 429 sa isang koneksyon ng Zen ay magpalamig din sa bawat kaugnay na koneksyon ng Zen na nagbabahagi ng egress IP nito. Naka-off bilang default: naka-key ang Zen at bawat koneksyon ay nagpapalamig nang mag-isa, eksakto tulad ng dati. Ang isang tahasang value ng CALO_EGRESS_IP_LOCK_PROVIDERS ay palaging nangingibabaw sa flag na ito."
+        "description": "Idagdag ang OpenCode Zen (opencode-zen) sa default na egress-IP lockout family, upang ang 429 sa isang koneksyon ng Zen ay magpalamig din sa bawat kaugnay na koneksyon ng Zen na nagbabahagi ng egress IP nito. Naka-off bilang default: naka-key ang Zen at bawat koneksyon ay nagpapalamig nang mag-isa, eksakto tulad ng dati. Ang isang tahasang value ng OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS ay palaging nangingibabaw sa flag na ito."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "Mga Panuntunan sa Full-Text Error ng OpenCode",
@@ -15702,7 +15702,7 @@
         "label": "Pag-replay ng Pangangatwiran",
         "description": "I-cache at i-replay ang pangangatwiran ng modelo sa mga multi-turn na pag-uusap. I-disable upang ihinto ang pag-iimbak at muling pag-inject ng pangangatwiran."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Transport ng Codex App-Server",
         "description": "Payagan ang Codex na gamitin ang lokal na app-server WebSocket JSON-RPC transport (codexTransport=app-server). Kapag naka-off, ang mga koneksyong nag-opt in sa app-server ay babalik sa iba pang mga transport ng Codex."
       },
@@ -15714,13 +15714,13 @@
         "label": "Mga Alias ng No-Thinking Model",
         "description": "Master switch para sa mga no-think/'<provider>'/'<model>' gateway aliases. On (default): ang /v1/models ay nag-a-advertise ng isang no-thinking variant para sa bawat naaccredited na kapable ng pag-iisip na Claude model, at ang naipadala na no-think/ id sa isang request ay babalik sa tunay na model na may naka-suppress na pagmumuno. Off: walang na-advertise variant at ang no-think/ id ay itinuturing na parang anumang ibang hindi kilalang model id. Ang opt-in/opt-out ng ModelSpec.noThinkingAlias para sa bawat model ay patuloy na nakailanman na ginagamit habang ito ay on."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "I-disable ang mga Thinking Level Variant",
         "description": "I-disable ang pagbuo ng mga thinking level variant (hal. -low, -medium, -high) sa catalog ng /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Mga Adaptive Virtual Admission Lane",
-        "description": "Paganahin ang per-tenant na adaptive virtual admission lanes para sa provider dispatch (#9654): ang burst ng isang tenant ay hindi na magdudulot ng 503 sa isa pa. Mananaig ang CALO_CHAT_VIRTUAL_LANES env var kaysa sa dashboard override na ito; magkakabisa ang mga pagbabago sa pag-restart ng server."
+        "description": "Paganahin ang per-tenant na adaptive virtual admission lanes para sa provider dispatch (#9654): ang burst ng isang tenant ay hindi na magdudulot ng 503 sa isa pa. Mananaig ang OMNIROUTE_CHAT_VIRTUAL_LANES env var kaysa sa dashboard override na ito; magkakabisa ang mga pagbabago sa pag-restart ng server."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Mga Functional Gateway Mirrors",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Auto-Cleanup ng Batch at File",
-        "description": "Pahintulutan ang awtomatikong cleanup sweep na magbura ng mga terminal (completed/failed/cancelled/expired) na Batch API job na mas luma sa CALO_BATCH_RETENTION_DAYS, kasama ang kanilang mga per-line checkpoint, at linisin ang BLOB content ng mga na-upload na file na lampas na sa kanilang expires_at. Naka-off bilang default: pinapanatili ng bawat umiiral na install ang data na ito tulad ng dati hanggang sa mag-opt in ang isang operator. Hindi apektado ang ruta ng DELETE /api/v1/batches/delete-completed na pinapagana ng operator sa alinmang paraan -- isa itong hiwalay at walang kondisyong pampublikong kontrata ng API."
+        "description": "Pahintulutan ang awtomatikong cleanup sweep na magbura ng mga terminal (completed/failed/cancelled/expired) na Batch API job na mas luma sa OMNIROUTE_BATCH_RETENTION_DAYS, kasama ang kanilang mga per-line checkpoint, at linisin ang BLOB content ng mga na-upload na file na lampas na sa kanilang expires_at. Naka-off bilang default: pinapanatili ng bawat umiiral na install ang data na ito tulad ng dati hanggang sa mag-opt in ang isang operator. Hindi apektado ang ruta ng DELETE /api/v1/batches/delete-completed na pinapagana ng operator sa alinmang paraan -- isa itong hiwalay at walang kondisyong pampublikong kontrata ng API."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Lease ng Antigravity Account",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Summarized Thinking ng Claude OAuth",
-        "description": "Pahintulutan ang isang Claude OAuth request na humihiling ng nababasang pag-iisip (thinking.display \"summarized\") na i-drop ang redact-thinking-2026-02-12 Anthropic beta, na kung hindi ay magiging dahilan upang magbalik ang Anthropic ng mga blangko at signature-only na block ng pag-iisip. Naka-off bilang default: ang beta na iyon ay bahagi ng Claude Code OAuth wire fingerprint, kaya pinapanatili itong hindi binago ng mga OAuth request. Ang mga Claude request na gumagamit ng API-key ay sumusunod na sa summarized thinking nang wala ang flag na ito; ang CALO_REDACT_THINKING=false ay dumarating lamang sa OAuth kapag naka-on ang flag na ito."
+        "description": "Pahintulutan ang isang Claude OAuth request na humihiling ng nababasang pag-iisip (thinking.display \"summarized\") na i-drop ang redact-thinking-2026-02-12 Anthropic beta, na kung hindi ay magiging dahilan upang magbalik ang Anthropic ng mga blangko at signature-only na block ng pag-iisip. Naka-off bilang default: ang beta na iyon ay bahagi ng Claude Code OAuth wire fingerprint, kaya pinapanatili itong hindi binago ng mga OAuth request. Ang mga Claude request na gumagamit ng API-key ay sumusunod na sa summarized thinking nang wala ang flag na ito; ang OMNIROUTE_REDACT_THINKING=false ay dumarating lamang sa OAuth kapag naka-on ang flag na ito."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Pag-repair ng Kiro Tool Call",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Hindi sinusuportahan ng provider ang nakabalangkas na output",
     "contextWindowMismatch": "Lumampas ang kahilingan sa konteksto ng tagapagbigay"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Huwag paganahin ang pagbuo ng mga variant ng antas ng pag-iisip (hal. -low, -medium, -high) sa katalogong /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Huwag paganahin ang pagbuo ng mga variant ng antas ng pag-iisip (hal. -low, -medium, -high) sa katalogong /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Kunin ang mga pinasimpleng pag-uusap (prompt ng user, tugon ng assistant, tinatawag na mga tool) para sa mga session ng coding-agent at ilantad ang mga ito sa pamamagitan ng GET /v1/me/sessions/{id}/mensahe sa may-ari ng session. Naka-off bilang default: hindi nakukuha ang mga pagliko maliban kung naka-enable ang flag na ito. Hindi kailanman nakuha para sa noLog API key.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Kapag ang nag-iisang piniling stream ng Mga Pagkumpleto ng Chat na naihatid na ng text ay nagtatapos sa upstream na finish_reason ng haba, hawakan ang terminal na iyon at gumawa ng ONE ng karagdagang kahilingan sa parehong koneksyon ng provider, na na-prefill ng naihatid na text, para magpatuloy ang sagot. Ang dagdag na kahilingan ay may hangganan: hindi hihigit sa 2048 dagdag na output token, 30 segundo at 64 KiB ng mga naka-hold na frame. Ang kliyente ay tumatanggap pa rin ng isang terminal at isang [DONE], at ang paggamit na natatanggap nito ay nagdaragdag ng parehong mga pagpapatupad (ang dagdag ay nagkakahalaga muli ng isang buong prompt). Ang limitasyon na itinakda mismo ng kliyente (max_tokens, max_completion_tokens, max_output_tokens) ay hindi kailanman pinalawig: kapag ito ay naubos, o ang natitira nito ay hindi alam, walang karagdagang kahilingan. Ang mga pagliko sa mga tool na tawag, pagtanggi, maraming mga pagpipilian, audio o isang naka-link na session ay hindi kailanman itutuloy. Kung nabigo ang extension, natigil, o hindi nag-echo sa dulo ng naihatid na text, ang orihinal na haba ng terminal ay hindi nababago. Naka-off bilang default: kapag naka-off ang flag, ang mga frame ng stream ay byte-for-byte na hindi nagbabago at walang karagdagang kahilingang ginawa.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Hayaang ibalik ng isang sunud-sunod na combo ang pangangatuwiran ng target ng streaming na Mga Pagkumpleto ng Chat hanggang sa dumating ang unang token ng sagot nito, sa halip na isagawa ang stream sa sandaling magsimula ang pangangatwiran. Ang mga combo lang na nag-opt in sa `retainReasoningBeforeAnswer: true` sa sarili nilang config ang apektado; hinding-hindi ito ibibigay ng mga default na combo sa buong mundo. Habang may hawak, hindi hihigit sa 64 KiB ang pinananatili at ang natitirang unang-output na badyet ng target ay nalalapat pa rin. Kung ang target ay pinutol o nag-time out sa panahon ng pangangatwiran, ang combo ay lilipat sa susunod na target nito. Ang hawak na text ng pangangatwiran ay ipinapasa sa target na iyon, na sinipi bilang hindi pinagkakatiwalaang data sa isang nangungunang mensahe ng system, kapag ang provider ng target ay nakalista sa `reasoningCheckpointProviders` ng combo ; kung hindi, matatanggap ng susunod na target ang orihinal na kahilingan. Ang pinirmahan, naka-encrypt o nakatagong pangangatwiran ay hindi kailanman ipapasa. Mga kahilingan sa isang pagpipilian na walang mga tool, kasaysayan ng tool o isang nakatali na session lamang. Naka-off bilang default: kapag naka-off ang flag, o walang combo opt-in, naaabot ng pangangatwiran ang kliyente sa sandaling dumating ito.",

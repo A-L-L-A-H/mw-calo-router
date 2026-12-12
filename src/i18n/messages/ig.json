@@ -1219,20 +1219,20 @@
     "pageSummary": "Page {page} nke {pageCount}"
   },
   "disabled": "Agbanyụrụ",
-  "featureFlagCaloEmergencyFallbackDescription": "Ziga arịrịọ ndị mmefu ego ha gwụrụ na provider/model ndabere efu maka ọnọdụ mberede.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Ziga arịrịọ ndị mmefu ego ha gwụrụ na provider/model ndabere efu maka ọnọdụ mberede.",
   "featureFlagArenaEloSyncEnabledDescription": "Gbanye mmekọrịta ELO nke leaderboard Arena AI kwa oge maka ogo ọgụgụ isi model.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Mepụta ma tinye nchịkọta mkparịta ụka mgbe combo routing gbanwere model. Gbanyụọ ya ka e were mgbanwe model ọ bụla dịka ihe nọọrọ onwe ya ma gbochie arịrịọ nnyefe na ndabere maka combo niile dị ugbu a na ndị ga-adị n'ọdịnihu.",
   "featureFlagReasoningReplayEnabledDescription": "Cache and replay model reasoning across multi-turn conversations. Disable to stop storing and re-injecting reasoning.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Kpọsa id mirror claude/&lt;provider&gt;/&lt;model&gt; na /v1/models ka nchọpụta model nke gateway Claude Code depụta model ndị na-abụghị Claude. Ịdọ aka ná ntị: nke a na-eme ka ọnụ ọgụgụ ihe dị na katalọgụ bụrụ okpukpu abụọ maka client niile mgbe agbanyere ya n'ụwa niile.",
   "featureFlagNoThinkingAliasEnabledDescription": "Mgbanwe ukwu maka alias gateway no-think/&lt;provider&gt;/&lt;model&gt;. Agbanye (ndabara): /v1/models na-akpọsa ụdị na-adịghị eche echiche maka model Claude ọ bụla tozuru etozu nke nwere ike iche echiche, ma id no-think/ e zigara na arịrịọ ga-alaghachi na model n'ezie ebe a kwụsịrị reasoning. Agbanyụọ: a gaghị akpọsa ụdị ọ bụla, a ga-ewerekwa id no-think/ dịka id model ọ bụla ọzọ a na-amaghị. Nhọrọ ịbanye/ịpụ ModelSpec.noThinkingAlias nke model ọ bụla ka na-emetụta mgbe agbanyere nke a.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Gbanye lane nnabata virtual na-agbanwe onwe ya maka tenant ọ bụla maka iziga na provider (#9654): mgbawa arịrịọ nke otu tenant agaghịzi eme ka nke tenant ọzọ nweta 503. Env var CALO_CHAT_VIRTUAL_LANES na-akarị mgbanwe dashboard a; mgbanwe ga-amalite ịrụ ọrụ mgbe e bidogharịrị server.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Gbanye lane nnabata virtual na-agbanwe onwe ya maka tenant ọ bụla maka iziga na provider (#9654): mgbawa arịrịọ nke otu tenant agaghịzi eme ka nke tenant ọzọ nweta 503. Env var OMNIROUTE_CHAT_VIRTUAL_LANES na-akarị mgbanwe dashboard a; mgbanwe ga-amalite ịrụ ọrụ mgbe e bidogharịrị server.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Ibe ndị na-enye ọrụ na dashboard: gosi akara Free naanị na signal ndị onye na-enye ọrụ na-akwado — nke a na-ewepụ usoro ntule dabere n’aha ngosi, oghere free ndị na-abụghị boolean, na mgbakwunye :free n’aha ndị na-enye ọrụ e debanyere aha nke na-enweghị ọkwa efu edepụtara. Mgbe agbanyụrụ ya, a ga-edobe iwu akara e ji eme ihe kemgbe.",
   "featureFlagProxySkipRecentlyFailedDescription": "Ọdọ proxy na ntụgharị opencode nke akaụntụ ọ bụla na-akwụsị iji proxy dara ugbu a ọzọ (nnyocha TCP a jụrụ, ma ọ bụ nzaghachi 429 e nwetara site na ya) ruo oge nke usoro ọ bụla nke na-amụba okpukpu abụọ mgbe ọdịda ahụ megharịrị, ruo n'ókè kachasị. A naghị ede ọkwa proxy ọ bụla; mgbe e wepụrụ ndị niile a ga-ahọrọ n'akụkụ, nhọrọ ahụ anaghị agbanwe. A gbanyere ya na ndabara; `false` na-eweghachi nhọrọ nkịtị.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Maka ndị na-enye ọrụ ndị a na-ekesa quota ha site na adreesị egress, ọ na-etinye onye otu pool nke na-ekerịta adreesị egress a hụrụ nke onye otu a jụrụ n'oge na-adịbeghị anya n'okpuru ndị otu dị mma ozugbo. Naanị usoro, a naghị ewepụ ya ma ọlị. Ọ chọrọ PROXY_SKIP_RECENTLY_FAILED, nke na-emepụta akara ịjụ ọ na-agụ. Agbanyụrụ na ndabara: usoro nhọrọ bụ kpọmkwem ntụgharị nkịtị.",
   "featureFlagProxyPoolEgressObservationDescription": "Gosi, n'okpuru ọdọ proxy na dashboard, IP ọpụpụ ole a hụrụ jere ndị otu ya ozi n'ime awa 24 gara aga, njikọ ole jiri ha, na ọnụ ọgụgụ kachasị a hụrụ n'azụ otu IP. Ọ bụ naanị maka ọgụgụ, a na-agbakọ ya site na ndekọ proxy, a naghị eji ya eme routing. A gbanyụrụ ya na ndabara: editọ ọdọ ahụ anaghị agbanwe, route nlele ahụ na-azaghachi null.",
   "featureFlagProxyOperatorEgressDescription": "Nwee ụzọ nke ịmụrụ nke operator na ụzọ nke ụbọchị nke mme nke pool, na ịmụrụ nke journal na ụzọ nke pool. N'ụzọ ọ dị mma: push route ịmụrụ 404 na ịmụrụ nke pool nwere ịmụrụ dị ka ọ dị.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "N'oge nyocha ahụike proxy, kwe ka nyocha ebumnuche jụrụ (401/403/429: proxy ahụ zigara ya, ebe njedebe ahụ jụrụ IP ọpụpụ a) tọgharịa usoro ọdịda na-aga n'ihu nke proxy ahụ, dịka nyocha e jere ozi. A gbanyụrụ ya na ndabara: ọjụjụ na-anọpụ iche ma na-edobe usoro ahụ. 5xx ka na-enweghị nkwubi okwu n'ọnọdụ ọ bụla, ọjụjụ anaghị ewepụ, gbanyụọ, ma ọ bụ mee ka proxy rụọ ọrụ ọzọ.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Kwe ka nhichapụ akpaka hichapụ ọrụ Batch API ndị nọ n’ọnọdụ njedebe (completed/failed/cancelled/expired) ma gafee CALO_BATCH_RETENTION_DAYS, tinyere checkpoints nke ahịrị nke ọ bụla, ma kpochapụ ọdịnaya BLOB nke faịlụ ebugoro nke gafere expires_at nke ha. Agbanyụrụ ya na ndabara: nrụnye niile dị ugbu a ga-edobe data a kpọmkwem dịka ọ dị na mbụ ruo mgbe onye njikwa họrọ ịgbanye ya. Ụzọ DELETE /api/v1/batches/delete-completed nke onye njikwa na-akpalite agaghị emetụta n’ụzọ ọ bụla -- ọ bụ nkwekọrịta API ọha dị iche nke na-arụ ọrụ mgbe niile.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Kwe ka nhichapụ akpaka hichapụ ọrụ Batch API ndị nọ n’ọnọdụ njedebe (completed/failed/cancelled/expired) ma gafee OMNIROUTE_BATCH_RETENTION_DAYS, tinyere checkpoints nke ahịrị nke ọ bụla, ma kpochapụ ọdịnaya BLOB nke faịlụ ebugoro nke gafere expires_at nke ha. Agbanyụrụ ya na ndabara: nrụnye niile dị ugbu a ga-edobe data a kpọmkwem dịka ọ dị na mbụ ruo mgbe onye njikwa họrọ ịgbanye ya. Ụzọ DELETE /api/v1/batches/delete-completed nke onye njikwa na-akpalite agaghị emetụta n’ụzọ ọ bụla -- ọ bụ nkwekọrịta API ọha dị iche nke na-arụ ọrụ mgbe niile.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Weta katalọgụ ụdị xAI dị ugbu a maka njikọ xai-oauth site na https://api.x.ai/v1/models, jiri OAuth bearer token, kama iji mkpụrụ static a kpọnwụrụ akpọnwụ. Agbanyụrụ ya na ndabara: xai-oauth ga-aga n’ihu inye mkpụrụ static ahụ n’enweghị mgbanwe. Ọ bụrụ na njehie ọ bụla emee mgbe a na-achọpụta ya, nchọpụta ahụ ga-alaghachi n’iji mkpụrụ ahụ.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Mee nyocha iguzosi ike n’ezi ihe/ahụike nke database mgbe server malitere ịnabata arịrịọ, kama igbochi mmalite ruo mgbe nyocha ahụ gwụchara. Agbanyụrụ ya na ndabara: mmalite ga-echere nyocha ahụ kpọmkwem dịka ọ dị tupu mgbanwe a, ya mere a ka ga-achọpụta database mebiri emebi tupu e jeere arịrịọ mbụ ozi.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Meziwanye nchọpụta claude/ na enyo functional-gateway dị na /v1/models. Agbanyụrụ ya na ndabara: usoro enyo abụọ ahụ na-arụ ọrụ kpọmkwem dịka ha na-emebu. Mgbe agbanyere ya: enyo nchọpụta claude/ ga-agụnyekwa ụdị reasoning-effort ndị edepụtara (-low/-medium/-high/-xhigh), hapụ id auto/* arụnyere n'ime sistemụ nke ụzọ arịrịọ ahụ na-enweghị ike ịmepụta, ma hapụkwa utuaha e depụtarala; enyo functional-gateway ga-ahapụ ngwakọta na id ndị Calo mepụtara (claude/, no-think/), were onye nwe ya site na owned_by, ghara iji onye nwe ya dịka gateway nke ya, hapụ gateway ndị agbanyụrụ na blockedProviders na ụdịdị ndị na-anọghị na katalọgụ dị ndụ nke gateway ahụ nwere ikike n'elu ya.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Ọ na-ede ~/.codex/omniroute-models.json site na katalọgụ ụdị nke Codex etinyere (ihe dị ka 60 KB maka ụdị ọ bụla). Tinye ya ọzọ mgbe ị kwalitere Codex.",
     "codexCatalogWarning": "Emelitebeghị onye nhọrọ /model nke Codex: Calo enweghị ike ịgụ katalọgụ ụdị nke Codex etinyere.",
     "codexDesktopRegister": "Tinye na desktọpụ Codex",
-    "codexDesktopHint": "Tọọ CALO_API_KEY na gburugburu desktọpụ Codex. Ịgbakwunye onye na-eweta ya na-edobe onye na-eweta gị ugbu a yana akụkọ nkata.",
+    "codexDesktopHint": "Tọọ OMNIROUTE_API_KEY na gburugburu desktọpụ Codex. Ịgbakwunye onye na-eweta ya na-edobe onye na-eweta gị ugbu a yana akụkọ nkata.",
     "codexDesktopRegistered": "Malitegharịa ekwentị Codex, wee họrọ Calo na ndị na-enye ihe nlereanya wee họrọ ụdị. Banye na onye na-eweta nkata mbụ ka ịmaliteghachi ya.",
     "codexContextWindow": "Window okwu",
     "codexContextWindowDefault": "Ụdị ndabara",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Oge ngwụcha (ms)",
     "decisionMinConfidenceLabel": "Obi ike kacha nta",
     "decisionComboModelHint": "Mkpebi a na-agba na usoro Calo site na iji otu ụdị onye na-eweta gị (provider/model). Anabataghị aha otu ndị na-ebugharị ụzọ.",
-    "decisionCredentialHint": "A na-ewepụta igodo ahụ site na njikọ echekwara na ID a, ma ọ bụrụ na ejiri igodo API kwadoro njikọ ahụ, ma ọ bụ site na mgbanwe gburugburu CALO_DECISION_API_KEY. Ndị na-eme njem na-echekwa enweghị igodo.",
+    "decisionCredentialHint": "A na-ewepụta igodo ahụ site na njikọ echekwara na ID a, ma ọ bụrụ na ejiri igodo API kwadoro njikọ ahụ, ma ọ bụ site na mgbanwe gburugburu OMNIROUTE_DECISION_API_KEY. Ndị na-eme njem na-echekwa enweghị igodo.",
     "decisionDescriptionsLabel": "Nkọwa nlereanya",
     "decisionDescriptionsHint": "Gwa engine mkpebi ihe ụdị ọ bụla na-eme nke ọma. Hapụ ahịrị ka ọ tọgbọrọ chakoo ka iji ederede atụ ewepụtara nke egosiri n'ọhịa.",
     "decisionRemoveDescription": "Wepu",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Enweghị ndebanye aha dabara",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "E weghachite ihe nchekwa e mepụtara ahụ iji gbanwee faịlụ e zụtara ya; e debanyaa n'akụkụ ya tinyere e.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "E gbanwere ọtụtụ ebe na mmepụta. Lee logi nke sava ahụ."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Koodu ọ bụla na-abanye gị otu ugboro ma ọ bụrụ na ị tụfuru ohere na ngwa nkwenye gị. A gaghị egosi ha ọzọ.",
     "mfaBackupCodesRemaining": "Koodu mgbake fọdụrụ: {count}",
     "mfaDisableDesc": "Tinye okwuntughe gị na koodu dị ugbu a (ma ọ bụ koodu mgbake) iji gbanyụọ nkwenye nzọụkwụ abụọ.",
-    "mfaRecoveryHint": "Mgbake ngwaọrụ furu efu: malite sava ahụ na CALO_DISABLE_MFA=true wee banye site na onye nnabata n'onwe ya.",
-    "mfaRecoverySwitchActive": "Edobere CALO_DISABLE_MFA: mbanye site na onye nnabata a na-awụfe nzọụkwụ nke abụọ. Wepụ ya ozugbo ị laghachiri.",
+    "mfaRecoveryHint": "Mgbake ngwaọrụ furu efu: malite sava ahụ na OMNIROUTE_DISABLE_MFA=true wee banye site na onye nnabata n'onwe ya.",
+    "mfaRecoverySwitchActive": "Edobere OMNIROUTE_DISABLE_MFA: mbanye site na onye nnabata a na-awụfe nzọụkwụ nke abụọ. Wepụ ya ozugbo ị laghachiri.",
     "piiMasking": {
       "title": "Nzuzo data onwe",
       "description": "Họrọ ụdị data onwe a ga-ezo ma tinye usoro nke gị. Nzuzo na-anọgide na-agbanyụ ruo mgbe ị gbanwụrụ ọkọlọtọ atụmatụ e gosiri n'okpuru.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Buru ụzọ belata nsonaazụ ngwaọrụ ndị toro ogologo",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Mgbe ekenyeghị proxy na njikọ, họrọ proxy registry mbụ na-arụ ọrụ na-akpaghị aka. A gbanyụrụ ya na ndabara n’ihi na ma ọ bụghị ya, otu proxy registry ga-abụ ihe ndabere zuru ụwa ọnụ maka okporo ụzọ niile (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Kwe ka usoro OAuth na usoro nnyocha izi ezi provider gafee proxy e kenyere mgbe nyocha nnweta proxy dara. A gbanyụrụ ya na ndabara n’ihi na nke a nwere ike ịgbanwe IP ọpụpụ akaụntụ ahụ."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Gbanyụọ nkwenye asambodo TLS maka proxy MITM."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Kwe ka URL ndị provider na-atụ aka na netwọkụ nkeonwe ma ọ bụ nke ime."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Kwe ka ndị provider nọ na localhost, LAN, na mpaghara IP nkeonwe. A chọrọ nke a maka model mpaghara ndị kwekọrọ na OpenAI, a na-akwadokwa ya na ndabara. A ka na-egbochi endpoint metadata cloud dịka 169.254.169.254."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Wepụ item mmepụta nke commentary-phase dị n’ime na stream passthrough nke Responses API tupu iziga ha n’ihu nye client. Gbanyụọ flag a iji nata commentary upstream na-enweghị nhazi."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Manye mmachi scope maka nnweta tool MCP."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Pakọba nkọwa tool MCP iji belata ojiji token."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Kwado nhazi background-task n’oge runtime."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Gbanyụọ ọrụ background niile, gụnyere mmelite quota na synchronization."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Tụkwasị filter RTK nke ọkwa project obi na-enweghị validation."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Bido sava WebSocket dashboard nke real-time mgbe e mere import na port loopback 20132. Tọọ flag ahụ ka ọ bụrụ 0 ma ọ bụ false iji gbanyụọ ya. Ikpughe ya na LAN chọkwara LIVE_WS_HOST=0.0.0.0 na LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Kwe ka Codex jiri Responses site na WebSocket. Mgbe agbanyụrụ ya, Codex na-alaghachi na HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Duga arịrịọ ndị budget ha gwụchara na provider na model ndabere mberede n’efu."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Mekọrịta data ọnụahịa na-akpaghị aka. PRICING_SYNC_ENABLED environment variable ga-abụkwa true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Mgbe emekọrịtachara provider-model, mepụtaghachi profaịlụ ~/.codex/*.config.toml site na katalọgụ dị ugbu a. Nke a anaghị agbanwe nhazi Codex na-arụ ọrụ ma ọ bụ nke ndabara, a gbanyụrụ ya na ndabara."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Mgbe emekọrịtachara provider-model, mepụtaghachi profaịlụ ~/.claude/profiles/'<name>'/settings.json site na katalọgụ dị ugbu a. Nke a anaghị agbanwe nhazi Claude na-arụ ọrụ ma ọ bụ nke ndabara, a gbanyụrụ ya na ndabara."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Gbanyụọ endpoint nyocha ahụike nke instance mpaghara."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Gbanyụọ nyocha ahụike maka nkwado token."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Log Account IDs",
         "description": "Tinye prefix akaụntụ n'ahịrị log AUTH (dịka \"Using '<provider>' account: abc12345...\"). Agbanyụrụ ya na ndabara ka e zoo njirimara akaụntụ na log usoro a na-ekerịta/nke ọtụtụ tenant. Ọ nọọrọ onwe ya n'ebe Debug Mode nọ; ịgbanwe Debug Mode anaghị ekpughe ya."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Gbanyụọ Nbanye Paswọọdụ Site na OIDC",
         "description": "Mgbe agbanyere OIDC, gbanyụọ nbanye paswọọdụ ka ndị ọrụ wee nwee ike iji naanị OIDC Single Sign-On banye. Mgbe agbanyụrụ ya (ndabara), ma nbanye paswọọdụ ma OIDC dị maka ojiji."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "Mkpọchi Egress-IP OpenCode Zen",
-        "description": "Tinye OpenCode Zen (opencode-zen) na ezinaụlọ mkpọchi egress-IP ndabara, ka 429 n'otu njikọ Zen meekwa ka njikọ Zen nwanne ọ bụla na-ekerịta egress IP ya jụọ oyi. Agbanyụrụ na ndabara: A na-enye Zen koodu na njikọ nke ọ bụla na-ajụ oyi n'onwe ya, kpọmkwem dị ka ọ dị na mbụ. Uru CALO_EGRESS_IP_LOCK_PROVIDERS doro anya na-ebute ụzọ mgbe niile karịa ọkọlọtọ a."
+        "description": "Tinye OpenCode Zen (opencode-zen) na ezinaụlọ mkpọchi egress-IP ndabara, ka 429 n'otu njikọ Zen meekwa ka njikọ Zen nwanne ọ bụla na-ekerịta egress IP ya jụọ oyi. Agbanyụrụ na ndabara: A na-enye Zen koodu na njikọ nke ọ bụla na-ajụ oyi n'onwe ya, kpọmkwem dị ka ọ dị na mbụ. Uru OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS doro anya na-ebute ụzọ mgbe niile karịa ọkọlọtọ a."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "Iwu Njehie Ederede Zuru Ezu nke OpenCode",
@@ -15702,7 +15702,7 @@
         "label": "Nkpọgharị Echiche",
         "description": "Chekwaa na cache ma kpọgharịa echiche model gafee mkparịta ụka multi-turn. Gbanyụọ iji kwụsị nchekwa na ntinyeghachi echiche."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Mbugharị App-Server Codex",
         "description": "Kwe ka Codex jiri mbugharị WebSocket JSON-RPC nke app-server mpaghara (codexTransport=app-server). Mgbe agbanyụrụ ya, njikọ ndị họọrọ app-server ga-alaghachi na mbugharị ndị ọzọ nke Codex."
       },
@@ -15714,13 +15714,13 @@
         "label": "No-Thinking Model Aliases",
         "description": "Isi mgba ọkụ maka aha gateway no-think/'<provider>'/'<model>'. Gbanyere (ndabara): /v1/models na-egosi ụdị no-thinking maka ụdị Claude ọ bụla ruru eru nke nwere ike iche echiche, na id no-think/ ezigara n'arịrịọ na-alaghachi n'ezigbo ụdị ahụ ma kwụsị reasoning. Agbanyụrụ: a naghị egosi ụdị ọ bụla, a na-emeso id no-think/ dị ka id ụdị ọzọ a na-amaghị. Nhọrọ ModelSpec.noThinkingAlias opt-in/opt-out kwa ụdị ka na-arụ ọrụ mgbe nke a gbanyere."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Gbanyụọ Ụdị Ọkwa Echiche Dị Iche Iche",
         "description": "Gbanyụọ mmepụta nke ụdị ọkwa echiche dị iche iche (dịka -low, -medium, -high) na katalọgụ /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Okporo Ụzọ Nnabata Virtual Na-agbanwe Agbanwe",
-        "description": "Gbanye okporo ụzọ nnabata virtual na-agbanwe agbanwe maka tenant ọ bụla maka mbugharị onye na-eweta (#9654): mmụba mberede nke otu tenant agaghịzi akpatara onye ọzọ 503. Env var CALO_CHAT_VIRTUAL_LANES na-ebute ụzọ karịa ngbanwe dashboard a; mgbanwe ga-amalite ọrụ mgbe amalitụrụ sava ọzọ."
+        "description": "Gbanye okporo ụzọ nnabata virtual na-agbanwe agbanwe maka tenant ọ bụla maka mbugharị onye na-eweta (#9654): mmụba mberede nke otu tenant agaghịzi akpatara onye ọzọ 503. Env var OMNIROUTE_CHAT_VIRTUAL_LANES na-ebute ụzọ karịa ngbanwe dashboard a; mgbanwe ga-amalite ọrụ mgbe amalitụrụ sava ọzọ."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Functional Gateway Mirrors",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Nchicha Akpaaka maka Batch & Faịlụ",
-        "description": "Kwe ka usoro nchicha akpaaka hichapụ ọrụ Batch API ndị nọ n'ọkwa ikpeazụ (mechara/dara ada/kagburu/oge kubiri) nke kachasị CALO_BATCH_RETENTION_DAYS ochie, tinyere ebe nlele nke ahịrị n'ahịrị ha, ma kpochapụ ọdịnaya BLOB nke faịlụ ndị e bulitere gafere expires_at nke ha. Agbanyụrụ ya na ndabara: nrụnye ọ bụla dị adị na-echekwa data a kpọmkwem dịka ọ dị na mbụ ruo mgbe onye na-ahụ maka ya họọrọ ime otú ahụ. Ụzọ DELETE /api/v1/batches/delete-completed nke onye na-ahụ maka ya na-amalite adịghị emetụta n'ụzọ ọ bụla -- ọ bụ nkwekọrịta API ọha pụrụ iche, nke na-enweghị ọnọdụ."
+        "description": "Kwe ka usoro nchicha akpaaka hichapụ ọrụ Batch API ndị nọ n'ọkwa ikpeazụ (mechara/dara ada/kagburu/oge kubiri) nke kachasị OMNIROUTE_BATCH_RETENTION_DAYS ochie, tinyere ebe nlele nke ahịrị n'ahịrị ha, ma kpochapụ ọdịnaya BLOB nke faịlụ ndị e bulitere gafere expires_at nke ha. Agbanyụrụ ya na ndabara: nrụnye ọ bụla dị adị na-echekwa data a kpọmkwem dịka ọ dị na mbụ ruo mgbe onye na-ahụ maka ya họọrọ ime otú ahụ. Ụzọ DELETE /api/v1/batches/delete-completed nke onye na-ahụ maka ya na-amalite adịghị emetụta n'ụzọ ọ bụla -- ọ bụ nkwekọrịta API ọha pụrụ iche, nke na-enweghị ọnọdụ."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Mgbazinye Akaụntụ Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Echiche E Chịkọtara nke Claude OAuth",
-        "description": "Kwe ka arịrịọ Claude OAuth nke na-arịọ echiche a na-agụta agụta (thinking.display \"summarized\") hapụ redact-thinking-2026-02-12 Anthropic beta, nke na-eme ma ọ bụghị ya ka Anthropic weghachi ngọngọ echiche tọgbọrọ chakoo, nke nwere naanị mbinye aka. Agbanyụrụ ya na ndabara: beta ahụ bụ akụkụ nke akara mkpịsị aka waya Claude Code OAuth, yabụ arịrịọ OAuth na-edebe ya n'agbanweghị agbanwe. Arịrịọ Claude nke nwere igodo API na-asọpụrụwororị echiche a chịkọtara na-enweghị ọkọlọtọ a; CALO_REDACT_THINKING=false na-erukwa OAuth naanị mgbe agbanyere ọkọlọtọ a."
+        "description": "Kwe ka arịrịọ Claude OAuth nke na-arịọ echiche a na-agụta agụta (thinking.display \"summarized\") hapụ redact-thinking-2026-02-12 Anthropic beta, nke na-eme ma ọ bụghị ya ka Anthropic weghachi ngọngọ echiche tọgbọrọ chakoo, nke nwere naanị mbinye aka. Agbanyụrụ ya na ndabara: beta ahụ bụ akụkụ nke akara mkpịsị aka waya Claude Code OAuth, yabụ arịrịọ OAuth na-edebe ya n'agbanweghị agbanwe. Arịrịọ Claude nke nwere igodo API na-asọpụrụwororị echiche a chịkọtara na-enweghị ọkọlọtọ a; OMNIROUTE_REDACT_THINKING=false na-erukwa OAuth naanị mgbe agbanyere ọkọlọtọ a."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Mmezi Ọkpụkpọ Ngwa Kiro",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Provider anaghị akwado mmepụta ahaziri ahazi",
     "contextWindowMismatch": "Arịrịọ gafere oke windo ọnọdụ nke provider"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Gbanyụọ imepụta ụdị ọkwa echiche dị iche iche (dịka -low, -medium, -high) na katalọgụ /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Gbanyụọ imepụta ụdị ọkwa echiche dị iche iche (dịka -low, -medium, -high) na katalọgụ /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Weghara mkparịta ụka dị mfe ntụgharị (ngwa ngwa onye ọrụ, nzaghachi enyemaka, akụrụngwa a na-akpọ) maka nnọkọ onye nnọchite ma kpughee ha site na GET /v1/me/sessions/{id}/ozi nye onye nwe nnọkọ. Gbanyụọ na ndabara: anaghị ejide ntụgharị ọ gwụla ma agbanyere ọkọlọtọ a. Enwetaghị ya maka igodo noLog API.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Mgbe iyi otu nhọrọ mkparịta ụka mmecha nke ezigara ederede gwụchara n'ogologo finish_reason nke elu, jide ọdụ ahụ wee rịọ ONE mgbakwunye maka otu njikọ onye na-eweta ya, jujuru ya na ederede ewepụtara, ka azịza ya gaa n'ihu. Arịrịọ agbakwunyere na oke: kacha karịa 2048 akara mmepụta agbakwunyere, sekọnd 30 na 64 KiB nke okpokolo agba ejidere. Onye ahịa ahụ ka na-anata otu ọnụ na otu [DONE], na ojiji ọ na-enweta na-agbakwunye ogbugbu abụọ ahụ (mgbakwunye ahụ na-akwụ ụgwọ ngwa ngwa ọzọ). A naghị agbatịkwu oke onye ahịa setịpụrụ onwe ya (max_tokens, max_completion_tokens, max_output_tokens): mgbe ejiri ya, ma ọ bụ amaghị ihe fọdụrụ ya, enweghị arịrịọ ọzọ. Na-atụgharị na oku ngwá ọrụ, ọjụjụ, ọtụtụ nhọrọ, ọdịyo ma ọ bụ njikọ njikọ agaghị aga n'ihu. Ọ bụrụ na ndọtị ahụ daa, kwụsị, ma ọ bụ na ọ naghị ekwughachi njedebe nke ederede ewepụtara, a na-ebunye ọnụ ogologo ogologo mbụ agbanweghị. Gbanyụọ na ndabara: n'ọkọlọtọ kwụsịrị na okpokolo agba iyi bụ byte-for-byte agbanwebeghị ma ọ nweghị ihe ọ bụla arịọrọ arịrịọ.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Mee ka ngwakọta usoro n'usoro jide ntụzịaka ebumnuche nke mkparịta ụka mmezu nke mbụ ruo mgbe akara azịza mbụ ya rutere, kama ịme iyi ahụ oge ntụgharị uche ga-amalite. Naanị combos ndị na-eji `retainReasoningBeforeAnswer: true` banye na nhazi nke ha ka na-emetụta; ndabara combo zuru ụwa ọnụ anaghị enye ya. Mgbe a na-ejide ya, ọ kachasị 64 KiB ka edobere yana mmefu ego mbupụta nke fọdụrụ ka na-emetụta. Ọ bụrụ na ebipụ ihe mgbaru ọsọ ahụ ma ọ bụ kwụsịchaa n'oge ntụgharị uche, ngwakọta ahụ na-aga n'ihu na-esote ya. A na-ebuga ederede echiche ejidere na ebumnuche ahụ, nke e hotara dị ka data atụkwasịghị obi na ozi sistemụ na-eduga, naanị mgbe e depụtara onye na-eweta ihe mgbaru ọsọ na `reasoningCheckpointProviders` nke combo; ma ọ bụghị ya, ebumnuche na-esote na-anata arịrịọ mbụ. Ebinyere aka na ya, ezoro ezo ma ọ bụ ezoro ezo ma ọlị. Arịrịọ otu nhọrọ na-enweghị ngwaọrụ, akụkọ ihe mere eme ngwaọrụ ma ọ bụ naanị nnọkọ nwere oke. Gbanyụọ na ndabara: na agbanyụrụ ọkọlọtọ, ma ọ bụ na-enweghị nbanye nbanye, echiche na-eru onye ahịa ahụ ozugbo ọ rutere.",

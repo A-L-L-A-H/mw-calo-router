@@ -1219,20 +1219,20 @@
     "pageSummary": "Sivu {page} / {pageCount}"
   },
   "disabled": "Poistettu käytöstä",
-  "featureFlagCaloEmergencyFallbackDescription": "Reititä budjettinsa ylittäneet pyynnöt varalla olevalle ilmaiselle varatarjoajalle/-mallille.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Reititä budjettinsa ylittäneet pyynnöt varalla olevalle ilmaiselle varatarjoajalle/-mallille.",
   "featureFlagArenaEloSyncEnabledDescription": "Ota käyttöön jaksottainen Arena AI -tulostaulukon ELO-synkronointi mallien älykkyysluokituksia varten.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Luo ja lisää keskusteluyhteenvedot, kun yhdistelmäreititys vaihtaa mallia. Poista käytöstä, jos haluat käsitellä mallinvaihdot toisistaan riippumatta ja estää taustalla tehtävät siirtopyynnöt kaikissa nykyisissä ja tulevissa yhdistelmissä.",
   "featureFlagReasoningReplayEnabledDescription": "Välimuistita ja toista mallin päättely usean vuoron keskusteluissa. Poista käytöstä, jos et halua tallentaa äläkä syöttää päättelyä uudelleen.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Mainosta claude/&lt;provider&gt;/&lt;model&gt; peilid tunnuksia /v1/models, jotta Claude Code -portin mallin löytölistalla näkyvät ei-Claude-mallit. Varoitus: kaksinkertaistaa luettelo-merkinnät kaikille asiakkaille, kun se on otettu käyttöön globaalisti.",
   "featureFlagNoThinkingAliasEnabledDescription": "Pääkytkin no-think/&lt;provider&gt;/&lt;model&gt;-yhdyskäytäväaliaksille. Käytössä (oletus): /v1/models ilmoittaa päättelyttömän muunnelman jokaisesta ehdot täyttävästä päättelykykyisestä Claude-mallista, ja pyynnössä lähetetty no-think/-tunnus ohjautuu takaisin todelliseen malliin siten, että päättely on estetty. Ei käytössä: muunnelmia ei ilmoiteta, ja no-think/-tunnusta käsitellään kuten mitä tahansa muuta tuntematonta mallitunnusta. Mallikohtainen ModelSpec.noThinkingAlias-käyttöönotto tai -käytöstäpoisto on edelleen voimassa, kun tämä asetus on käytössä.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Ota käyttöön mukautuvat virtuaaliset sisäänottokaistat vuokraajaa (tenant) kohti palveluntarjoajien välitystä varten (#9654): yhden vuokraajan kuormapiikki ei enää aiheuta 503-virhettä toiselle. Ympäristömuuttuja CALO_CHAT_VIRTUAL_LANES ohittaa tämän hallintapaneelin asetuksen; muutokset tulevat voimaan palvelimen uudelleenkäynnistyksessä.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Ota käyttöön mukautuvat virtuaaliset sisäänottokaistat vuokraajaa (tenant) kohti palveluntarjoajien välitystä varten (#9654): yhden vuokraajan kuormapiikki ei enää aiheuta 503-virhettä toiselle. Ympäristömuuttuja OMNIROUTE_CHAT_VIRTUAL_LANES ohittaa tämän hallintapaneelin asetuksen; muutokset tulevat voimaan palvelimen uudelleenkäynnistyksessä.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Palveluntarjoajien koontinäyttösivut: näytä Free-merkki vain niiden signaalien perusteella, joita palveluntarjoaja noudattaa — tämä poistaa näyttönimeen perustuvan heuristiikan, muut kuin totuusarvoiset free-kentät sekä :free-päätteet rekisteröidyiltä palveluntarjoajilta, joilla ei ole dokumentoitua ilmaistasoa. Pois käytöstä aiempi merkkisääntö säilyy.",
   "featureFlagProxySkipRecentlyFailedDescription": "Välityspalvelinpoolit ja opencoden tilikohtainen kierto estävät juuri epäonnistuneen välityspalvelimen (hylätty TCP-tarkistus tai sen kautta saatu 429-vastaus) tarjoamisen uudelleen prosessikohtaisen ajanjakson ajan. Ajanjakso kaksinkertaistuu jokaisen toistuvan epäonnistumisen myötä enimmäisrajaan asti. Välityspalvelimen tilaa ei kirjata; jos kaikki ehdokkaat on siirretty sivuun, valinta pysyy ennallaan. Oletusarvoisesti käytössä; `false` palauttaa tavallisen valinnan.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Palveluntarjoajille, joiden kiintiö jaetaan lähtevän (egress) osoitteen mukaan, sijoittaa poolin jäsenen, joka jakaa äskettäin hylätyn jäsenen havaitun egress-osoitteen, heti terveiden jäsenten alapuolelle. Vain järjestys, ei koskaan poissulkemista. Vaatii PROXY_SKIP_RECENTLY_FAILED-asetuksen, joka tuottaa sen lukeman hylkäyssignaalin. Oletuksena pois päältä: valintajärjestys on täsmälleen tavallinen kierto.",
   "featureFlagProxyPoolEgressObservationDescription": "Näytä hallintapaneelissa välityspalvelinpoolin kohdalla, kuinka monta havaittua lähtevän liikenteen IP-osoitetta sen jäsenet käyttivät viimeisten 24 tunnin aikana, kuinka monta yhteyttä käytti niitä ja kuinka monta yhteyttä enimmillään havaittiin yhden IP-osoitteen takana. Vain luku -tieto, joka lasketaan välityspalvelinlokista ja jota ei koskaan käytetä reititykseen. Oletusarvoisesti poissa käytöstä: poolieditori säilyy ennallaan ja havaintoreitti palauttaa arvon null.",
   "featureFlagProxyOperatorEgressDescription": "Hyväksy toimittajan lähettämät päiväysmerkityt havaitut osoitteet jokaiselle ryhmäjäsenelle ja yhdistä ne tiedostojen lukemiseen näyttöön ja ryhmäjärjestykseen. Pois päältä oletuksena: push-reitti vastaa 404 ja ryhmäluvut käyttäytyvät täysin samalla tavalla kuin ennen.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Salli välityspalvelinten kuntotarkistuksessa sellaisen tarkistuksen, jonka kohde hylkäsi (401/403/429: välityspalvelin välitti pyynnön, mutta kohde hylkäsi tämän lähtevän liikenteen IP-osoitteen), nollata välityspalvelimen peräkkäisten epäonnistumisten sarja onnistuneesti palvellun tarkistuksen tavoin. Oletusarvoisesti poissa käytöstä: hylkäys pysyy neutraalina eikä katkaise sarjaa. 5xx-vastaus pysyy kummassakin tapauksessa tuloksettomana, eikä hylkäys koskaan poista välityspalvelinta, poista sitä käytöstä tai aktivoi sitä uudelleen.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Anna automaattisen puhdistuksen poistaa CALO_BATCH_RETENTION_DAYS-arvoa vanhemmat päättyneet (valmistuneet/epäonnistuneet/peruutetut/vanhentuneet) Batch API -työt sekä niiden rivikohtaiset tarkistuspisteet ja tyhjentää niiden ladattujen tiedostojen BLOB-sisältö, joiden oma expires_at-ajankohta on ohitettu. Oletusarvoisesti poissa käytöstä: jokainen nykyinen asennus säilyttää nämä tiedot täsmälleen kuten ennenkin, kunnes ylläpitäjä ottaa toiminnon käyttöön. Ylläpitäjän käynnistämään DELETE /api/v1/batches/delete-completed -reittiin tällä ei ole vaikutusta — se on erillinen, ehdoton julkinen API-sopimus.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Anna automaattisen puhdistuksen poistaa OMNIROUTE_BATCH_RETENTION_DAYS-arvoa vanhemmat päättyneet (valmistuneet/epäonnistuneet/peruutetut/vanhentuneet) Batch API -työt sekä niiden rivikohtaiset tarkistuspisteet ja tyhjentää niiden ladattujen tiedostojen BLOB-sisältö, joiden oma expires_at-ajankohta on ohitettu. Oletusarvoisesti poissa käytöstä: jokainen nykyinen asennus säilyttää nämä tiedot täsmälleen kuten ennenkin, kunnes ylläpitäjä ottaa toiminnon käyttöön. Ylläpitäjän käynnistämään DELETE /api/v1/batches/delete-completed -reittiin tällä ei ole vaikutusta — se on erillinen, ehdoton julkinen API-sopimus.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Nouda ajantasainen xAI-malliluettelo xai-oauth-yhteyksille osoitteesta https://api.x.ai/v1/models käyttämällä OAuth-haltijatunnusta jäädytetyn staattisen alkuluettelon sijaan. Oletusarvoisesti poissa käytöstä: xai-oauth käyttää edelleen muuttumatonta staattista alkuluetteloa. Jos määrityksessä tapahtuu virhe, mallien haku käyttää alkuluetteloa varavaihtoehtona.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Suorita tietokannan eheyden ja kunnon tarkistus käynnistyksen yhteydessä vasta sen jälkeen, kun palvelin on alkanut vastaanottaa pyyntöjä, sen sijaan että käynnistys estettäisiin tarkistuksen valmistumiseen asti. Oletusarvoisesti poissa käytöstä: käynnistys odottaa tarkistuksen valmistumista aivan kuten ennen tätä muutosta, joten vioittunut tietokanta havaitaan edelleen ennen ensimmäisen pyynnön käsittelyä.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Tarkenna claude/-löytämistä ja toiminnallisten yhdyskäytävien peilauksia polussa /v1/models. Oletusarvoisesti pois käytöstä: molemmat peilausajot toimivat täsmälleen kuten ennen. Käytössä: claude/-löytämisen peilaukset kattavat myös luettelossa olevat päättelypanoksen variantit (-low/-medium/-high/-xhigh), ohittavat sisäänrakennetut auto/*-tunnukset, joita pyyntöpolku ei voi muodostaa, sekä jo luettelossa olevan aliaksen; toiminnallisten yhdyskäytävien peilaukset ohittavat yhdistelmät ja Calon muodostamat tunnukset (claude/, no-think/), hakevat omistajan kentästä owned_by, eivät koskaan käytä omistajaa omana yhdyskäytävänään, ohittavat blockedProviders-asetuksessa käytöstä poistetut yhdyskäytävät sekä mallit, jotka eivät kuulu yhdyskäytävän ensisijaiseen reaaliaikaiseen luetteloon.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Kirjoittaa tiedoston ~/.codex/omniroute-models.json asennetun Codexin omasta mallikatalogista (noin 60 KB mallia kohden). Ota uudelleen käyttöön Codexin päivityksen jälkeen.",
     "codexCatalogWarning": "Codexin /model-valitsinta ei päivitetty: Calo ei voinut lukea asennetun Codexin mallikatalogia.",
     "codexDesktopRegister": "Lisää Codex Desktopiin",
-    "codexDesktopHint": "Aseta CALO_API_KEY Codex Desktop -ympäristöön. Palveluntarjoajan lisääminen säilyttää nykyisen palveluntarjoajan ja chat-historian.",
+    "codexDesktopHint": "Aseta OMNIROUTE_API_KEY Codex Desktop -ympäristöön. Palveluntarjoajan lisääminen säilyttää nykyisen palveluntarjoajan ja chat-historian.",
     "codexDesktopRegistered": "Käynnistä Codex Desktop uudelleen, valitse sitten Model Providers -kohdasta Calo ja valitse malli. Vaihda chatin alkuperäiseen palveluntarjoajaan jatkaaksesi sitä.",
     "codexContextWindow": "Konteksti-ikkuna",
     "codexContextWindowDefault": "Mallin oletusarvo",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Aikakatkaisu (ms)",
     "decisionMinConfidenceLabel": "Minimi luottamus",
     "decisionComboModelHint": "Päätös suoritetaan Calo -prosessissa käyttämällä yhtä toimittajamalleistasi (provider/model). Reititysryhmien nimiä ei hyväksytä.",
-    "decisionCredentialHint": "Avain otetaan tallennetusta yhteydestä, jonka tunnistaa tämä ID, jos API avain sallii yhteyden, tai CALO_DECISION_API_KEY ympäristömuuttujasta. Reititysryhmä ei tallenna avainta.",
+    "decisionCredentialHint": "Avain otetaan tallennetusta yhteydestä, jonka tunnistaa tämä ID, jos API avain sallii yhteyden, tai OMNIROUTE_DECISION_API_KEY ympäristömuuttujasta. Reititysryhmä ei tallenna avainta.",
     "decisionDescriptionsLabel": "Mallin kuvaukset",
     "decisionDescriptionsHint": "Kerro päätösmoottorille, mitä kukin malli tekee hyvin. Jätä rivi tyhjäksi, jos haluat käyttää kentässä näkyvää luotua esimerkkitekstiä.",
     "decisionRemoveDescription": "Poistaa",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Ei vastaavaa tilausta",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "Generoitua ydinasetustiedostoa ei voitu korvata otetulla tiedostolla; viereinen kopio säilytettiin sen sijaan.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Jotkut merkinnät ohitettiin generoinnin aikana. Katso palvelinloki."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Kukin koodi kirjaa sinut sisään kerran, jos menetät pääsyn todennussovellukseen. Niitä ei näytetä uudelleen.",
     "mfaBackupCodesRemaining": "Palautuskoodeja jäljellä: {count}",
     "mfaDisableDesc": "Poista kaksivaiheinen tunnistautuminen käytöstä antamalla salasanasi ja voimassa oleva koodi (tai palautuskoodi).",
-    "mfaRecoveryHint": "Kadonneen laitteen palautus: käynnistä palvelin asetuksella CALO_DISABLE_MFA=true ja kirjaudu sisään suoraan isäntäkoneelta.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA on asetettu: tältä isäntäkoneelta kirjautuminen ohittaa toisen vaiheen. Poista se, kun pääsy on palautunut.",
+    "mfaRecoveryHint": "Kadonneen laitteen palautus: käynnistä palvelin asetuksella OMNIROUTE_DISABLE_MFA=true ja kirjaudu sisään suoraan isäntäkoneelta.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA on asetettu: tältä isäntäkoneelta kirjautuminen ohittaa toisen vaiheen. Poista se, kun pääsy on palautunut.",
     "piiMasking": {
       "title": "Henkilötietojen peittäminen",
       "description": "Valitse, minkä tyyppiset henkilötiedot peitetään, ja lisää omia malleja. Peittäminen on pois päältä, kunnes otat käyttöön alla näkyvät ominaisuusliput.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Proaktiivisesti lyhennä pitkiä työkalutuloksia",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Kun yhteydelle ei ole määritetty välityspalvelinta, valitse automaattisesti ensimmäinen toimiva rekisterivälityspalvelin. Oletuksena pois päältä, koska muuten yhdestä rekisterivälityspalvelimesta tulee yleinen varavaihtoehto kaikelle liikenteelle (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Salli OAuth- ja tarjoajan varmennustyönkulkujen ohittaa kiinnitetty välityspalvelin, kun välityspalvelimen tavoitettavuustarkistukset epäonnistuvat. Oletuksena pois päältä, koska tämä voi muuttaa tilin lähtevää IP-osoitetta."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Poista TLS-varmenteen varmistus käytöstä MITM-välityspalvelimelle."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Salli tarjoajien URL-osoitteet, jotka osoittavat yksityisiin tai sisäisiin verkkoihin."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Salli tarjoajat localhostissa, lähiverkossa (LAN) ja yksityisissä IP-alueissa. Tämä vaaditaan paikallisille OpenAI-yhteensopiville malleille ja on oletuksena käytössä. Pilvipalvelun metatietojen päätepisteet, kuten 169.254.169.254, pysyvät estettyinä."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Poista sisäiset kommentointivaiheen tulostetiedot Responses API -läpivientivirroista ennen niiden välittämistä asiakkaille. Poista tämä valinta käytöstä vastaanottaaksesi raakaa ylävirran kommentointia."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Valvo laajuusrajoituksia MCP-työkalujen käytössä."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Tiivistä MCP-työkalujen kuvaukset tokenien käytön vähentämiseksi."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Ota käyttöön taustatehtävien käsittely ajon aikana."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Poista käytöstä kaikki taustapalvelut, mukaan lukien kiintiöiden päivitys ja synkronointi."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Luota projektitason RTK-suodattimiin ilman varmennusta."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Käynnistä reaaliaikaisen hallintapaneelin WebSocket-palvelin tuonnin yhteydessä loopback-portissa 20132. Aseta valinnaksi 0 tai false poistaaksesi sen käytöstä. Lähiverkolle altistaminen vaatii myös asetukset LIVE_WS_HOST=0.0.0.0 ja LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Salli Codexin käyttää Responses-rajapintaa WebSocketin kautta. Kun tämä on poistettu käytöstä, Codex siirtyy käyttämään HTTP Responses -vaihtoehtoa."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Ohjaa budjetin ylittäneet pyynnöt hätätilanteen ilmaiseen varatarjoajaan ja -malliin."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Synkronoi hinnoittelutiedot automaattisesti. Ympäristömuuttujan PRICING_SYNC_ENABLED on myös oltava true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Tarjoajamallien synkronoinnin jälkeen luo ~/.codex/*.config.toml -profiilit uudelleen reaaliaikaisesta luettelosta. Tämä ei koskaan muuta aktiivista tai oletusarvoista Codex-konfiguraatiota ja on oletuksena pois päältä."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Tarjoajamallien synkronoinnin jälkeen luo ~/.claude/profiles/'<name>'/settings.json -profiilit uudelleen reaaliaikaisesta luettelosta. Tämä ei koskaan muuta aktiivista tai oletusarvoista Claude-konfiguraatiota ja on oletuksena pois päältä."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Poista käytöstä paikallisen instanssin terveystarkistuksen päätepiste."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Poista käytöstä tokenin varmennuksen terveystarkistus."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Kirjaa tilitunnukset",
         "description": "Sisällytä tilin etuliite AUTH-lokiriveihin (esim. \"Using '<provider>' account: abc12345...\"). Oletuksena pois käytöstä, jotta tilitunnisteet peitetään jaetuista/monivuokraajaympäristön prosessilokeista. Riippumaton virheenkorjaustilasta; virheenkorjaustilan vaihtaminen ei paljasta tätä."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Poista salasanakirjautuminen käytöstä OIDC:n kanssa",
         "description": "Kun OIDC on käytössä, poista salasanakirjautuminen käytöstä, jotta käyttäjät voivat tunnistautua vain OIDC-kertakirjautumisen (Single Sign-On) kautta. Kun tämä asetus on poissa käytöstä (oletus), sekä salasanakirjautuminen että OIDC ovat käytettävissä."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen -egress-IP-lukitus",
-        "description": "Lisää OpenCode Zen (opencode-zen) oletusarvoiseen egress-IP-lukitusperheeseen, jotta 429-virhe yhdessä Zen-yhteydessä jäähdyttää myös kaikki saman egress-IP:n jakavat Zen-sisaryhteydet. Oletuksena pois käytöstä: Zen on avainnettu ja kukin yhteys jäähtyy erikseen, täsmälleen kuten ennenkin. Eksplisiittinen CALO_EGRESS_IP_LOCK_PROVIDERS -arvo ohittaa aina tämän lipun."
+        "description": "Lisää OpenCode Zen (opencode-zen) oletusarvoiseen egress-IP-lukitusperheeseen, jotta 429-virhe yhdessä Zen-yhteydessä jäähdyttää myös kaikki saman egress-IP:n jakavat Zen-sisaryhteydet. Oletuksena pois käytöstä: Zen on avainnettu ja kukin yhteys jäähtyy erikseen, täsmälleen kuten ennenkin. Eksplisiittinen OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS -arvo ohittaa aina tämän lipun."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode-kokotekstivirhesäännöt",
@@ -15702,7 +15702,7 @@
         "label": "Päättelyn toisto",
         "description": "Tallenna välimuistiin ja toista mallin päättely monivuoroisissa keskusteluissa. Poista käytöstä lopettaaksesi päättelyn tallentamisen ja uudelleensyöttämisen."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex App-Server -siirtotapa",
         "description": "Salli Codexin käyttää paikallista app-server WebSocket JSON-RPC -siirtotapaa (codexTransport=app-server). Kun asetus on pois päältä, app-server-siirron valinneet yhteydet palaavat käyttämään Codexin muita siirtotapoja."
       },
@@ -15714,13 +15714,13 @@
         "label": "Ei-miettimistä malli-aliasit",
         "description": "Päätelasko no-think/'<provider>'/'<model>'-verkon aliasseille. Käytössä (oletus): /v1/models mainostaa ei-miettimistä varianttia jokaiselle kyvykkäälle Claude-mallille, ja no-think/-tunniste pyynnössä ratkaisee takaisin todelliseen malliin, jossa päättely on painettu. Poissa: ei varianteja mainosteta ja no-think/-tunniste kohtelletaan kuin mikä tahansa tuntematon mallitunniste. Mallikohtainen ModelSpec.noThinkingAlias opt-in/opt-out pätee silti, kun tämä on käytössä."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Poista ajattelutasomuunnelmat käytöstä",
         "description": "Poista ajattelutasomuunnelmien (esim. -low, -medium, -high) luominen käytöstä /v1/models-luettelossa."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Mukautuvat virtuaaliset pääsykaistat",
-        "description": "Ota käyttöön vuokralaiskohtaiset mukautuvat virtuaaliset pääsykaistat tarjoajien välitykselle (#9654): yhden vuokralaisen liikennepiikki ei enää aiheuta 503-virheitä toiselle. CALO_CHAT_VIRTUAL_LANES-ympäristömuuttuja ohittaa tämän hallintapaneelin asetuksen; muutokset tulevat voimaan palvelimen uudelleenkäynnistyksen yhteydessä."
+        "description": "Ota käyttöön vuokralaiskohtaiset mukautuvat virtuaaliset pääsykaistat tarjoajien välitykselle (#9654): yhden vuokralaisen liikennepiikki ei enää aiheuta 503-virheitä toiselle. OMNIROUTE_CHAT_VIRTUAL_LANES-ympäristömuuttuja ohittaa tämän hallintapaneelin asetuksen; muutokset tulevat voimaan palvelimen uudelleenkäynnistyksen yhteydessä."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Toiminnalliset verkon peilit",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Eräajojen ja tiedostojen automaattisiivous",
-        "description": "Anna automaattisen siivousajon poistaa CALO_BATCH_RETENTION_DAYS-arvoa vanhemmat päättyneet (completed/failed/cancelled/expired) Batch API -työt riveittäisine tarkistuspisteineen ja tyhjentää ladattujen tiedostojen BLOB-sisältö niiden oman expires_at-ajan umpeuduttua. Oletuksena pois käytöstä: jokainen nykyinen asennus säilyttää nämä tiedot täsmälleen kuten ennenkin, kunnes ylläpitäjä ottaa toiminnon käyttöön. Ylläpitäjän käynnistämään reittiin DELETE /api/v1/batches/delete-completed tämä ei vaikuta kummassakaan tapauksessa – se on erillinen, ehdoton julkinen API-sopimus."
+        "description": "Anna automaattisen siivousajon poistaa OMNIROUTE_BATCH_RETENTION_DAYS-arvoa vanhemmat päättyneet (completed/failed/cancelled/expired) Batch API -työt riveittäisine tarkistuspisteineen ja tyhjentää ladattujen tiedostojen BLOB-sisältö niiden oman expires_at-ajan umpeuduttua. Oletuksena pois käytöstä: jokainen nykyinen asennus säilyttää nämä tiedot täsmälleen kuten ennenkin, kunnes ylläpitäjä ottaa toiminnon käyttöön. Ylläpitäjän käynnistämään reittiin DELETE /api/v1/batches/delete-completed tämä ei vaikuta kummassakaan tapauksessa – se on erillinen, ehdoton julkinen API-sopimus."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravity-tilin varaus",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth: tiivistetty ajattelu",
-        "description": "Salli luettavaa ajattelua (thinking.display \"summarized\") pyytävän Claude OAuth -pyynnön jättää pois redact-thinking-2026-02-12 Anthropic -beta, joka muutoin saa Anthropicin palauttamaan tyhjiä, pelkän allekirjoituksen sisältäviä ajattelulohkoja. Oletuksena pois käytöstä: kyseinen beta on osa Claude Code OAuth -verkkoliikenteen sormenjälkeä, joten OAuth-pyynnöt pitävät sen muuttumattomana. API-avaimella tehdyt Claude-pyynnöt noudattavat tiivistettyä ajattelua jo ilman tätä valintaa; CALO_REDACT_THINKING=false välittyy OAuth-pyyntöihin vain, kun tämä valinta on päällä."
+        "description": "Salli luettavaa ajattelua (thinking.display \"summarized\") pyytävän Claude OAuth -pyynnön jättää pois redact-thinking-2026-02-12 Anthropic -beta, joka muutoin saa Anthropicin palauttamaan tyhjiä, pelkän allekirjoituksen sisältäviä ajattelulohkoja. Oletuksena pois käytöstä: kyseinen beta on osa Claude Code OAuth -verkkoliikenteen sormenjälkeä, joten OAuth-pyynnöt pitävät sen muuttumattomana. API-avaimella tehdyt Claude-pyynnöt noudattavat tiivistettyä ajattelua jo ilman tätä valintaa; OMNIROUTE_REDACT_THINKING=false välittyy OAuth-pyyntöihin vain, kun tämä valinta on päällä."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro-työkalukutsun korjaus",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Palveluntarjoaja ei tue jäsenneltyä tulostusta",
     "contextWindowMismatch": "Pyyntö ylittää tarjoajan kontekstin ikkunan"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Poista käytöstä ajattelutason varianttien (esim. -low, -medium, -high) luonti /v1/models-luettelossa.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Poista käytöstä ajattelutason varianttien (esim. -low, -medium, -high) luonti /v1/models-luettelossa.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Tallenna yksinkertaistetut keskustelun käännökset (käyttäjän kehote, avustajan vastaus, joita kutsutaan työkaluiksi) koodausagenttiistunnoissa ja paljasta ne istunnon omistajalle GET /v1/me/sessions/{id}/messages -sovelluksen kautta. Oletuksena pois päältä: käännöksiä ei tallenneta, ellei tämä lippu ole käytössä. Ei koskaan kaapattu noLog API -näppäimille.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Kun yksivalintainen Chat Completions -stream, joka on jo toimittanut tekstiä, päättyy ylävirran finish_reason pituuteen, pidä kyseistä päätettä ja tee ONE ylimääräinen pyyntö samalle palveluntarjoajan yhteydelle esitäytettynä toimitetulla tekstillä, jotta vastaus voi jatkua. Ylimääräinen pyyntö on rajoitettu: enintään 2048 ylimääräistä lähtömerkkiä, 30 sekuntia ja 64 KiB pidettyjä kehyksiä. Asiakas saa edelleen yhden päätteen ja yhden [DONE], ja sen vastaanottama käyttö laskee yhteen molemmat suoritukset (ylimääräinen maksaa jälleen täyden kehotteen). Asiakkaan itse asettamaa rajaa (max_tokens, max_completion_tokens, max_output_tokens) ei koskaan pidennetä: kun se kulutettiin tai sen loppuosa on tuntematon, ei ole ylimääräistä pyyntöä. Käännöksiä työkalukutsuilla, kieltäytymisillä, useilla valinnoilla, äänellä tai linkitetyllä istunnolla ei koskaan jatketa. Jos laajennus epäonnistuu, pysähtyy tai ei toista toimitetun tekstin loppua, alkuperäisen pituinen liitin toimitetaan muuttumattomana. Oletusarvoisesti pois päältä: kun lippu ei ole käytössä, stream-kehykset pysyvät tavuittain ennallaan eikä lisäpyyntöjä tehdä.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Anna peräkkäisen yhdistelmän pitää suoratoiston Chat Completions -kohteen perustelut takaisin, kunnes sen ensimmäinen vastaustunnus saapuu, sen sijaan, että se sitoisi striimin perustelun alkaessa. Tämä vaikuttaa vain komboihin, joissa on `retainReasoningBeforeAnswer: true` omassa kokoonpanossaan. globaalit yhdistelmäoletukset eivät koskaan myönnä sitä. Pidon aikana enintään 64 KiB säilytetään ja kohteen jäljellä oleva ensimmäisen tuotosbudjetti on edelleen voimassa. Jos kohde leikataan tai aikakatkaistaan päättelyn aikana, yhdistelmä siirtyy seuraavaan kohteeseen. Säilytetty perusteluteksti välitetään tälle kohteelle, joka lainataan epäluotettavana datana johtavassa järjestelmäviestissä, vain kun kohteen tarjoaja on listattu yhdistelmän `reasoningCheckpointProviders` ssä; muuten seuraava kohde vastaanottaa alkuperäisen pyynnön. Allekirjoitettua, salattua tai piilotettua päättelyä ei koskaan lähetetä eteenpäin. Yksivalintapyynnöt ilman työkaluja, työkaluhistoriaa tai vain sidottua istuntoa. Oletusarvoisesti pois päältä: kun lippu ei ole käytössä tai ilman yhdistelmävalintaa, perustelut saapuvat asiakkaalle heti, kun se saapuu.",

@@ -1219,20 +1219,20 @@
     "pageSummary": "Страница {page} од {pageCount}"
   },
   "disabled": "Онемогућено",
-  "featureFlagCaloEmergencyFallbackDescription": "Усмери захтеве са потрошеним буџетом на резервног бесплатног провајдера/модел у случају хитности.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Усмери захтеве са потрошеним буџетом на резервног бесплатног провајдера/модел у случају хитности.",
   "featureFlagArenaEloSyncEnabledDescription": "Омогући периодичну синхронизацију ELO ранг-листе Arena AI ради рангирања интелигенције модела.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Генериши и убризгавај резимее разговора када комбинована рута промени модел. Онемогући ову опцију да би се промене модела третирале независно и спречили позадински захтеви за пренос контекста за све постојеће и будуће комбинације.",
   "featureFlagReasoningReplayEnabledDescription": "Cache and replay model reasoning across multi-turn conversations. Disable to stop storing and re-injecting reasoning.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Оглашавај claude/&lt;provider&gt;/&lt;model&gt; mirror идентификаторе на /v1/models тако да откривање модела у Claude Code gateway-у приказује и моделе који нису Claude. Упозорење: када је глобално омогућено, удвостручује број ставки у каталогу за све клијенте.",
   "featureFlagNoThinkingAliasEnabledDescription": "Главни прекидач за no-think/&lt;provider&gt;/&lt;model&gt; gateway алиасе. Укључено (подразумевано): /v1/models оглашава варијанту без размишљања за сваки подобан Claude модел способан за размишљање, а идентификатор no-think/ послат у захтеву се разрешава на стварни модел са потиснутим резоновањем. Искључено: варијанте се не оглашавају, а идентификатор no-think/ се третира као и сваки други непознат идентификатор модела. Опција по моделу ModelSpec.noThinkingAlias за укључивање/искључивање се и даље примењује док је ово укључено.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Омогући адаптивне виртуелне линије пријема по закупцу за слање захтева провајдерима (#9654): нагли скок захтева једног закупца више не изазива 503 грешку код другог. Env варијабла CALO_CHAT_VIRTUAL_LANES има приоритет над овим прекидачем у контролној табли; промене се примењују при поновном покретању сервера.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Омогући адаптивне виртуелне линије пријема по закупцу за слање захтева провајдерима (#9654): нагли скок захтева једног закупца више не изазива 503 грешку код другог. Env варијабла OMNIROUTE_CHAT_VIRTUAL_LANES има приоритет над овим прекидачем у контролној табли; промене се примењују при поновном покретању сервера.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Странице добављача на контролној табли: приказују ознаку „Бесплатно“ само за сигнале које добављач уважава — без претпоставки на основу приказаног назива, небуловских поља за бесплатан приступ и суфикса :free код регистрованих добављача без документованог бесплатног пакета. Када је искључено, задржава се претходно правило за приказ ознаке.",
   "featureFlagProxySkipRecentlyFailedDescription": "Прокси скупови и ротација по налогу у opencode престају да поново користе прокси који је управо отказао (одбијена TCP провера или одговор 429 примљен преко њега) током периода на нивоу процеса који се удвостручује при сваком понављању, до задате горње границе. Статус проксија се не уписује; када су сви кандидати издвојени, избор остаје непромењен. Подразумевано је укључено; `false` враћа обичан избор.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "За провајдере чија се квота расподељује по излазној (egress) адреси, рангира члана pool-а који дели уочену egress адресу недавно одбијеног члана одмах испод здравих чланова. Само редослед, никада искључење. Захтева PROXY_SKIP_RECENTLY_FAILED, који производи сигнал одбијања који чита. Подразумевано искључено: редослед избора је тачно обична ротација.",
   "featureFlagProxyPoolEgressObservationDescription": "У контролној табли, испод прокси скупа, прикажите колико је уочених излазних IP адреса опслуживало његове чланове током последња 24 ч, колико веза их је користило и највећи број веза забележен иза једне IP адресе. Само за читање, израчунава се из евиденције проксија и никада се не користи за усмеравање. Подразумевано је искључено: уређивач скупа остаје непромењен, а рута за посматрање враћа null.",
   "featureFlagProxyOperatorEgressDescription": "Прими оператор-пушене дате набљудене адресе по члану поула и спој их са читањем дневника за приказ и редослед поула. Исключено по подразумеваној вредности: пут пуштања одговара 404, а читање поула понаша се тачно као раније.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "У провери исправности проксија омогућите да провера коју је циљ одбио (401/403/429: прокси је проследио захтев, а одредиште је одбило ову излазну IP адресу) ресетује низ узастопних неуспеха проксија, као и успешно опслужена провера. Подразумевано је искључено: одбијање остаје неутрално и задржава низ. Одговор 5xx у оба случаја остаје неодређен, а одбијање никада не уклања, не онемогућава нити поново активира прокси.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Дозволи аутоматском чишћењу да избрише завршене (успешне/неуспешне/отказане/истекле) Batch API послове старије од вредности CALO_BATCH_RETENTION_DAYS, заједно са њиховим контролним тачкама по редовима, и да обрише BLOB садржај отпремљених датотека након њиховог сопственог expires_at. Подразумевано је искључено: свака постојећа инсталација наставља да чува ове податке потпуно исто као раније док оператер не омогући ову опцију. Рута DELETE /api/v1/batches/delete-completed коју покреће оператер ни у једном случају није погођена — она представља засебан, безуслован уговор јавног API-ја.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Дозволи аутоматском чишћењу да избрише завршене (успешне/неуспешне/отказане/истекле) Batch API послове старије од вредности OMNIROUTE_BATCH_RETENTION_DAYS, заједно са њиховим контролним тачкама по редовима, и да обрише BLOB садржај отпремљених датотека након њиховог сопственог expires_at. Подразумевано је искључено: свака постојећа инсталација наставља да чува ове податке потпуно исто као раније док оператер не омогући ову опцију. Рута DELETE /api/v1/batches/delete-completed коју покреће оператер ни у једном случају није погођена — она представља засебан, безуслован уговор јавног API-ја.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Преузимај актуелни каталог xAI модела за xai-oauth везе са https://api.x.ai/v1/models користећи OAuth токен носиоца, уместо замрзнутог статичког почетног скупа. Подразумевано је искључено: xai-oauth наставља да без измена користи статички почетни скуп. Ако дође до било какве грешке при разрешавању, откривање се враћа на почетни скуп.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Покрени проверу интегритета/стања базе података при покретању након што сервер почне да прихвата захтеве, уместо да се покретање блокира док се провера не заврши. Подразумевано је искључено: покретање чека на проверу потпуно исто као пре ове измене, тако да се оштећена база података и даље открива пре обраде првог захтева.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Побољшајте claude/ откривање и functional-gateway пресликавања на /v1/models. Подразумевано искључено: оба пролаза пресликавања понашају се потпуно исто као раније. Када је укључено: claude/ пресликавања откривања обухватају и наведене варијанте нивоа резоновања (-low/-medium/-high/-xhigh), прескачу уграђене auto/* идентификаторе које путања захтева не може да материјализује и прескачу псеудоним који је већ наведен; functional-gateway пресликавања прескачу комбинације и идентификаторе које је синтетизовао Calo (claude/, no-think/), преузимају власника из owned_by, никада не користе власника као сопствени мрежни пролаз, прескачу мрежне пролазе онемогућене у blockedProviders и моделе изван ауторитативног активног каталога мрежног пролаза.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Уписује ~/.codex/omniroute-models.json из сопственог каталога модела инсталираног Codex-а (око 60 KB по моделу). Поново примените након надоградње Codex-а.",
     "codexCatalogWarning": "Codex /model бирач није ажуриран: Calo није могао да прочита каталог модела инсталираног Codex-а.",
     "codexDesktopRegister": "Додај на Codex Десктоп",
-    "codexDesktopHint": "Поставите CALO_API_KEY у Codex Десктоп окружење. Додавањем провајдера чува се ваш тренутни провајдер и историја ћаскања.",
+    "codexDesktopHint": "Поставите OMNIROUTE_API_KEY у Codex Десктоп окружење. Додавањем провајдера чува се ваш тренутни провајдер и историја ћаскања.",
     "codexDesktopRegistered": "Поново покрените Codex Десктоп, затим изаберите Calo у Добављачи модела и изаберите модел. Пређите на оригиналног добављача ћаскања да бисте га наставили.",
     "codexContextWindow": "Контекстни прозор",
     "codexContextWindowDefault": "Модел подразумевани",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Временско ограничење (мс)",
     "decisionMinConfidenceLabel": "Минимално самопоуздање",
     "decisionComboModelHint": "Одлука се покреће у Calo процесу користећи један од модела вашег провајдера (provider/model). Имена група за рутирање се не прихватају.",
-    "decisionCredentialHint": "Кључ се узима из сачуване везе идентификоване овим ID, ако је та веза дозвољена кључем API, или из CALO_DECISION_API_KEY променљиве окружења. Група за рутирање не чува кључ.",
+    "decisionCredentialHint": "Кључ се узима из сачуване везе идентификоване овим ID, ако је та веза дозвољена кључем API, или из OMNIROUTE_DECISION_API_KEY променљиве окружења. Група за рутирање не чува кључ.",
     "decisionDescriptionsLabel": "Описи модела",
     "decisionDescriptionsHint": "Реците машини за одлучивање шта сваки модел ради добро. Оставите празан ред да бисте користили генерисани пример текста приказаног у пољу.",
     "decisionRemoveDescription": "Уклони",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Nema podudarne pretplate",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "Генерисана основна конфигурација није могла да замени усвојену датотеку; уместо тога, сачувана је копија поред ње.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Неке ставке су прескочене приликом генерисања. Погледајте серверски лог."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Сваки код вас једном пријављује ако изгубите приступ апликацији за потврду идентитета. Неће бити поново приказани.",
     "mfaBackupCodesRemaining": "Преостали кодови за опоравак: {count}",
     "mfaDisableDesc": "Унесите лозинку и тренутни код (или код за опоравак) да бисте искључили двофакторску потврду идентитета.",
-    "mfaRecoveryHint": "Опоравак изгубљеног уређаја: покрените сервер са CALO_DISABLE_MFA=true и пријавите се са самог хоста.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA је постављен: пријаве са овог хоста прескачу други фактор. Уклоните га када поново добијете приступ.",
+    "mfaRecoveryHint": "Опоравак изгубљеног уређаја: покрените сервер са OMNIROUTE_DISABLE_MFA=true и пријавите се са самог хоста.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA је постављен: пријаве са овог хоста прескачу други фактор. Уклоните га када поново добијете приступ.",
     "piiMasking": {
       "title": "Маскирање личних података",
       "description": "Изаберите које врсте личних података се маскирају и додајте сопствене обрасце. Маскирање остаје искључено док не укључите заставице функција приказане испод.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Проактивно скраћивање дугих резултата алата",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Када веза нема додељен proxy, аутоматски изабери први исправан proxy из регистра. По подразумеваним подешавањима је искључено, јер би иначе један proxy из регистра постао глобална резервна опција за сав саобраћај (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Дозволи токовима OAuth-а и валидације достављача да заобиђу фиксирани proxy када провере доступности proxy-а не успеју. По подразумеваним подешавањима је искључено, јер ово може променити излазну IP адресу налога."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Онемогући проверу TLS сертификата за MITM proxy."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Дозволи URL-ове достављача који упућују на приватне или интерне мреже."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Дозволи достављаче на localhost, LAN и приватним IP опсезима. Ово је потребно за локалне моделе компатибилне са OpenAI и подразумевано је омогућено. Крајње тачке метаподатака у облаку, као што је 169.254.169.254, остају блокиране."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Уклони интерне излазне ставке из фазе коментара из пролазних токова Responses API пре него што их проследиш клијентима. Онемогући ову опцију да би примао необрађене коментаре из узводног извора."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Примени ограничења обима за приступ MCP алатима."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Компресуј описе MCP алата да смањиш употребу токена."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Омогући обраду позадинских задатака у току рада."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Онемогући све позадинске сервисе, укључујући обнову квоте и синхронизацију."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Веруј RTK филтерима на нивоу пројекта без валидације."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Покрени WebSocket сервер контролне табле у реалном времену при увозу на loopback порту 20132. Постави опцију на 0 или false да је онемогућиш. Излагање LAN мрежи такође захтева LIVE_WS_HOST=0.0.0.0 и LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Дозволи Codex-у да користи Responses преко WebSocket-а. Када је онемогућено, Codex се враћа на HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Усмери захтеве са исцрпљеним буџетом на бесплатног резервног провајдера и модел за хитне случајеве."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Аутоматски синхронизуј податке о ценама. Променљива окружења PRICING_SYNC_ENABLED такође мора бити true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Након синхронизације провајдера и модела, поново генериши профиле ~/.codex/*.config.toml из активног каталога. Ово никада не мења активну или подразумевану Codex конфигурацију и подразумевано је искључено."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Након синхронизације провајдера и модела, поново генериши профиле ~/.claude/profiles/'<name>'/settings.json из активног каталога. Ово никада не мења активну или подразумевану Claude конфигурацију и подразумевано је искључено."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Онемогући крајњу тачку за проверу исправности локалне инстанце."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Онемогући проверу исправности валидације токена."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "ID-је рачуна за бележење",
         "description": "Укључи префикс рачуна у редове AUTH бележника (нпр. \"Користи се рачун '<provider>': abc12345...\"). Подразумевано искључено да се идентификатори рачуна прионе из заједничких/мултитенантских процесних бележника. Неовисно о Откључаном режиму; укључивање Откључаног режима ово не открива."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Онемогући пријаву лозинком уз OIDC",
         "description": "Када је OIDC омогућен, онемогући пријаву лозинком да би се корисници аутентицирали искључиво путем OIDC јединствене пријаве. Када је искључено (подразумевано), доступни су и улаз лозинком и OIDC."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen: закључавање по egress IP адреси",
-        "description": "Додај OpenCode Zen (opencode-zen) у подразумевану групу закључавања по egress IP адреси, тако да 429 на једној Zen вези стави у период хлађења и сваку другу Zen везу која дели исту egress IP адресу. Подразумевано искључено: Zen користи кључеве и свака веза засебно прелази у период хлађења, тачно као раније. Изричита вредност CALO_EGRESS_IP_LOCK_PROVIDERS увек има предност над овом заставицом."
+        "description": "Додај OpenCode Zen (opencode-zen) у подразумевану групу закључавања по egress IP адреси, тако да 429 на једној Zen вези стави у период хлађења и сваку другу Zen везу која дели исту egress IP адресу. Подразумевано искључено: Zen користи кључеве и свака веза засебно прелази у период хлађења, тачно као раније. Изричита вредност OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS увек има предност над овом заставицом."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode: правила грешака по целом тексту",
@@ -15702,7 +15702,7 @@
         "label": "Поновно представљање разумевања",
         "description": "Кеширање и поновно представљање разумевања модела кроз разговоре са више окрета. Искључи заустављање чувања и поновног убацивања разумевања."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex Transport послуживача апликација",
         "description": "Омогућава Codex-у да користи локални app-сервер транспорт путем WebSocket JSON-RPC протокола (codexTransport=app-сервер). Када је искључено, везе које су изабрале app-сервер препада се на друге Codex транспортне механизме."
       },
@@ -15714,13 +15714,13 @@
         "label": "Псеудоними модела без размишљања",
         "description": "Главни прекидач за gateway псеудониме no-think/'<provider>'/'<model>'. Укључено (подразумевано): /v1/models оглашава варијанту без размишљања за сваки погодан Claude модел са способношћу размишљања, а no-think/ ID послат у захтеву се решава назад на стварни модел са потиснутим закључивањем. Искључено: варијанте се не оглашавају, а no-think/ ID се третира као било који други непознат моделни ID. Per-модел изборна опција ModelSpec.noThinkingAlias и даље важи док је ово укључено."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Онемогући варијанте нивоа размишљања",
         "description": "Онемогућава генерисање варијанти нивоа размишљања (нпр. -low, -medium, -high) у /v1/models каталогу."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Адаптивни виртуелни улазни ходници",
-        "description": "Укључује адаптивне виртуелне улазне ходнике по изнајмиоцу за дистрибуцију провајдера (#9654): напад једног изнајмиоца више не узрокује 503 код за другог. CALO_CHAT_VIRTUAL_LANES променљива окружења има предност над овим превиђањем на надзорној плочи; измене ступају на снагу при поновном покретању сервера."
+        "description": "Укључује адаптивне виртуелне улазне ходнике по изнајмиоцу за дистрибуцију провајдера (#9654): напад једног изнајмиоца више не узрокује 503 код за другог. OMNIROUTE_CHAT_VIRTUAL_LANES променљива окружења има предност над овим превиђањем на надзорној плочи; измене ступају на снагу при поновном покретању сервера."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Функционални огледачи управљачког средишта",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Аутоматско чишћење batch и фајлова",
-        "description": "Дозволите аутоматском процесу чишћења да обрише терминалне (завршене/неуспеле/отказане/истекле) Batch API послове старије од CALO_BATCH_RETENTION_DAYS, заједно са њиховим цхецкпоинтовима по редовима, и да испразни BLOB садржај отпремљених фајлова који су прошли своју expires_at. Искључено по подразумеваном: свака постојећа инсталација задржава ове податке тачно као и раније док оператор не одлучи другачије. Руту за брисање коју покреће оператор, DELETE /api/v1/batches/delete-completed, то не утиче ни на који начин – она је одвојени, безусловни јавни API уговор."
+        "description": "Дозволите аутоматском процесу чишћења да обрише терминалне (завршене/неуспеле/отказане/истекле) Batch API послове старије од OMNIROUTE_BATCH_RETENTION_DAYS, заједно са њиховим цхецкпоинтовима по редовима, и да испразни BLOB садржај отпремљених фајлова који су прошли своју expires_at. Искључено по подразумеваном: свака постојећа инсталација задржава ове податке тачно као и раније док оператор не одлучи другачије. Руту за брисање коју покреће оператор, DELETE /api/v1/batches/delete-completed, то не утиче ни на који начин – она је одвојени, безусловни јавни API уговор."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravity изнајмљивање налога",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth сажети размишљање",
-        "description": "Дозволите Claude OAuth захтеву који тражи читљиво размишљање (thinking.display \"summarized\") да одбаци Anthropic бета за цртање размишљања redact-thinking-2026-02-12, која иначе чини да Anthropic врати празне блокове размишљања само са потписом. Искључено по подразумеваном: та бета је део Claude Code OAuth бежништва, тако да OAuth захтеви остају непромењени. API-кључ Claude захтеви већ поштују сажето размишљање без овог флага; CALO_REDACT_THINKING=false такође допире до OAuth-а само када је овај flag укључен."
+        "description": "Дозволите Claude OAuth захтеву који тражи читљиво размишљање (thinking.display \"summarized\") да одбаци Anthropic бета за цртање размишљања redact-thinking-2026-02-12, која иначе чини да Anthropic врати празне блокове размишљања само са потписом. Искључено по подразумеваном: та бета је део Claude Code OAuth бежништва, тако да OAuth захтеви остају непромењени. API-кључ Claude захтеви већ поштују сажето размишљање без овог флага; OMNIROUTE_REDACT_THINKING=false такође допире до OAuth-а само када је овај flag укључен."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Поправка позива алата Kiro",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Провајдер не подржава структурирани излаз",
     "contextWindowMismatch": "Захтев прекорачује контекстни прозор провајдера"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Онемогући генерисање варијанти нивоа размишљања (нпр. -low, -medium, -high) у каталогу /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Онемогући генерисање варијанти нивоа размишљања (нпр. -low, -medium, -high) у каталогу /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Снимите поједностављене окрете разговора (кориснички упит, одговор помоћника, звани алати) за сесије агента за кодирање и изложите их власнику сесије преко GET /в1/ме/сессионс/{id}/мессагес. Подразумевано искључено: окрети се не снимају осим ако је ова заставица омогућена. Никада снимљено за noLog API кључеве.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Када се ток Завршава ћаскања са једним избором који је већ испоручен заврши са упстреам финисх_реасон дужине, држите тај терминал и упутите ONE додатни захтев за везу истог провајдера, унапред попуњен испорученим текстом, тако да се одговор може наставити. Додатни захтев је ограничен: највише 2048 додатних излазних токена, 30 секунди и 64 KiB задржаних оквира. Клијент и даље прима један терминал и један [DONE], а употреба коју добије збраја оба извршења (додатни поново кошта пуну промпт). Ограничење које је сам клијент поставио (мак_токенс, мак_цомплетион_токенс, мак_оутпут_токенс) се никада не продужава: када је потрошено, или је његов остатак непознат, нема додатног захтева. Окрети са позивима алата, одбијањима, неколико избора, звуком или повезаном сесијом се никада не настављају. Ако проширење не успе, застоји или не ехо на крају испорученог текста, терминал оригиналне дужине се испоручује непромењен. Подразумевано искључено: када је заставица искључена, оквири тока су бајт за бајт непромењени и не поставља се додатни захтев.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Нека секвенцијална комбинација задржи резоновање циља довршавања ћаскања у стримовању све док не стигне први токен одговора, уместо да урезује стрим у тренутку када размишљање почне. То утиче само на комбинације које се укључе са `retainReasoningBeforeAnswer: true` у сопственој конфигурацији; глобална комбинована подешавања то никада не одобравају. Док се држи, задржава се највише 64 KiB и још увек се примењује циљни преостали буџет за први излаз. Ако је мета прекинута или истекне током расуђивања, комбинација се помера на следећу мету. Задржани текст образложења се прослеђује том циљу, цитиран као непоуздани подаци у водећој системској поруци, само када је провајдер циља наведен у `reasoningCheckpointProviders` комбинације; у супротном следећи циљ прима оригинални захтев. Потписано, шифровано или скривено образложење се никада не прослеђује. Захтеви са једним избором без алата, историје алата или само везане сесије. Подразумевано искључено: са искљученом заставицом или без комбиноване опције, образложење стиже до клијента у тренутку када стигне.",

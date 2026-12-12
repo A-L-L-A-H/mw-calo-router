@@ -1219,20 +1219,20 @@
     "pageSummary": "{pageCount} හි පිටුව {page}"
   },
   "disabled": "අක්රියයි",
-  "featureFlagCaloEmergencyFallbackDescription": "අයවැය අවසන් වූ ඉල්ලීම් හදිසි නොමිලේ විකල්ප සපයන්නා/මාදිලිය වෙත යොමු කරන්න.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "අයවැය අවසන් වූ ඉල්ලීම් හදිසි නොමිලේ විකල්ප සපයන්නා/මාදිලිය වෙත යොමු කරන්න.",
   "featureFlagArenaEloSyncEnabledDescription": "මාදිලි බුද්ධි ශ්රේණිගත කිරීම් සඳහා Arena AI ප්රමුඛතා පුවරුවේ ELO දත්ත කාලානුරූපව සමමුහුර්ත කිරීම සබල කරන්න.",
   "featureFlagUniversalContextHandoffEnabledDescription": "සංයෝජන මාර්ගගත කිරීමේදී මාදිලි මාරු වන විට සංවාද සාරාංශ ජනනය කර ඇතුළත් කරන්න. මාදිලි මාරු කිරීම් ස්වාධීනව සැලකීමට සහ පවතින හා අනාගත සියලු සංයෝජන සඳහා පසුබිම් භාරදීමේ ඉල්ලීම් වැළැක්වීමට මෙය අක්රිය කරන්න.",
   "featureFlagReasoningReplayEnabledDescription": "Cache and replay model reasoning across multi-turn conversations. Disable to stop storing and re-injecting reasoning.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Claude Code ද්වාරයේ මාදිලි සොයාගැනීම් ලැයිස්තුවේ Claude නොවන මාදිලි පෙන්වීම සඳහා /v1/models හි claude/&lt;provider&gt;/&lt;model&gt; කැඩපත් හැඳුනුම් ප්රචාරය කරන්න. අවවාදයයි: ගෝලීයව සබල කළ විට සියලු සේවාලාභීන් සඳහා නාමාවලි ඇතුළත් කිරීම් දෙගුණ වේ.",
   "featureFlagNoThinkingAliasEnabledDescription": "no-think/&lt;provider&gt;/&lt;model&gt; ද්වාර අන්වර්ථ සඳහා ප්රධාන ස්විචය. සක්රියයි (පෙරනිමිය): /v1/models මඟින් සුදුසුකම් ඇති, සිතා බැලීමේ හැකියාව සහිත සෑම Claude මාදිලියකටම සිතා බැලීමෙන් තොර ප්රභේදයක් ප්රචාරය කරන අතර, ඉල්ලීමක් සමඟ යවන no-think/ හැඳුනුමක් තර්කනය යටපත් කර සැබෑ මාදිලිය වෙත නැවත විසඳයි. අක්රියයි: කිසිදු ප්රභේදයක් ප්රචාරය නොකරන අතර no-think/ හැඳුනුමක් වෙනත් ඕනෑම නොදන්නා මාදිලි හැඳුනුමක් මෙන් සලකයි. මෙය සක්රියව තිබියදීත් එක් එක් මාදිලියට අදාළ ModelSpec.noThinkingAlias තෝරා සක්රිය කිරීම/අක්රිය කිරීම තවදුරටත් අදාළ වේ.",
-  "featureFlagChatVirtualLanesEnabledDescription": "සපයන්නා වෙත යැවීම සඳහා එක් එක් ටෙනන්ට්ට අනුව අනුවර්තනය වන අතථ්ය ප්රවේශ මංතීරු සබල කරන්න (#9654): එක් ටෙනන්ට් කෙනෙකුගේ හදිසි ඉල්ලීම් වැඩිවීමක් තවදුරටත් වෙනත් අයෙකුට 503 දෝෂයක් ඇති නොකරයි. CALO_CHAT_VIRTUAL_LANES පරිසර විචල්යය මෙම උපකරණ පුවරු අතික්රමණයට වඩා ප්රමුඛ වේ; වෙනස්කම් සේවාදායකය නැවත ආරම්භ කළ විට ක්රියාත්මක වේ.",
+  "featureFlagChatVirtualLanesEnabledDescription": "සපයන්නා වෙත යැවීම සඳහා එක් එක් ටෙනන්ට්ට අනුව අනුවර්තනය වන අතථ්ය ප්රවේශ මංතීරු සබල කරන්න (#9654): එක් ටෙනන්ට් කෙනෙකුගේ හදිසි ඉල්ලීම් වැඩිවීමක් තවදුරටත් වෙනත් අයෙකුට 503 දෝෂයක් ඇති නොකරයි. OMNIROUTE_CHAT_VIRTUAL_LANES පරිසර විචල්යය මෙම උපකරණ පුවරු අතික්රමණයට වඩා ප්රමුඛ වේ; වෙනස්කම් සේවාදායකය නැවත ආරම්භ කළ විට ක්රියාත්මක වේ.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "උපකරණ පුවරුවේ සැපයුම්කරු පිටු: සැපයුම්කරු පිළිගන්නා සංඥා මත පමණක් නොමිලේ ලාංඡනය පෙන්වන්න — ලේඛනගත නොමිලේ මට්ටමක් නොමැති ලියාපදිංචි සැපයුම්කරුවන් සඳහා සංදර්ශක නාම අනුමානය, බූලීය නොවන නොමිලේ ක්ෂේත්ර සහ :free ප්රත්ය අත්හරියි. අක්රිය කළ විට ඓතිහාසික ලාංඡන රීතිය භාවිත කරයි.",
   "featureFlagProxySkipRecentlyFailedDescription": "ප්රොක්සි සංචිත සහ opencode හි ගිණුමකට වෙන් වූ මාරු කිරීම, අසාර්ථක වූ ප්රොක්සියක් (ප්රතික්ෂේප වූ TCP පරීක්ෂාවක් හෝ එය හරහා ලැබුණු 429 ප්රතිචාරයක්) එක් එක් නැවත සිදුවීමේදී දෙගුණ වන, උපරිම සීමාවකට යටත් ක්රියාවලි-විශේෂිත කාලයක් සඳහා නැවත භාවිත කිරීම නවත්වයි. කිසිදු ප්රොක්සි තත්ත්වයක් ලියනු නොලැබේ; සෑම අපේක්ෂකයෙකුම පසෙකට කළ විට තේරීම වෙනස් නොවේ. පෙරනිමියෙන් සක්‍රියයි; `false` සරල තේරීම ප්‍රතිසාධනය කරයි.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "egress ලිපිනය අනුව කෝටාව බෙදන සපයන්නන් සඳහා, මෑතකදී ප්‍රතික්ෂේප කළ සාමාජිකයෙකුගේ නිරීක්ෂිත egress ලිපිනය බෙදාගන්නා pool සාමාජිකයා සෞඛ්‍ය සම්පන්න සාමාජිකයින්ට වහාම පහළින් තබයි. අනුපිළිවෙල පමණි, කිසි විටෙක බැහැර නොකෙරේ. එය කියවන ප්‍රතික්ෂේප සංඥාව නිපදවන PROXY_SKIP_RECENTLY_FAILED අවශ්‍යයි. පෙරනිමියෙන් අක්‍රියයි: තේරීමේ අනුපිළිවෙල හරියටම සාමාන්‍ය භ්‍රමණයයි.",
   "featureFlagProxyPoolEgressObservationDescription": "උපකරණ පුවරුවේ ප්රොක්සි සංචිතයක් යටතේ, පසුගිය පැය 24 තුළ එහි සාමාජිකයන්ට සේවය සැපයූ නිරීක්ෂිත පිටතට යන IP ලිපින ගණන, ඒවා භාවිත කළ සම්බන්ධතා ගණන සහ එක් IP ලිපිනයක් පිටුපසින් නිරීක්ෂණය වූ උපරිම ගණන පෙන්වන්න. මෙය කියවීමට පමණක් වන අතර ප්රොක්සි ලොගයෙන් ගණනය කෙරෙන අතර මාර්ගගත කිරීම සඳහා කිසි විටෙක භාවිත නොකෙරේ. පෙරනිමියෙන් අක්රියයි: සංචිත සංස්කාරකය වෙනස් නොවන අතර නිරීක්ෂණ මාර්ගය null ලෙස පිළිතුරු දෙයි.",
   "featureFlagProxyOperatorEgressDescription": "පූල් මෙම්බර් වලට අත්දකින ලද දින දින පරික්ෂණ අභියෝග අංක අත්දකින ලද අතර එය දුර්වල ප්‍රදර්ශනය සඳහා ජර්නල් කියවීමෙන් සහ පූල් අභියෝගයෙන් එක් කර ඇත. මෙය දුර්වල ප්‍රමාණයෙන් නොවේ: පුෂ් මාර්ගය විසින් 404 ප්‍රතිඵලය ලබා දෙයි සහ පූල් කියවීම් පෙර පරිදි ක්‍රියාත්මක වේ.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "ප්රොක්සි සෞඛ්ය පරීක්ෂණ වටයේදී, ඉලක්කය ප්රතික්ෂේප කළ පරීක්ෂාවකට (401/403/429: ප්රොක්සිය ඉල්ලීම යොමු කළ නමුත් ගමනාන්තය මෙම පිටතට යන IP ලිපිනය ප්රතික්ෂේප කළේය) සාර්ථකව සේවය කළ පරීක්ෂාවක් මෙන් ප්රොක්සියේ අඛණ්ඩ අසාර්ථකවීම් පෙළ යළි සැකසීමට ඉඩ දෙන්න. පෙරනිමියෙන් අක්රියයි: ප්රතික්ෂේප කිරීමක් මධ්යස්ථව පවතින අතර අඛණ්ඩ අසාර්ථකවීම් පෙළ එලෙසම තබයි. 5xx ප්රතිචාරයක් අවස්ථා දෙකේදීම අවිනිශ්චිතව පවතින අතර, ප්රතික්ෂේප කිරීමක් කිසි විටෙක ප්රොක්සියක් ඉවත් කිරීම, අක්රිය කිරීම හෝ නැවත සක්රිය කිරීම සිදු නොකරයි.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "ස්වයංක්රීය පිරිසිදු කිරීමේ ක්රියාවලියට CALO_BATCH_RETENTION_DAYS ට වඩා පැරණි අවසන් තත්ත්වයේ (සම්පූර්ණ කළ/අසාර්ථක වූ/අවලංගු කළ/කල් ඉකුත් වූ) Batch API කාර්ය, ඒවායේ එක් එක් පේළියේ checkpoints සමඟ මකා දැමීමටත්, තමන්ගේ expires_at පසු කළ උඩුගත කළ ගොනුවල BLOB අන්තර්ගතය හිස් කිරීමටත් ඉඩ දෙන්න. පෙරනිමියෙන් අක්රියයි: ක්රියාකරු තේරීමෙන් සක්රිය කරන තෙක් පවතින සෑම ස්ථාපනයක්ම මෙම දත්ත පෙර පරිදිම තබා ගනී. ක්රියාකරු විසින් ක්රියාත්මක කරන DELETE /api/v1/batches/delete-completed මාර්ගයට මෙය කෙසේ සැකසුවත් බලපෑමක් නැත — එය වෙනම, කොන්දේසි රහිත පොදු API ගිවිසුමකි.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "ස්වයංක්රීය පිරිසිදු කිරීමේ ක්රියාවලියට OMNIROUTE_BATCH_RETENTION_DAYS ට වඩා පැරණි අවසන් තත්ත්වයේ (සම්පූර්ණ කළ/අසාර්ථක වූ/අවලංගු කළ/කල් ඉකුත් වූ) Batch API කාර්ය, ඒවායේ එක් එක් පේළියේ checkpoints සමඟ මකා දැමීමටත්, තමන්ගේ expires_at පසු කළ උඩුගත කළ ගොනුවල BLOB අන්තර්ගතය හිස් කිරීමටත් ඉඩ දෙන්න. පෙරනිමියෙන් අක්රියයි: ක්රියාකරු තේරීමෙන් සක්රිය කරන තෙක් පවතින සෑම ස්ථාපනයක්ම මෙම දත්ත පෙර පරිදිම තබා ගනී. ක්රියාකරු විසින් ක්රියාත්මක කරන DELETE /api/v1/batches/delete-completed මාර්ගයට මෙය කෙසේ සැකසුවත් බලපෑමක් නැත — එය වෙනම, කොන්දේසි රහිත පොදු API ගිවිසුමකි.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "ස්ථිතික seed එක වෙනුවට OAuth bearer token එක භාවිතයෙන් https://api.x.ai/v1/models වෙතින් xai-oauth සම්බන්ධතා සඳහා සජීවී xAI මාදිලි නාමාවලිය ලබා ගන්න. පෙරනිමියෙන් අක්රියයි: xai-oauth නොවෙනස් ස්ථිතික seed එක දිගටම සපයයි. විසඳීමේ කිසියම් දෝෂයකදී, සොයාගැනීම seed එක වෙත ආපසු යයි.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "සේවාදායකය ඉල්ලීම් පිළිගැනීම ආරම්භ කරන තෙක් ආරම්භය අවහිර කර තැබීම වෙනුවට, ඉල්ලීම් පිළිගැනීම ආරම්භ කළ පසු ආරම්භක දත්ත සමුදා අඛණ්ඩතා/සෞඛ්ය පරීක්ෂාව ධාවනය කරන්න. පෙරනිමියෙන් අක්රියයි: මෙම වෙනසට පෙර මෙන්ම පරීක්ෂාව අවසන් වන තෙක් ආරම්භය අවහිර වන බැවින්, දූෂිත දත්ත සමුදායක් පළමු ඉල්ලීමට සේවය සැපයීමට පෙරම තවමත් හඳුනා ගැනේ.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "/v1/models හි claude/ සොයාගැනීම සහ functional-gateway ප්රතිබිම්බ වඩාත් නිවැරදි කරන්න. පෙරනිමියෙන් අක්රියයි: ප්රතිබිම්බ කිරීමේ වාර දෙකම පෙර පරිදිම ක්රියා කරයි. සක්රිය කළ විට: claude/ සොයාගැනීමේ ප්රතිබිම්බ, ලැයිස්තුගත reasoning-effort ප්රභේද (-low/-medium/-high/-xhigh) ද ආවරණය කරයි; ඉල්ලීම් මාර්ගයට නිර්මාණය කළ නොහැකි built-in auto/* ids සහ දැනටමත් ලැයිස්තුගත කර ඇති alias මඟ හරියි; functional-gateway ප්රතිබිම්බ combos සහ Calo මඟින් සංස්ලේෂණය කළ ids (claude/, no-think/) මඟ හරියි, හිමිකරු owned_by වෙතින් ලබා ගනියි, කිසිවිටෙක හිමිකරු තමන්ගේම gateway ලෙස භාවිත නොකරයි, blockedProviders තුළ අක්රිය කර ඇති gateways සහ gateway එකක අධිකාරිමය සජීවී catalog එකෙන් පිටත ඇති models මඟ හරියි.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "ස්ථාපිත Codex හි ම මාදිලි නාමාවලියෙන් ~/.codex/omniroute-models.json ලියයි (මාදිලියකට ආසන්න වශයෙන් 60 KB). Codex උත්ශ්‍රේණි කිරීමෙන් පසු නැවත යොදන්න.",
     "codexCatalogWarning": "Codex හි /model තේරීමේ ලැයිස්තුව යාවත්කාලීන නොවීය: ස්ථාපිත Codex මාදිලි නාමාවලිය කියවීමට Calo හට නොහැකි විය.",
     "codexDesktopRegister": "Codex ඩෙස්ක්ටොප් එකට එකතු කරන්න",
-    "codexDesktopHint": "Codex ඩෙස්ක්ටොප් පරිසරය තුළ CALO_API_KEY සකසන්න. සපයන්නා එකතු කිරීම ඔබේ වත්මන් සැපයුම්කරු සහ කතාබස් ඉතිහාසය තබා ගනී.",
+    "codexDesktopHint": "Codex ඩෙස්ක්ටොප් පරිසරය තුළ OMNIROUTE_API_KEY සකසන්න. සපයන්නා එකතු කිරීම ඔබේ වත්මන් සැපයුම්කරු සහ කතාබස් ඉතිහාසය තබා ගනී.",
     "codexDesktopRegistered": "Codex ඩෙස්ක්ටොප් එක නැවත අරඹන්න, ඉන්පසු ආදර්ශ සපයන්නන් තුළ Calo තෝරාගෙන ආකෘතියක් තෝරන්න. එය නැවත ආරම්භ කිරීමට කතාබස් මුල් සැපයුම්කරු වෙත මාරු වන්න.",
     "codexContextWindow": "සන්දර්භය කවුළුව",
     "codexContextWindowDefault": "මාදිලියේ පෙරනිමිය",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "කල් ඉකුත්වීම (මි.",
     "decisionMinConfidenceLabel": "අවම විශ්වාසය",
     "decisionComboModelHint": "තීරණය ක්‍රියාත්මක වන්නේ Calo ක්‍රියාවලියේදී ඔබගේ සැපයුම්කරු මාදිලි වලින් එකක් (provider/model) භාවිතා කරමිනි. මාර්ගගත කණ්ඩායම්වල නම් පිළිගනු නොලැබේ.",
-    "decisionCredentialHint": "යතුර මෙම ID විසින් හඳුනාගෙන ඇති ගබඩා කර ඇති සම්බන්ධතාවයෙන් ලබා ගනී, එම සම්බන්ධතාවයට API යතුර මඟින් ඉඩ දෙන්නේ නම්, හෝ CALO_DECISION_API_KEY පරිසර විචල්‍යයෙන්. මාර්ගගත කණ්ඩායම කිසිදු යතුරක් ගබඩා නොකරයි.",
+    "decisionCredentialHint": "යතුර මෙම ID විසින් හඳුනාගෙන ඇති ගබඩා කර ඇති සම්බන්ධතාවයෙන් ලබා ගනී, එම සම්බන්ධතාවයට API යතුර මඟින් ඉඩ දෙන්නේ නම්, හෝ OMNIROUTE_DECISION_API_KEY පරිසර විචල්‍යයෙන්. මාර්ගගත කණ්ඩායම කිසිදු යතුරක් ගබඩා නොකරයි.",
     "decisionDescriptionsLabel": "ආකෘති විස්තර",
     "decisionDescriptionsHint": "එක් එක් මාදිලිය හොඳින් කරන්නේ කුමක්දැයි තීරණ එන්ජිමට කියන්න. ක්ෂේත්‍රයේ පෙන්වා ඇති උත්පාදිත උදාහරණ පෙළ භාවිතා කිරීමට පේළියක් හිස්ව තබන්න.",
     "decisionRemoveDescription": "ඉවත් කරන්න",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "ගැලපෙන දායකත්වයක් නැත",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "සකස් කළ ප්‍රධාන වින්‍යාසය ඇතුළත් කළ ගොනුව ආදේශ කළ නොහැකි විය; ඒ වෙනුවට යාබද පිටපත තබා ගන්නා ලදී.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "ජනනය කරන අතරතුර ඇතැම් ඇතුළත් කිරීම් මග හැර දැමුණි. සේවාදායක ලොග බලන්න."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "සත්‍යාපන යෙදුමට ප්‍රවේශය අහිමි වුවහොත් සෑම කේතයක්ම ඔබව එක් වරක් පුරනය කරයි. ඒවා නැවත නොපෙන්වයි.",
     "mfaBackupCodesRemaining": "ඉතිරි ප්‍රතිසාධන කේත: {count}",
     "mfaDisableDesc": "ද්වි-සාධක සත්‍යාපනය අක්‍රිය කිරීමට ඔබේ මුරපදය සහ වත්මන් කේතයක් (හෝ ප්‍රතිසාධන කේතයක්) ඇතුළත් කරන්න.",
-    "mfaRecoveryHint": "නැති වූ උපාංග ප්‍රතිසාධනය: සේවාදායකය CALO_DISABLE_MFA=true සමඟ ආරම්භ කර ධාරකයෙන්ම පුරනය වන්න.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA සකසා ඇත: මෙම ධාරකයෙන් පුරනය වීම් දෙවන සාධකය මඟ හරියි. නැවත ප්‍රවේශ වූ පසු එය ඉවත් කරන්න.",
+    "mfaRecoveryHint": "නැති වූ උපාංග ප්‍රතිසාධනය: සේවාදායකය OMNIROUTE_DISABLE_MFA=true සමඟ ආරම්භ කර ධාරකයෙන්ම පුරනය වන්න.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA සකසා ඇත: මෙම ධාරකයෙන් පුරනය වීම් දෙවන සාධකය මඟ හරියි. නැවත ප්‍රවේශ වූ පසු එය ඉවත් කරන්න.",
     "piiMasking": {
       "title": "පුද්ගලික දත්ත සැඟවීම",
       "description": "සැඟවිය යුතු පුද්ගලික දත්ත වර්ග තෝරා ඔබේම රටා එක් කරන්න. පහත පෙන්වා ඇති විශේෂාංග ධජ සක්‍රිය කරන තුරු සැඟවීම අක්‍රියව පවතී.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "දිගු මෙවලම් ප්රතිඵල කල්තියා කප්පාදු කරන්න",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "සම්බන්ධතාවයකට ප්රොක්සියක් පවරා නොමැති විට, ක්රියා කරන පළමු රෙජිස්ට්රි ප්රොක්සිය ස්වයංක්රියව තෝරන්න. එසේ නොමැති නම් එක් රෙජිස්ට්රි ප්රොක්සියක් සියලු ගමනාගමනය සඳහා ගෝලීය පසුබැසුමක් වන බැවින් පෙරනිමියෙන් අක්රිය කර ඇත (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "ප්රොක්සි වෙත ළඟා විය හැකිදැයි කරන පරීක්ෂණ අසමත් වූ විට, OAuth සහ සපයන්නා වලංගු කිරීමේ ප්රවාහවලට නිශ්චිතව බැඳූ ප්රොක්සියක් මඟහැරීමට ඉඩ දෙන්න. මෙය ගිණුමේ පිටතට යන IP ලිපිනය වෙනස් කළ හැකි බැවින් පෙරනිමියෙන් අක්රිය කර ඇත."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "MITM ප්රොක්සිය සඳහා TLS සහතික සත්යාපනය අක්රිය කරන්න."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "පෞද්ගලික හෝ අභ්යන්තර ජාල වෙත යොමු වන සපයන්නාගේ URL සඳහා ඉඩ දෙන්න."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "localhost, LAN සහ පෞද්ගලික IP පරාසවල ඇති සපයන්නන්ට ඉඩ දෙන්න. දේශීය OpenAI-අනුකූල ආකෘති සඳහා මෙය අවශ්ය වන අතර පෙරනිමියෙන් සබල කර ඇත. 169.254.169.254 වැනි වලාකුළු-පාරදත්ත අන්ත ලක්ෂ්ය තවදුරටත් අවහිර කර ඇත."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "සේවාලාභීන් වෙත යැවීමට පෙර Responses API passthrough ප්රවාහවලින් අභ්යන්තර විවරණ-අදියර ප්රතිදාන අයිතම ඉවත් කරන්න. අමු upstream විවරණය ලැබීමට මෙම ධජය අක්රිය කරන්න."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "MCP මෙවලම් ප්රවේශය සඳහා විෂයපථ සීමා බලාත්මක කරන්න."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "ටෝකන භාවිතය අඩු කිරීමට MCP මෙවලම් විස්තර සම්පීඩනය කරන්න."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "ධාවන කාලයේදී පසුබිම් කාර්ය සැකසීම සබල කරන්න."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "කෝටා නැවුම් කිරීම සහ සමමුහුර්තකරණය ඇතුළුව සියලුම පසුබිම් සේවා අක්රිය කරන්න."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "වලංගුකරණයකින් තොරව ව්යාපෘති-මට්ටමේ RTK පෙරහන් විශ්වාස කරන්න."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "ආයාත කිරීමේදී loopback පෝට් 20132 මත තත්ය-කාලීන උපකරණ පුවරුවේ WebSocket සේවාදායකය ආරම්භ කරන්න. එය අක්රිය කිරීමට ධජය 0 හෝ false ලෙස සකසන්න. LAN වෙත නිරාවරණය කිරීම සඳහා LIVE_WS_HOST=0.0.0.0 සහ LIVE_WS_ALLOWED_ORIGINS ද අවශ්ය වේ."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "WebSocket හරහා Responses භාවිත කිරීමට Codex වෙත ඉඩ දෙන්න. අක්රිය කළ විට, Codex HTTP Responses වෙත මාරු වේ."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "අයවැය අවසන් වූ ඉල්ලීම් හදිසි නොමිලේ fallback සපයන්නා සහ ආකෘතිය වෙත යොමු කරන්න."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "මිලකරණ දත්ත ස්වයංක්රීයව සමමුහුර්ත කරන්න. PRICING_SYNC_ENABLED පරිසර විචල්යය ද true විය යුතුය."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "සපයන්නා-ආකෘති සමමුහුර්තකරණයෙන් පසු, සජීවී නාමාවලියෙන් ~/.codex/*.config.toml පැතිකඩ නැවත ජනනය කරන්න. මෙය කිසිවිටෙක සක්රිය හෝ පෙරනිමි Codex වින්යාසය වෙනස් නොකරන අතර පෙරනිමියෙන් අක්රිය කර ඇත."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "සපයන්නා-ආකෘති සමමුහුර්තකරණයෙන් පසු, සජීවී නාමාවලියෙන් ~/.claude/profiles/'<name>'/settings.json පැතිකඩ නැවත ජනනය කරන්න. මෙය කිසිවිටෙක සක්රිය හෝ පෙරනිමි Claude වින්යාසය වෙනස් නොකරන අතර පෙරනිමියෙන් අක්රිය කර ඇත."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "ස්ථානීය instance එකේ සෞඛ්ය-පරීක්ෂණ අන්ත ලක්ෂ්යය අක්රිය කරන්න."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "ටෝකන-වලංගුකරණ සෞඛ්ය පරීක්ෂණය අක්රිය කරන්න."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "ගිණුම් ID ලොග් කරන්න",
         "description": "AUTH ලොග් පේළිවලට ගිණුම් උපසර්ගය ඇතුළත් කරන්න (උදා: \"'<provider>' ගිණුම භාවිතා කරයි: abc12345...\"). පෙරනිමියෙන් අක්‍රියයි, එබැවින් බෙදාගත්/බහු-කුලී ක්‍රියාවලි ලොග්වලින් ගිණුම් හඳුනාගැනීම් සැඟවේ. Debug Mode වලින් ස්වාධීනයි; Debug Mode මාරු කිරීමෙන් මෙය හෙළි නොවේ."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "OIDC සමඟ මාතෘකා ඇතුළත් කිරීම අක්‍රීය කරන්න",
         "description": "OIDC සක්‍රීය වූ විට, පරිශ්‍යත්තයක් වලින් OIDC ඒකාබද්ධ සුදුසුකම් පරීක්ෂාව ඔව්වේ. අක්‍රීය (අර්ධම) විට, මාතෘකා ඇතුළත් කිරීම සහ OIDC දෙකම වඩා ඇත."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen Egress-IP අවිරතකරණය",
-        "description": "OpenCode Zen (opencode-zen) නිර්දේශිත egress-IP අවිරතකරණය පවුලට එකතු කරන්න, එබැවින් එක් Zen සම්බන්ධතාවයක 429 දැක්වීම, එම egress IP බෙදා ගන්නා සහෝදර Zen සම්බන්ධතාව්‍ය සියල්ල සංසන්ත කරයි. පෙරනිමියෙන් අක්‍රියයි: Zen යතුරු දැමූ පරිදි සහ එක් එක් සම්බන්ධතාවය පටපිට පරිදි අවිරතකරණය වේ. විවේකිත CALO_EGRESS_IP_LOCK_PROVIDERS අගය හැම විටම මෙම ප්‍රමාණය වටහා ගනී."
+        "description": "OpenCode Zen (opencode-zen) නිර්දේශිත egress-IP අවිරතකරණය පවුලට එකතු කරන්න, එබැවින් එක් Zen සම්බන්ධතාවයක 429 දැක්වීම, එම egress IP බෙදා ගන්නා සහෝදර Zen සම්බන්ධතාව්‍ය සියල්ල සංසන්ත කරයි. පෙරනිමියෙන් අක්‍රියයි: Zen යතුරු දැමූ පරිදි සහ එක් එක් සම්බන්ධතාවය පටපිට පරිදි අවිරතකරණය වේ. විවේකිත OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS අගය හැම විටම මෙම ප්‍රමාණය වටහා ගනී."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode සම්පූර්ණ-පෙළ දෝෂ නීති",
@@ -15702,7 +15702,7 @@
         "label": "තර්කන නැවත ධාවනය",
         "description": "බහු-වාර සංවාද හරහා මාදිලි තර්කනය cache කර නැවත ධාවනය කරන්න. තර්කනය ගබඩා කිරීම සහ නැවත ඇතුළත් කිරීම නැවැත්වීමට අක්‍රිය කරන්න."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex App-Server Transport",
         "description": "Codex ට දේශීය app-server WebSocket JSON-RPC transport (codexTransport=app-server) භාවිතා කිරීමට ඉඩ දෙන්න. ව්‍යංග්ගයක් වන විට, app-server සඳහා විෂාලන ලද සම්බන්ධතා Codex හි වෙනත් transports වෙත වෙනස් වේ."
       },
@@ -15714,13 +15714,13 @@
         "label": "No-Thinking Model Aliases",
         "description": "no-think/'<provider>'/'<model>' gateway aliases සඳහා ප්‍රධාන මාර්ගය. සක්‍රිය (පෙරනිමි): /v1/models හි සෑම දුර්වල thinking-capable Claude model සඳහාම no-thinking variant එකක් දැන් වාගින් කරනු ලබන අතර, request එකක no-think/ id එකක් යවන විට එය reasoning අවලංගු කර real model වෙකට ව්‍යාප්ත වේ. අක්‍රිය: variants එකකුත් දැන් වාගින් නොකරන අතර no-think/ id එක අනුන්‍ය අනුන්‍ය model id එකක් ලෙස සැලකේ. මෙය සක්‍රිය වන විටද model විශේෂිත ModelSpec.noThinkingAlias opt-in/opt-out තවමත් අදාළ වේ."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Thinking Level Variants අවලංගු කිරීම",
         "description": "/v1/models catalog හි thinking level variants (උදා: -low, -medium, -high) ජනනය අවලංගු කරන්න."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Adaptive Virtual Admission Lanes",
-        "description": "provider dispatch සඳහා tenant විශේෂිත adaptive virtual admission lanes සක්‍රීය කරන්න (#9654): tenant එකක burst තවත් tenant එකකට 503 ලබා දීම නතර කරයි. CALO_CHAT_VIRTUAL_LANES env var මෙම dashboard override එකට ඉහළ ප්‍රමාණයකින් යුක්ත වන අතර, වෙනස්කම් server restart එකේදී ඵලදායී වේ."
+        "description": "provider dispatch සඳහා tenant විශේෂිත adaptive virtual admission lanes සක්‍රීය කරන්න (#9654): tenant එකක burst තවත් tenant එකකට 503 ලබා දීම නතර කරයි. OMNIROUTE_CHAT_VIRTUAL_LANES env var මෙම dashboard override එකට ඉහළ ප්‍රමාණයකින් යුක්ත වන අතර, වෙනස්කම් server restart එකේදී ඵලදායී වේ."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "කර්මාන්තික ඝටන්තුව හෙළිකරවුම්",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "බැටච් & පූර්ව විෂයක්ත ස්වයංක්‍රීය පිරිපාදනය",
-        "description": "CALO_BATCH_RETENTION_DAYS ක්‍රියාකාරිණී බාධ්‍යම් වූ Batch API කාර්යයන් (සම්පූර්ණ/අපරාද/අවලංගු/කාලය තුඩු වූ) සහ ඒවායේ රෙකෝඩ වැදගුරු පරීක්ෂා කරන ලද පූර්ව වර්ගික දත්ත ඉවත් කිරීමට ස්වයංක්‍රීය පිරිපාදනයට ඉඩ දෙන්න, ඒවායේ BLOB අන්තය කාලය තුඩු වූ පසු මකා දැමීමට ද ඉඩ දෙන්න. පෙරනිමියෙන් අක්‍රියයි: සෑම පවතින ස්ථාපනයක්ම මෙම දත්ත පෙරපරිදිවම තබා ගනී, ක්‍රියාකාරීන්වරයා කැපී පෙනෙන තුරු. ක්‍රියාකාරීන්වරයා මගින් ආරම්භ කරන DELETE /api/v1/batches/delete-completed මාර්ගය බලපෑමක් නොවීය — එය වෙනම, අවිනිශ්චිත පොදු API ගිවිසුම් එකකි."
+        "description": "OMNIROUTE_BATCH_RETENTION_DAYS ක්‍රියාකාරිණී බාධ්‍යම් වූ Batch API කාර්යයන් (සම්පූර්ණ/අපරාද/අවලංගු/කාලය තුඩු වූ) සහ ඒවායේ රෙකෝඩ වැදගුරු පරීක්ෂා කරන ලද පූර්ව වර්ගික දත්ත ඉවත් කිරීමට ස්වයංක්‍රීය පිරිපාදනයට ඉඩ දෙන්න, ඒවායේ BLOB අන්තය කාලය තුඩු වූ පසු මකා දැමීමට ද ඉඩ දෙන්න. පෙරනිමියෙන් අක්‍රියයි: සෑම පවතින ස්ථාපනයක්ම මෙම දත්ත පෙරපරිදිවම තබා ගනී, ක්‍රියාකාරීන්වරයා කැපී පෙනෙන තුරු. ක්‍රියාකාරීන්වරයා මගින් ආරම්භ කරන DELETE /api/v1/batches/delete-completed මාර්ගය බලපෑමක් නොවීය — එය වෙනම, අවිනිශ්චිත පොදු API ගිවිසුම් එකකි."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravity ගිණුම් උරුවාතය",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth සාරාංශ කළ සිතුවම් කිරීම",
-        "description": "Let a Claude OAuth request that asks for readable thinking (thinking.display \"summarized\") drop the redact-thinking-2026-02-12 Anthropic beta, which otherwise makes Anthropic return empty, signature-only thinking blocks. Off by default: that beta is part of the Claude Code OAuth wire fingerprint, so OAuth requests keep it unchanged. API-key Claude requests already honor summarized thinking without this flag; CALO_REDACT_THINKING=false also reaches OAuth only when this flag is on."
+        "description": "Let a Claude OAuth request that asks for readable thinking (thinking.display \"summarized\") drop the redact-thinking-2026-02-12 Anthropic beta, which otherwise makes Anthropic return empty, signature-only thinking blocks. Off by default: that beta is part of the Claude Code OAuth wire fingerprint, so OAuth requests keep it unchanged. API-key Claude requests already honor summarized thinking without this flag; OMNIROUTE_REDACT_THINKING=false also reaches OAuth only when this flag is on."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro Tool Call අදාළ නිරව්හන සංස්කරණය",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "සැපයුම්කරු ව්යුහගත ප්රතිදානයට සහාය නොදක්වයි",
     "contextWindowMismatch": "ඉල්ලීම සැපයුම්කරුගේ සන්දර්භ කවුළුව ඉක්මවයි"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "/v1/models නාමාවලිය තුළ චින්තන මට්ටමේ ප්රභේද (උදා. -low, -medium, -high) ජනනය කිරීම අක්රිය කරන්න.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "/v1/models නාමාවලිය තුළ චින්තන මට්ටමේ ප්රභේද (උදා. -low, -medium, -high) ජනනය කිරීම අක්රිය කරන්න.",
   "featureFlagAgentSessionMessagesEnabledDescription": "කේත-නියෝජිත සැසි සඳහා සරල කළ සංවාද හැරීම් (පරිශීලක විමසුම, සහායක ප්‍රතිචාරය, මෙවලම් ලෙස හඳුන්වන) ග්‍රහණය කර ඒවා GET /v1/me/sessions/{id}/messages හරහා සැසි හිමිකරුට හෙළි කරන්න. පෙරනිමියෙන් ක්‍රියාවිරහිතයි: මෙම ධජය සබල කර ඇත්නම් මිස හැරීම් ග්‍රහණය නොකෙරේ. noLog API යතුරු සඳහා කිසිදා ග්‍රහණය කර නැත.",
   "featureFlagStreamLengthContinuationEnabledDescription": "දැනටමත් ලබා දී ඇති තනි තේරීම් කතාබස් සම්පූර්ණ කිරීම් ප්‍රවාහයක් දිග ඉහළට අවසන්_හේතුවකින් අවසන් වන විට, එම පර්යන්තය අල්ලාගෙන බෙදා හරින ලද පෙළ සමඟ පූර්ව පුරවා ඇති එම සැපයුම්කරුගේ සම්බන්ධතාවයට ONE අමතර ඉල්ලීමක් කරන්න, එවිට පිළිතුර දිගටම කරගෙන යා හැක. අමතර ඉල්ලීම සීමා කර ඇත: උපරිම වශයෙන් 2048 අමතර නිමැවුම් ටෝකන, තත්පර 30 සහ රැඳවුම් රාමු 64 KiB. සේවාලාභියාට තවමත් තනි පර්යන්තයක් සහ තනි [DONE] ලැබෙන අතර, එයට ලැබෙන භාවිතය ක්‍රියාත්මක කිරීම් දෙකම එකතු කරයි (අතිරේක එකක් නැවත සම්පූර්ණ ප්‍රමාදයක් වැය වේ). සේවාලාභියා විසින්ම සකසා ඇති සීමාවක් (max_tokens, max_completion_tokens, max_output_tokens) කිසිවිටෙක දීර්ඝ නොවේ: එය පරිභෝජනය කරන විට, හෝ එහි ඉතිරිය නොදන්නා විට, අමතර ඉල්ලීමක් නොමැත. මෙවලම් ඇමතුම්, ප්‍රතික්ෂේප කිරීම්, තේරීම් කිහිපයක්, ශ්‍රව්‍ය හෝ සම්බන්ධිත සැසියක් සමඟ හැරීම් කිසි විටෙක දිගටම සිදු නොවේ. දිගුව අසමත් වුවහොත්, නතර වුවහොත් හෝ බෙදා හරින ලද පෙළෙහි අවසානය ප්‍රතිරාවය නොකරන්නේ නම්, මුල් දිග පර්යන්තය නොවෙනස්ව බෙදා හරිනු ලැබේ. පෙරනිමියෙන් අක්‍රියයි: ධජය අක්‍රිය වීමත් සමඟ ප්‍රවාහ රාමු බයිට් සඳහා බයිට් නොවෙනස් වන අතර අමතර ඉල්ලීමක් නොකෙරේ.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "තර්කනය ආරම්භ වන මොහොතේම ප්‍රවාහය සිදු කිරීම වෙනුවට, එහි පළමු පිළිතුරු ටෝකනය පැමිණෙන තෙක් අනුක්‍රමික සංයෝජනයකට ප්‍රවාහ කතාබස් සම්පූර්ණ කිරීමේ ඉලක්කයේ තර්කනය රඳවා තබා ගැනීමට ඉඩ දෙන්න. ඔවුන්ගේම වින්‍යාසය තුළ `retainReasoningBeforeAnswer: true` සමඟ තෝරා ගන්නා සංයෝජන පමණක් බලපායි; ගෝලීය සංයෝජන පෙරනිමියන් කිසි විටෙකත් එය ලබා නොදේ. රඳවාගෙන සිටින විට, උපරිම වශයෙන් 64 KiB තබා ඇති අතර ඉලක්කයේ ඉතිරි පළමු නිමැවුම් අයවැය තවමත් අදාළ වේ. තර්කය අතරතුර ඉලක්කය කපා හරිනු ලැබුවහොත් හෝ කාලය අවසන් වුවහොත්, සංයෝජනය එහි ඊළඟ ඉලක්කය වෙත ගමන් කරයි. රඳවා තබා ඇති තර්ක පාඨය එම ඉලක්කය වෙත යොමු කරනු ලැබේ, ප්‍රමුඛ පද්ධති පණිවිඩයක විශ්වාස නොකළ දත්ත ලෙස උපුටා දක්වනු ලැබේ, ඉලක්කය සපයන්නා සංයුක්තයේ `reasoningCheckpointProviders` හි ලැයිස්තුගත කර ඇති විට පමණි; එසේ නොමැතිනම් ඊළඟ ඉලක්කයට මුල් ඉල්ලීම ලැබේ. අත්සන් කරන ලද, සංකේතනය කරන ලද හෝ සැඟවුණු තර්ක කිසිවිටෙක යොමු නොකෙරේ. මෙවලම්, මෙවලම් ඉතිහාසය හෝ බැඳුනු සැසියක් නොමැතිව තනි තේරීම් ඉල්ලීම්. පෙරනිමියෙන් ක්‍රියාවිරහිතයි: ධජය ක්‍රියාවිරහිත වීමත් සමඟ හෝ සංයෝජන තේරීමෙන් තොරව, තර්කනය සේවාදායකයා වෙත පැමිණෙන මොහොතේම ළඟා වේ.",

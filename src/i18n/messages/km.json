@@ -1219,20 +1219,20 @@
     "pageSummary": "ទំព័រ {page} នៃ {pageCount}"
   },
   "disabled": "បានបិទ",
-  "featureFlagCaloEmergencyFallbackDescription": "បញ្ជូនសំណើដែលអស់ថវិកាទៅកាន់ provider/model ជំនួសឥតគិតថ្លៃសម្រាប់គ្រាអាសន្ន។",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "បញ្ជូនសំណើដែលអស់ថវិកាទៅកាន់ provider/model ជំនួសឥតគិតថ្លៃសម្រាប់គ្រាអាសន្ន។",
   "featureFlagArenaEloSyncEnabledDescription": "បើកការធ្វើសមកាលកម្ម ELO តាមកាលកំណត់ពីតារាងចំណាត់ថ្នាក់ Arena AI សម្រាប់ចំណាត់ថ្នាក់ភាពវៃឆ្លាតរបស់ម៉ូដែល។",
   "featureFlagUniversalContextHandoffEnabledDescription": "បង្កើត និងបញ្ចូលសេចក្ដីសង្ខេបការសន្ទនា នៅពេល combo routing ប្ដូរម៉ូដែល។ បិទវា ដើម្បីចាត់ទុកការប្ដូរម៉ូដែលដាច់ដោយឡែកពីគ្នា និងទប់ស្កាត់សំណើប្រគល់បន្តនៅផ្ទៃខាងក្រោយសម្រាប់ combo ដែលមានស្រាប់ និងនាពេលអនាគតទាំងអស់។",
   "featureFlagReasoningReplayEnabledDescription": "Cache and replay model reasoning across multi-turn conversations. Disable to stop storing and re-injecting reasoning.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "ផ្សព្វផ្សាយ mirror ids របស់ claude/&lt;provider&gt;/&lt;model&gt; នៅលើ /v1/models ដើម្បីឱ្យការស្វែងរកម៉ូដែលតាម gateway របស់ Claude Code រាយបញ្ជីម៉ូដែលដែលមិនមែនជា Claude។ ការព្រមាន៖ វានឹងបង្កើនធាតុក្នុងកាតាឡុកទ្វេដងសម្រាប់ client ទាំងអស់ នៅពេលបើកជាសកល។",
   "featureFlagNoThinkingAliasEnabledDescription": "កុងតាក់មេសម្រាប់ gateway aliases របស់ no-think/&lt;provider&gt;/&lt;model&gt;។ បើក (លំនាំដើម)៖ /v1/models ផ្សព្វផ្សាយវ៉ារ្យ៉ង់មិនគិតសម្រាប់គ្រប់ម៉ូដែល Claude ដែលមានសមត្ថភាពគិត និងមានលក្ខណៈសម្បត្តិគ្រប់គ្រាន់ ហើយ no-think/ id ដែលបានផ្ញើក្នុងសំណើ នឹងត្រូវដោះស្រាយត្រឡប់ទៅម៉ូដែលពិត ដោយបិទការវែកញែក។ បិទ៖ គ្មានវ៉ារ្យ៉ង់ណាមួយត្រូវបានផ្សព្វផ្សាយទេ ហើយ no-think/ id ត្រូវបានចាត់ទុកដូចជា model id មិនស្គាល់ផ្សេងទៀត។ ការជ្រើសរើសបើក/បិទ ModelSpec.noThinkingAlias សម្រាប់ម៉ូដែលនីមួយៗ នៅតែអនុវត្ត ខណៈដែលវាត្រូវបានបើក។",
-  "featureFlagChatVirtualLanesEnabledDescription": "បើកផ្លូវចូលនិម្មិតដែលសម្របខ្លួនតាម tenant នីមួយៗ សម្រាប់ការបញ្ជូនទៅ provider (#9654)៖ ការកើនឡើងខ្លាំងភ្លាមៗរបស់ tenant មួយ នឹងលែងបណ្ដាលឱ្យ tenant មួយទៀតទទួល 503។ env var CALO_CHAT_VIRTUAL_LANES មានអាទិភាពលើការកំណត់ជំនួសពី dashboard នេះ ហើយការផ្លាស់ប្ដូរនឹងមានប្រសិទ្ធភាពនៅពេលចាប់ផ្ដើម server ឡើងវិញ។",
+  "featureFlagChatVirtualLanesEnabledDescription": "បើកផ្លូវចូលនិម្មិតដែលសម្របខ្លួនតាម tenant នីមួយៗ សម្រាប់ការបញ្ជូនទៅ provider (#9654)៖ ការកើនឡើងខ្លាំងភ្លាមៗរបស់ tenant មួយ នឹងលែងបណ្ដាលឱ្យ tenant មួយទៀតទទួល 503។ env var OMNIROUTE_CHAT_VIRTUAL_LANES មានអាទិភាពលើការកំណត់ជំនួសពី dashboard នេះ ហើយការផ្លាស់ប្ដូរនឹងមានប្រសិទ្ធភាពនៅពេលចាប់ផ្ដើម server ឡើងវិញ។",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "ទំព័រអ្នកផ្តល់សេវានៅលើផ្ទាំងគ្រប់គ្រង៖ បង្ហាញស្លាក ឥតគិតថ្លៃ តែលើសញ្ញាដែលអ្នកផ្តល់សេវាទទួលស្គាល់ប៉ុណ្ណោះ — លុបចោលការសន្និដ្ឋានតាមឈ្មោះបង្ហាញ វាលឥតគិតថ្លៃដែលមិនមែនជាតម្លៃប៊ូលីន និងបច្ច័យ :free លើអ្នកផ្តល់សេវាដែលបានចុះបញ្ជី ប៉ុន្តែមិនមានកម្រិតសេវាឥតគិតថ្លៃដែលបានចងក្រងជាឯកសារ។ ការបិទនឹងរក្សាច្បាប់ស្លាកចាស់ដដែល។",
   "featureFlagProxySkipRecentlyFailedDescription": "ក្រុមប្រូកស៊ី និងការបង្វិលតាមគណនីនីមួយៗរបស់ opencode នឹងផ្អាកការប្រើប្រូកស៊ីដែលទើបតែបរាជ័យឡើងវិញ (ការស្ទង់ TCP ត្រូវបានបដិសេធ ឬទទួលបាន 429 តាមរយៈវា) ក្នុងរយៈពេលមួយសម្រាប់ដំណើរការនីមួយៗ ដែលកើនទ្វេដងរាល់ពេលកើតឡើងម្តងទៀត រហូតដល់កម្រិតអតិបរមា។ គ្មានស្ថានភាពប្រូកស៊ីត្រូវបានកត់ត្រាទេ ហើយនៅពេលបេក្ខភាពទាំងអស់ត្រូវបានទុកមួយឡែក ជម្រើសនៅតែមិនផ្លាស់ប្តូរ។ បើកតាមលំនាំដើម៖ `false` ស្ដារការជ្រើសរើសធម្មតាវិញ។",
   "featureFlagProxyPoolSharedEgressOrderDescription": "សម្រាប់អ្នកផ្តល់សេវាដែលកូតាត្រូវបានបែងចែកតាមអាសយដ្ឋាន egress វាដាក់សមាជិក pool ដែលចែករំលែកអាសយដ្ឋាន egress ដែលបានសង្កេតឃើញរបស់សមាជិកដែលទើបត្រូវបានបដិសេធ នៅពីក្រោមសមាជិកដែលមានសុខភាពល្អភ្លាមៗ។ តែលំដាប់ប៉ុណ្ណោះ មិនដែលដកចេញទេ។ ត្រូវការ PROXY_SKIP_RECENTLY_FAILED ដែលបង្កើតសញ្ញាបដិសេធដែលវាអាន។ បិទតាមលំនាំដើម៖ លំដាប់ជ្រើសរើសគឺជាការបង្វិលធម្មតាដដែល។",
   "featureFlagProxyPoolEgressObservationDescription": "បង្ហាញនៅក្រោមក្រុមប្រូកស៊ីក្នុងផ្ទាំងគ្រប់គ្រងថា ក្នុងរយៈពេល 24 ម៉ោងចុងក្រោយ មាន IP ចេញក្រៅដែលបានសង្កេតឃើញចំនួនប៉ុន្មានបានបម្រើសមាជិករបស់ក្រុម មានការតភ្ជាប់ចំនួនប៉ុន្មានបានប្រើពួកវា និងចំនួនអតិបរមាដែលបានឃើញនៅពីក្រោយ IP តែមួយ។ សម្រាប់តែអានប៉ុណ្ណោះ គណនាពីកំណត់ហេតុប្រូកស៊ី និងមិនដែលប្រើសម្រាប់ការកំណត់ផ្លូវទេ។ បិទតាមលំនាំដើម៖ កម្មវិធីកែសម្រួលក្រុមមិនផ្លាស់ប្តូរ ហើយផ្លូវសង្កេតឆ្លើយតបជា null។",
   "featureFlagProxyOperatorEgressDescription": "ទទួលយកអាសយដ្ឋានដែលបានបញ្ជាក់ដោយអ្នកប្រើប្រាស់ តាមសមាជិកក្រុម និងបញ្ចូលវាជាមួយការអានតំបន់រៀងរាល់ សម្រាប់បង្ហាញ និងការតម្រៀបក្រុម។ លុបចោលដោយលោត: ផ្លូវប៉ុស្ត៍នឹងឆ្លើយតបដោយ 404 ហើយការអានក្រុមនឹងដំណើរការដូចដែលវាបានធ្វើមុន។",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "ក្នុងការត្រួតពិនិត្យសុខភាពប្រូកស៊ី អនុញ្ញាតឱ្យការស្ទង់ដែលគោលដៅបានបដិសេធ (401/403/429៖ ប្រូកស៊ីបានបញ្ជូនបន្ត ប៉ុន្តែគោលដៅបានបដិសេធ IP ចេញក្រៅនេះ) កំណត់ចំនួនបរាជ័យជាប់ៗគ្នារបស់ប្រូកស៊ីឡើងវិញ ដូចការស្ទង់ដែលត្រូវបានបម្រើ។ បិទតាមលំនាំដើម៖ ការបដិសេធនៅតែអព្យាក្រឹត និងរក្សាចំនួនបរាជ័យជាប់ៗគ្នា។ 5xx នៅតែមិនអាចសន្និដ្ឋានបានក្នុងករណីទាំងពីរ ហើយការបដិសេធមិនដែលលុប បិទ ឬធ្វើឱ្យប្រូកស៊ីសកម្មឡើងវិញទេ។",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "អនុញ្ញាតឱ្យការសម្អាតដោយស្វ័យប្រវត្តិលុបកិច្ចការ Batch API ដែលស្ថិតក្នុងស្ថានភាពបញ្ចប់ (បានបញ្ចប់/បរាជ័យ/បានបោះបង់/ផុតកំណត់) និងចាស់ជាង CALO_BATCH_RETENTION_DAYS រួមទាំងចំណុចត្រួតពិនិត្យតាមបន្ទាត់របស់កិច្ចការទាំងនោះ ព្រមទាំងសម្អាតខ្លឹមសារ BLOB របស់ឯកសារដែលបានផ្ទុកឡើង និងហួស expires_at របស់វា។ តាមលំនាំដើម មុខងារនេះត្រូវបានបិទ៖ ការដំឡើងដែលមានស្រាប់ទាំងអស់នឹងរក្សាទិន្នន័យនេះដូចមុនទាំងស្រុង រហូតដល់ប្រតិបត្តិករជ្រើសរើសបើកប្រើ។ Route DELETE /api/v1/batches/delete-completed ដែលប្រតិបត្តិករបើកដំណើរការ មិនរងផលប៉ះពាល់ទោះជាករណីណាក៏ដោយ — វាជាកិច្ចសន្យា public API ដាច់ដោយឡែក និងគ្មានលក្ខខណ្ឌ។",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "អនុញ្ញាតឱ្យការសម្អាតដោយស្វ័យប្រវត្តិលុបកិច្ចការ Batch API ដែលស្ថិតក្នុងស្ថានភាពបញ្ចប់ (បានបញ្ចប់/បរាជ័យ/បានបោះបង់/ផុតកំណត់) និងចាស់ជាង OMNIROUTE_BATCH_RETENTION_DAYS រួមទាំងចំណុចត្រួតពិនិត្យតាមបន្ទាត់របស់កិច្ចការទាំងនោះ ព្រមទាំងសម្អាតខ្លឹមសារ BLOB របស់ឯកសារដែលបានផ្ទុកឡើង និងហួស expires_at របស់វា។ តាមលំនាំដើម មុខងារនេះត្រូវបានបិទ៖ ការដំឡើងដែលមានស្រាប់ទាំងអស់នឹងរក្សាទិន្នន័យនេះដូចមុនទាំងស្រុង រហូតដល់ប្រតិបត្តិករជ្រើសរើសបើកប្រើ។ Route DELETE /api/v1/batches/delete-completed ដែលប្រតិបត្តិករបើកដំណើរការ មិនរងផលប៉ះពាល់ទោះជាករណីណាក៏ដោយ — វាជាកិច្ចសន្យា public API ដាច់ដោយឡែក និងគ្មានលក្ខខណ្ឌ។",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "ទាញយកកាតាឡុកម៉ូដែល xAI ផ្ទាល់សម្រាប់ការតភ្ជាប់ xai-oauth ពី https://api.x.ai/v1/models ដោយប្រើ OAuth bearer token ជំនួសឱ្យ seed ឋិតិវន្តដែលបានកំណត់ជាប់។ តាមលំនាំដើម មុខងារនេះត្រូវបានបិទ៖ xai-oauth បន្តផ្តល់ seed ឋិតិវន្តដោយមិនផ្លាស់ប្តូរ។ ប្រសិនបើមានកំហុសក្នុងការដោះស្រាយណាមួយ ការស្វែងរកនឹងត្រឡប់ទៅប្រើ seed វិញ។",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "ដំណើរការការត្រួតពិនិត្យសុចរិតភាព/សុខភាពមូលដ្ឋានទិន្នន័យពេលចាប់ផ្តើម បន្ទាប់ពីម៉ាស៊ីនមេចាប់ផ្តើមទទួលសំណើ ជំនួសឱ្យការរារាំងការចាប់ផ្តើមរហូតដល់ការត្រួតពិនិត្យបានបញ្ចប់។ តាមលំនាំដើម មុខងារនេះត្រូវបានបិទ៖ ការចាប់ផ្តើមនឹងរង់ចាំការត្រួតពិនិត្យដូចមុនការផ្លាស់ប្តូរនេះ ដូច្នេះមូលដ្ឋានទិន្នន័យដែលខូចនៅតែត្រូវបានរកឃើញ មុនពេលសំណើដំបូងត្រូវបានបម្រើ។",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "កែលម្អការស្វែងរក claude/ និងការឆ្លុះ functional-gateway នៅលើ /v1/models។ បិទតាមលំនាំដើម៖ ការឆ្លុះទាំងពីរដំណើរការដូចពីមុនទាំងស្រុង។ បើក៖ ការឆ្លុះការស្វែងរក claude/ នឹងគ្របដណ្ដប់ផងដែរលើវ៉ារ្យ៉ង់ reasoning-effort ដែលបានរាយ (-low/-medium/-high/-xhigh) រំលង id auto/* ដែលភ្ជាប់មកជាស្រេច ហើយ request path មិនអាចបង្កើតបាន និងរំលង alias ដែលបានរាយរួចហើយ។ ការឆ្លុះ functional-gateway រំលង combo និង id ដែល Calo បានសំយោគ (claude/, no-think/) យក owner ពី owned_by មិនប្រើ owner ជា gateway របស់ខ្លួនឯង រំលង gateway ដែលបានបិទក្នុង blockedProviders និងរំលង model ដែលមិនស្ថិតក្នុង live catalog ផ្លូវការរបស់ gateway។",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "សរសេរ ~/.codex/omniroute-models.json ពីកាតាឡុកម៉ូដែលផ្ទាល់របស់ Codex ដែលបានដំឡើង (ប្រហែល 60 KB ក្នុងមួយម៉ូដែល)។ សូមអនុវត្តម្តងទៀតបន្ទាប់ពីធ្វើបច្ចុប្បន្នភាព Codex។",
     "codexCatalogWarning": "កម្មវិធីជ្រើស /model របស់ Codex មិនត្រូវបានធ្វើបច្ចុប្បន្នភាពទេ៖ Calo មិនអាចអានកាតាឡុកម៉ូដែលរបស់ Codex ដែលបានដំឡើងបានទេ។",
     "codexDesktopRegister": "បន្ថែមទៅ Codex Desktop",
-    "codexDesktopHint": "កំណត់ CALO_API_KEY នៅក្នុងបរិយាកាស Codex Desktop ។ ការបន្ថែមអ្នកផ្តល់សេវារក្សាអ្នកផ្តល់សេវាបច្ចុប្បន្ន និងប្រវត្តិជជែក។",
+    "codexDesktopHint": "កំណត់ OMNIROUTE_API_KEY នៅក្នុងបរិយាកាស Codex Desktop ។ ការបន្ថែមអ្នកផ្តល់សេវារក្សាអ្នកផ្តល់សេវាបច្ចុប្បន្ន និងប្រវត្តិជជែក។",
     "codexDesktopRegistered": "ចាប់ផ្តើម Codex Desktop ឡើងវិញ បន្ទាប់មកជ្រើសរើស Calo នៅក្នុង Model Providers ហើយជ្រើសរើសម៉ូដែលមួយ។ ប្តូរទៅអ្នកផ្តល់សេវាដើមនៃការជជែកដើម្បីបន្តវាឡើងវិញ។",
     "codexContextWindow": "បង្អួចបរិបទ",
     "codexContextWindowDefault": "គំរូលំនាំដើម",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "អស់ពេល (ms)",
     "decisionMinConfidenceLabel": "ទំនុកចិត្តអប្បបរមា",
     "decisionComboModelHint": "ការសម្រេចចិត្តដំណើរការនៅក្នុងដំណើរការ Calo ដោយប្រើគំរូអ្នកផ្តល់សេវាមួយរបស់អ្នក (provider/model)។ ឈ្មោះក្រុមនាំផ្លូវមិនត្រូវបានទទួលយកទេ។",
-    "decisionCredentialHint": "សោត្រូវបានយកចេញពីការតភ្ជាប់ដែលបានរក្សាទុកដែលកំណត់ដោយ ID នេះ ប្រសិនបើការតភ្ជាប់នោះត្រូវបានអនុញ្ញាតដោយគ្រាប់ចុច API ឬពីអថេរបរិស្ថាន CALO_DECISION_API_KEY ។ ក្រុមនាំផ្លូវមិនរក្សាទុកសោ",
+    "decisionCredentialHint": "សោត្រូវបានយកចេញពីការតភ្ជាប់ដែលបានរក្សាទុកដែលកំណត់ដោយ ID នេះ ប្រសិនបើការតភ្ជាប់នោះត្រូវបានអនុញ្ញាតដោយគ្រាប់ចុច API ឬពីអថេរបរិស្ថាន OMNIROUTE_DECISION_API_KEY ។ ក្រុមនាំផ្លូវមិនរក្សាទុកសោ",
     "decisionDescriptionsLabel": "ការពិពណ៌នាអំពីគំរូ",
     "decisionDescriptionsHint": "ប្រាប់ម៉ាស៊ីនការសម្រេចចិត្តនូវអ្វីដែលម៉ូដែលនីមួយៗធ្វើបានល្អ។ ទុកជួរដេកឱ្យទទេ ដើម្បីប្រើអត្ថបទឧទាហរណ៍ដែលបានបង្កើតដែលបង្ហាញក្នុងវាល។",
     "decisionRemoveDescription": "ដកចេញ",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "មិនមានការជាវដែលត្រូវគ្នា",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "ការតភ្ជាប់គោលការណ៍ខ្នាតដែលបានបង្កើតមិនអាចជំនួសឯកសារដែលបានអនុម័តបានទេ។ មានការថតមួយនៅក្បែរនោះជំនួសវិញ។",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "ធាតុខ្លះត្រូវបានរំលងអំឡុងពេលបង្កើត។ មើលកំណត់ត្រាម៉ាស៊ីនមេ។"
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "លេខកូដនីមួយៗអនុញ្ញាតឱ្យអ្នកចូលម្ដង ប្រសិនបើអ្នកបាត់សិទ្ធិចូលកម្មវិធីផ្ទៀងផ្ទាត់។ ពួកវានឹងមិនបង្ហាញម្ដងទៀតទេ។",
     "mfaBackupCodesRemaining": "លេខកូដស្ដារដែលនៅសល់៖ {count}",
     "mfaDisableDesc": "បញ្ចូលពាក្យសម្ងាត់ និងលេខកូដបច្ចុប្បន្ន (ឬលេខកូដស្ដារ) ដើម្បីបិទការផ្ទៀងផ្ទាត់ពីរកត្តា។",
-    "mfaRecoveryHint": "ការស្ដារឧបករណ៍ដែលបាត់៖ ចាប់ផ្ដើមម៉ាស៊ីនមេជាមួយ CALO_DISABLE_MFA=true ហើយចូលពីម៉ាស៊ីនផ្ទាល់។",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA ត្រូវបានកំណត់៖ ការចូលពីម៉ាស៊ីននេះរំលងកត្តាទីពីរ។ សូមលុបវាចេញនៅពេលអ្នកចូលវិញបាន។",
+    "mfaRecoveryHint": "ការស្ដារឧបករណ៍ដែលបាត់៖ ចាប់ផ្ដើមម៉ាស៊ីនមេជាមួយ OMNIROUTE_DISABLE_MFA=true ហើយចូលពីម៉ាស៊ីនផ្ទាល់។",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA ត្រូវបានកំណត់៖ ការចូលពីម៉ាស៊ីននេះរំលងកត្តាទីពីរ។ សូមលុបវាចេញនៅពេលអ្នកចូលវិញបាន។",
     "piiMasking": {
       "title": "ការលាក់ទិន្នន័យផ្ទាល់ខ្លួន",
       "description": "ជ្រើសរើសប្រភេទទិន្នន័យផ្ទាល់ខ្លួនដែលត្រូវលាក់ ហើយបន្ថែមលំនាំផ្ទាល់ខ្លួនរបស់អ្នក។ ការលាក់នៅតែបិទ រហូតដល់អ្នកបើកទង់មុខងារដែលបង្ហាញខាងក្រោម។",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "កាត់លទ្ធផលឧបករណ៍វែងៗជាមុន",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "នៅពេលគ្មានប្រូកស៊ីត្រូវបានកំណត់ឱ្យការតភ្ជាប់ សូមជ្រើសរើសប្រូកស៊ី registry ដំបូងដែលដំណើរការដោយស្វ័យប្រវត្តិ។ តាមលំនាំដើម វាត្រូវបានបិទ ព្រោះបើមិនដូច្នោះទេ ប្រូកស៊ី registry មួយនឹងក្លាយជាប្រូកស៊ីបម្រុងសកលសម្រាប់ចរាចរណ៍ទាំងអស់ (#3332)។"
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "អនុញ្ញាតឱ្យលំហូរ OAuth និងលំហូរផ្ទៀងផ្ទាត់ provider រំលងប្រូកស៊ីដែលបានខ្ទាស់ នៅពេលការត្រួតពិនិត្យលទ្ធភាពតភ្ជាប់ទៅប្រូកស៊ីបរាជ័យ។ តាមលំនាំដើម វាត្រូវបានបិទ ព្រោះវាអាចផ្លាស់ប្ដូរ IP ចេញរបស់គណនី។"
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "បិទការផ្ទៀងផ្ទាត់វិញ្ញាបនបត្រ TLS សម្រាប់ប្រូកស៊ី MITM។"
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "អនុញ្ញាត URL របស់ provider ដែលចង្អុលទៅបណ្តាញឯកជន ឬបណ្តាញខាងក្នុង។"
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "អនុញ្ញាត providers នៅលើ localhost, LAN និងជួរ IP ឯកជន។ វាចាំបាច់សម្រាប់ម៉ូដែលក្នុងមូលដ្ឋានដែលឆបគ្នាជាមួយ OpenAI ហើយត្រូវបានបើកតាមលំនាំដើម។ endpoints ទិន្នន័យមេតារបស់ cloud ដូចជា 169.254.169.254 នៅតែត្រូវបានទប់ស្កាត់។"
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "ដកធាតុលទ្ធផល commentary-phase ខាងក្នុងចេញពី passthrough streams របស់ Responses API មុនពេលបញ្ជូនបន្តទៅ clients។ បិទទង់នេះ ដើម្បីទទួលបាន commentary ដើមពី upstream។"
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "អនុវត្តការរឹតត្បិត scope សម្រាប់ការចូលប្រើ MCP tool។"
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "បង្រួមការពិពណ៌នា MCP tool ដើម្បីកាត់បន្ថយការប្រើប្រាស់ token។"
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "បើកដំណើរការ background-task នៅពេល runtime។"
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "បិទសេវាកម្មផ្ទៃខាងក្រោយទាំងអស់ រួមទាំងការធ្វើឱ្យ quota ស្រស់ឡើងវិញ និងការធ្វើសមកាលកម្ម។"
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "ទុកចិត្ត project-level RTK filters ដោយមិនធ្វើការផ្ទៀងផ្ទាត់។"
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "ចាប់ផ្តើម WebSocket server របស់ផ្ទាំងគ្រប់គ្រង real-time នៅពេល import លើ loopback port 20132។ កំណត់ទង់ជា 0 ឬ false ដើម្បីបិទវា។ ការបើកឱ្យ LAN ចូលប្រើក៏តម្រូវឱ្យមាន LIVE_WS_HOST=0.0.0.0 និង LIVE_WS_ALLOWED_ORIGINS ផងដែរ។"
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "អនុញ្ញាតឱ្យ Codex ប្រើ Responses តាមរយៈ WebSocket។ នៅពេលបិទ Codex នឹងត្រឡប់ទៅប្រើ HTTP Responses វិញ។"
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "បញ្ជូនសំណើដែលបានប្រើអស់ថវិកា ទៅកាន់ provider និង model បម្រុងឥតគិតថ្លៃសម្រាប់គ្រាអាសន្ន។"
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "ធ្វើសមកាលកម្មទិន្នន័យតម្លៃដោយស្វ័យប្រវត្តិ។ environment variable PRICING_SYNC_ENABLED ក៏ត្រូវតែជា true ផងដែរ។"
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "បន្ទាប់ពីការធ្វើសមកាលកម្ម provider-model បង្កើត profiles ~/.codex/*.config.toml ឡើងវិញពី catalog ដែលកំពុងប្រើប្រាស់។ វាមិនដែលផ្លាស់ប្តូរការកំណត់រចនាសម្ព័ន្ធ Codex ដែលសកម្ម ឬលំនាំដើមឡើយ ហើយត្រូវបានបិទតាមលំនាំដើម។"
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "បន្ទាប់ពីការធ្វើសមកាលកម្ម provider-model បង្កើត profiles ~/.claude/profiles/'<name>'/settings.json ឡើងវិញពី catalog ដែលកំពុងប្រើប្រាស់។ វាមិនដែលផ្លាស់ប្តូរការកំណត់រចនាសម្ព័ន្ធ Claude ដែលសកម្ម ឬលំនាំដើមឡើយ ហើយត្រូវបានបិទតាមលំនាំដើម។"
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "បិទ endpoint សម្រាប់ការត្រួតពិនិត្យស្ថានភាពដំណើរការរបស់ instance ក្នុងមូលដ្ឋាន។"
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "បិទការត្រួតពិនិត្យស្ថានភាពនៃការផ្ទៀងផ្ទាត់ token។"
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "កម្មវិធីកត់ត្រា ID គណនី",
         "description": "រួមបញ្ចូលមុខក្បាលគណនីក្នុងបន្ទាត់កត់ត្រា AUTH (ឧ. \"ប្រើ '<provider>' គណនី: abc12345...\")។ បិទតាមលំនាំដើម ដើម្បីជៀសវាងការបង្ហាញមូលដ្ឋានទិន្នន៍គណនីនៅក្នុងកត់ត្រាដំណើរការចែកចាយ/អ្នកប្រើច្រើន។ មិនអាស្រ័យទាំងបញ្ចេញមុខ ឬអ្នកប្រើការដំណើរការ; ប្ដូរមុខ ឬការដំណើរការមិនបង្ហាញរឿងនេះ។"
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "បិទការចូលដោយប្រើពាក្យសម្ងាត់ជាមួយ OIDC",
         "description": "នៅពេល OIDC ត្រូវបានបើក សូមបិទការចូលដោយប្រើពាក្យសម្ងាត់ ដើម្បីឱ្យអ្នកប្រើប្រាស់អាចផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវតាមរយៈ OIDC Single Sign-On តែប៉ុណ្ណោះ។ នៅពេលបិទ (លំនាំដើម) ទាំងការចូលដោយប្រើពាក្យសម្ងាត់ និង OIDC គឺអាចប្រើប្រាស់បាន។"
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "ការចាក់សោ Egress-IP របស់ OpenCode Zen",
-        "description": "បន្ថែម OpenCode Zen (opencode-zen) ទៅក្នុងក្រុមចាក់សោ egress-IP តាមលំនាំដើម ដើម្បីឱ្យកូដ 429 លើការតភ្ជាប់ Zen មួយ ក៏ធ្វើឱ្យការតភ្ជាប់ Zen ទាំងអស់ដែលចែករំលែក egress IP របស់វាផ្អាកដំណើរការបណ្ដោះអាសន្ន (cool down) ផងដែរ។ បិទតាមលំនាំដើម៖ Zen ត្រូវបានកំណត់សោ ហើយការតភ្ជាប់នីមួយៗនឹង cool down ដោយខ្លួនឯង ដូចពីមុនយ៉ាងពិតប្រាកដ។ តម្លៃ CALO_EGRESS_IP_LOCK_PROVIDERS ជាក់លាក់មួយតែងតែមានអាទិភាពលើទង់ (flag) នេះ។"
+        "description": "បន្ថែម OpenCode Zen (opencode-zen) ទៅក្នុងក្រុមចាក់សោ egress-IP តាមលំនាំដើម ដើម្បីឱ្យកូដ 429 លើការតភ្ជាប់ Zen មួយ ក៏ធ្វើឱ្យការតភ្ជាប់ Zen ទាំងអស់ដែលចែករំលែក egress IP របស់វាផ្អាកដំណើរការបណ្ដោះអាសន្ន (cool down) ផងដែរ។ បិទតាមលំនាំដើម៖ Zen ត្រូវបានកំណត់សោ ហើយការតភ្ជាប់នីមួយៗនឹង cool down ដោយខ្លួនឯង ដូចពីមុនយ៉ាងពិតប្រាកដ។ តម្លៃ OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS ជាក់លាក់មួយតែងតែមានអាទិភាពលើទង់ (flag) នេះ។"
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "វិធានកំហុស Full-Text របស់ OpenCode",
@@ -15702,7 +15702,7 @@
         "label": "ការចាក់ការវែកញែកឡើងវិញ",
         "description": "រក្សាទុកក្នុង cache និងចាក់ការវែកញែករបស់ម៉ូដែលឡើងវិញនៅទូទាំងការសន្ទនាច្រើនដំណាក់កាល។ បិទ ដើម្បីបញ្ឈប់ការរក្សាទុក និងការបញ្ចូលការវែកញែកឡើងវិញ។"
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "ការបញ្ជូន App-Server របស់ Codex",
         "description": "អនុញ្ញាតឱ្យ Codex ប្រើប្រាស់ការបញ្ជូន WebSocket JSON-RPC នៃ app-server ក្នុងស្រុក (codexTransport=app-server)។ នៅពេលបិទ ការតភ្ជាប់ដែលបានជ្រើសរើស app-server នឹងប្តូរត្រឡប់ទៅប្រើការបញ្ជូនផ្សេងទៀតរបស់ Codex វិញ។"
       },
@@ -15714,13 +15714,13 @@
         "label": "យីត្រីកាសិនម៉ូដឺលមិនគិត",
         "description": "បិទបើកអាសកម្មសម្រាប់ឧទាហរណ៍ gateway no-think/'<provider>'/'<model>'។ បើក (ជាលំនាំ): /v1/models បង្ហាញទម្រង់មិនគិតសម្រាប់ម៉ូដឺល Claude ដែលមានសមត្ថភាពគិតដែលសមស្របគ្រប់ម៉ូដឺល, ហើយ ឧទាហរណ៍ no-think/ ដែលបញ្ជូនក្នុងដំណើរការ ត្រូវបានដោះស្រាយត្រឡប់ទៅម៉ូដឺលពិតជាមួយការបង្វែសំណើរប្តូរមិនគិត។ បិទ: មិនមានទម្រង់ត្រូវបានបង្ហាញ និង ឧទាហរណ៍ no-think/ ត្រូវបានគេចាត់ទុកដូចជា ឧទាហរណ៍ម៉ូដឺលមិនស្គាល់ណាមួយផ្សេងទៀត។ ការជ្រើសរើសបិទបើកតាមម៉ូដឺល ModelSpec.noThinkingAlias នៅតែអនុវត្តនៅពេលនេះបើក។"
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "បិទដំណើរការវ៉ារ្យ៉ង់ Thinking Level",
         "description": "បិទការបង្កើតវ៉ារ្យ៉ង់កម្រិត thinking (ឧ. -low, -medium, -high) នៅក្នុងកាតាឡុក /v1/models។"
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "គន្លងទទួលនិម្មិតបែបបន្ស៊ាំ",
-        "description": "បើកដំណើរការគន្លងទទួលនិម្មិតបែបបន្ស៊ាំតាម tenant នីមួយៗសម្រាប់ការបញ្ជូនទៅកាន់ provider (#9654)៖ ការកើនឡើងចរាចរណ៍ភ្លាមៗរបស់ tenant មួយ នឹងមិនបង្កកំហុស 503 ដល់ tenant ផ្សេងទៀតឡើយ។ អថេរបរិស្ថាន CALO_CHAT_VIRTUAL_LANES មានអាទិភាពជាងការកំណត់លើផ្ទាំង dashboard នេះ ហើយការផ្លាស់ប្តូរនឹងមានប្រសិទ្ធភាពនៅពេល restart server។"
+        "description": "បើកដំណើរការគន្លងទទួលនិម្មិតបែបបន្ស៊ាំតាម tenant នីមួយៗសម្រាប់ការបញ្ជូនទៅកាន់ provider (#9654)៖ ការកើនឡើងចរាចរណ៍ភ្លាមៗរបស់ tenant មួយ នឹងមិនបង្កកំហុស 503 ដល់ tenant ផ្សេងទៀតឡើយ។ អថេរបរិស្ថាន OMNIROUTE_CHAT_VIRTUAL_LANES មានអាទិភាពជាងការកំណត់លើផ្ទាំង dashboard នេះ ហើយការផ្លាស់ប្តូរនឹងមានប្រសិទ្ធភាពនៅពេល restart server។"
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "កម្រិតឧទាហរណ៍ Gateway មានផ្សព្វផ្សាយ",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "ការសម្អាត Batch និងឯកសារដោយស្វ័យប្រវត្តិ",
-        "description": "អនុញ្ញាតឱ្យការសម្អាតដោយស្វ័យប្រវត្តិកម្ទេចការងារ Batch API ក្នុងស្ថានភាពចុងក្រោយ (completed/failed/cancelled/expired) ដែលចាស់ជាង CALO_BATCH_RETENTION_DAYS រួមជាមួយ checkpoint តាមបន្ទាត់នីមួយៗរបស់ពួកវា ហើយសម្អាតមាតិកា BLOB នៃឯកសារដែលបានផ្ទុកឡើងហួសកាលបរិច្ឆេទ expires_at របស់វា។ បិទតាមលំនាំដើម៖ រាល់ការដំឡើងដែលមានស្រាប់ទាំងអស់រក្សាទុកទិន្នន័យនេះដូចមុន រហូតទាល់តែប្រតិបត្តិករជ្រើសរើសបើកដំណើរការ។ route DELETE /api/v1/batches/delete-completed ដែលកេះដំណើរការដោយប្រតិបត្តិករគឺមិនរងផលប៉ះពាល់ក្នុងករណីណាមួយឡើយ -- វាជាកិច្ចសន្យា public API ដាច់ដោយឡែក និងគ្មានលក្ខខណ្ឌ។"
+        "description": "អនុញ្ញាតឱ្យការសម្អាតដោយស្វ័យប្រវត្តិកម្ទេចការងារ Batch API ក្នុងស្ថានភាពចុងក្រោយ (completed/failed/cancelled/expired) ដែលចាស់ជាង OMNIROUTE_BATCH_RETENTION_DAYS រួមជាមួយ checkpoint តាមបន្ទាត់នីមួយៗរបស់ពួកវា ហើយសម្អាតមាតិកា BLOB នៃឯកសារដែលបានផ្ទុកឡើងហួសកាលបរិច្ឆេទ expires_at របស់វា។ បិទតាមលំនាំដើម៖ រាល់ការដំឡើងដែលមានស្រាប់ទាំងអស់រក្សាទុកទិន្នន័យនេះដូចមុន រហូតទាល់តែប្រតិបត្តិករជ្រើសរើសបើកដំណើរការ។ route DELETE /api/v1/batches/delete-completed ដែលកេះដំណើរការដោយប្រតិបត្តិករគឺមិនរងផលប៉ះពាល់ក្នុងករណីណាមួយឡើយ -- វាជាកិច្ចសន្យា public API ដាច់ដោយឡែក និងគ្មានលក្ខខណ្ឌ។"
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "ការជួលគណនី Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "ការគិតបែបសង្ខេបរបស់ Claude OAuth",
-        "description": "អនុញ្ញាតឱ្យសំណើ Claude OAuth ដែលស្នើសុំការគិតដែលអាចអានបាន (thinking.display \"summarized\") បោះបង់ Anthropic beta redact-thinking-2026-02-12 ដែលបើមិនដូច្នោះទេនឹងធ្វើឱ្យ Anthropic ត្រឡប់មកវិញនូវប្លុកគិតទទេដែលមានតែ signature ប៉ុណ្ណោះ។ បិទតាមលំនាំដើម៖ beta នោះគឺជាផ្នែកមួយនៃ Claude Code OAuth wire fingerprint ដូច្នេះសំណើ OAuth រក្សាវាទុកដោយមិនផ្លាស់ប្ដូរ។ សំណើ Claude តាមរយៈ API-key គោរពតាមការគិតបែបសង្ខេបរួចហើយដោយមិនចាំបាច់មានទង់នេះទេ។ CALO_REDACT_THINKING=false ក៏មានប្រសិទ្ធភាពចំពោះ OAuth តែនៅពេលដែលទង់នេះត្រូវបានបើកប៉ុណ្ណោះ។"
+        "description": "អនុញ្ញាតឱ្យសំណើ Claude OAuth ដែលស្នើសុំការគិតដែលអាចអានបាន (thinking.display \"summarized\") បោះបង់ Anthropic beta redact-thinking-2026-02-12 ដែលបើមិនដូច្នោះទេនឹងធ្វើឱ្យ Anthropic ត្រឡប់មកវិញនូវប្លុកគិតទទេដែលមានតែ signature ប៉ុណ្ណោះ។ បិទតាមលំនាំដើម៖ beta នោះគឺជាផ្នែកមួយនៃ Claude Code OAuth wire fingerprint ដូច្នេះសំណើ OAuth រក្សាវាទុកដោយមិនផ្លាស់ប្ដូរ។ សំណើ Claude តាមរយៈ API-key គោរពតាមការគិតបែបសង្ខេបរួចហើយដោយមិនចាំបាច់មានទង់នេះទេ។ OMNIROUTE_REDACT_THINKING=false ក៏មានប្រសិទ្ធភាពចំពោះ OAuth តែនៅពេលដែលទង់នេះត្រូវបានបើកប៉ុណ្ណោះ។"
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "ការជួសជុល Kiro Tool Call",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "ក្រុមហ៊ុនផ្តល់សេវាមិនគាំទ្រលទ្ធផលដែលមានរចនាសម្ព័ន្ធទេ",
     "contextWindowMismatch": "សំណើលើសពីទំហំ context window របស់អ្នកផ្តល់សេវា"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "បិទការបង្កើតវ៉ារ្យ៉ង់កម្រិតនៃការគិត (ឧ. -low, -medium, -high) នៅក្នុងកាតាឡុក /v1/models។",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "បិទការបង្កើតវ៉ារ្យ៉ង់កម្រិតនៃការគិត (ឧ. -low, -medium, -high) នៅក្នុងកាតាឡុក /v1/models។",
   "featureFlagAgentSessionMessagesEnabledDescription": "ចាប់យកការសន្ទនាសាមញ្ញ (ប្រអប់បញ្ចូលអ្នកប្រើប្រាស់ ការឆ្លើយតបជំនួយ ហៅថាឧបករណ៍) សម្រាប់វគ្គសរសេរកូដ និងបង្ហាញពួកវាតាមរយៈ GET /v1/me/sessions/{id}/messages ទៅកាន់ម្ចាស់វគ្គ។ បិទតាមលំនាំដើម៖ វេនមិនត្រូវបានថតទេលុះត្រាតែទង់នេះត្រូវបានបើក។ មិនដែលចាប់យកសម្រាប់គ្រាប់ចុច noLog API ។",
   "featureFlagStreamLengthContinuationEnabledDescription": "នៅពេលដែលការស្ទ្រីមការបំពេញការជជែកដែលមានជម្រើសតែមួយដែលអត្ថបទដែលបានបញ្ជូនរួចហើយបញ្ចប់ដោយការបញ្ចប់_ហេតុផលនៃប្រវែង សង្កត់ស្ថានីយនោះ ហើយធ្វើសំណើបន្ថែម ONE ទៅកាន់ការតភ្ជាប់អ្នកផ្តល់សេវាដូចគ្នា ដោយបំពេញបន្ថែមជាមួយអត្ថបទដែលបានបញ្ជូន ដូច្នេះចម្លើយអាចបន្តបាន។ សំណើបន្ថែមត្រូវបានកំណត់៖ នៅច្រើនបំផុត 2048 និមិត្តសញ្ញាទិន្នផលបន្ថែម 30 វិនាទី និង 64 KiB នៃស៊ុមដែលបានរក្សាទុក។ ម៉ាស៊ីនភ្ញៀវនៅតែទទួលបានស្ថានីយតែមួយ និង [DONE] តែមួយ ហើយការប្រើប្រាស់ដែលវាទទួលបានបន្ថែមការប្រតិបត្តិទាំងពីរ (ការបន្ថែមមួយនឹងត្រូវចំណាយលើប្រអប់បញ្ចូលម្តងទៀត)។ ដែនកំណត់ដែលអតិថិជនកំណត់ដោយខ្លួនវា (max_tokens, max_completion_tokens, max_output_tokens) មិនត្រូវបានពង្រីកទេ៖ នៅពេលដែលវាត្រូវបានប្រើប្រាស់ ឬនៅសេសសល់របស់វាមិនស្គាល់ វាមិនមានសំណើបន្ថែមទេ។ វេនជាមួយនឹងការហៅឧបករណ៍ ការបដិសេធ ជម្រើសជាច្រើន អូឌីយ៉ូ ឬវគ្គដែលបានភ្ជាប់មិនត្រូវបានបន្តទេ។ ប្រសិនបើផ្នែកបន្ថែមបរាជ័យ ជាប់គាំង ឬមិនបន្ទរចុងបញ្ចប់នៃអត្ថបទដែលបានបញ្ជូននោះ ស្ថានីយប្រវែងដើមត្រូវបានបញ្ជូនមិនផ្លាស់ប្តូរទេ។ បិទតាមលំនាំដើម៖ ដោយទង់បិទស៊ុមស្ទ្រីមគឺជាបៃសម្រាប់បៃមិនមានការផ្លាស់ប្តូរ ហើយគ្មានសំណើបន្ថែមត្រូវបានធ្វើឡើងទេ។",
   "featureFlagComboReasoningHoldbackEnabledDescription": "អនុញ្ញាតឱ្យបន្សំបន្តបន្ទាប់គ្នា រក្សាហេតុផលនៃការបញ្ចប់ការជជែកតាមគោលដៅនៃការផ្សាយឡើងវិញ រហូតទាល់តែនិមិត្តសញ្ញាចម្លើយដំបូងរបស់វាមកដល់ ជំនួសឱ្យការធ្វើការស្ទ្រីមនៅពេលដែលហេតុផលចាប់ផ្តើម។ មានតែបន្សំដែលជ្រើសរើសជាមួយ `retainReasoningBeforeAnswer: true` នៅក្នុងការកំណត់ផ្ទាល់ខ្លួនរបស់ពួកគេប៉ុណ្ណោះដែលត្រូវបានប៉ះពាល់។ លំនាំដើមបន្សំសកលមិនដែលផ្តល់ឱ្យវាទេ។ ពេលកំពុងកាន់ ភាគច្រើន 64 KiB ត្រូវបានរក្សាទុក ហើយថវិកាទិន្នផលដំបូងដែលនៅសល់របស់គោលដៅនៅតែអនុវត្ត។ ប្រសិនបើគោលដៅត្រូវបានកាត់ ឬអស់ពេលកំណត់ នោះបន្សំនឹងផ្លាស់ទីទៅគោលដៅបន្ទាប់របស់វា។ អត្ថបទហេតុផលដែលបានរក្សាទុកត្រូវបានបញ្ជូនបន្តទៅកាន់គោលដៅនោះ ដែលដកស្រង់ជាទិន្នន័យដែលមិនគួរឱ្យទុកចិត្តនៅក្នុងសារប្រព័ន្ធឈានមុខគេ លុះត្រាតែអ្នកផ្តល់សេវារបស់គោលដៅត្រូវបានរាយក្នុង `reasoningCheckpointProviders` របស់បន្សំ។ បើមិនដូច្នេះទេ គោលដៅបន្ទាប់ទទួលបានសំណើដើម។ ហេតុផលដែលបានចុះហត្ថលេខា អ៊ិនគ្រីប ឬលាក់ មិនត្រូវបានបញ្ជូនបន្តទេ។ សំណើជម្រើសតែមួយដោយគ្មានឧបករណ៍ ប្រវត្តិឧបករណ៍ ឬសម័យដែលចងភ្ជាប់តែប៉ុណ្ណោះ។ បិទតាមលំនាំដើម៖ ជាមួយនឹងការបិទទង់ជាតិ ឬដោយគ្មានបន្សំនៃការជ្រើសរើស ហេតុផលទៅដល់អតិថិជននៅពេលវាមកដល់។",

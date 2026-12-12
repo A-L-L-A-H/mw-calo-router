@@ -1219,20 +1219,20 @@
     "pageSummary": "עמוד {page} של {pageCount}"
   },
   "disabled": "מושבת",
-  "featureFlagCaloEmergencyFallbackDescription": "ניתוב בקשות שחרגו מהתקציב לספק/מודל גיבוי חינמי לשעת חירום.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "ניתוב בקשות שחרגו מהתקציב לספק/מודל גיבוי חינמי לשעת חירום.",
   "featureFlagArenaEloSyncEnabledDescription": "הפעלת סנכרון ELO תקופתי מלוח המובילים של Arena AI עבור דירוגי אינטליגנציית מודלים.",
   "featureFlagUniversalContextHandoffEnabledDescription": "יצירה והוספה של סיכומי שיחות כאשר ניתוב משולב עובר בין מודלים. השביתו אפשרות זו כדי לטפל במעברים בין מודלים באופן עצמאי ולמנוע בקשות העברה ברקע עבור כל השילובים הקיימים והעתידיים.",
   "featureFlagReasoningReplayEnabledDescription": "שמרו במטמון והשמיעו מחדש את ההיגיון של המודל בשיחות מרובות תורות. השביתו כדי להפסיק לשמור ולהזריק מחדש את ההיגיון.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "פרסם את מזהי המראה של claude/&lt;provider&gt;/&lt;model&gt; ב-/v1/models כך שרשימות גילוי המודלים של Claude Code יכללו מודלים שאינם של Claude. אזהרה: מכפיל את רשומות הקטלוג עבור כל הלקוחות כאשר זה מופעל באופן גלובלי.",
   "featureFlagNoThinkingAliasEnabledDescription": "המתג הראשי לכינויי השער no-think/&lt;provider&gt;/&lt;model&gt;. מופעל (ברירת מחדל): /v1/models מציג וריאציה ללא חשיבה עבור כל מודל Claude מתאים שתומך בחשיבה, ומזהה no-think/ שנשלח בבקשה מפוענח בחזרה למודל האמיתי תוך דיכוי ההנמקה. מושבת: לא מוצגות וריאציות, ומזהה no-think/ מטופל כמו כל מזהה מודל לא מוכר אחר. הגדרת ההצטרפות/החרגה ModelSpec.noThinkingAlias לכל מודל עדיין חלה כאשר אפשרות זו מופעלת.",
-  "featureFlagChatVirtualLanesEnabledDescription": "הפעל נתיבי קבלה וירטואליים אדפטיביים לכל דייר (tenant) עבור שליחת ספקים (#9654): פרץ עומס של דייר אחד כבר לא מחזיר 503 לדייר אחר. משתנה הסביבה CALO_CHAT_VIRTUAL_LANES גובר על הגדרה זו בלוח הבקרה; השינויים נכנסים לתוקף לאחר הפעלת השרת מחדש.",
+  "featureFlagChatVirtualLanesEnabledDescription": "הפעל נתיבי קבלה וירטואליים אדפטיביים לכל דייר (tenant) עבור שליחת ספקים (#9654): פרץ עומס של דייר אחד כבר לא מחזיר 503 לדייר אחר. משתנה הסביבה OMNIROUTE_CHAT_VIRTUAL_LANES גובר על הגדרה זו בלוח הבקרה; השינויים נכנסים לתוקף לאחר הפעלת השרת מחדש.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "דפי הספקים בלוח הבקרה: הצגת תג החינם רק על סמך סימנים שהספק מכיר בהם — ללא היוריסטיקת שם התצוגה, שדות חינמיים שאינם בוליאניים וסיומות :free אצל ספקים רשומים שאין להם שכבה חינמית מתועדת. במצב כבוי, כלל התג ההיסטורי נשמר.",
   "featureFlagProxySkipRecentlyFailedDescription": "מאגרי פרוקסי והתחלופה לפי חשבון של opencode מפסיקים להשתמש מחדש בפרוקסי שזה עתה נכשל (בדיקת TCP נדחתה, או שהתקבלה דרכו תגובת 429) למשך פרק זמן נפרד לכל תהליך, שמוכפל בכל הישנות עד לתקרה. לא נכתב סטטוס לפרוקסי; כאשר כל המועמדים מושהים, הבחירה נשארת ללא שינוי. מופעל כברירת מחדל; `false` מחזיר את הבחירה הרגילה.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "עבור ספקים שהמכסה שלהם מחולקת לפי כתובת יציאה (egress), ממקם חבר pool החולק את כתובת ה-egress שנצפתה של חבר שנדחה לאחרונה מיד מתחת לחברים התקינים. סדר בלבד, לעולם לא החרגה. דורש את PROXY_SKIP_RECENTLY_FAILED, שמפיק את אות הדחייה שהוא קורא. כבוי כברירת מחדל: סדר הבחירה הוא בדיוק הסבב הרגיל.",
   "featureFlagProxyPoolEgressObservationDescription": "הצגת מספר כתובות ה-IP ליציאה שנצפו בקרב חברי מאגר הפרוקסי במהלך 24 השעות האחרונות, מספר החיבורים שהשתמשו בהן ומספר החיבורים המרבי שנצפה מאחורי כתובת IP אחת, מתחת למאגר בלוח הבקרה. לקריאה בלבד, מחושב מיומן הפרוקסי ולעולם אינו משמש לניתוב. מושבת כברירת מחדל: עורך המאגר נשאר ללא שינוי ונתיב התצפית מחזיר null.",
   "featureFlagProxyOperatorEgressDescription": "קבל כתובות תצפית עם תאריך שהופקו על ידי המפעיל לכל חבר ברשימה וערבב אותן עם קריאת היומן להצגה וסדר הרשימה. כבוי כברירת מחדל: נתיב הדחיפה מחזיר 404 והקריאות ברשימה מתנהגות בדיוק כמו קודם.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "בסריקת תקינות הפרוקסי, יש לאפשר לבדיקה שהיעד דחה (401/403/429: הפרוקסי העביר את הבקשה, והיעד דחה את כתובת ה-IP הזו ליציאה) לאפס את רצף הכשלים העוקבים של הפרוקסי, כמו בדיקה שנענתה. מושבת כברירת מחדל: דחייה נשארת ניטרלית ושומרת על הרצף. תגובת 5xx נשארת בלתי מכרעת בכל מקרה, ודחייה לעולם אינה מסירה, משביתה או מפעילה מחדש פרוקסי.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "לאפשר לסריקת הניקוי האוטומטית למחוק משימות Batch API במצב סופי (שהושלמו/נכשלו/בוטלו/פג תוקפן) שגילן עולה על CALO_BATCH_RETENTION_DAYS, יחד עם נקודות הביקורת שלהן לכל שורה, ולנקות את תוכן ה-BLOB של קבצים שהועלו לאחר שעבר מועד ה-expires_at שלהם. האפשרות מושבתת כברירת מחדל: כל התקנה קיימת ממשיכה לשמור את הנתונים האלה בדיוק כמו קודם, עד שמפעיל המערכת בוחר להפעיל אותה. הנתיב DELETE /api/v1/batches/delete-completed, שמופעל על ידי מפעיל המערכת, אינו מושפע בכל מקרה — זהו חוזה API ציבורי נפרד ובלתי מותנה.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "לאפשר לסריקת הניקוי האוטומטית למחוק משימות Batch API במצב סופי (שהושלמו/נכשלו/בוטלו/פג תוקפן) שגילן עולה על OMNIROUTE_BATCH_RETENTION_DAYS, יחד עם נקודות הביקורת שלהן לכל שורה, ולנקות את תוכן ה-BLOB של קבצים שהועלו לאחר שעבר מועד ה-expires_at שלהם. האפשרות מושבתת כברירת מחדל: כל התקנה קיימת ממשיכה לשמור את הנתונים האלה בדיוק כמו קודם, עד שמפעיל המערכת בוחר להפעיל אותה. הנתיב DELETE /api/v1/batches/delete-completed, שמופעל על ידי מפעיל המערכת, אינו מושפע בכל מקרה — זהו חוזה API ציבורי נפרד ובלתי מותנה.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "לאחזר את קטלוג המודלים הפעיל של xAI עבור חיבורי xai-oauth מ-https://api.x.ai/v1/models באמצעות אסימון ה-Bearer של OAuth, במקום נתוני האתחול הסטטיים והקבועים. האפשרות מושבתת כברירת מחדל: xai-oauth ממשיך לספק את נתוני האתחול הסטטיים ללא שינוי. בכל שגיאת פתרון, הגילוי חוזר לנתוני האתחול.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "להריץ את בדיקת התקינות/הבריאות של מסד הנתונים בעת האתחול לאחר שהשרת מתחיל לקבל בקשות, במקום לחסום את האתחול עד להשלמתה. האפשרות מושבתת כברירת מחדל: האתחול נחסם עד להשלמת הבדיקה בדיוק כפי שהיה לפני שינוי זה, כך שמסד נתונים פגום עדיין מזוהה לפני שהבקשה הראשונה מטופלת.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "שפרו את גילוי claude/ ואת שיקופי functional-gateway ב-/v1/models. כבוי כברירת מחדל: שני מעברי השיקוף מתנהגים בדיוק כמו קודם. מופעל: שיקופי הגילוי של claude/ מכסים גם וריאציות רשומות של מאמץ ההסקה (-low/-medium/-high/-xhigh), מדלגים על מזהי auto/* מובנים שלא ניתן ליצור דרך נתיב הבקשה ועל כינוי שכבר מופיע ברשימה; שיקופי functional-gateway מדלגים על שילובים ועל מזהים שנוצרו על ידי Calo ‏(claude/, no-think/), לוקחים את הבעלים מתוך owned_by, לעולם אינם משתמשים בבעלים כשער של עצמו, ומדלגים על שערים שהושבתו ב-blockedProviders ועל מודלים שאינם נמצאים בקטלוג הפעיל והמוסמך של השער.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "כותב את ~/.codex/omniroute-models.json מתוך קטלוג המודלים של Codex המותקן (כ־60 KB לכל מודל). יש להחיל שוב לאחר שדרוג Codex.",
     "codexCatalogWarning": "בורר ‎/model של Codex לא עודכן: Calo לא הצליח לקרוא את קטלוג המודלים של Codex המותקן.",
     "codexDesktopRegister": "הוסף לשולחן העבודה Codex",
-    "codexDesktopHint": "הגדר CALO_API_KEY בסביבת Codex Desktop. הוספת הספק שומרת על הספק הנוכחי והיסטוריית הצ'אט שלך.",
+    "codexDesktopHint": "הגדר OMNIROUTE_API_KEY בסביבת Codex Desktop. הוספת הספק שומרת על הספק הנוכחי והיסטוריית הצ'אט שלך.",
     "codexDesktopRegistered": "הפעל מחדש Codex Desktop, ולאחר מכן בחר Calo ב-Model Providers ובחר דגם. עבור לספק המקורי של צ'אט כדי לחדש אותו.",
     "codexContextWindow": "חלון הקשר",
     "codexContextWindowDefault": "ברירת המחדל של הדגם",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "זמן קצוב (ms)",
     "decisionMinConfidenceLabel": "מינימום ביטחון",
     "decisionComboModelHint": "ההחלטה פועלת בתהליך Calo באמצעות אחד מדגמי הספק שלך (provider/model). שמות של קבוצות ניתוב אינם מתקבלים.",
-    "decisionCredentialHint": "המפתח נלקח מהחיבור המאוחסן המזוהה על ידי ID זה, אם החיבור הזה מותר על ידי מפתח API, או ממשתנה הסביבה CALO_DECISION_API_KEY. קבוצת הניתוב לא מאחסנת מפתח.",
+    "decisionCredentialHint": "המפתח נלקח מהחיבור המאוחסן המזוהה על ידי ID זה, אם החיבור הזה מותר על ידי מפתח API, או ממשתנה הסביבה OMNIROUTE_DECISION_API_KEY. קבוצת הניתוב לא מאחסנת מפתח.",
     "decisionDescriptionsLabel": "תיאורי דגם",
     "decisionDescriptionsHint": "ספר למנוע ההחלטה מה כל דגם עושה טוב. השאר שורה ריקה כדי להשתמש בטקסט לדוגמה שנוצר המוצג בשדה.",
     "decisionRemoveDescription": "לְהַסִיר",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "אין מנוי תואם",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "לא ניתן היה להחליף את קובץ התצורה שנוצר עם הקובץ שאומץ; במקום זאת נשמרה ההעתקה שלצידו.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "רשומות מסוימות דולגו במהלך היצירה. ראה את יומן השרת."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "כל קוד מאפשר כניסה אחת אם תאבד גישה לאפליקציית האימות. הם לא יוצגו שוב.",
     "mfaBackupCodesRemaining": "קודי שחזור שנותרו: {count}",
     "mfaDisableDesc": "הזן את הסיסמה וקוד נוכחי (או קוד שחזור) כדי לכבות את האימות הדו-שלבי.",
-    "mfaRecoveryHint": "שחזור מכשיר שאבד: הפעל את השרת עם CALO_DISABLE_MFA=true והתחבר מהמארח עצמו.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA מוגדר: כניסות מהמארח הזה מדלגות על הגורם השני. הסר אותו לאחר שתחזור לחשבון.",
+    "mfaRecoveryHint": "שחזור מכשיר שאבד: הפעל את השרת עם OMNIROUTE_DISABLE_MFA=true והתחבר מהמארח עצמו.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA מוגדר: כניסות מהמארח הזה מדלגות על הגורם השני. הסר אותו לאחר שתחזור לחשבון.",
     "piiMasking": {
       "title": "הסתרת מידע אישי",
       "description": "בחרו אילו סוגי מידע אישי יוסתרו והוסיפו תבניות משלכם. ההסתרה נשארת כבויה עד שתפעילו את דגלי התכונות המוצגים למטה.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "בצורה פרואקטיבית לקצר תוצאות כלי ארוכות",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "כאשר לא מוקצה פרוקסי לחיבור, בחירה אוטומטית של פרוקסי הרישום הראשון שפעיל. כבוי כברירת מחדל מכיוון שאחרת פרוקסי רישום אחד הופך לגיבוי גלובלי עבור כל התעבורה (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "התרת עקיפת פרוקסי נעוץ עבור תהליכי OAuth ואימות ספקים כאשר בדיקות הזמינות של הפרוקסי נכשלות. כבוי כברירת מחדל מכיוון שהדבר עלול לשנות את כתובת ה-IP של יציאת החשבון."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "השבתת אימות תעודות TLS עבור פרוקסי MITM."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "התרת כתובות URL של ספקים המצביעות על רשתות פרטיות או פנימיות."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "התרת ספקים ב-localhost, ברשת מקומית (LAN) ובטווחי IP פרטיים. הדבר נדרש עבור מודלים מקומיים תואמי OpenAI ומופעל כברירת מחדל. נקודות קצה של מטא-נתונים בענן כגון 169.254.169.254 נותרות חסומות."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "הסרת פריטי פלט פנימיים של שלב הפרשנות מזרמי העברה של Responses API לפני העברתם ללקוחות. השבת דגל זה כדי לקבל פרשנות גולמית מהמקור."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "אכיפת מגבלות טווח עבור גישה לכלי MCP."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "דחיסת תיאורי כלי MCP כדי לצמצם את השימוש באסימונים."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "הפעלת עיבוד משימות רקע בזמן ריצה."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "השבתת כל שירותי הרקע, כולל רענון מכסות וסנכרון."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "מתן אמון במסנני RTK ברמת הפרויקט ללא אימות."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "הפעלת שרת ה-WebSocket של לוח הבקרה בזמן אמת בעת ייבוא בפורט הלולאה החוזרת 20132. הגדר את הדגל ל-0 או false כדי להשבית אותו. חשיפה לרשת המקומית דורשת גם את LIVE_WS_HOST=0.0.0.0 ו-LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "התרת שימוש ב-Responses על גבי WebSocket עבור Codex. כאשר מושבת, Codex יחזור לשימוש ב-HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "ניתוב בקשות שחרגו מהתקציב אל ספק ומודל הגיבוי החינמי לשעת חירום."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "סנכרון נתוני תמחור באופן אוטומטי. משתנה הסביבה PRICING_SYNC_ENABLED חייב להיות מוגדר גם הוא כ-true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "לאחר סנכרון ספק-מודל, יצירה מחדש של פרופילי ~/.codex/*.config.toml מתוך הקטלוג הפעיל. פעולה זו אינה משנה לעולם את תצורת Codex הפעילה או כברירת מחדל, והיא כבויה כברירת מחדל."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "לאחר סנכרון ספק-מודל, יצירה מחדש של פרופילי ~/.claude/profiles/'<name>'/settings.json מתוך הקטלוג הפעיל. פעולה זו אינה משנה לעולם את תצורת Claude הפעילה או כברירת מחדל, והיא כבויה כברירת מחדל."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "השבתת נקודת הקצה לבדיקת תקינות של המופע המקומי."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "השבתת בדיקת התקינות של אימות אסימונים."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "לעקוב אחר מזהותי חשבונות",
         "description": "לכלול קידומת חשבון בשורות יומן AUTH (למשל \"משתמש בחשבון '<provider>': abc12345...\"). כבוי כברירת מחדל, כך שמזהה חשבון תועל מיומני תהליך משותפים/רב־שוכרים. בלתי תלוי במצב ניפוי; החלפת מצב ניפוי לא חושפת פונקציה זו."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "השבתת התחברות עם סיסמה באמצעות OIDC",
         "description": "כאשר OIDC מופעל, השבת התחברות באמצעות סיסמה כדי שמשתמשים יוכלו לאמת את זהותם רק באמצעות OIDC Single Sign-On. כאשר מושבת (ברירת מחדל), גם התחברות באמצעות סיסמה וגם OIDC זמינים."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "נעילת IP יוצא עבור OpenCode Zen",
-        "description": "הוספת OpenCode Zen ‏(opencode-zen) לקבוצת ברירת המחדל של נעילת IP יוצא, כך ששגיאת 429 בחיבור Zen אחד משהה לתקופת צינון גם כל חיבור Zen מקביל החולק את אותו ה-IP היוצא. מושבת כברירת מחדל: Zen מוגדר לפי מפתח וכל חיבור נכנס לתקופת צינון בנפרד, בדיוק כפי שהיה קודם. ערך מפורש של CALO_EGRESS_IP_LOCK_PROVIDERS תמיד גובר על דגל זה."
+        "description": "הוספת OpenCode Zen ‏(opencode-zen) לקבוצת ברירת המחדל של נעילת IP יוצא, כך ששגיאת 429 בחיבור Zen אחד משהה לתקופת צינון גם כל חיבור Zen מקביל החולק את אותו ה-IP היוצא. מושבת כברירת מחדל: Zen מוגדר לפי מפתח וכל חיבור נכנס לתקופת צינון בנפרד, בדיוק כפי שהיה קודם. ערך מפורש של OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS תמיד גובר על דגל זה."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "כללי שגיאה בטקסט מלא עבור OpenCode",
@@ -15702,7 +15702,7 @@
         "label": "הרצה חוזרת של הסקה",
         "description": "שמירה במטמון והרצה חוזרת של תהליכי הסקה של המודל לאורך שיחות מרובות סבבים. השבת כדי להפסיק לאחסן ולהזריק מחדש תהליכי הסקה."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "תעבורת Codex App-Server",
         "description": "מאפשר ל-Codex להשתמש בתעבורת ה-WebSocket JSON-RPC המקומית של app-server (codexTransport=app-server). במצב כבוי, חיבורים שהוגדרו ל-app-server ייסוגו לתעבורות האחרות של Codex."
       },
@@ -15714,13 +15714,13 @@
         "label": "כינויי זיהוי לדגמים ללא חשיבה",
         "description": "מתג ראשי לכינויים של שערה no-think/'<provider>'/'<model>'. פעיל (ברירת מחדל): /v1/models מפרסם וריאנט ללא חשיבה לכל דגם Claude כשיר, ומזהה no-think/ שנשלח בבקשה מתורגם מחדש לדגם המקורי עם חשיבה מדוכאת. כבוי: אין וריאנטים נפרסמים ומזהה no-think/ מטופל כמזהה דגם לא ידוע אחר. האופציה לשילוב/הרחקה של ModelSpec.noThinkingAlias לכל דגם נשמרת בתוקף תוך כדי הפעלה."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "השבתת גרסאות של רמות חשיבה",
         "description": "השבתת היצירה של גרסאות רמות חשיבה (לדוגמה: -low, -medium, -high) בקטלוג /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "נתיבי קבלה וירטואליים אדפטיביים",
-        "description": "הפעלת נתיבי קבלה וירטואליים אדפטיביים לכל tenant עבור ניתוב לספקים (#9654): פרץ בקשות (burst) של tenant אחד לא יגרום עוד לשגיאות 503 אצל tenant אחר. משתנה הסביבה CALO_CHAT_VIRTUAL_LANES מקבל עדיפות על פני דריסה זו מלוח הבקרה; השינויים ייכנסו לתוקף עם הפעלת השרת מחדש."
+        "description": "הפעלת נתיבי קבלה וירטואליים אדפטיביים לכל tenant עבור ניתוב לספקים (#9654): פרץ בקשות (burst) של tenant אחד לא יגרום עוד לשגיאות 503 אצל tenant אחר. משתנה הסביבה OMNIROUTE_CHAT_VIRTUAL_LANES מקבל עדיפות על פני דריסה זו מלוח הבקרה; השינויים ייכנסו לתוקף עם הפעלת השרת מחדש."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "מראות תפקודיות של שערה",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "ניקוי אוטומטי של מקבצים וקבצים",
-        "description": "מאפשר לסריקת הניקוי האוטומטית למחוק משימות Batch API במצב סופי (completed/failed/cancelled/expired) שישנות יותר מ-CALO_BATCH_RETENTION_DAYS, יחד עם נקודות הביקורת (checkpoints) לכל שורה שלהן, ולרוקן את תוכן ה-BLOB של קבצים שהועלו שעברו את ה-expires_at שלהם. מושבת כברירת מחדל: כל התקנה קיימת שומרת נתונים אלה בדיוק כפי שהיה קודם עד שמפעיל יבחר להפעיל זאת. נתיב ה-DELETE /api/v1/batches/delete-completed שמופעל על ידי מפעיל אינו מושפע בכל מקרה -- מדובר בחוזה API ציבורי נפרד וללא תנאים."
+        "description": "מאפשר לסריקת הניקוי האוטומטית למחוק משימות Batch API במצב סופי (completed/failed/cancelled/expired) שישנות יותר מ-OMNIROUTE_BATCH_RETENTION_DAYS, יחד עם נקודות הביקורת (checkpoints) לכל שורה שלהן, ולרוקן את תוכן ה-BLOB של קבצים שהועלו שעברו את ה-expires_at שלהם. מושבת כברירת מחדל: כל התקנה קיימת שומרת נתונים אלה בדיוק כפי שהיה קודם עד שמפעיל יבחר להפעיל זאת. נתיב ה-DELETE /api/v1/batches/delete-completed שמופעל על ידי מפעיל אינו מושפע בכל מקרה -- מדובר בחוזה API ציבורי נפרד וללא תנאים."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "חכירת חשבון Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "חשיבה מתומצתת ב-Claude OAuth",
-        "description": "מאפשר לבקשת Claude OAuth המבקשת חשיבה קריאה (thinking.display \"summarized\") להשמיט את תכונת הבטא redact-thinking-2026-02-12 של Anthropic, שבלעדיה גורמת ל-Anthropic להחזיר מקטעי חשיבה ריקים המכילים חתימה בלבד. מושבת כברירת מחדל: תכונת בטא זו היא חלק מטביעת האצבע ברשת (wire fingerprint) של Claude Code OAuth, ולכן בקשות OAuth שומרות עליה ללא שינוי. בקשות Claude עם מפתח API כבר מכבדות חשיבה מתומצתת ללא דגל זה; CALO_REDACT_THINKING=false מגיע ל-OAuth רק כאשר דגל זה מופעל."
+        "description": "מאפשר לבקשת Claude OAuth המבקשת חשיבה קריאה (thinking.display \"summarized\") להשמיט את תכונת הבטא redact-thinking-2026-02-12 של Anthropic, שבלעדיה גורמת ל-Anthropic להחזיר מקטעי חשיבה ריקים המכילים חתימה בלבד. מושבת כברירת מחדל: תכונת בטא זו היא חלק מטביעת האצבע ברשת (wire fingerprint) של Claude Code OAuth, ולכן בקשות OAuth שומרות עליה ללא שינוי. בקשות Claude עם מפתח API כבר מכבדות חשיבה מתומצתת ללא דגל זה; OMNIROUTE_REDACT_THINKING=false מגיע ל-OAuth רק כאשר דגל זה מופעל."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "תיקון קריאות כלי של Kiro",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "הספק אינו תומך בפלט מובנה",
     "contextWindowMismatch": "הבקשה חורגת מגבול ההקשר של הספק"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "השבתת היצירה של וריאציות של רמת החשיבה (למשל -low, -medium, -high) בקטלוג /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "השבתת היצירה של וריאציות של רמת החשיבה (למשל -low, -medium, -high) בקטלוג /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "ללכוד סיבובי שיחה פשוטים (הנחיית משתמש, תגובת עוזר, כלים שנקראים) עבור הפעלות של סוכן קידוד וחשוף אותם דרך GET /v1/me/sessions/{id}/messages לבעל ההפעלה. כבוי כברירת מחדל: פניות לא נלכדות אלא אם דגל זה מופעל. מעולם לא נלכד עבור מפתחות noLog API.",
   "featureFlagStreamLengthContinuationEnabledDescription": "כאשר זרם השלמות צ'אט של בחירה יחיד שכבר העביר טקסט מסתיים ב-upstream finish_reason of length, החזק את המסוף הזה ושלח בקשה נוספת של ONE לאותו חיבור ספק, עם מילוי מראש בטקסט שנמסר, כדי שהתשובה תוכל להמשיך. הבקשה הנוספת מוגבלת: לכל היותר 2048 אסימוני פלט נוספים, 30 שניות ו-64 KiB של פריימים מוחזקים. הלקוח עדיין מקבל טרמינל בודד ויחיד [DONE], והשימוש שהוא מקבל מוסיף את שתי הביצועים (הנוסף עולה שוב הנחיה מלאה). מגבלה שהלקוח קבע לעצמו (max_tokens, max_completion_tokens, max_output_tokens) לעולם לא מורחב: כשהיא נצרכה, או שהשאר שלה לא ידוע, אין בקשה נוספת. פניות עם שיחות כלי עבודה, סירובים, מספר אפשרויות, אודיו או הפעלה מקושרת לעולם לא נמשכים. אם ההרחבה נכשלת, נתקעת או אינה מהדהדת את סוף הטקסט שנמסר, מסוף האורך המקורי יימסר ללא שינוי. כבוי כברירת מחדל: כשהדגל כבוי, מסגרות הזרם הן בתים-בתים ללא שינוי ולא מתבצעת בקשה נוספת.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "תן לשילוב רציף להחזיק את ההיגיון של יעד השלמות צ'אט בסטרימינג עד שיגיע אסימון התשובה הראשון שלו, במקום לבצע את הזרם ברגע שההיגיון מתחיל. רק שילובים שמצטרפים עם `retainReasoningBeforeAnswer: true` בתצורה משלהם מושפעים; ברירת המחדל המשולבת הגלובלית לעולם אינה מעניקה זאת. בזמן ההחזקה, נשמר לכל היותר 64 KiB ותקציב הפלט הראשון שנותר של היעד עדיין חל. אם המטרה נחתכת או קצוב זמן קצוב במהלך החשיבה, המשולבת עוברת ליעד הבא שלה. טקסט ההנמקה המוחזק מועבר לאותו יעד, מצוטט כנתונים לא מהימנים בהודעת מערכת מובילה, רק כאשר הספק של היעד רשום ב- `reasoningCheckpointProviders` של המשולבת; אחרת היעד הבא יקבל את הבקשה המקורית. נימוק חתום, מוצפן או מוסתר לעולם אינו מועבר. בקשות לבחירה יחידה ללא כלים, היסטוריית כלים או הפעלה כרוכה בלבד. כבוי כברירת מחדל: כשהדגל כבוי, או בלי הסכמה המשולבת, ההיגיון מגיע ללקוח ברגע שהוא מגיע.",

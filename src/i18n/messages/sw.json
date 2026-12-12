@@ -1219,20 +1219,20 @@
     "pageSummary": "Ukurasa {page} wa {pageCount}"
   },
   "disabled": "Imezimwa",
-  "featureFlagCaloEmergencyFallbackDescription": "Elekeza maombi yaliyomaliza bajeti kwenye mtoa huduma/muundo wa dharura wa akiba usiolipiwa.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Elekeza maombi yaliyomaliza bajeti kwenye mtoa huduma/muundo wa dharura wa akiba usiolipiwa.",
   "featureFlagArenaEloSyncEnabledDescription": "Washa usawazishaji wa mara kwa mara wa ELO wa ubao wa wanaoongoza wa Arena AI kwa viwango vya akili vya muundo.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Tengeneza na uingize muhtasari wa mazungumzo wakati uelekezaji wa michanganyiko unapobadilisha modeli. Zima ili kushughulikia mabadiliko ya modeli kwa kujitegemea na kuzuia maombi ya uhamishaji ya chinichini kwa michanganyiko yote iliyopo na ya baadaye.",
   "featureFlagReasoningReplayEnabledDescription": "Hifadhi kwenye cache na ucheze tena hoja ya modeli katika mazungumzo ya zamu nyingi. Zima ili kuacha kuhifadhi na kuingiza tena hoja.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Tangaza claude/&lt;provider&gt;/&lt;model&gt; vitambulisho vya kioo kwenye /v1/models ili orodha ya kugundua modeli za Claude Code iwe na modeli zisizo za Claude. Onyo: inafanya kuingia mara mbili kwenye katalogi kwa wateja wote inapowekwa kuwa ya ulimwengu mzima.",
   "featureFlagNoThinkingAliasEnabledDescription": "Swichi kuu ya lakabu za lango la no-think/&lt;provider&gt;/&lt;model&gt;. Imewashwa (chaguo-msingi): /v1/models hutangaza kibadala kisichotumia uwezo wa kufikiri kwa kila modeli ya Claude yenye uwezo wa kufikiri na inayostahiki, na id ya no-think/ inayotumwa katika ombi huelekezwa kwenye modeli halisi huku mchakato wa kufikiri ukizuiwa. Imezimwa: hakuna vibadala vinavyotangazwa na id ya no-think/ hushughulikiwa kama id nyingine yoyote ya modeli isiyojulikana. Chaguo la kila modeli la kujiunga/kujiondoa la ModelSpec.noThinkingAlias bado hutumika wakati kipengele hiki kimewashwa.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Washa njia za uandikishaji pepe zinazobadilika kwa kila mpangaji (tenant) kwa utumaji wa watoa huduma (#9654): mlipuko wa mpangaji mmoja hautoi tena 503 kwa mwingine. Kigezo cha mazingira cha CALO_CHAT_VIRTUAL_LANES kinashinda mpangilio huu wa dashibodi; mabadiliko yanatumika wakati seva inapoanzishwa upya.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Washa njia za uandikishaji pepe zinazobadilika kwa kila mpangaji (tenant) kwa utumaji wa watoa huduma (#9654): mlipuko wa mpangaji mmoja hautoi tena 503 kwa mwingine. Kigezo cha mazingira cha OMNIROUTE_CHAT_VIRTUAL_LANES kinashinda mpangilio huu wa dashibodi; mabadiliko yanatumika wakati seva inapoanzishwa upya.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Kurasa za watoa huduma kwenye dashibodi: onyesha beji ya Bila Malipo kwenye viashiria ambavyo mtoa huduma anavitambua pekee — huondoa utambuzi wa kukisia kwa kutumia jina la kuonyesha, sehemu zisizo za Boolean zinazoashiria huduma ya bila malipo, na viambishi :free kwa watoa huduma waliosajiliwa ambao hawana kiwango cha huduma ya bila malipo kilichoandikwa. Kuzima huhifadhi kanuni ya awali ya beji.",
   "featureFlagProxySkipRecentlyFailedDescription": "Makundi ya proksi na uzungushaji wa kila akaunti wa opencode huacha kutumia tena proksi iliyoshindwa hivi punde (jaribio la TCP lilikataliwa, au 429 ilipokelewa kupitia proksi hiyo) kwa kipindi maalumu kwa kila mchakato, ambacho huongezeka maradufu kila kushindwa kunaporudiwa, hadi kikomo fulani. Hakuna hali ya proksi inayoandikwa; kila chaguo linalowezekana likiwekwa kando, uteuzi hubaki bila kubadilika. Imewashwa kwa chaguo-msingi; `false` hurejesha uteuzi wa kawaida.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Kwa watoa huduma ambao mgao wao hugawanywa kwa anwani ya egress, humweka mwanachama wa pool anayeshiriki anwani ya egress iliyoonekana ya mwanachama aliyekataliwa hivi karibuni chini kidogo ya wanachama wenye afya. Mpangilio tu, kamwe haondolewi. Inahitaji PROXY_SKIP_RECENTLY_FAILED, ambayo huzalisha ishara ya kukataliwa inayoisoma. Imezimwa kwa chaguomsingi: mpangilio wa uteuzi ni mzunguko wa kawaida kabisa.",
   "featureFlagProxyPoolEgressObservationDescription": "Onyesha, chini ya kundi la proksi kwenye dashibodi, idadi ya anwani za IP za kutoka zilizozingatiwa ambazo zilitumiwa na wanachama wake katika saa 24 zilizopita, idadi ya miunganisho iliyozitumia, na idadi kubwa zaidi iliyoonekana nyuma ya anwani moja ya IP. Ni ya kusoma pekee, huhesabiwa kutoka kwenye kumbukumbu ya proksi, na haitumiki kamwe kuelekeza trafiki. Imezimwa kwa chaguo-msingi: kihariri cha kundi hakibadiliki na njia ya uchunguzi hujibu null.",
   "featureFlagProxyOperatorEgressDescription": "Kubali anwani zilizochunguliwa zilizo na tarehe ambazo mwenye operesheni amezisambaza kwa kila mwanachama wa hifadhi, na uziunganishe na usomaji wa jarida kwa ajili ya maonyesho na mpangilio wa hifadhi. Imefungwa kwa chaguo-msingi: njia ya kusambaza inajibu 404, na usomaji wa hifadhi unatenda kama ilivyokuwa hapo awali.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Katika ukaguzi wa afya ya proksi, ruhusu jaribio lililokataliwa na lengwa (401/403/429: proksi ilisambaza ombi, lakini lengwa lilikataa anwani hii ya IP ya kutoka) liweke upya mfululizo wa kushindwa kwa proksi, kama jaribio lililohudumiwa. Imezimwa kwa chaguo-msingi: kukataliwa hubaki bila upande na hudumisha mfululizo huo. 5xx hubaki bila hitimisho kwa vyovyote vile, na kukataliwa kamwe hakuondoi, hakuzima wala kuwezesha tena proksi.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Ruhusu usafishaji wa kiotomatiki ufute kazi za Batch API zilizo katika hali ya mwisho (zilizokamilika/zilizoshindwa/zilizoghairiwa/zilizopitwa na muda) ambazo ni za zamani kuliko CALO_BATCH_RETENTION_DAYS, pamoja na vituo vyake vya ukaguzi vya kila mstari, na ufute maudhui ya BLOB ya faili zilizopakiwa ambazo muda wake wa expires_at umepita. Huzimwa kwa chaguo-msingi: kila usakinishaji uliopo utaendelea kuhifadhi data hii kama hapo awali hadi mwendeshaji atakapochagua kuwasha kipengele hiki. Njia ya DELETE /api/v1/batches/delete-completed inayoanzishwa na mwendeshaji haiathiriwi kwa vyovyote vile — ni mkataba tofauti wa API ya umma usio na masharti.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Ruhusu usafishaji wa kiotomatiki ufute kazi za Batch API zilizo katika hali ya mwisho (zilizokamilika/zilizoshindwa/zilizoghairiwa/zilizopitwa na muda) ambazo ni za zamani kuliko OMNIROUTE_BATCH_RETENTION_DAYS, pamoja na vituo vyake vya ukaguzi vya kila mstari, na ufute maudhui ya BLOB ya faili zilizopakiwa ambazo muda wake wa expires_at umepita. Huzimwa kwa chaguo-msingi: kila usakinishaji uliopo utaendelea kuhifadhi data hii kama hapo awali hadi mwendeshaji atakapochagua kuwasha kipengele hiki. Njia ya DELETE /api/v1/batches/delete-completed inayoanzishwa na mwendeshaji haiathiriwi kwa vyovyote vile — ni mkataba tofauti wa API ya umma usio na masharti.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Leta katalogi ya moja kwa moja ya modeli za xAI kwa miunganisho ya xai-oauth kutoka https://api.x.ai/v1/models ukitumia tokeni ya OAuth bearer, badala ya data tuli ya mwanzo isiyobadilika. Huzimwa kwa chaguo-msingi: xai-oauth huendelea kutoa data tuli ya mwanzo bila mabadiliko. Hitilafu yoyote ya utatuzi ikitokea, ugunduzi hurudi kutumia data ya mwanzo.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Tekeleza ukaguzi wa uadilifu/afya ya hifadhidata wakati wa kuwasha baada ya seva kuanza kukubali maombi, badala ya kuzuia kuanza hadi ukaguzi ukamilike. Huzimwa kwa chaguo-msingi: kuanza huzuiwa hadi ukaguzi ukamilike kama ilivyokuwa kabla ya mabadiliko haya, kwa hivyo hifadhidata iliyoharibika bado hugunduliwa kabla ya ombi la kwanza kuhudumiwa.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Boresha uakisi wa ugunduzi wa claude/ na functional-gateway kwenye /v1/models. Kimezimwa kwa chaguo-msingi: awamu zote mbili za uakisi zinafanya kazi kama awali kabisa. Kikiwashwa: uakisi wa ugunduzi wa claude/ pia unajumuisha vibadala vilivyoorodheshwa vya kiwango cha urazini (-low/-medium/-high/-xhigh), unaruka vitambulisho vya auto/* vilivyojengewa ndani ambavyo njia ya ombi haiwezi kuunda na unaruka lakabu ambayo tayari imeorodheshwa; uakisi wa functional-gateway unaruka michanganyiko na vitambulisho vilivyoundwa na Calo (claude/, no-think/), unachukua mmiliki kutoka owned_by, kamwe hautumii mmiliki kama gateway yake yenyewe, unaruka gateway zilizozimwa katika blockedProviders na modeli zilizo nje ya katalogi hai yenye mamlaka ya gateway.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Huandika ~/.codex/omniroute-models.json kutoka kwenye katalogi ya miundo ya Codex iliyosakinishwa (takriban 60 KB kwa kila muundo). Tumia tena baada ya kusasisha Codex.",
     "codexCatalogWarning": "Kiteuzi cha /model cha Codex hakikusasishwa: Calo haikuweza kusoma katalogi ya miundo ya Codex iliyosakinishwa.",
     "codexDesktopRegister": "Ongeza kwa Codex Desktop",
-    "codexDesktopHint": "Weka CALO_API_KEY katika mazingira ya Eneo-kazi la Codex. Kuongeza mtoa huduma huweka mtoa huduma wako wa sasa na historia ya gumzo.",
+    "codexDesktopHint": "Weka OMNIROUTE_API_KEY katika mazingira ya Eneo-kazi la Codex. Kuongeza mtoa huduma huweka mtoa huduma wako wa sasa na historia ya gumzo.",
     "codexDesktopRegistered": "Anzisha tena Eneo-kazi la Codex, kisha uchague Calo katika Watoa Huduma za Mfano na uchague kielelezo. Badili utumie mtoa huduma asilia wa gumzo ili kuirejesha.",
     "codexContextWindow": "Dirisha la muktadha",
     "codexContextWindowDefault": "Mfano chaguo-msingi",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Muda umeisha (ms)",
     "decisionMinConfidenceLabel": "Kiwango cha chini cha kujiamini",
     "decisionComboModelHint": "Uamuzi unaendeshwa katika mchakato wa Calo kwa kutumia mojawapo ya miundo ya watoa huduma wako (provider/model). Majina ya vikundi vya uelekezaji hayakubaliwi.",
-    "decisionCredentialHint": "Kitufe kinachukuliwa kutoka kwa muunganisho uliohifadhiwa uliotambuliwa na ID hii, ikiwa uunganisho huo unaruhusiwa na ufunguo API, au kutoka kwa kutofautiana kwa mazingira CALO_DECISION_API_KEY. Kikundi cha uelekezaji huhifadhi ufunguo.",
+    "decisionCredentialHint": "Kitufe kinachukuliwa kutoka kwa muunganisho uliohifadhiwa uliotambuliwa na ID hii, ikiwa uunganisho huo unaruhusiwa na ufunguo API, au kutoka kwa kutofautiana kwa mazingira OMNIROUTE_DECISION_API_KEY. Kikundi cha uelekezaji huhifadhi ufunguo.",
     "decisionDescriptionsLabel": "Maelezo ya mfano",
     "decisionDescriptionsHint": "Iambie injini ya uamuzi ni nini kila mtindo hufanya vizuri. Acha safu mlalo tupu ili kutumia maandishi ya mfano yaliyotolewa yanayoonyeshwa kwenye sehemu.",
     "decisionRemoveDescription": "Ondoa",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Hakuna usajili unaolingana",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "Mwesti uliozalishwa wa msingi haukuweza kubadilisha faili iliyotumika; badala yake nakala iliyo karibu nayo ilihifadhiwa.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Baadhi ya maingilio hayakuengwa wakati wa kuzalisha. Angalia kumbukumbu za seva."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Kila msimbo unakuingiza mara moja ukipoteza ufikiaji wa programu yako ya uthibitishaji. Haitaonyeshwa tena.",
     "mfaBackupCodesRemaining": "Misimbo ya urejeshaji iliyobaki: {count}",
     "mfaDisableDesc": "Weka nenosiri lako na msimbo wa sasa (au msimbo wa urejeshaji) ili kuzima uthibitishaji wa hatua mbili.",
-    "mfaRecoveryHint": "Urejeshaji wa kifaa kilichopotea: anzisha seva ukiwa na CALO_DISABLE_MFA=true kisha uingie kutoka kwenye seva pangishi yenyewe.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA imewekwa: kuingia kutoka kwenye seva pangishi hii kunaruka hatua ya pili. Iondoe mara utakapoingia tena.",
+    "mfaRecoveryHint": "Urejeshaji wa kifaa kilichopotea: anzisha seva ukiwa na OMNIROUTE_DISABLE_MFA=true kisha uingie kutoka kwenye seva pangishi yenyewe.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA imewekwa: kuingia kutoka kwenye seva pangishi hii kunaruka hatua ya pili. Iondoe mara utakapoingia tena.",
     "piiMasking": {
       "title": "Kuficha data binafsi",
       "description": "Chagua aina zipi za data binafsi zifichwe na uongeze ruwaza zako mwenyewe. Kuficha kunabaki kumezimwa hadi uwashe bendera za vipengele zilizoonyeshwa hapa chini.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Kukata matokeo marefu ya zana kwa njia ya kujiandaa",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Wakati hakuna seva mbadala iliyogawiwa kwenye muunganisho, chagua kiotomatiki seva mbadala ya kwanza ya sajili inayofanya kazi. Imezimwa kwa chaguomsingi kwa sababu vinginevyo seva mbadala moja ya sajili inakuwa mbadala wa kimataifa kwa trafiki yote (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Ruhusu mtiririko wa OAuth na uthibitishaji wa mtoa huduma kupita seva mbadala iliyobandikwa wakati ukaguzi wa ufikiaji wa seva mbadala unapofeli. Imezimwa kwa chaguomsingi kwa sababu hii inaweza kubadilisha IP ya kutokea ya akaunti."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Zima uthibitishaji wa cheti cha TLS kwa seva mbadala ya MITM."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Ruhusu URL za mtoa huduma zinazoelekeza kwenye mitandao ya faragha au ya ndani."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Ruhusu watoa huduma kwenye localhost, LAN, na masafa ya IP ya faragha. Hii inahitajika kwa mifano ya ndani inayoendana na OpenAI na imewezeshwa kwa chaguomsingi. Vituo vya mwisho vya cloud-metadata kama vile 169.254.169.254 vinasalia kuzuiwa."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Ondoa vipengele vya pato la awamu ya maoni ya ndani kutoka kwenye mikondo ya kupita ya Responses API kabla ya kuvituma kwa wateja. Zima alama hii ili kupokea maoni ghafi ya mkondo wa juu."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Tekeleza vizuizi vya upeo kwa ufikiaji wa zana ya MCP."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Fupisha maelezo ya zana ya MCP ili kupunguza matumizi ya tokeni."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Wezesha usindikaji wa kazi za nyuma wakati wa uendeshaji."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Zima huduma zote za nyuma, ikijumuisha uboreshaji wa upya wa viwango na ulandanishi."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Amini vichujio vya RTK vya kiwango cha mradi bila uthibitishaji."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Anzisha seva ya WebSocket ya dashibodi ya muda halisi wakati wa kuagiza kwenye lango la loopback 20132. Weka alama kuwa 0 au false ili kuizima. Mfiduo wa LAN pia unahitaji LIVE_WS_HOST=0.0.0.0 na LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Ruhusu Codex kutumia Responses kupitia WebSocket. Inapozimwa, Codex hurudi kwenye HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Elekeza maombi ya bajeti iliyoisha kwa mtoa huduma na mfano mbadala wa dharura wa bure."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Lanisha data ya bei kiotomatiki. Tofauti ya mazingira ya PRICING_SYNC_ENABLED lazima pia iwe true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Baada ya ulandanishi wa mtoa huduma na mfano, zalisha upya wasifu wa ~/.codex/*.config.toml kutoka kwenye katalogi hai. Hii haibadilishi kamwe usanidi amilifu au wa chaguomsingi wa Codex na imezimwa kwa chaguomsingi."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Baada ya kusawazisha modeli za watoa huduma, tengeneza upya profaili za ~/.claude/profiles/'<name>'/settings.json kutoka kwenye katalogi ya moja kwa moja. Hatua hii kamwe haibadilishi usanidi unaotumika au chaguomsingi wa Claude, na imezimwa kwa chaguomsingi."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Zima kituo cha mwisho cha ukaguzi wa afya wa mfano wa ndani."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Zima ukaguzi wa afya wa uthibitishaji wa tokeni."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Rejeshi wa ID za Akaunti",
         "description": "Taja awali ya akaunti kwenye mistari ya logi ya AUTH (mfano: \"Inatumia akaunti ya '<provider>': abc12345...\"). Imezimwa kwa chaguo-msingi ili vichujio vya akaunti vifichwe kutoka kwenye logi za ushirikiano/akili nyingi. Inaitiliana na Hali ya Uchunguzi; kubadilisha Hali ya Uchunguzi haionyeshi hii."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Zuia Utumiaji wa Gesingeniya ya Kisimbuzi kwa OIDC",
         "description": "OIDC ikiwa imewashwa, zima kuingia kwa nenosiri ili watumiaji waweze kuthibitisha kupitia OIDC Single Sign-On pekee. Ikiwa imezimwa (chaguo-msingi), kuingia kwa nenosiri na OIDC vyote vinapatikana."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen Zama-IP Kizuizishwa",
-        "description": "Ongeza OpenCode Zen (opencode-zen) kwenye ulinzi wa msingi wa egress-IP, ili 429 mtandaoni mmoja wa Zen pia utasimamisha mtandao wote wa Zen unaoshiriki IP yake ya egress. Haijumuishwi kwa chaguo-msingi: Zen inatambuliwa kwa utambulisho na mtandaoni mmoja mtu anaelewa mwenyewe, kwa usawa tulivyokuwa. Thamani ya dhaifu ya CALO_EGRESS_IP_LOCK_PROVIDERS daima inafetula kwa bendera hii."
+        "description": "Ongeza OpenCode Zen (opencode-zen) kwenye ulinzi wa msingi wa egress-IP, ili 429 mtandaoni mmoja wa Zen pia utasimamisha mtandao wote wa Zen unaoshiriki IP yake ya egress. Haijumuishwi kwa chaguo-msingi: Zen inatambuliwa kwa utambulisho na mtandaoni mmoja mtu anaelewa mwenyewe, kwa usawa tulivyokuwa. Thamani ya dhaifu ya OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS daima inafetula kwa bendera hii."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "Sheria za Hitilafu za Maandishi Kamili za OpenCode",
@@ -15702,7 +15702,7 @@
         "label": "Kucheza upya maoni",
         "description": "Hifadhi na kucheza upya maoni ya vipimo katika mazungumzo ya mizungumko mingi. Zima kusimamia kuhifadhi na kuanza tena maoni."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Usafirishaji wa App-Server wa Codex",
         "description": "Ruhusu Codex kutumia usafirishaji wa WebSocket JSON-RPC wa app-server wa ndani (codexTransport=app-server). Mara inapozimwa, muunganisho ulioweka chaguo la app-server hurudi kwenye usafirishaji wengine wa Codex."
       },
@@ -15714,13 +15714,13 @@
         "label": "Aliasi za Modeli Bila Kufikiri",
         "description": "Chaguzi kuu kwa aliasi za gwani za no-think/'<provider>'/'<model>'. Imewashwa (chaguo-msingi): /v1/models inatangaza tofauti isiyo ya kufikiri kwa kila modeli ya Claude inayoweza kufikiri, na id ya no-think/ inayotumwa kwenye ombi inaelekezwa tena kwenye modeli halisi ikiwa uthibitishaji umekatwa. Zimezimwa: hakuna tofauti zinatangazwa na id ya no-think/ inachukuliwa kama id yoyote isiyojulikana ya modeli. Kumbukulia/Kutorudi kwa ModelSpec.noThinkingAlias kwa kila modeli bado inatumika wakati hii imewashwa."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Zima Tofauti za Kiwango cha Kufikiri",
         "description": "Zima utengenezaji wa tofauti za kiwango cha kufikiri (k.m. -low, -medium, -high) kwenye orodha ya /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Nyumba za Kuingia Virtuali Inazohamishika kwa Mwendo",
-        "description": "Washa nyumba za kuingia virtuali zinazohamishika kwa mwendo kwa kila mteja kwa usambazaji wa mtoa (9654): mchezo mmoja wa mteja sio unatoka 503 kwa mteja mwingine. Kigezo cha mazingira cha CALO_CHAT_VIRTUAL_LANES kinashinda kinyume cha dashboard hii; mabadiliko yanachukua hatua kwenye anza-upya wa seva."
+        "description": "Washa nyumba za kuingia virtuali zinazohamishika kwa mwendo kwa kila mteja kwa usambazaji wa mtoa (9654): mchezo mmoja wa mteja sio unatoka 503 kwa mteja mwingine. Kigezo cha mazingira cha OMNIROUTE_CHAT_VIRTUAL_LANES kinashinda kinyume cha dashboard hii; mabadiliko yanachukua hatua kwenye anza-upya wa seva."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Vichura Ghurumeshi ya Kazi",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Usafishaji Otomatiki wa Batch na Faili",
-        "description": "Ruhusu safu ya usafishaji otomatiki kufuta kazi za Batch API zilizomalizika (zilizomalizika/zilishindwa/zilijivunja/imeisha) zilizozidi umri wa CALO_BATCH_RETENTION_DAYS, pamoja na makabla ya mstari kila mmoja, na kufuta maudishi ya BLOB ya faili zilizoponyezwa zilizopita siku ya mashindano yao. Imezimwa kwa chaguo-msingi: usakinishaji wa kila mchakato unaokaribia hujaza data hii kwa usahihi kama ilivyokuwa hadi mkuu wa mfumo anayechaguliwa. Njia ya DELETE /api/v1/batches/delete-completed inayotangazwa na mkuu wa mfumo haiathiriwa kwa njia yoyote — ni contract ya API ya ummma tofauti, isiyo na masharti."
+        "description": "Ruhusu safu ya usafishaji otomatiki kufuta kazi za Batch API zilizomalizika (zilizomalizika/zilishindwa/zilijivunja/imeisha) zilizozidi umri wa OMNIROUTE_BATCH_RETENTION_DAYS, pamoja na makabla ya mstari kila mmoja, na kufuta maudishi ya BLOB ya faili zilizoponyezwa zilizopita siku ya mashindano yao. Imezimwa kwa chaguo-msingi: usakinishaji wa kila mchakato unaokaribia hujaza data hii kwa usahihi kama ilivyokuwa hadi mkuu wa mfumo anayechaguliwa. Njia ya DELETE /api/v1/batches/delete-completed inayotangazwa na mkuu wa mfumo haiathiriwa kwa njia yoyote — ni contract ya API ya ummma tofauti, isiyo na masharti."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Kira cha Hesabu ya Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth Inayokumbuka Mawazo",
-        "description": "Ruhusu ombi la Claude OAuth ambalo linauliza mawazo yanayoweza kusomeka (thinking.display \"summarized\") kuondoa beta ya Anthropic ya redact-thinking-2026-02-12, ambayo ingawa huleta Anthropic kurudi na maeneo ya matatizo matukio tu tu. Imezimwa kwa chaguo-msingi: beta hiyo ni sehemu ya kiti cha kilele cha Claude Code OAuth, hivyo ombi la OAuth halinakumbuki. Ombi la Claude ya API key tayari hurekebisha mawazo ya mwanachambuzi bila bendera hii; CALO_REDACT_THINKING=false inaafiki kwa OAuth tu ikumbuka kwamba bendera hii imewezeshwa."
+        "description": "Ruhusu ombi la Claude OAuth ambalo linauliza mawazo yanayoweza kusomeka (thinking.display \"summarized\") kuondoa beta ya Anthropic ya redact-thinking-2026-02-12, ambayo ingawa huleta Anthropic kurudi na maeneo ya matatizo matukio tu tu. Imezimwa kwa chaguo-msingi: beta hiyo ni sehemu ya kiti cha kilele cha Claude Code OAuth, hivyo ombi la OAuth halinakumbuki. Ombi la Claude ya API key tayari hurekebisha mawazo ya mwanachambuzi bila bendera hii; OMNIROUTE_REDACT_THINKING=false inaafiki kwa OAuth tu ikumbuka kwamba bendera hii imewezeshwa."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Uchukuzi wa Mfumo wa Kiro",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Mtoa huduma haitoi matokeo yaliyoandikwa kwa muundo",
     "contextWindowMismatch": "Omba inazidi dirisha la muktadha wa mtoa huduma"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Zima uundaji wa vibadala vya kiwango cha kufikiri (k.m. -low, -medium, -high) katika katalogi ya /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Zima uundaji wa vibadala vya kiwango cha kufikiri (k.m. -low, -medium, -high) katika katalogi ya /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Nasa zamu za mazungumzo yaliyorahisishwa (kidokezo cha mtumiaji, jibu la msaidizi, huitwa zana) kwa vipindi vya wakala wa usimbaji na uwafichue kupitia GET /v1/me/sessions/{id}/ujumbe kwa mwenye kipindi. Imezimwa kwa chaguomsingi: zamu hazijanaswa isipokuwa alama hii imewezeshwa. Haijanaswa kwa vitufe vya noLog API.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Wakati mtiririko wa chaguo moja wa Ukamilishaji wa Gumzo ambao maandishi tayari umewasilishwa unaisha na finish_sababu ya urefu wa juu, shikilia kituo hicho na uombe ONE ombi la ziada kwa muunganisho sawa wa mtoa huduma, uliojazwa awali na maandishi yaliyowasilishwa, ili jibu liendelee. Ombi la ziada limewekewa mipaka: isizidi tokeni 2048 za ziada, sekunde 30 na KiB 64 za fremu zilizoshikiliwa. Mteja bado anapokea terminal moja na moja [DONE], na matumizi anayopokea huongeza utekelezaji wote (ya ziada inagharimu ombi kamili tena). Kikomo ambacho mteja alijiwekea (max_tokens, max_completion_tokens, max_output_tokens) hakiendelezwi kamwe: kilipotumiwa, au salio lake halijulikani, hakuna ombi la ziada. Zamu na simu za zana, kukataliwa, chaguo kadhaa, sauti au kipindi kilichounganishwa haziendelezwi kamwe. Ikiwa kiendelezi hakitafaulu, kusimamisha, au kutorudia mwisho wa maandishi yaliyowasilishwa, terminal ya awali ya urefu hutolewa bila kubadilika. Imezimwa kwa chaguo-msingi: bendera ikiwa imezimwa kwenye mkondo, fremu za byte-kwa-byte hazibadiliki na hakuna ombi la ziada linalofanywa.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Ruhusu mseto unaofuatana ushikilie hoja ya utiririshaji ya Kamilisho la Gumzo hadi tokeni yake ya kwanza ya jibu ifike, badala ya kutekeleza mtiririko wakati hoja inaanza. Michanganyiko ambayo hujijumuisha na `retainReasoningBeforeAnswer: true` katika usanidi wao ndio huathirika; chaguo-msingi za mseto wa kimataifa hazitoi kamwe. Huku ikishikilia, angalau KiB 64 huhifadhiwa na bajeti ya pato la kwanza iliyosalia ya mlengwa bado inatumika. Ikiwa lengo limekatwa au nyakati za nje wakati wa hoja, mchanganyiko husogea kwenye lengo linalofuata. Nakala ya hoja iliyoshikiliwa hutumwa kwa lengo hilo, iliyonukuliwa kama data isiyoaminika katika ujumbe mkuu wa mfumo, wakati tu mtoaji wa mlengwa ameorodheshwa katika `reasoningCheckpointProviders` ya mchanganyiko; vinginevyo mlengwa anayefuata atapokea ombi asili. Hoja iliyosainiwa, iliyosimbwa kwa njia fiche au iliyofichwa haisambazwi kamwe. Maombi ya chaguo moja bila zana, historia ya zana au kipindi cha pamoja pekee. Imezimwa kwa chaguo-msingi: bendera ikiwa imezimwa, au bila uchanganyiko wa kuchagua kuingia, hoja humfikia mteja mara inapofika.",

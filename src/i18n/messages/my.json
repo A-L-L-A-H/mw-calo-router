@@ -1219,20 +1219,20 @@
     "pageSummary": "စာမျက်နှာ {page} ၏ {pageCount}"
   },
   "disabled": "ပိတ်ထားသည်",
-  "featureFlagCaloEmergencyFallbackDescription": "ဘတ်ဂျက်ကုန်ဆုံးသွားသော တောင်းဆိုမှုများကို အရေးပေါ် အခမဲ့ အရန် provider/model သို့ လမ်းကြောင်းပြောင်းပါ။",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "ဘတ်ဂျက်ကုန်ဆုံးသွားသော တောင်းဆိုမှုများကို အရေးပေါ် အခမဲ့ အရန် provider/model သို့ လမ်းကြောင်းပြောင်းပါ။",
   "featureFlagArenaEloSyncEnabledDescription": "မော်ဒယ်ဉာဏ်ရည်ဆိုင်ရာ အဆင့်သတ်မှတ်ချက်များအတွက် Arena AI leaderboard ELO ကို အခါအားလျော်စွာ ထပ်တူပြုခြင်းအား ဖွင့်ပါ။",
   "featureFlagUniversalContextHandoffEnabledDescription": "combo လမ်းကြောင်းရွေးချယ်မှုက မော်ဒယ်များ ပြောင်းသည့်အခါ စကားဝိုင်းအနှစ်ချုပ်များကို ထုတ်လုပ်၍ ထည့်သွင်းပါ။ မော်ဒယ်ပြောင်းလဲမှုများကို သီးခြားစီ ကိုင်တွယ်ရန်နှင့် လက်ရှိနှင့် အနာဂတ် combo အားလုံးအတွက် နောက်ခံလွှဲပြောင်းတောင်းဆိုမှုများကို တားဆီးရန် ပိတ်ပါ။",
   "featureFlagReasoningReplayEnabledDescription": "Cache and replay model reasoning across multi-turn conversations. Disable to stop storing and re-injecting reasoning.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Claude Code gateway ၏ မော်ဒယ်ရှာဖွေမှုစာရင်းတွင် Claude မဟုတ်သော မော်ဒယ်များ ပါဝင်စေရန် /v1/models တွင် claude/&lt;provider&gt;/&lt;model&gt; mirror ids များကို ဖော်ပြပါ။ သတိပေးချက်- အားလုံးအတွက် ဖွင့်ထားပါက client အားလုံးတွင် catalog entry အရေအတွက် နှစ်ဆဖြစ်စေသည်။",
   "featureFlagNoThinkingAliasEnabledDescription": "no-think/&lt;provider&gt;/&lt;model&gt; gateway aliases များအတွက် အဓိကခလုတ်။ ဖွင့်ထားလျှင် (မူလသတ်မှတ်ချက်)- /v1/models သည် သတ်မှတ်ချက်ပြည့်မီသော စဉ်းစားဆင်ခြင်နိုင်သည့် Claude မော်ဒယ်တိုင်းအတွက် မစဉ်းစားသည့် မူကွဲတစ်ခုကို ဖော်ပြပြီး တောင်းဆိုမှုတစ်ခုတွင် ပေးပို့သော no-think/ id ကို reasoning ပိတ်ထားသည့် တကယ့်မော်ဒယ်သို့ ပြန်လည်ချိတ်ဆက်ပေးသည်။ ပိတ်ထားလျှင်- မည်သည့်မူကွဲကိုမျှ မဖော်ပြဘဲ no-think/ id ကို အခြားမသိသော model id များကဲ့သို့ သတ်မှတ်သည်။ ဤခလုတ်ဖွင့်ထားစဉ် မော်ဒယ်တစ်ခုချင်းစီ၏ ModelSpec.noThinkingAlias opt-in/opt-out သတ်မှတ်ချက်သည် ဆက်လက်သက်ရောက်သည်။",
-  "featureFlagChatVirtualLanesEnabledDescription": "provider dispatch (#9654) အတွက် tenant တစ်ခုချင်းစီအလိုက် အလိုက်သင့်ပြောင်းလဲနိုင်သော virtual admission lanes များကို ဖွင့်ပါ။ tenant တစ်ခု၏ ရုတ်တရက်မြင့်တက်လာသော အသုံးပြုမှုကြောင့် အခြား tenant တွင် 503 ဖြစ်ပေါ်တော့မည်မဟုတ်ပါ။ CALO_CHAT_VIRTUAL_LANES env var သည် ဤ dashboard override ထက် ဦးစားပေးသက်ရောက်ပြီး ပြောင်းလဲမှုများသည် server ပြန်လည်စတင်ချိန်တွင် အသက်ဝင်မည်ဖြစ်သည်။",
+  "featureFlagChatVirtualLanesEnabledDescription": "provider dispatch (#9654) အတွက် tenant တစ်ခုချင်းစီအလိုက် အလိုက်သင့်ပြောင်းလဲနိုင်သော virtual admission lanes များကို ဖွင့်ပါ။ tenant တစ်ခု၏ ရုတ်တရက်မြင့်တက်လာသော အသုံးပြုမှုကြောင့် အခြား tenant တွင် 503 ဖြစ်ပေါ်တော့မည်မဟုတ်ပါ။ OMNIROUTE_CHAT_VIRTUAL_LANES env var သည် ဤ dashboard override ထက် ဦးစားပေးသက်ရောက်ပြီး ပြောင်းလဲမှုများသည် server ပြန်လည်စတင်ချိန်တွင် အသက်ဝင်မည်ဖြစ်သည်။",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "ဒက်ရှ်ဘုတ် ဝန်ဆောင်မှုပေးသူ စာမျက်နှာများတွင် ဝန်ဆောင်မှုပေးသူက အသိအမှတ်ပြုသည့် အချက်ပြမှုများအပေါ် အခြေခံ၍သာ Free တံဆိပ်ကို ပြပါ — မှတ်တမ်းတင်ထားသော အခမဲ့အဆင့် မရှိသည့် မှတ်ပုံတင်ထားသော ဝန်ဆောင်မှုပေးသူများအတွက် ဖော်ပြအမည်အခြေပြု ခန့်မှန်းနည်း၊ boolean မဟုတ်သော free အကွက်များနှင့် :free နောက်ဆက်များကို မသုံးတော့ပါ။ ပိတ်ထားပါက ယခင်တံဆိပ်စည်းမျဉ်းကို ဆက်သုံးပါမည်။",
   "featureFlagProxySkipRecentlyFailedDescription": "Proxy pool များနှင့် opencode ၏ အကောင့်တစ်ခုချင်းစီအလိုက် အလှည့်ကျရွေးချယ်မှုသည် ပျက်ကွက်ခဲ့သည့် proxy (TCP probe ကို ငြင်းပယ်ခဲ့ခြင်း သို့မဟုတ် ၎င်းမှတစ်ဆင့် 429 တုံ့ပြန်မှုရရှိခြင်း) ကို process တစ်ခုချင်းစီအလိုက် သတ်မှတ်ကာလအတွင်း ပြန်လည်အသုံးမပြုတော့ပါ။ ထပ်မံဖြစ်ပွားတိုင်း ထိုကာလသည် နှစ်ဆတိုးလာပြီး သတ်မှတ်အများဆုံးပမာဏအထိသာ တိုးပါမည်။ Proxy အခြေအနေကို မှတ်တမ်းတင်မည်မဟုတ်ပါ။ Candidate အားလုံးကို ဘေးဖယ်ထားရသည့်အခါ ရွေးချယ်မှုသည် မပြောင်းလဲပါ။ မူလအားဖြင့် ဖွင့်ထားသည်။ `false` သည် ရိုးရိုးရွေးချယ်မှုကို ပြန်လည်ထားရှိပေးသည်။",
   "featureFlagProxyPoolSharedEgressOrderDescription": "egress လိပ်စာအလိုက် ကိုတာခွဲဝေသော ပံ့ပိုးသူများအတွက် မကြာသေးမီက ငြင်းပယ်ခံရသော အဖွဲ့ဝင်၏ တွေ့ရှိထားသော egress လိပ်စာကို မျှဝေသည့် pool အဖွဲ့ဝင်ကို ကျန်းမာသော အဖွဲ့ဝင်များ၏ အောက်တွင် ချက်ချင်း နေရာချသည်။ အစီအစဉ်သာ၊ ဘယ်တော့မှ ဖယ်ထုတ်မည်မဟုတ်ပါ။ ၎င်းဖတ်သော ငြင်းပယ်မှုအချက်ပြကို ထုတ်ပေးသည့် PROXY_SKIP_RECENTLY_FAILED လိုအပ်သည်။ မူလအားဖြင့် ပိတ်ထားသည်- ရွေးချယ်မှုအစီအစဉ်သည် ပုံမှန်အလှည့်ကျအတိုင်း အတိအကျဖြစ်သည်။",
   "featureFlagProxyPoolEgressObservationDescription": "Dashboard ရှိ proxy pool တစ်ခု၏အောက်တွင် လွန်ခဲ့သော 24 နာရီအတွင်း ၎င်း၏ member များအတွက် အသုံးပြုခဲ့သည့် စောင့်ကြည့်တွေ့ရှိထားသော egress IP အရေအတွက်၊ ထို IP များကို အသုံးပြုခဲ့သည့် connection အရေအတွက်နှင့် IP တစ်ခုတည်း၏နောက်ကွယ်တွင် အများဆုံးတွေ့ရှိရသည့် အရေအတွက်တို့ကို ပြသပါ။ ၎င်းသည် ဖတ်ရှုရန်သာဖြစ်ပြီး proxy log မှ တွက်ချက်ထားကာ routing အတွက် မည်သည့်အခါမျှ အသုံးမပြုပါ။ မူလအားဖြင့် ပိတ်ထားသည်။ Pool editor သည် မပြောင်းလဲဘဲ observation route က null ကို ပြန်ပေးသည်။",
   "featureFlagProxyOperatorEgressDescription": "ပေးပို့သူ အုပ်ချုပ်သူ ပေးထားသော ရက်စွဲထုတ်ပြန်ထားသော အိမ်ရှိ လုပ်ဆောင်ချက်များကို ပူးတွဲပေးသော ဂျူးနယ် ဖတ်မှတ်တမ်းကို ပူးပေါင်းပြီး ပြသရန် နှင့် ပူးတွဲပေးသော အမှာစာကို ပေါင်းစပ်ပါ။ အစောပိုင်းတွင် ပိတ်ထားသည်။ ပေးပို့သူ လမ်းကြောင်း အဖြေ 404 ဖြစ်ပြီး ပူးတွဲပေးသော ဖတ်မှတ်တမ်းများသည် မှန်ကန်စွာ အရေအတွက် အတိအကျ အလုပ်လုပ်သည်။",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Proxy health sweep တွင် target က ငြင်းပယ်ခဲ့သော probe (401/403/429—proxy က လက်ဆင့်ကမ်းပေးခဲ့သော်လည်း destination က ဤ egress IP ကို ငြင်းပယ်ခြင်း) ကို အောင်မြင်စွာ ဆောင်ရွက်ခဲ့သည့် probe ကဲ့သို့ proxy ၏ ဆက်တိုက်ပျက်ကွက်မှုအရေအတွက်ကို ပြန်လည်သတ်မှတ်ခွင့်ပြုပါ။ မူလအားဖြင့် ပိတ်ထားသည်။ ငြင်းပယ်မှုသည် သက်ရောက်မှုမရှိဘဲ streak ကို ဆက်လက်ထိန်းထားသည်။ မည်သည့်အခြေအနေတွင်မဆို 5xx သည် အတည်မပြုနိုင်သည့်အခြေအနေအဖြစ် ဆက်ရှိနေပြီး ငြင်းပယ်မှုတစ်ခုကြောင့် proxy ကို ဖယ်ရှားခြင်း၊ ပိတ်ခြင်း သို့မဟုတ် ပြန်လည်အသက်သွင်းခြင်း မည်သည့်အခါမျှ မပြုလုပ်ပါ။",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "အလိုအလျောက် ရှင်းလင်းရေးလုပ်ငန်းစဉ်ကို CALO_BATCH_RETENTION_DAYS ထက် ပိုဟောင်းသော အဆုံးသတ်အခြေအနေ (ပြီးဆုံး/မအောင်မြင်/ပယ်ဖျက်/သက်တမ်းကုန်) ရှိသည့် Batch API အလုပ်များနှင့် ၎င်းတို့၏ စာကြောင်းတစ်ကြောင်းချင်းဆိုင်ရာ checkpoint များကို ဖျက်ခွင့်ပြုပြီး၊ ၎င်းတို့၏ ကိုယ်ပိုင် expires_at ကျော်လွန်သွားသော အပ်လုဒ်ဖိုင်များ၏ BLOB အကြောင်းအရာကိုလည်း ရှင်းလင်းပါ။ ပုံသေအားဖြင့် ပိတ်ထားသည်။ အော်ပရေတာက ဖွင့်ရန် ရွေးချယ်သည့်အချိန်အထိ လက်ရှိထည့်သွင်းမှုတိုင်းသည် ဤဒေတာကို ယခင်အတိုင်း အတိအကျ ဆက်လက်ထိန်းသိမ်းထားမည်။ မည်သို့ဖွင့်ပိတ်ထားသည်ဖြစ်စေ အော်ပရေတာက စတင်လုပ်ဆောင်သည့် DELETE /api/v1/batches/delete-completed route အပေါ် သက်ရောက်မှုမရှိပါ — ၎င်းသည် သီးခြားဖြစ်ပြီး ခြွင်းချက်မရှိသော အများသုံး API စာချုပ်ဖြစ်သည်။",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "အလိုအလျောက် ရှင်းလင်းရေးလုပ်ငန်းစဉ်ကို OMNIROUTE_BATCH_RETENTION_DAYS ထက် ပိုဟောင်းသော အဆုံးသတ်အခြေအနေ (ပြီးဆုံး/မအောင်မြင်/ပယ်ဖျက်/သက်တမ်းကုန်) ရှိသည့် Batch API အလုပ်များနှင့် ၎င်းတို့၏ စာကြောင်းတစ်ကြောင်းချင်းဆိုင်ရာ checkpoint များကို ဖျက်ခွင့်ပြုပြီး၊ ၎င်းတို့၏ ကိုယ်ပိုင် expires_at ကျော်လွန်သွားသော အပ်လုဒ်ဖိုင်များ၏ BLOB အကြောင်းအရာကိုလည်း ရှင်းလင်းပါ။ ပုံသေအားဖြင့် ပိတ်ထားသည်။ အော်ပရေတာက ဖွင့်ရန် ရွေးချယ်သည့်အချိန်အထိ လက်ရှိထည့်သွင်းမှုတိုင်းသည် ဤဒေတာကို ယခင်အတိုင်း အတိအကျ ဆက်လက်ထိန်းသိမ်းထားမည်။ မည်သို့ဖွင့်ပိတ်ထားသည်ဖြစ်စေ အော်ပရေတာက စတင်လုပ်ဆောင်သည့် DELETE /api/v1/batches/delete-completed route အပေါ် သက်ရောက်မှုမရှိပါ — ၎င်းသည် သီးခြားဖြစ်ပြီး ခြွင်းချက်မရှိသော အများသုံး API စာချုပ်ဖြစ်သည်။",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "ပုံသေထည့်သွင်းထားသည့် မပြောင်းလဲသော စာရင်းအစား OAuth bearer token ကို အသုံးပြုပြီး https://api.x.ai/v1/models မှ xai-oauth ချိတ်ဆက်မှုများအတွက် လက်ရှိ xAI မော်ဒယ်ကတ်တလောက်ကို ရယူပါ။ ပုံသေအားဖြင့် ပိတ်ထားသည်။ xai-oauth သည် မပြောင်းလဲသော ပုံသေစာရင်းကို ဆက်လက်ပေးမည်။ ဖြေရှင်းမှုဆိုင်ရာ အမှားတစ်ခုခု ဖြစ်ပေါ်ပါက ရှာဖွေမှုသည် ပုံသေစာရင်းကို အစားထိုးအသုံးပြုမည်။",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "ဆာဗာက တောင်းဆိုမှုများကို စတင်လက်ခံပြီးနောက် စတင်ချိန် database ခိုင်မာမှန်ကန်မှု/ကျန်းမာရေး စစ်ဆေးမှုကို လုပ်ဆောင်ပါ၊ စစ်ဆေးမှုမပြီးမချင်း စတင်ခြင်းကို ပိတ်ဆို့မထားပါနှင့်။ ပုံသေအားဖြင့် ပိတ်ထားသည်။ စတင်ခြင်းသည် ဤပြောင်းလဲမှုမတိုင်မီကဲ့သို့ စစ်ဆေးမှုကို ဆက်လက်စောင့်ဆိုင်းမည်ဖြစ်သောကြောင့် ပျက်စီးနေသော database ကို ပထမဆုံးတောင်းဆိုမှုအား တုံ့ပြန်မပေးမီတွင်ပင် သိရှိနိုင်မည်။",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "/v1/models ရှိ claude/ ရှာဖွေမှုနှင့် functional-gateway mirror များကို ပိုမိုကောင်းမွန်စေသည်။ မူလအားဖြင့် ပိတ်ထားသည်- mirror pass နှစ်ခုလုံးသည် ယခင်အတိုင်း အတိအကျ လုပ်ဆောင်သည်။ ဖွင့်ထားလျှင်- claude/ ရှာဖွေမှု mirror များသည် စာရင်းပြုထားသော reasoning-effort variant များ (-low/-medium/-high/-xhigh) ကိုပါ လွှမ်းခြုံပြီး၊ request path က ဖန်တီးမပေးနိုင်သော built-in auto/* id များကို ကျော်ကာ စာရင်းထဲတွင် ရှိပြီးသား alias ကိုလည်း ကျော်သည်။ functional-gateway mirror များသည် combo များနှင့် Calo က ပေါင်းစပ်ဖန်တီးထားသော id များ (claude/, no-think/) ကို ကျော်ပြီး၊ owner ကို owned_by မှ ရယူကာ owner ကို ၎င်း၏ကိုယ်ပိုင် gateway အဖြစ် မည်သည့်အခါမျှ မသုံးဘဲ၊ blockedProviders တွင် ပိတ်ထားသော gateway များနှင့် gateway တစ်ခု၏ တရားဝင် live catalog ပြင်ပရှိ model များကို ကျော်သည်။",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "ထည့်သွင်းထားသော Codex ၏ ကိုယ်ပိုင် မော်ဒယ်ကတ်တလောက်မှ ~/.codex/omniroute-models.json ကို ရေးသားသည် (မော်ဒယ်တစ်ခုလျှင် 60 KB ခန့်)။ Codex ကို အဆင့်မြှင့်ပြီးနောက် ထပ်မံအသုံးချပါ။",
     "codexCatalogWarning": "Codex ၏ /model ရွေးချယ်ကိရိယာကို အပ်ဒိတ်မလုပ်ရသေးပါ- Calo သည် ထည့်သွင်းထားသော Codex မော်ဒယ်ကတ်တလောက်ကို မဖတ်နိုင်ပါ။",
     "codexDesktopRegister": "Codex Desktop သို့ထည့်ပါ။",
-    "codexDesktopHint": "Codex Desktop ပတ်ဝန်းကျင်တွင် CALO_API_KEY သတ်မှတ်ပါ။ ဝန်ဆောင်မှုပေးသူကို ပေါင်းထည့်ခြင်းသည် သင့်လက်ရှိဝန်ဆောင်မှုပေးသူနှင့် ချတ်မှတ်တမ်းကို ထိန်းသိမ်းပေးသည်။",
+    "codexDesktopHint": "Codex Desktop ပတ်ဝန်းကျင်တွင် OMNIROUTE_API_KEY သတ်မှတ်ပါ။ ဝန်ဆောင်မှုပေးသူကို ပေါင်းထည့်ခြင်းသည် သင့်လက်ရှိဝန်ဆောင်မှုပေးသူနှင့် ချတ်မှတ်တမ်းကို ထိန်းသိမ်းပေးသည်။",
     "codexDesktopRegistered": "Codex Desktop ကို ပြန်လည်စတင်ပါ၊ ထို့နောက် Model Providers တွင် Calo ရွေးချယ်ပြီး မော်ဒယ်တစ်ခုကို ရွေးချယ်ပါ။ ပြန်လည်စတင်ရန် ချတ်၏မူရင်းဝန်ဆောင်မှုပေးသူသို့ ပြောင်းပါ။",
     "codexContextWindow": "ဆက်စပ်ဝင်းဒိုး",
     "codexContextWindowDefault": "မော်ဒယ်ပုံသေ",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "အချိန်ကုန် (ms)",
     "decisionMinConfidenceLabel": "အနိမ့်ဆုံးယုံကြည်မှု",
     "decisionComboModelHint": "သင်၏ပံ့ပိုးပေးသူမော်ဒယ်များ (provider/model) ကို အသုံးပြု၍ ဆုံးဖြတ်ချက်သည် Calo လုပ်ငန်းစဉ်တွင် လုပ်ဆောင်သည်။ လမ်းကြောင်းပေးအဖွဲ့များ၏ အမည်များကို လက်မခံပါ။",
-    "decisionCredentialHint": "ဤချိတ်ဆက်မှုကို API သော့ဖြင့် ခွင့်ပြုပါက သို့မဟုတ် CALO_DECISION_API_KEY ပတ်၀န်းကျင် ကိန်းရှင်မှနေ၍ သော့ကို ဤ ID မှသတ်မှတ်ထားသော သိမ်းဆည်းထားသောချိတ်ဆက်မှုမှ ထုတ်ယူသည်။ လမ်းကြောင်းပေးအဖွဲ့သည် သော့ကို မသိမ်းဆည်းပါ။",
+    "decisionCredentialHint": "ဤချိတ်ဆက်မှုကို API သော့ဖြင့် ခွင့်ပြုပါက သို့မဟုတ် OMNIROUTE_DECISION_API_KEY ပတ်၀န်းကျင် ကိန်းရှင်မှနေ၍ သော့ကို ဤ ID မှသတ်မှတ်ထားသော သိမ်းဆည်းထားသောချိတ်ဆက်မှုမှ ထုတ်ယူသည်။ လမ်းကြောင်းပေးအဖွဲ့သည် သော့ကို မသိမ်းဆည်းပါ။",
     "decisionDescriptionsLabel": "မော်ဒယ်ဖော်ပြချက်",
     "decisionDescriptionsHint": "မော်ဒယ်တစ်ခုစီက ဘာကောင်းသလဲ ဆိုတာကို ဆုံးဖြတ်ချက်အင်ဂျင်ကို ပြောပြပါ။ အကွက်တွင် ပြသထားသော နမူနာစာသားကို အသုံးပြုရန် အတန်းတစ်တန်းကို ဗလာချန်ထားပါ။",
     "decisionRemoveDescription": "ဖယ်ရှားပါ။",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "ကိုက်ညီသော မှတ်ပုံတင်ခြင်း မရှိပါ",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "ဖန်တီးထားသော အခြေခံ ပြင်ဆင်ချက်သည် လက်ခံထားသော ဖိုင်ကို အစားမထိုးနိုင်ခဲ့ပါ။ ၎င်းအစား ဘေးနားရှိ မိတ္တူကို သိမ်းဆည်းထားပါသည်။",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "မျိုးစုံ စာရင်းများ ဖန်တီးနေစဉ်အတွင်း ချန်ထားခဲ့ပါသည်။ ဆာဗာ မှတ်တမ်းကို ကြည့်ပါ။"
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "အထောက်အထားစိစစ်ရေးအက်ပ်ကို အသုံးပြုခွင့် ဆုံးရှုံးပါက ကုဒ်တစ်ခုစီဖြင့် တစ်ကြိမ် ဝင်ရောက်နိုင်သည်။ ၎င်းတို့ကို ထပ်မံပြသမည် မဟုတ်ပါ။",
     "mfaBackupCodesRemaining": "ကျန်ရှိသော ပြန်လည်ရယူရေးကုဒ်များ- {count}",
     "mfaDisableDesc": "နှစ်ဆင့်အထောက်အထားစိစစ်ခြင်းကို ပိတ်ရန် သင့်စကားဝှက်နှင့် လက်ရှိကုဒ် (သို့မဟုတ် ပြန်လည်ရယူရေးကုဒ်) ကို ထည့်ပါ။",
-    "mfaRecoveryHint": "ပျောက်ဆုံးသွားသော စက်ပစ္စည်းအတွက် ပြန်လည်ရယူခြင်း- ဆာဗာကို CALO_DISABLE_MFA=true ဖြင့် စတင်ပြီး host ကိုယ်တိုင်မှ ဝင်ရောက်ပါ။",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA သတ်မှတ်ထားသည်- ဤ host မှ ဝင်ရောက်မှုများသည် ဒုတိယအဆင့်ကို ကျော်သွားသည်။ ပြန်ဝင်ရောက်နိုင်ပြီးနောက် ၎င်းကို ဖယ်ရှားပါ။",
+    "mfaRecoveryHint": "ပျောက်ဆုံးသွားသော စက်ပစ္စည်းအတွက် ပြန်လည်ရယူခြင်း- ဆာဗာကို OMNIROUTE_DISABLE_MFA=true ဖြင့် စတင်ပြီး host ကိုယ်တိုင်မှ ဝင်ရောက်ပါ။",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA သတ်မှတ်ထားသည်- ဤ host မှ ဝင်ရောက်မှုများသည် ဒုတိယအဆင့်ကို ကျော်သွားသည်။ ပြန်ဝင်ရောက်နိုင်ပြီးနောက် ၎င်းကို ဖယ်ရှားပါ။",
     "piiMasking": {
       "title": "ကိုယ်ရေးဒေတာ ဖုံးကွယ်ခြင်း",
       "description": "မည်သည့် ကိုယ်ရေးဒေတာ အမျိုးအစားကို ဖုံးကွယ်မည်ကို ရွေးပြီး သင့်ကိုယ်ပိုင်ပုံစံများ ထည့်ပါ။ အောက်တွင်ပြထားသော feature flag များကို ဖွင့်သည်အထိ ဖုံးကွယ်ခြင်း ပိတ်ထားဆဲဖြစ်သည်။",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "ရှည်လျားသော tool ရလဒ်များကို ကြိုတင်ဖြတ်တောက်ပါ",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "ချိတ်ဆက်မှုတစ်ခုတွင် proxy သတ်မှတ်ထားခြင်းမရှိပါက အလုပ်လုပ်သော ပထမဆုံး registry proxy ကို အလိုအလျောက်ရွေးချယ်ပါ။ သို့မဟုတ်ပါက registry proxy တစ်ခုသည် traffic အားလုံးအတွက် global fallback ဖြစ်လာမည်ဖြစ်သောကြောင့် မူလအားဖြင့် ပိတ်ထားသည် (#3332)။"
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Proxy ရောက်ရှိနိုင်မှု စစ်ဆေးချက်များ မအောင်မြင်သည့်အခါ OAuth နှင့် provider-validation flow များကို pinned proxy အား ကျော်လွှားခွင့်ပြုပါ။ ၎င်းသည် account ၏ egress IP ကို ပြောင်းလဲစေနိုင်သောကြောင့် မူလအားဖြင့် ပိတ်ထားသည်။"
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "MITM proxy အတွက် TLS certificate အတည်ပြုစစ်ဆေးမှုကို ပိတ်ပါ။"
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Private သို့မဟုတ် internal network များသို့ ညွှန်ပြသော provider URL များကို ခွင့်ပြုပါ။"
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "localhost၊ LAN နှင့် private IP range များရှိ provider များကို ခွင့်ပြုပါ။ ၎င်းသည် local OpenAI-compatible model များအတွက် လိုအပ်ပြီး မူလအားဖြင့် ဖွင့်ထားသည်။ 169.254.169.254 ကဲ့သို့သော cloud-metadata endpoint များကို ဆက်လက်ပိတ်ဆို့ထားမည်။"
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Client များထံ မပို့မီ Responses API passthrough stream များမှ internal commentary-phase output item များကို ဖယ်ရှားပါ။ Raw upstream commentary ကို လက်ခံရယူရန် ဤ flag ကို ပိတ်ပါ။"
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "MCP tool အသုံးပြုခွင့်အတွက် scope ကန့်သတ်ချက်များကို မဖြစ်မနေ လိုက်နာစေပါ။"
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Token အသုံးပြုမှုကို လျှော့ချရန် MCP tool ဖော်ပြချက်များကို ချုံ့ပါ။"
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Runtime တွင် background-task processing ကို ဖွင့်ပါ။"
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Quota refresh နှင့် synchronization အပါအဝင် background service အားလုံးကို ပိတ်ပါ။"
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Project-level RTK filter များကို အတည်ပြုစစ်ဆေးခြင်းမရှိဘဲ ယုံကြည်အသုံးပြုပါ။"
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Import ပြုလုပ်ချိန်တွင် loopback port 20132 ပေါ်၌ real-time dashboard WebSocket server ကို စတင်ပါ။ ၎င်းကိုပိတ်ရန် flag ကို 0 သို့မဟုတ် false ဟု သတ်မှတ်ပါ။ LAN သို့ ဖွင့်ပေးရန် LIVE_WS_HOST=0.0.0.0 နှင့် LIVE_WS_ALLOWED_ORIGINS တို့လည်း လိုအပ်သည်။"
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Codex အား WebSocket မှတစ်ဆင့် Responses ကို အသုံးပြုခွင့်ပြုပါ။ ပိတ်ထားပါက Codex သည် HTTP Responses သို့ fallback ပြုလုပ်မည်။"
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Budget ကုန်ဆုံးသွားသော request များကို အရေးပေါ် အခမဲ့ fallback provider နှင့် model သို့ route လုပ်ပါ။"
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Pricing data ကို အလိုအလျောက် synchronize လုပ်ပါ။ PRICING_SYNC_ENABLED environment variable သည်လည်း true ဖြစ်ရမည်။"
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Provider-model synchronization ပြုလုပ်ပြီးနောက် live catalog မှ ~/.codex/*.config.toml profile များကို ပြန်လည်ဖန်တီးပါ။ ၎င်းသည် လက်ရှိအသုံးပြုနေသော သို့မဟုတ် မူလ Codex configuration ကို မည်သည့်အခါမျှ ပြောင်းလဲမည်မဟုတ်ဘဲ မူလအားဖြင့် ပိတ်ထားသည်။"
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Provider-model synchronization ပြုလုပ်ပြီးနောက် live catalog မှ ~/.claude/profiles/'<name>'/settings.json profile များကို ပြန်လည်ဖန်တီးပါ။ ၎င်းသည် လက်ရှိအသုံးပြုနေသော သို့မဟုတ် မူလ Claude configuration ကို မည်သည့်အခါမျှ ပြောင်းလဲမည်မဟုတ်ဘဲ မူလအားဖြင့် ပိတ်ထားသည်။"
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Local instance health-check endpoint ကို ပိတ်ပါ။"
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Token-validation health check ကို ပိတ်ပါ။"
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "အကောင့် ID များမှတ်တမ်းတင်ခြင်း",
         "description": "AUTH log lines များတွင် အကောင့် prefix မှန်ကန်စွာဖော်ပြပါ (ဥပဒေသ \"Using '<provider>' account: abc12345...\"). Account identifiers များကို shared/multi-tenant process log များမှ ဖုံးကွယ်ထားနိုင်ရန် မူရင်းအတိုင်း ပိတ်ထားသည်။ Debug Mode မှ တစ်ခြားနားကွဲပြားခြင်းရှိသည်; Debug Mode ကို ပြောင်းလဲခြင်းဖြင့် ဤချက်ကို မဖော်ပြနိုင်ပါ။"
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "OIDC ဖြင့် စကားဝှက်ဖြင့် အကောင့်ဝင်ခြင်းကို ပိတ်ပါ",
         "description": "OIDC ကို ဖွင့်ထားသည့်အခါ အသုံးပြုသူများသည် OIDC Single Sign-On မှတစ်ဆင့်သာ အထောက်အထား စိစစ်နိုင်ရန် စကားဝှက်ဖြင့် အကောင့်ဝင်ခြင်းကို ပိတ်ထားပါ။ ပိတ်ထားပါက (မူရင်းသတ်မှတ်ချက်) စကားဝှက်ဖြင့် အကောင့်ဝင်ခြင်းနှင့် OIDC နှစ်မျိုးစလုံးကို အသုံးပြုနိုင်ပါသည်။"
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen Egress-IP ပိတ်ဆို့မှု",
-        "description": "OpenCode Zen (opencode-zen) ကို မူရင်း egress-IP lockout အုပ်စုထဲသို့ ထည့်သွင်းပါ၊ သို့မှသာ Zen ချိတ်ဆက်မှုတစ်ခုတွင် 429 ဖြစ်ပေါ်ပါက ၎င်း၏ egress IP ကို မျှဝေသုံးစွဲထားသော အခြား Zen ချိတ်ဆက်မှုအားလုံးကိုပါ cool down ဖြစ်စေမည်ဖြစ်သည်။ ပုံသေအားဖြင့် ပိတ်ထားသည်- Zen ကို key သတ်မှတ်ထားပြီး ချိတ်ဆက်မှုတစ်ခုစီသည် ယခင်အတိုင်း သီးခြားစီ cool down ဖြစ်ပါမည်။ သီးသန့်သတ်မှတ်ထားသော CALO_EGRESS_IP_LOCK_PROVIDERS တန်ဖိုးသည် ဤ flag ထက် အမြဲတမ်း ဦးစားပေး အကျုံးဝင်မည်ဖြစ်သည်။"
+        "description": "OpenCode Zen (opencode-zen) ကို မူရင်း egress-IP lockout အုပ်စုထဲသို့ ထည့်သွင်းပါ၊ သို့မှသာ Zen ချိတ်ဆက်မှုတစ်ခုတွင် 429 ဖြစ်ပေါ်ပါက ၎င်း၏ egress IP ကို မျှဝေသုံးစွဲထားသော အခြား Zen ချိတ်ဆက်မှုအားလုံးကိုပါ cool down ဖြစ်စေမည်ဖြစ်သည်။ ပုံသေအားဖြင့် ပိတ်ထားသည်- Zen ကို key သတ်မှတ်ထားပြီး ချိတ်ဆက်မှုတစ်ခုစီသည် ယခင်အတိုင်း သီးခြားစီ cool down ဖြစ်ပါမည်။ သီးသန့်သတ်မှတ်ထားသော OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS တန်ဖိုးသည် ဤ flag ထက် အမြဲတမ်း ဦးစားပေး အကျုံးဝင်မည်ဖြစ်သည်။"
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode စာသားအပြည့်အစုံ Error စည်းမျဉ်းများ",
@@ -15702,7 +15702,7 @@
         "label": "Reasoning ပြန်လည်အသုံးပြုခြင်း",
         "description": "အပြန်အလှန် စကားပြောဆိုမှုများတစ်လျှောက် မော်ဒယ်၏ reasoning ကို ကက်ရှ် (cache) လုပ်ပြီး ပြန်လည်အသုံးပြုပါ။ reasoning သိမ်းဆည်းခြင်းနှင့် ပြန်လည်ထည့်သွင်းခြင်းတို့ကို ရပ်တန့်ရန် ပိတ်ထားပါ။"
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex App-Server ပို့ဆောင်မှုစနစ်",
         "description": "Codex အား local app-server WebSocket JSON-RPC ပို့ဆောင်မှုစနစ် (codexTransport=app-server) ကို အသုံးပြုခွင့်ပေးပါ။ ပိတ်ထားပါက app-server ကို အသုံးပြုရန် ရွေးချယ်ထားသော ချိတ်ဆက်မှုများသည် Codex ၏ အခြားပို့ဆောင်မှုစနစ်များသို့ ပြန်လည်ပြောင်းလဲအသုံးပြုသွားပါမည်။"
       },
@@ -15714,13 +15714,13 @@
         "label": "No-Thinking Model Aliases",
         "description": "no-think/'<provider>'/'<model>' gateway aliases များအတွက် အဓိပ္ပာယ်တကျ switch မှန်ကန်စွာဖော်ပြပါ။ ဖွင့်ထားပါက (default): thinking-capable Claude models များအားလုံးအတွက် no-thinking variant တစ်ခုကို /v1/models တွင် ကြေညာပြီး၊ request တစ်ခုဖြင့် ပေးပို့သော no-think/ id သည် reasoning ကို ဖိအားပေးထားသော စစ်မှန်သော model သို့ ပြန်လည်ရှာဖွေနိုင်သည်။ ပိတ်ထားပါက variant များကို မကြေညာဘဲ no-think/ id ကို အခြားသိမ်းစာရင်းမပါသော model id များနှင့် သက်ဆိုင်မိရောမိဖြစ်စေသည်။ ဤချက်အား ဖွင့်ထားစဉ်တွင် per-model ModelSpec.noThinkingAlias opt-in/opt-out ပုံစံများကို ဆက်လက်အသုံးပြုနိုင်သည်။"
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Thinking Level မူကွဲများကို ပိတ်ရန်",
         "description": "/v1/models catalog တွင် thinking level မူကွဲများ (ဥပမာ -low, -medium, -high) ထုတ်ပေးခြင်းကို ပိတ်ပါ။"
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "အလိုက်သင့်ပြောင်းလဲနိုင်သော Virtual Admission လမ်းကြောင်းများ",
-        "description": "provider dispatch အတွက် tenant အလိုက် အလိုက်သင့်ပြောင်းလဲနိုင်သော virtual admission လမ်းကြောင်းများကို ဖွင့်ပါ (#9654)- tenant တစ်ခု၏ ရုတ်တရက် လုပ်ဆောင်ချက်များပြားမှုကြောင့် အခြား tenant တစ်ခုတွင် 503 error မဖြစ်ပေါ်စေတော့ပါ။ CALO_CHAT_VIRTUAL_LANES env var သည် ဤ dashboard ပြင်ဆင်သတ်မှတ်မှုထက် ဦးစားပေးအကျုံးဝင်ပြီး အပြောင်းအလဲများသည် server ကို ပြန်လည်စတင်ချိန်တွင် အသက်ဝင်ပါမည်။"
+        "description": "provider dispatch အတွက် tenant အလိုက် အလိုက်သင့်ပြောင်းလဲနိုင်သော virtual admission လမ်းကြောင်းများကို ဖွင့်ပါ (#9654)- tenant တစ်ခု၏ ရုတ်တရက် လုပ်ဆောင်ချက်များပြားမှုကြောင့် အခြား tenant တစ်ခုတွင် 503 error မဖြစ်ပေါ်စေတော့ပါ။ OMNIROUTE_CHAT_VIRTUAL_LANES env var သည် ဤ dashboard ပြင်ဆင်သတ်မှတ်မှုထက် ဦးစားပေးအကျုံးဝင်ပြီး အပြောင်းအလဲများသည် server ကို ပြန်လည်စတင်ချိန်တွင် အသက်ဝင်ပါမည်။"
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Functional Gateway Mirrors",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Batch နှင့် ဖိုင် အလိုအလျောက် ရှင်းလင်းခြင်း",
-        "description": "အလိုအလျောက် ရှင်းလင်းရေးစနစ်အား CALO_BATCH_RETENTION_DAYS ထက် ပိုမိုကြာမြင့်နေသော အဆုံးသတ်အဆင့် (ပြီးစီး/မအောင်မြင်/ပယ်ဖျက်/သက်တမ်းကုန်) Batch API လုပ်ငန်းများကို ၎င်းတို့၏ တစ်ကြောင်းချင်းအလိုက် checkpoints များနှင့်အတူ ဖျက်ပစ်စေပြီး၊ သတ်မှတ်ထားသော expires_at ကျော်လွန်သွားသည့် တင်ထားသောဖိုင်များ၏ BLOB အကြောင်းအရာများကို ရှင်းလင်းစေပါသည်။ မူရင်းအတိုင်း ပိတ်ထားသည် - စနစ်ကိုင်တွယ်သူ (operator) ဘက်မှ ရွေးချယ်အသုံးမပြုမချင်း လက်ရှိစနစ်ထည့်သွင်းမှုတိုင်းတွင် ဤဒေတာများကို ယခင်အတိုင်း ဆက်လက်ထားရှိမည်ဖြစ်သည်။ မည်သို့ပင်ဖြစ်စေ စနစ်ကိုင်တွယ်သူက စတင်လုပ်ဆောင်သော DELETE /api/v1/batches/delete-completed route ကို ထိခိုက်မှုမရှိပါ -- ၎င်းသည် သီးခြားဖြစ်ပြီး မည်သည့်အခြေအနေတွင်မဆို အလုပ်လုပ်သော အများသုံး API သဘောတူညီချက်တစ်ခု ဖြစ်သည်။"
+        "description": "အလိုအလျောက် ရှင်းလင်းရေးစနစ်အား OMNIROUTE_BATCH_RETENTION_DAYS ထက် ပိုမိုကြာမြင့်နေသော အဆုံးသတ်အဆင့် (ပြီးစီး/မအောင်မြင်/ပယ်ဖျက်/သက်တမ်းကုန်) Batch API လုပ်ငန်းများကို ၎င်းတို့၏ တစ်ကြောင်းချင်းအလိုက် checkpoints များနှင့်အတူ ဖျက်ပစ်စေပြီး၊ သတ်မှတ်ထားသော expires_at ကျော်လွန်သွားသည့် တင်ထားသောဖိုင်များ၏ BLOB အကြောင်းအရာများကို ရှင်းလင်းစေပါသည်။ မူရင်းအတိုင်း ပိတ်ထားသည် - စနစ်ကိုင်တွယ်သူ (operator) ဘက်မှ ရွေးချယ်အသုံးမပြုမချင်း လက်ရှိစနစ်ထည့်သွင်းမှုတိုင်းတွင် ဤဒေတာများကို ယခင်အတိုင်း ဆက်လက်ထားရှိမည်ဖြစ်သည်။ မည်သို့ပင်ဖြစ်စေ စနစ်ကိုင်တွယ်သူက စတင်လုပ်ဆောင်သော DELETE /api/v1/batches/delete-completed route ကို ထိခိုက်မှုမရှိပါ -- ၎င်းသည် သီးခြားဖြစ်ပြီး မည်သည့်အခြေအနေတွင်မဆို အလုပ်လုပ်သော အများသုံး API သဘောတူညီချက်တစ်ခု ဖြစ်သည်။"
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravity အကောင့် ငှားရမ်းမှု",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth အကျဉ်းချုပ် တွေးခေါ်မှု",
-        "description": "ဖတ်ရှုနိုင်သော တွေးခေါ်မှု (thinking.display \"summarized\") ကို တောင်းဆိုသည့် Claude OAuth တောင်းဆိုချက်အား redact-thinking-2026-02-12 Anthropic beta ကို ချန်လှပ်ထားခွင့်ပြုပါသည်၊ သို့မဟုတ်ပါက Anthropic သည် signature သာပါဝင်ပြီး အကြောင်းအရာမပါသော thinking blocks အလွတ်များကို ပြန်လည်ပေးပို့မည်ဖြစ်သည်။ မူရင်းအတိုင်း ပိတ်ထားသည် - အဆိုပါ beta သည် Claude Code OAuth wire fingerprint ၏ အစိတ်အပိုင်းတစ်ခုဖြစ်သောကြောင့် OAuth တောင်းဆိုချက်များတွင် ၎င်းကို မပြောင်းလဲဘဲ ဆက်လက်ထားရှိမည်ဖြစ်သည်။ API-key အသုံးပြုသည့် Claude တောင်းဆိုချက်များသည် ဤ flag မပါဘဲ အကျဉ်းချုပ်တွေးခေါ်မှုကို ပံ့ပိုးပေးပြီးဖြစ်သည်၊ CALO_REDACT_THINKING=false သည်လည်း ဤ flag ကို ဖွင့်ထားမှသာ OAuth သို့ သက်ရောက်မည်ဖြစ်သည်။"
+        "description": "ဖတ်ရှုနိုင်သော တွေးခေါ်မှု (thinking.display \"summarized\") ကို တောင်းဆိုသည့် Claude OAuth တောင်းဆိုချက်အား redact-thinking-2026-02-12 Anthropic beta ကို ချန်လှပ်ထားခွင့်ပြုပါသည်၊ သို့မဟုတ်ပါက Anthropic သည် signature သာပါဝင်ပြီး အကြောင်းအရာမပါသော thinking blocks အလွတ်များကို ပြန်လည်ပေးပို့မည်ဖြစ်သည်။ မူရင်းအတိုင်း ပိတ်ထားသည် - အဆိုပါ beta သည် Claude Code OAuth wire fingerprint ၏ အစိတ်အပိုင်းတစ်ခုဖြစ်သောကြောင့် OAuth တောင်းဆိုချက်များတွင် ၎င်းကို မပြောင်းလဲဘဲ ဆက်လက်ထားရှိမည်ဖြစ်သည်။ API-key အသုံးပြုသည့် Claude တောင်းဆိုချက်များသည် ဤ flag မပါဘဲ အကျဉ်းချုပ်တွေးခေါ်မှုကို ပံ့ပိုးပေးပြီးဖြစ်သည်၊ OMNIROUTE_REDACT_THINKING=false သည်လည်း ဤ flag ကို ဖွင့်ထားမှသာ OAuth သို့ သက်ရောက်မည်ဖြစ်သည်။"
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro Tool Call ပြုပြင်ခြင်း",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "ဝန်ဆောင်မှုပေးသူသည် ဖွဲ့စည်းပုံသတ်မှတ်ထားသော အထွက်ကို မပံ့ပိုးပါ",
     "contextWindowMismatch": "တောင်းဆိုချက်သည် ဝန်ဆောင်မှုပေးသူ၏ context window ကို ကျော်လွန်နေသည်"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "/v1/models catalog တွင် thinking level မူကွဲများ (ဥပမာ -low, -medium, -high) ဖန်တီးခြင်းကို ပိတ်ပါ။",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "/v1/models catalog တွင် thinking level မူကွဲများ (ဥပမာ -low, -medium, -high) ဖန်တီးခြင်းကို ပိတ်ပါ။",
   "featureFlagAgentSessionMessagesEnabledDescription": "ရိုးရှင်းသော စကားပြောဆိုမှု အလှည့်အပြောင်းများ (အသုံးပြုသူအမှာစာ၊ လက်ထောက်တုံ့ပြန်မှုဟုခေါ်သော ကိရိယာများ) ကို ကုဒ်-အေးဂျင့် ဆက်ရှင်များ အတွက် ဖမ်းယူပြီး ၎င်းတို့အား GET /v1/me/sessions/{id}/messages များမှတစ်ဆင့် စက်ရှင်ပိုင်ရှင်ထံ ထုတ်ဖော်ပါ။ မူရင်းအားဖြင့် ပိတ်သည်- ဤအလံကို ဖွင့်မထားပါက အလှည့်အပြောင်းများကို ဖမ်းယူမည်မဟုတ်ပါ။ noLog API သော့များအတွက် ဘယ်သောအခါမှ မဖမ်းမိပါ။",
   "featureFlagStreamLengthContinuationEnabledDescription": "ပေးပို့ပြီးသော တစ်ခုတည်းသောရွေးချယ်မှုချတ်ပြီးမြောက်မှုစီးကြောင်းသည် အရှည်၏အဆုံး_အကြောင်းရင်းနှင့်အဆုံးသတ်သောအခါ၊ ထိုဂိတ်ကိုဖိထားပြီး တူညီသောပံ့ပိုးပေးသူချိတ်ဆက်မှုအတွက် ONE အပိုတောင်းဆိုချက်ပြုလုပ်ပါ၊ ပေးပို့ထားသောစာသားဖြင့်ကြိုတင်ဖြည့်ထားသောကြောင့် အဖြေဆက်လက်လုပ်ဆောင်နိုင်ပါသည်။ အပိုတောင်းဆိုချက်သည် ကန့်သတ်ထားသည်- အများဆုံး 2048 အပိုအထွက်တိုကင်များ၊ စက္ကန့် 30 နှင့် ကိုင်ထားသောဘောင်များ၏ 64 KiB ။ client သည် terminal တစ်ခုတည်းနှင့် [DONE] တစ်ခုတည်းကို လက်ခံရရှိဆဲဖြစ်ပြီး ၎င်းရရှိသည့်အသုံးပြုမှုသည် လုပ်ဆောင်မှုနှစ်ခုစလုံးကို ပေါင်းထည့်သည် (အပိုတစ်ခုသည် အပြည့်အဝအချက်ပြမှုတစ်ခု ထပ်မံကုန်ကျသည်)။ ကလိုင်းယင့်ကိုယ်တိုင်သတ်မှတ်ထားသည့် ကန့်သတ်ချက် (max_tokens၊ max_completion_tokens၊ max_output_tokens) ကို ဘယ်သောအခါမှ သက်တမ်းတိုးမည်မဟုတ်ပါ- ၎င်းကို စားသုံးပြီးသောအခါ သို့မဟုတ် ၎င်း၏အကြွင်းကို မသိရသေးပါ၊ အပိုတောင်းဆိုချက်မရှိပါ။ ကိရိယာခေါ်ဆိုမှုများ၊ ငြင်းဆိုမှုများ၊ ရွေးချယ်မှုများ၊ အသံ သို့မဟုတ် လင့်ခ်ချိတ်ထားသည့် စက်ရှင်များဖြင့် အလှည့်အပြောင်းများကို ဘယ်တော့မှ ဆက်လုပ်မည်မဟုတ်ပါ။ အိတ်စတန်းရှင်းသည် ပျက်ကွက်ခြင်း၊ ရပ်တန့်ခြင်း သို့မဟုတ် ပေးပို့ထားသော စာသား၏အဆုံးကို သံယောင်လိုက်ခြင်းမပြုပါက၊ မူရင်းအရှည်ဂိတ်ကို မပြောင်းလဲဘဲ ပေးပို့မည်ဖြစ်သည်။ ပုံသေအားဖြင့် ပိတ်သည်- လွှင့်ဘောင်များမှ အလံသည် byte-for-byte မပြောင်းလဲဘဲ အပိုတောင်းဆိုမှုတစ်ခုမျှ ပြုလုပ်ခြင်းမရှိပါ။",
   "featureFlagComboReasoningHoldbackEnabledDescription": "စဉ်ဆက်မပြတ်ပေါင်းစပ်မှုတစ်ခုသည် ထုတ်လွှင့်မှုစတင်သည့်အချိန်၌ ကျိုးကြောင်းဆင်ခြင်ခြင်းစတင်မည့်အစား ၎င်း၏ပထမအဖြေတိုကင်ရောက်ရှိသည့်အချိန်အထိ ပြန်လည်ဆင်ခြင်ခြင်း၏ရည်မှန်းချက်ကို ပြန်၍ထိန်းထားပါစေ။ ၎င်းတို့၏ကိုယ်ပိုင် config တွင် `retainReasoningBeforeAnswer: true` ဖြင့်ရွေးချယ်သော combo များသာထိခိုက်သည်။ global combo defaults က ၎င်းကို ဘယ်တော့မှ မပေးပါဘူး။ ကိုင်ထားစဉ်တွင်၊ အများဆုံး 64 KiB သိမ်းဆည်းထားပြီး ပစ်မှတ်၏ ကျန်ရှိသော ပထမထွက်ငွေဘတ်ဂျက်သည် အကျုံးဝင်ဆဲဖြစ်သည်။ ပစ်မှတ်ကို ဖြတ်တောက်ခြင်း သို့မဟုတ် ကျိုးကြောင်းဆင်ခြင်မှုအတွင်း အချိန်ကုန်သွားပါက၊ ပေါင်းစပ်မှုသည် ၎င်း၏နောက်ပစ်မှတ်သို့ ရွေ့သွားပါသည်။ ပစ်မှတ်၏ပံ့ပိုးပေးသူကို ပေါင်းစပ်၏ `reasoningCheckpointProviders` တွင် စာရင်းသွင်းထားမှသာ ခိုင်မာသော ကျိုးကြောင်းဆင်ခြင်သည့်စာသားကို ထိပ်တန်းစနစ်မက်ဆေ့ချ်တွင် မယုံကြည်ရသောဒေတာအဖြစ် ကိုးကားပြီး ထိုပစ်မှတ်သို့ ထပ်ဆင့်ပေးပို့သည်။ သို့မဟုတ်ပါက နောက်ပစ်မှတ်သည် မူရင်းတောင်းဆိုချက်ကို လက်ခံရရှိမည်ဖြစ်သည်။ လက်မှတ်ထိုးထားသော၊ ကုဒ်ဝှက်ထားသော သို့မဟုတ် ဝှက်ထားသော အကြောင်းပြချက်ကို ထပ်ဆင့်မပို့ပါ။ ကိရိယာများ၊ ကိရိယာမှတ်တမ်း သို့မဟုတ် ကန့်သတ်ဆက်ရှင်များသာ မပါဘဲ ရွေးချယ်ခွင့် တောင်းဆိုမှုများ။ ပုံသေအားဖြင့် ပိတ်သည်- အလံပိတ်ခြင်း သို့မဟုတ် ပေါင်းစပ်ထည့်သွင်းခြင်းမရှိဘဲ၊ ကျိုးကြောင်းဆင်ခြင်ခြင်းက ၎င်းရောက်ရှိသည့်အချိန်တွင် ဖောက်သည်ထံ ရောက်ရှိသည်။",

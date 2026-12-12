@@ -1219,20 +1219,20 @@
     "pageSummary": "{pageCount} का पेज {page}"
   },
   "disabled": "अक्षम",
-  "featureFlagCaloEmergencyFallbackDescription": "बजट समाप्त हो चुके अनुरोधों को आपातकालीन निःशुल्क फ़ॉलबैक प्रदाता/मॉडल पर रूट करें।",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "बजट समाप्त हो चुके अनुरोधों को आपातकालीन निःशुल्क फ़ॉलबैक प्रदाता/मॉडल पर रूट करें।",
   "featureFlagArenaEloSyncEnabledDescription": "मॉडल इंटेलिजेंस रैंकिंग के लिए आवधिक Arena AI लीडरबोर्ड ELO सिंक सक्षम करें।",
   "featureFlagUniversalContextHandoffEnabledDescription": "जब कॉम्बो रूटिंग मॉडल बदलती है, तब वार्तालाप सारांश जनरेट करके शामिल करें। मॉडल स्विच को स्वतंत्र रूप से संभालने और सभी मौजूदा व भावी कॉम्बो के लिए बैकग्राउंड हैंडऑफ़ अनुरोध रोकने हेतु इसे अक्षम करें।",
   "featureFlagReasoningReplayEnabledDescription": "बहु-पाली बातचीत में मॉडल के तर्क को कैश करें और फिर से चलाएँ। तर्क संग्रहीत करना और फिर से डालना रोकने के लिए अक्षम करें।",
   "featureFlagExposeCcDiscoveryAliasesDescription": "/v1/models पर claude/&lt;provider&gt;/&lt;model&gt; मिरर आईडी का विज्ञापन करें ताकि Claude Code गेटवे मॉडल खोज सूची में गैर-Claude मॉडल शामिल हो सकें। चेतावनी: जब वैश्विक रूप से सक्षम किया जाता है तो सभी ग्राहकों के लिए कैटलॉग प्रविष्टियों को डबल करता है।",
   "featureFlagNoThinkingAliasEnabledDescription": "no-think/&lt;provider&gt;/&lt;model&gt; गेटवे उपनामों का मुख्य स्विच। चालू (डिफ़ॉल्ट): /v1/models प्रत्येक योग्य, सोचने में सक्षम Claude मॉडल के लिए बिना-सोच वाला वैरिएंट प्रदर्शित करता है, और किसी अनुरोध में भेजी गई no-think/ id वास्तविक मॉडल में वापस रिज़ॉल्व होती है, जिसमें रीजनिंग दबा दी जाती है। बंद: कोई वैरिएंट प्रदर्शित नहीं किया जाता और no-think/ id को किसी अन्य अज्ञात मॉडल id की तरह माना जाता है। इसके चालू रहने पर भी प्रति-मॉडल ModelSpec.noThinkingAlias ऑप्ट-इन/ऑप्ट-आउट लागू होता है।",
-  "featureFlagChatVirtualLanesEnabledDescription": "प्रदाता डिस्पैच के लिए प्रति-टेनेंट अनुकूली वर्चुअल एडमिशन लेन सक्षम करें (#9654): एक टेनेंट का बर्स्ट अब दूसरे टेनेंट को 503 नहीं देता। CALO_CHAT_VIRTUAL_LANES पर्यावरण चर इस डैशबोर्ड सेटिंग पर प्राथमिकता रखता है; परिवर्तन सर्वर पुनः आरंभ पर प्रभावी होते हैं।",
+  "featureFlagChatVirtualLanesEnabledDescription": "प्रदाता डिस्पैच के लिए प्रति-टेनेंट अनुकूली वर्चुअल एडमिशन लेन सक्षम करें (#9654): एक टेनेंट का बर्स्ट अब दूसरे टेनेंट को 503 नहीं देता। OMNIROUTE_CHAT_VIRTUAL_LANES पर्यावरण चर इस डैशबोर्ड सेटिंग पर प्राथमिकता रखता है; परिवर्तन सर्वर पुनः आरंभ पर प्रभावी होते हैं।",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "डैशबोर्ड प्रदाता पेज: Free बैज केवल उन संकेतों के आधार पर दिखाएँ जिन्हें प्रदाता मान्यता देता है — यह डिस्प्ले-नाम अनुमान, गैर-बूलियन free फ़ील्ड और बिना दस्तावेज़ीकृत मुफ़्त टियर वाले पंजीकृत प्रदाताओं पर :free प्रत्ययों को हटा देता है। बंद होने पर ऐतिहासिक बैज नियम लागू रहता है।",
   "featureFlagProxySkipRecentlyFailedDescription": "Proxy पूल और opencode का प्रति-अकाउंट रोटेशन, हाल ही में विफल हुए Proxy (अस्वीकृत TCP प्रोब या उसके माध्यम से प्राप्त 429) को प्रति-प्रोसेस अवधि तक दोबारा उपयोग नहीं करता है। यह अवधि हर बार विफलता दोहराए जाने पर दोगुनी होती है, एक अधिकतम सीमा तक। Proxy की कोई स्थिति लिखी नहीं जाती; प्रत्येक उम्मीदवार को अलग रखे जाने पर चयन अपरिवर्तित रहता है। डिफ़ॉल्ट रूप से चालू; `false` सामान्य चयन बहाल करता है।",
   "featureFlagProxyPoolSharedEgressOrderDescription": "जिन प्रदाताओं का कोटा egress पते के अनुसार बाँटा जाता है, उनके लिए हाल ही में अस्वीकृत सदस्य का देखा गया egress पता साझा करने वाले pool सदस्य को स्वस्थ सदस्यों के ठीक नीचे रखता है। केवल क्रम, कभी बाहर नहीं किया जाता। PROXY_SKIP_RECENTLY_FAILED आवश्यक है, जो वह अस्वीकृति संकेत उत्पन्न करता है जिसे यह पढ़ता है। डिफ़ॉल्ट रूप से बंद: चयन क्रम बिल्कुल सामान्य रोटेशन है।",
   "featureFlagProxyPoolEgressObservationDescription": "डैशबोर्ड में किसी Proxy पूल के अंतर्गत दिखाएँ कि पिछले 24 घंटों में कितने देखे गए एग्रेस IP ने उसके सदस्यों को सेवा दी, कितने कनेक्शनों ने उनका उपयोग किया और एक IP के पीछे सबसे अधिक कितने कनेक्शन देखे गए। केवल पढ़ने योग्य, Proxy लॉग से परिकलित और रूटिंग के लिए कभी उपयोग नहीं किया जाता। डिफ़ॉल्ट रूप से बंद: पूल एडिटर अपरिवर्तित रहता है और ऑब्ज़र्वेशन रूट null लौटाता है।",
   "featureFlagProxyOperatorEgressDescription": "ऑपरेटर द्वारा धकेले गए तिथि-युक्त अवलोकित पते को प्रत्येक पूल सदस्य के लिए स्वीकार करें और उन्हें प्रदर्शन और पूल क्रम के लिए जर्नल पढ़ने के साथ मर्ज करें। डिफ़ॉल्ट रूप से बंद: पुश रूट 404 का उत्तर देता है और पूल रीड्स पहले की तरह ही व्यवहार करते हैं।",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Proxy हेल्थ स्वीप में, लक्ष्य द्वारा अस्वीकृत प्रोब (401/403/429: Proxy ने इसे रिले किया, लेकिन गंतव्य ने इस एग्रेस IP को अस्वीकार किया) को, सेवा दिए गए प्रोब की तरह, Proxy की लगातार-विफलता शृंखला रीसेट करने दें। डिफ़ॉल्ट रूप से बंद: अस्वीकृति तटस्थ रहती है और शृंखला को बनाए रखती है। 5xx दोनों ही स्थितियों में अनिर्णायक रहता है, और कोई अस्वीकृति कभी भी Proxy को हटाती, अक्षम या फिर से सक्रिय नहीं करती।",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "स्वचालित क्लीनअप स्वीप को CALO_BATCH_RETENTION_DAYS से पुराने टर्मिनल (पूर्ण/विफल/रद्द/समय-सीमा समाप्त) Batch API जॉब्स को उनके प्रति-पंक्ति चेकपॉइंट्स सहित हटाने दें, और जिन अपलोड की गई फ़ाइलों का expires_at बीत चुका है उनकी BLOB सामग्री साफ़ करने दें। डिफ़ॉल्ट रूप से बंद: ऑपरेटर के इसे चालू करने तक प्रत्येक मौजूदा इंस्टॉलेशन इस डेटा को बिल्कुल पहले की तरह बनाए रखता है। ऑपरेटर द्वारा ट्रिगर किया गया DELETE /api/v1/batches/delete-completed रूट किसी भी स्थिति में अप्रभावित रहता है—यह एक अलग, बिना शर्त सार्वजनिक API अनुबंध है।",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "स्वचालित क्लीनअप स्वीप को OMNIROUTE_BATCH_RETENTION_DAYS से पुराने टर्मिनल (पूर्ण/विफल/रद्द/समय-सीमा समाप्त) Batch API जॉब्स को उनके प्रति-पंक्ति चेकपॉइंट्स सहित हटाने दें, और जिन अपलोड की गई फ़ाइलों का expires_at बीत चुका है उनकी BLOB सामग्री साफ़ करने दें। डिफ़ॉल्ट रूप से बंद: ऑपरेटर के इसे चालू करने तक प्रत्येक मौजूदा इंस्टॉलेशन इस डेटा को बिल्कुल पहले की तरह बनाए रखता है। ऑपरेटर द्वारा ट्रिगर किया गया DELETE /api/v1/batches/delete-completed रूट किसी भी स्थिति में अप्रभावित रहता है—यह एक अलग, बिना शर्त सार्वजनिक API अनुबंध है।",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "xai-oauth कनेक्शनों के लिए स्थिर स्टैटिक सीड के बजाय OAuth bearer token का उपयोग करके https://api.x.ai/v1/models से लाइव xAI मॉडल कैटलॉग प्राप्त करें। डिफ़ॉल्ट रूप से बंद: xai-oauth स्टैटिक सीड को बिना बदलाव के उपलब्ध कराता रहता है। मॉडल सूची निर्धारित करने में कोई भी त्रुटि होने पर, खोज प्रक्रिया वापस सीड का उपयोग करती है।",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "सर्वर द्वारा अनुरोध स्वीकार करना शुरू करने के बाद स्टार्टअप डेटाबेस अखंडता/स्वास्थ्य जाँच चलाएँ, बजाय इसके पूरा होने तक स्टार्टअप को अवरुद्ध रखने के। डिफ़ॉल्ट रूप से बंद: स्टार्टअप जाँच पूरी होने तक ठीक वैसे ही अवरुद्ध रहता है जैसे इस बदलाव से पहले रहता था, इसलिए दूषित डेटाबेस का पता अब भी पहला अनुरोध पूरा किए जाने से पहले लग जाता है।",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "/v1/models पर claude/ डिस्कवरी और functional-gateway मिरर को बेहतर बनाएँ। डिफ़ॉल्ट रूप से बंद: दोनों मिरर पास ठीक पहले की तरह व्यवहार करते हैं। चालू होने पर: claude/ डिस्कवरी मिरर सूचीबद्ध रीजनिंग-एफ़र्ट वेरिएंट (-low/-medium/-high/-xhigh) को भी कवर करते हैं, उन बिल्ट-इन auto/* आईडी को छोड़ देते हैं जिन्हें अनुरोध पथ मूर्त रूप नहीं दे सकता, और पहले से सूचीबद्ध किसी उपनाम को भी छोड़ देते हैं; functional-gateway मिरर कॉम्बो और Calo द्वारा संश्लेषित आईडी (claude/, no-think/) को छोड़ देते हैं, स्वामी को owned_by से लेते हैं, स्वामी को कभी उसका अपना गेटवे नहीं बनाते, blockedProviders में अक्षम किए गए गेटवे और किसी गेटवे के आधिकारिक लाइव कैटलॉग से बाहर के मॉडल छोड़ देते हैं।",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "इंस्टॉल किए गए Codex के अपने मॉडल कैटलॉग से ~/.codex/omniroute-models.json लिखता है (प्रति मॉडल लगभग 60 KB)। Codex अपग्रेड करने के बाद फिर से लागू करें।",
     "codexCatalogWarning": "Codex का /model पिकर अपडेट नहीं हुआ: Calo इंस्टॉल किए गए Codex का मॉडल कैटलॉग नहीं पढ़ सका।",
     "codexDesktopRegister": "Codex डेस्कटॉप में जोड़ें",
-    "codexDesktopHint": "CALO_API_KEY Codex डेस्कटॉप वातावरण में सेट करें। प्रदाता को जोड़ने से आपका वर्तमान प्रदाता और चैट इतिहास बना रहता है।",
+    "codexDesktopHint": "OMNIROUTE_API_KEY Codex डेस्कटॉप वातावरण में सेट करें। प्रदाता को जोड़ने से आपका वर्तमान प्रदाता और चैट इतिहास बना रहता है।",
     "codexDesktopRegistered": "Codex डेस्कटॉप को पुनरारंभ करें, फिर मॉडल प्रदाताओं में Calo चुनें और एक मॉडल चुनें। चैट को फिर से शुरू करने के लिए उसके मूल प्रदाता पर स्विच करें।",
     "codexContextWindow": "प्रसंग विंडो",
     "codexContextWindowDefault": "मॉडल डिफ़ॉल्ट",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "टाइमआउट (एमएस)",
     "decisionMinConfidenceLabel": "न्यूनतम आत्मविश्वास",
     "decisionComboModelHint": "निर्णय आपके प्रदाता मॉडल (provider/model) में से एक का उपयोग करके Calo प्रक्रिया में चलता है। रूटिंग समूहों के नाम स्वीकार नहीं किए जाते हैं.",
-    "decisionCredentialHint": "कुंजी इस ID द्वारा पहचाने गए संग्रहीत कनेक्शन से ली गई है, यदि उस कनेक्शन को API कुंजी द्वारा, या CALO_DECISION_API_KEY पर्यावरण चर से अनुमति दी गई है। रूटिंग समूह कोई कुंजी संग्रहीत नहीं करता है.",
+    "decisionCredentialHint": "कुंजी इस ID द्वारा पहचाने गए संग्रहीत कनेक्शन से ली गई है, यदि उस कनेक्शन को API कुंजी द्वारा, या OMNIROUTE_DECISION_API_KEY पर्यावरण चर से अनुमति दी गई है। रूटिंग समूह कोई कुंजी संग्रहीत नहीं करता है.",
     "decisionDescriptionsLabel": "मॉडल विवरण",
     "decisionDescriptionsHint": "निर्णय इंजन को बताएं कि प्रत्येक मॉडल क्या अच्छा करता है। फ़ील्ड में दिखाए गए जेनरेट किए गए उदाहरण टेक्स्ट का उपयोग करने के लिए एक पंक्ति खाली छोड़ दें।",
     "decisionRemoveDescription": "निकालना",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "कोई मेल खाती सदस्यता नहीं",
         "CORE_CONFIG_NOT_GENERATED": "स्थानीय कोर कॉन्फ़िगरेशन नहीं बना; अपनाई गई फ़ाइल अपरिवर्तित है। पथ जाँचें और रीफ़्रेश करें।",
         "CORE_CONFIG_NOT_APPLIED": "उत्पन्न मूल कॉन्फ़िगरेशन अपनाई गई फ़ाइल को प्रतिस्थापित नहीं कर सका; इसके बजाय उसके बगल वाली प्रति बनाए रखी गई।",
-        "CORE_RELOAD_UNDECLARED": "बदले गए कोर कॉन्फ़िगरेशन के लिए कोई रीलोड चैनल घोषित नहीं है। एक घोषित करें: संगत कोर पर कंट्रोल URL, JSON आर्गुमेंट ऐरे के रूप में CALO_PROXY_CORE_RELOAD_COMMAND वेरिएबल, या बाहरी पर्यवेक्षक के लिए मान external।",
+        "CORE_RELOAD_UNDECLARED": "बदले गए कोर कॉन्फ़िगरेशन के लिए कोई रीलोड चैनल घोषित नहीं है। एक घोषित करें: संगत कोर पर कंट्रोल URL, JSON आर्गुमेंट ऐरे के रूप में OMNIROUTE_PROXY_CORE_RELOAD_COMMAND वेरिएबल, या बाहरी पर्यवेक्षक के लिए मान external।",
         "CORE_RELOAD_FAILED": "प्रॉक्सी कोर रीलोड विफल रहा; नई कॉन्फ़िगरेशन फ़ाइल अपनी जगह रहती है। रीलोड कमांड जाँचें, फिर रीफ़्रेश करें।",
         "CORE_CONFIG_ENTRIES_SKIPPED": "उत्पादन के दौरान कुछ प्रविष्टियाँ छोड़ दी गईं। सर्वर लॉग देखें।"
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "ऑथेंटिकेटर तक पहुंच खोने पर हर कोड आपको एक बार साइन इन कराता है। ये दोबारा नहीं दिखाए जाएंगे।",
     "mfaBackupCodesRemaining": "शेष रिकवरी कोड: {count}",
     "mfaDisableDesc": "दो-चरणीय प्रमाणीकरण बंद करने के लिए अपना पासवर्ड और एक वर्तमान कोड (या रिकवरी कोड) दर्ज करें।",
-    "mfaRecoveryHint": "खोए डिवाइस की रिकवरी: सर्वर को CALO_DISABLE_MFA=true के साथ शुरू करें और होस्ट से ही साइन इन करें।",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA सेट है: इस होस्ट से साइन-इन दूसरे चरण को छोड़ देते हैं। दोबारा पहुंच मिलने के बाद इसे हटा दें।",
+    "mfaRecoveryHint": "खोए डिवाइस की रिकवरी: सर्वर को OMNIROUTE_DISABLE_MFA=true के साथ शुरू करें और होस्ट से ही साइन इन करें।",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA सेट है: इस होस्ट से साइन-इन दूसरे चरण को छोड़ देते हैं। दोबारा पहुंच मिलने के बाद इसे हटा दें।",
     "piiMasking": {
       "title": "व्यक्तिगत डेटा मास्किंग",
       "description": "चुनें कि किस प्रकार का व्यक्तिगत डेटा मास्क किया जाए और अपने पैटर्न जोड़ें। जब तक आप नीचे दिखाए गए फ़ीचर फ़्लैग चालू नहीं करते, मास्किंग बंद रहती है।",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "सक्रिय रूप से लंबे टूल परिणामों को संक्षिप्त करें",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "जब किसी कनेक्शन के लिए कोई प्रॉक्सी असाइन नहीं की जाती है, तो स्वचालित रूप से पहली काम करने वाली रजिस्ट्री प्रॉक्सी का चयन करें। डिफ़ॉल्ट रूप से बंद क्योंकि अन्यथा एक रजिस्ट्री प्रॉक्सी सभी ट्रैफ़िक के लिए एक वैश्विक फ़ॉलबैक बन जाती है (#3332)।"
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "प्रॉक्सी पहुंच योग्यता जांच विफल होने पर OAuth और प्रदाता-सत्यापन प्रवाह को पिन की गई प्रॉक्सी को बायपास करने की अनुमति दें। डिफ़ॉल्ट रूप से बंद क्योंकि इससे खाता निकास IP बदल सकता है।"
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "MITM प्रॉक्सी के लिए TLS प्रमाणपत्र सत्यापन अक्षम करें।"
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "निजी या आंतरिक नेटवर्क की ओर इशारा करने वाले प्रदाता URL की अनुमति दें।"
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "localhost, LAN और निजी IP श्रेणियों पर प्रदाताओं की अनुमति दें। यह स्थानीय OpenAI-संगत मॉडल के लिए आवश्यक है और डिफ़ॉल्ट रूप से सक्षम है। क्लाउड-मेटाडेटा एंडपॉइंट जैसे कि 169.254.169.254 ब्लॉक रहेंगे।"
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "ग्राहकों को अग्रेषित करने से पहले Responses API पासथ्रू स्ट्रीम से आंतरिक टिप्पणी-चरण आउटपुट आइटम हटा दें। कच्चे अपस्ट्रीम कमेंट्री प्राप्त करने के लिए इस फ़्लैग को अक्षम करें।"
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "MCP टूल एक्सेस के लिए स्कोप प्रतिबंध लागू करें।"
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "टोकन उपयोग को कम करने के लिए MCP टूल विवरण को संपीड़ित करें।"
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "रनटाइम पर पृष्ठभूमि-कार्य प्रसंस्करण सक्षम करें।"
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "कोटा रीफ्रेश और सिंक्रनाइज़ेशन सहित सभी पृष्ठभूमि सेवाओं को अक्षम करें।"
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "बिना सत्यापन के प्रोजेक्ट-स्तरीय RTK फ़िल्टर पर भरोसा करें।"
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "लूपबैक पोर्ट 20132 पर आयात करने पर रीयल-टाइम डैशबोर्ड WebSocket सर्वर प्रारंभ करें। इसे अक्षम करने के लिए फ़्लैग को 0 या false पर सेट करें। LAN एक्सपोज़र के लिए LIVE_WS_HOST=0.0.0.0 और LIVE_WS_ALLOWED_ORIGINS की भी आवश्यकता होती है।"
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Codex को WebSocket पर Responses का उपयोग करने की अनुमति दें। अक्षम होने पर, Codex HTTP Responses पर वापस आ जाता है।"
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "बजट-समाप्त अनुरोधों को आपातकालीन मुफ्त फ़ॉलबैक प्रदाता और मॉडल पर रूट करें।"
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "मूल्य निर्धारण डेटा को स्वचालित रूप से सिंक्रनाइज़ करें। PRICING_SYNC_ENABLED पर्यावरण चर भी true होना चाहिए।"
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "प्रदाता-मॉडल सिंक्रनाइज़ेशन के बाद, लाइव कैटलॉग से ~/.codex/*.config.toml प्रोफाइल को पुनरुत्पादित करें। यह सक्रिय या डिफ़ॉल्ट Codex कॉन्फ़िगरेशन को कभी नहीं बदलता है और डिफ़ॉल्ट रूप से बंद रहता है।"
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "प्रदाता-मॉडल सिंक्रनाइज़ेशन के बाद, लाइव कैटलॉग से ~/.claude/profiles/'<name>'/settings.json प्रोफाइल को पुनरुत्पादित करें। यह सक्रिय या डिफ़ॉल्ट Claude कॉन्फ़िगरेशन को कभी नहीं बदलता है और डिफ़ॉल्ट रूप से बंद रहता है।"
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "स्थानीय इंस्टेंस स्वास्थ्य-जांच एंडपॉइंट को अक्षम करें।"
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "टोकन-सत्यापन स्वास्थ्य जांच को अक्षम करें।"
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "खाता आईडी रिकॉर्ड करें",
         "description": "AUTH लॉग लाइनों में खाता प्रिफ़िक्स शामिल करें (उदा. \"'<provider>' खाता उपयोग करना: abc12345...\")। साझा/मल्टी-टेनेंट प्रोसेस लॉग्स से खाते पहचानकर्ता को छुपाए जाने के लिए डिफ़ॉल्ट रूप से अक्षम है। डीबग मोड से स्वतंत्र है; डीबग मोड को चालू/बंद करने से यह नहीं प्रकट होता।"
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "OIDC के साथ पासवर्ड लॉगिन अक्षम करें",
         "description": "जब OIDC सक्षम हो, तो पासवर्ड लॉगिन अक्षम करें ताकि उपयोगकर्ता केवल OIDC Single Sign-On के माध्यम से प्रमाणित हो सकें। अक्षम होने पर (डिफ़ॉल्ट), पासवर्ड लॉगिन और OIDC दोनों उपलब्ध होते हैं।"
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen Egress-IP लॉकआउट",
-        "description": "OpenCode Zen (opencode-zen) को डिफ़ॉल्ट egress-IP लॉकआउट फ़ैमिली में जोड़ें, ताकि एक Zen कनेक्शन पर 429 आने पर वह अपने egress IP को साझा करने वाले प्रत्येक सिबलिंग Zen कनेक्शन को भी कूल डाउन करे। डिफ़ॉल्ट रूप से बंद: Zen कीड है और प्रत्येक कनेक्शन बिल्कुल पहले की तरह अपने आप कूल डाउन होता है। एक स्पष्ट CALO_EGRESS_IP_LOCK_PROVIDERS मान हमेशा इस फ़्लैग पर प्राथमिकता लेता है।"
+        "description": "OpenCode Zen (opencode-zen) को डिफ़ॉल्ट egress-IP लॉकआउट फ़ैमिली में जोड़ें, ताकि एक Zen कनेक्शन पर 429 आने पर वह अपने egress IP को साझा करने वाले प्रत्येक सिबलिंग Zen कनेक्शन को भी कूल डाउन करे। डिफ़ॉल्ट रूप से बंद: Zen कीड है और प्रत्येक कनेक्शन बिल्कुल पहले की तरह अपने आप कूल डाउन होता है। एक स्पष्ट OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS मान हमेशा इस फ़्लैग पर प्राथमिकता लेता है।"
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode फ़ुल-टेक्स्ट एरर नियम",
@@ -15702,7 +15702,7 @@
         "label": "रीज़निंग रीप्ले",
         "description": "मल्टी-टर्न बातचीत में मॉडल रीज़निंग को कैश करें और रीप्ले करें। रीज़निंग को स्टोर करना और दोबारा इंजेक्ट करना बंद करने के लिए अक्षम करें।"
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex App-Server ट्रांसपोर्ट",
         "description": "Codex को स्थानीय app-server WebSocket JSON-RPC ट्रांसपोर्ट (codexTransport=app-server) का उपयोग करने की अनुमति दें। बंद होने पर, app-server का विकल्प चुनने वाले कनेक्शन Codex के अन्य ट्रांसपोर्ट्स पर फ़ालबैक हो जाते हैं।"
       },
@@ -15714,13 +15714,13 @@
         "label": "नॉ-थिंकिंग मॉडल एलियास",
         "description": "no-think/'<provider>'/'<model>' गेटवे एलियास के लिए मास्टर स्विच। चालू (डिफ़ॉल्ट): /v1/models हर योग्य थिंकिंग-क्षम क्लॉड मॉडल के लिए एक नॉ-थिंकिंग वेरिएंट का विज्ञापन करता है, और अनुरोध पर भेजा गया नॉ-थिंक/ आईडी वास्तविक मॉडल पर वापस संकल्पित होता है जहाँ तर्क को दमित कर दिया जाता है। बंद: कोई वेरिएंट विज्ञापित नहीं किया जाता और नॉ-थिंक/ आईडी किसी अन्य अज्ञात मॉडल आईड की तरह व्यवहार करता है। जब यह चालू होता है, मॉडल-अधिन ModelSpec.noThinkingAlias ऑप्ट-इन/ऑप्ट-आउट अभी भी लागू होता है।"
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "थिंकिंग लेवल वैरिएंट्स अक्षम करें",
         "description": "/v1/models कैटलॉग में थिंकिंग लेवल वैरिएंट्स (जैसे -low, -medium, -high) का जनरेशन अक्षम करें।"
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "एडेप्टिव वर्चुअल एडमिशन लेन",
-        "description": "प्रोवाइडर डिस्पैच (#9654) के लिए प्रति-टेनेंट एडेप्टिव वर्चुअल एडमिशन लेन सक्षम करें: एक टेनेंट का बर्स्ट अब दूसरे के लिए 503 का कारण नहीं बनेगा। CALO_CHAT_VIRTUAL_LANES env var इस डैशबोर्ड ओवरराइड पर प्राथमिकता रखता है; परिवर्तन सर्वर रीस्टार्ट पर प्रभावी होते हैं।"
+        "description": "प्रोवाइडर डिस्पैच (#9654) के लिए प्रति-टेनेंट एडेप्टिव वर्चुअल एडमिशन लेन सक्षम करें: एक टेनेंट का बर्स्ट अब दूसरे के लिए 503 का कारण नहीं बनेगा। OMNIROUTE_CHAT_VIRTUAL_LANES env var इस डैशबोर्ड ओवरराइड पर प्राथमिकता रखता है; परिवर्तन सर्वर रीस्टार्ट पर प्रभावी होते हैं।"
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "एफ़ेक्टिव गेटवे मिरर",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "बैच और फ़ाइल ऑटो-क्लीनअप",
-        "description": "स्वचालित क्लीनअप स्वीप को CALO_BATCH_RETENTION_DAYS से पुराने टर्मिनल (completed/failed/cancelled/expired) Batch API जॉब्स को उनके प्रति-लाइन चेकपॉइंट्स के साथ हटाने दें, और अपनी expires_at पार कर चुकी अपलोड की गई फ़ाइलों की BLOB सामग्री को साफ़ करने दें। डिफ़ॉल्ट रूप से बंद: जब तक कोई ऑपरेटर ऑप्ट इन नहीं करता, प्रत्येक मौजूदा इंस्टॉल इस डेटा को पहले की तरह ही सुरक्षित रखता है। ऑपरेटर द्वारा ट्रिगर किया गया DELETE /api/v1/batches/delete-completed रूट किसी भी स्थिति में अप्रभावित रहता है -- यह एक अलग, बिना शर्त वाला सार्वजनिक API अनुबंध है।"
+        "description": "स्वचालित क्लीनअप स्वीप को OMNIROUTE_BATCH_RETENTION_DAYS से पुराने टर्मिनल (completed/failed/cancelled/expired) Batch API जॉब्स को उनके प्रति-लाइन चेकपॉइंट्स के साथ हटाने दें, और अपनी expires_at पार कर चुकी अपलोड की गई फ़ाइलों की BLOB सामग्री को साफ़ करने दें। डिफ़ॉल्ट रूप से बंद: जब तक कोई ऑपरेटर ऑप्ट इन नहीं करता, प्रत्येक मौजूदा इंस्टॉल इस डेटा को पहले की तरह ही सुरक्षित रखता है। ऑपरेटर द्वारा ट्रिगर किया गया DELETE /api/v1/batches/delete-completed रूट किसी भी स्थिति में अप्रभावित रहता है -- यह एक अलग, बिना शर्त वाला सार्वजनिक API अनुबंध है।"
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravity अकाउंट लीज़",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth समराइज़्ड थिंकिंग",
-        "description": "पठनीय थिंकिंग (thinking.display \"summarized\") का अनुरोध करने वाले Claude OAuth अनुरोध को redact-thinking-2026-02-12 Anthropic बीटा को छोड़ने दें, जो अन्यथा Anthropic को खाली, केवल-हस्ताक्षर वाले थिंकिंग ब्लॉक लौटाने के लिए बाध्य करता है। डिफ़ॉल्ट रूप से बंद: वह बीटा Claude Code OAuth वायर फ़िंगरप्रिंट का हिस्सा है, इसलिए OAuth अनुरोध इसे अपरिवर्तित रखते हैं। API-key Claude अनुरोध इस फ़्लैग के बिना भी पहले से ही समराइज़्ड थिंकिंग का सम्मान करते हैं; CALO_REDACT_THINKING=false भी OAuth तक केवल तभी पहुँचता है जब यह फ़्लैग चालू हो।"
+        "description": "पठनीय थिंकिंग (thinking.display \"summarized\") का अनुरोध करने वाले Claude OAuth अनुरोध को redact-thinking-2026-02-12 Anthropic बीटा को छोड़ने दें, जो अन्यथा Anthropic को खाली, केवल-हस्ताक्षर वाले थिंकिंग ब्लॉक लौटाने के लिए बाध्य करता है। डिफ़ॉल्ट रूप से बंद: वह बीटा Claude Code OAuth वायर फ़िंगरप्रिंट का हिस्सा है, इसलिए OAuth अनुरोध इसे अपरिवर्तित रखते हैं। API-key Claude अनुरोध इस फ़्लैग के बिना भी पहले से ही समराइज़्ड थिंकिंग का सम्मान करते हैं; OMNIROUTE_REDACT_THINKING=false भी OAuth तक केवल तभी पहुँचता है जब यह फ़्लैग चालू हो।"
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro टूल कॉल रिपेयर",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "प्रदाता संरचित आउटपुट का समर्थन नहीं करता",
     "contextWindowMismatch": "अनुरोध प्रदाता संदर्भ विंडो से अधिक है"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "/v1/models कैटलॉग में थिंकिंग लेवल वेरिएंट (जैसे -low, -medium, -high) के निर्माण को अक्षम करें।",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "/v1/models कैटलॉग में थिंकिंग लेवल वेरिएंट (जैसे -low, -medium, -high) के निर्माण को अक्षम करें।",
   "featureFlagAgentSessionMessagesEnabledDescription": "कोडिंग-एजेंट सत्रों के लिए सरलीकृत वार्तालाप मोड़ (उपयोगकर्ता संकेत, सहायक प्रतिक्रिया, जिन्हें टूल कहा जाता है) कैप्चर करें और उन्हें GET /v1/me/sessions/{id}/messages के माध्यम से सत्र स्वामी के सामने प्रदर्शित करें। डिफ़ॉल्ट रूप से बंद: जब तक यह ध्वज सक्षम नहीं होता तब तक मोड़ कैप्चर नहीं किए जाते। noLog API कुंजियों के लिए कभी कैप्चर नहीं किया गया।",
   "featureFlagStreamLengthContinuationEnabledDescription": "जब एक एकल-विकल्प चैट समापन स्ट्रीम जो पहले से ही वितरित पाठ को लंबाई के अपस्ट्रीम फिनिश_कारण के साथ समाप्त करती है, तो उस टर्मिनल को पकड़ें और उसी प्रदाता कनेक्शन के लिए ONE अतिरिक्त अनुरोध करें, वितरित पाठ के साथ पहले से भरा हुआ, ताकि उत्तर जारी रह सके। अतिरिक्त अनुरोध सीमित है: अधिकतम 2048 अतिरिक्त आउटपुट टोकन, 30 सेकंड और 64 KiB आयोजित फ़्रेम। क्लाइंट को अभी भी एक एकल टर्मिनल और एक [DONE] प्राप्त होता है, और इसे प्राप्त होने वाला उपयोग दोनों निष्पादन को जोड़ता है (अतिरिक्त एक पूर्ण प्रॉम्प्ट फिर से खर्च करता है)। क्लाइंट द्वारा स्वयं निर्धारित सीमा (max_tokens, max_completion_tokens, max_output_tokens) को कभी नहीं बढ़ाया जाता है: जब इसका उपभोग किया गया था, या इसका शेष अज्ञात है, तो कोई अतिरिक्त अनुरोध नहीं है। टूल कॉल, इनकार, कई विकल्प, ऑडियो या लिंक किए गए सत्र के साथ टर्न कभी जारी नहीं रहते हैं। यदि एक्सटेंशन विफल हो जाता है, रुक जाता है, या वितरित पाठ के अंत की प्रतिध्वनि नहीं करता है, तो मूल लंबाई टर्मिनल अपरिवर्तित वितरित किया जाता है। डिफ़ॉल्ट रूप से बंद: फ़्लैग ऑफ़ स्ट्रीम फ़्रेम के साथ बाइट-दर-बाइट अपरिवर्तित रहता है और कोई अतिरिक्त अनुरोध नहीं किया जाता है।",
   "featureFlagComboReasoningHoldbackEnabledDescription": "अनुक्रमिक कॉम्बो को स्ट्रीमिंग चैट कंप्लीशन्स लक्ष्य के तर्क को तब तक रोके रखने दें जब तक कि उसका पहला उत्तर टोकन न आ जाए, तर्क शुरू होते ही स्ट्रीम को प्रतिबद्ध करने के बजाय। केवल कॉम्बो जो अपनी स्वयं की कॉन्फ़िगरेशन में `retainReasoningBeforeAnswer: true` के साथ ऑप्ट इन करते हैं, प्रभावित होते हैं; वैश्विक कॉम्बो डिफॉल्ट्स इसे कभी भी अनुमति नहीं देते हैं। होल्ड करते समय, अधिकतम 64 KiB रखा जाता है और लक्ष्य का शेष प्रथम-आउटपुट बजट अभी भी लागू होता है। यदि तर्क के दौरान लक्ष्य कट जाता है या समय समाप्त हो जाता है, तो कॉम्बो अपने अगले लक्ष्य पर चला जाता है। आयोजित तर्क पाठ को उस लक्ष्य पर अग्रेषित किया जाता है, जिसे एक अग्रणी सिस्टम संदेश में अविश्वसनीय डेटा के रूप में उद्धृत किया जाता है, केवल तभी जब लक्ष्य का प्रदाता कॉम्बो के `reasoningCheckpointProviders` में सूचीबद्ध होता है; अन्यथा अगला लक्ष्य मूल अनुरोध प्राप्त करता है। हस्ताक्षरित, एन्क्रिप्टेड या छिपा हुआ तर्क कभी भी अग्रेषित नहीं किया जाता है। उपकरण, उपकरण इतिहास या केवल बाध्य सत्र के बिना एकल-विकल्प अनुरोध। डिफ़ॉल्ट रूप से बंद: फ़्लैग ऑफ़ के साथ, या कॉम्बो ऑप्ट-इन के बिना, तर्क क्लाइंट तक उसी क्षण पहुंच जाता है।",

@@ -1219,20 +1219,20 @@
     "pageSummary": "Trang {page} của {pageCount}"
   },
   "disabled": "Đã tắt",
-  "featureFlagCaloEmergencyFallbackDescription": "Định tuyến các yêu cầu đã hết ngân sách đến nhà cung cấp/mô hình dự phòng khẩn cấp miễn phí.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Định tuyến các yêu cầu đã hết ngân sách đến nhà cung cấp/mô hình dự phòng khẩn cấp miễn phí.",
   "featureFlagArenaEloSyncEnabledDescription": "Bật đồng bộ ELO định kỳ từ bảng xếp hạng Arena AI để xếp hạng năng lực của mô hình.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Tạo và chèn bản tóm tắt hội thoại khi định tuyến combo chuyển đổi mô hình. Tắt để xử lý các lần chuyển mô hình một cách độc lập và ngăn các yêu cầu bàn giao chạy nền cho mọi combo hiện có và trong tương lai.",
   "featureFlagReasoningReplayEnabledDescription": "Lưu vào bộ nhớ đệm và phát lại phần suy luận của mô hình trong các cuộc hội thoại nhiều lượt. Tắt để ngừng lưu trữ và chèn lại phần suy luận.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Quảng bá các id phản chiếu claude/&lt;provider&gt;/&lt;model&gt; trên /v1/models để tính năng khám phá mô hình qua gateway của Claude Code liệt kê được các mô hình không phải Claude. Cảnh báo: khi bật ở phạm vi toàn cục, số mục trong danh mục tăng gấp đôi với mọi client.",
   "featureFlagNoThinkingAliasEnabledDescription": "Công tắc chính cho các bí danh gateway no-think/&lt;provider&gt;/&lt;model&gt;. Bật (mặc định): /v1/models quảng bá biến thể không suy nghĩ cho mọi mô hình Claude có khả năng suy nghĩ đủ điều kiện, và id no-think/ được gửi trên một yêu cầu sẽ giải quyết lại về mô hình thực với phần lý luận bị triệt tiêu. Tắt: không có biến thể nào được quảng bá và id no-think/ được xử lý như bất kỳ id mô hình không xác định nào khác. Tùy chọn tham gia/từ chối ModelSpec.noThinkingAlias theo từng mô hình vẫn áp dụng khi tính năng này bật.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Bật làn tiếp nhận ảo thích ứng cho từng đối tượng thuê (tenant) để phân phối nhà cung cấp (#9654): một đợt bùng phát của tenant này không còn trả 503 cho tenant khác. Biến môi trường CALO_CHAT_VIRTUAL_LANES được ưu tiên hơn cài đặt bảng điều khiển này; các thay đổi có hiệu lực khi khởi động lại máy chủ.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Bật làn tiếp nhận ảo thích ứng cho từng đối tượng thuê (tenant) để phân phối nhà cung cấp (#9654): một đợt bùng phát của tenant này không còn trả 503 cho tenant khác. Biến môi trường OMNIROUTE_CHAT_VIRTUAL_LANES được ưu tiên hơn cài đặt bảng điều khiển này; các thay đổi có hiệu lực khi khởi động lại máy chủ.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Các trang nhà cung cấp trên bảng điều khiển: chỉ hiển thị huy hiệu Miễn phí đối với các tín hiệu được nhà cung cấp công nhận — loại bỏ phương pháp suy đoán dựa trên tên hiển thị, các trường miễn phí không phải kiểu boolean và hậu tố :free trên các nhà cung cấp đã đăng ký nhưng không có gói miễn phí được ghi rõ trong tài liệu. Khi tắt, quy tắc huy hiệu trước đây vẫn được áp dụng.",
   "featureFlagProxySkipRecentlyFailedDescription": "Các pool proxy và cơ chế xoay vòng theo tài khoản của opencode ngừng dùng lại một proxy vừa thất bại (thăm dò TCP bị từ chối, hoặc nhận 429 qua proxy đó) trong một khoảng thời gian theo tiến trình, tăng gấp đôi sau mỗi lần lặp lại, tối đa đến một giới hạn. Không ghi trạng thái proxy nào; khi mọi ứng viên đều bị tạm gác, lựa chọn vẫn như cũ. Bật theo mặc định; `false` khôi phục lựa chọn thông thường.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Đối với các nhà cung cấp áp dụng hạn ngạch theo địa chỉ egress, xếp hạng thành viên pool có cùng địa chỉ egress quan sát được với thành viên vừa bị từ chối xuống dưới các thành viên khỏe mạnh. Chỉ sắp xếp thứ tự, không bao giờ loại trừ. Cần PROXY_SKIP_RECENTLY_FAILED, nguồn tín hiệu từ chối mà nó đọc. Mặc định tắt: thứ tự chọn đúng như vòng xoay thông thường.",
   "featureFlagProxyPoolEgressObservationDescription": "Hiển thị, bên dưới một nhóm proxy trong bảng điều khiển, số IP đầu ra quan sát được đã phục vụ các thành viên của nhóm trong 24 giờ qua, số kết nối đã sử dụng các IP đó và số thành viên nhiều nhất được ghi nhận phía sau một IP. Chỉ đọc, được tính từ nhật ký proxy và không bao giờ được dùng để định tuyến. Tắt theo mặc định: trình chỉnh sửa nhóm không thay đổi và tuyến quan sát trả về null.",
   "featureFlagProxyOperatorEgressDescription": "Chấp nhận các địa chỉ đã được ghi nhận theo thời gian do người điều hành đẩy xuống cho từng thành viên cụm và kết hợp chúng với nhật ký đọc để hiển thị và thứ tự cụm. Tắt mặc định: phản hồi đường dẫn đẩy là 404 và các lần đọc cụm hoạt động giống hệt như trước đây.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Trong lượt kiểm tra sức khỏe proxy, cho phép một lần thăm dò bị đích từ chối (401/403/429: proxy đã chuyển tiếp, đích từ chối IP đầu ra này) đặt lại chuỗi lỗi liên tiếp của proxy, giống như một lần thăm dò được phục vụ. Tắt theo mặc định: lần từ chối vẫn trung lập và giữ nguyên chuỗi. Lỗi 5xx vẫn không kết luận trong mọi trường hợp, và lần từ chối không bao giờ xóa, vô hiệu hóa hay kích hoạt lại proxy.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Cho phép lượt dọn dẹp tự động xóa các batch job ở trạng thái cuối (completed/failed/cancelled/expired) của Batch API cũ hơn CALO_BATCH_RETENTION_DAYS, cùng với các checkpoint theo từng dòng của chúng, và xóa nội dung BLOB của các tệp đã tải lên quá hạn expires_at riêng. Mặc định tắt: mọi bản cài đặt hiện có giữ nguyên dữ liệu này cho đến khi người vận hành bật tùy chọn này. Tuyến DELETE /api/v1/batches/delete-completed do người vận hành kích hoạt không bị ảnh hưởng theo bất kỳ cách nào -- đây là một hợp đồng API công khai riêng biệt và vô điều kiện.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Cho phép lượt dọn dẹp tự động xóa các batch job ở trạng thái cuối (completed/failed/cancelled/expired) của Batch API cũ hơn OMNIROUTE_BATCH_RETENTION_DAYS, cùng với các checkpoint theo từng dòng của chúng, và xóa nội dung BLOB của các tệp đã tải lên quá hạn expires_at riêng. Mặc định tắt: mọi bản cài đặt hiện có giữ nguyên dữ liệu này cho đến khi người vận hành bật tùy chọn này. Tuyến DELETE /api/v1/batches/delete-completed do người vận hành kích hoạt không bị ảnh hưởng theo bất kỳ cách nào -- đây là một hợp đồng API công khai riêng biệt và vô điều kiện.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Lấy danh mục mô hình xAI trực tiếp cho các kết nối xai-oauth từ https://api.x.ai/v1/models bằng token bearer OAuth, thay vì dữ liệu khởi tạo tĩnh đã đóng băng. Tắt theo mặc định: xai-oauth tiếp tục cung cấp dữ liệu khởi tạo tĩnh không thay đổi. Khi có bất kỳ lỗi phân giải nào, quá trình khám phá sẽ quay lại dữ liệu khởi tạo.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Chạy kiểm tra tính toàn vẹn/sức khỏe cơ sở dữ liệu lúc khởi động sau khi máy chủ bắt đầu nhận yêu cầu, thay vì chặn quá trình khởi động cho đến khi kiểm tra hoàn tất. Tắt theo mặc định: quá trình khởi động vẫn chặn theo kiểm tra này giống như trước thay đổi này, vì vậy một cơ sở dữ liệu bị hỏng vẫn được phát hiện trước khi yêu cầu đầu tiên được phục vụ.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Tinh chỉnh các bản sao discovery claude/ và functional-gateway trên /v1/models. Mặc định tắt: cả hai lượt tạo bản sao hoạt động chính xác như trước đây. Khi bật: các bản sao discovery claude/ cũng bao phủ những biến thể reasoning-effort được liệt kê (-low/-medium/-high/-xhigh), bỏ qua các id auto/* tích hợp sẵn mà đường dẫn yêu cầu không thể hiện thực hóa và bỏ qua bí danh đã được liệt kê; các bản sao functional-gateway bỏ qua các tổ hợp và id do Calo tổng hợp (claude/, no-think/), lấy chủ sở hữu từ owned_by, không bao giờ sử dụng chính chủ sở hữu làm gateway, bỏ qua các gateway bị vô hiệu hóa trong blockedProviders và các mô hình nằm ngoài danh mục đang hoạt động có thẩm quyền của gateway.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Ghi ~/.codex/omniroute-models.json từ danh mục mô hình riêng của Codex đã cài đặt (khoảng 60 KB mỗi mô hình). Áp dụng lại sau khi nâng cấp Codex.",
     "codexCatalogWarning": "Bộ chọn /model của Codex chưa được cập nhật: Calo không đọc được danh mục mô hình của Codex đã cài đặt.",
     "codexDesktopRegister": "Thêm vào máy tính để bàn Codex",
-    "codexDesktopHint": "Đặt CALO_API_KEY trong môi trường Máy tính để bàn Codex. Việc thêm nhà cung cấp sẽ giữ lại nhà cung cấp hiện tại và lịch sử trò chuyện của bạn.",
+    "codexDesktopHint": "Đặt OMNIROUTE_API_KEY trong môi trường Máy tính để bàn Codex. Việc thêm nhà cung cấp sẽ giữ lại nhà cung cấp hiện tại và lịch sử trò chuyện của bạn.",
     "codexDesktopRegistered": "Khởi động lại Codex Desktop, sau đó chọn Calo trong Nhà cung cấp mô hình và chọn một mô hình. Chuyển sang nhà cung cấp ban đầu của cuộc trò chuyện để tiếp tục cuộc trò chuyện đó.",
     "codexContextWindow": "Cửa sổ ngữ cảnh",
     "codexContextWindowDefault": "Mặc định mô hình",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Thời gian chờ (ms)",
     "decisionMinConfidenceLabel": "Độ tin cậy tối thiểu",
     "decisionComboModelHint": "Quyết định chạy trong quy trình Calo bằng cách sử dụng một trong các mô hình nhà cung cấp của bạn (provider/model). Tên của các nhóm định tuyến không được chấp nhận.",
-    "decisionCredentialHint": "Khóa được lấy từ kết nối được lưu trữ được xác định bởi ID này, nếu kết nối đó được khóa API cho phép hoặc từ biến môi trường CALO_DECISION_API_KEY. Nhóm định tuyến không lưu trữ khóa.",
+    "decisionCredentialHint": "Khóa được lấy từ kết nối được lưu trữ được xác định bởi ID này, nếu kết nối đó được khóa API cho phép hoặc từ biến môi trường OMNIROUTE_DECISION_API_KEY. Nhóm định tuyến không lưu trữ khóa.",
     "decisionDescriptionsLabel": "Mô tả mô hình",
     "decisionDescriptionsHint": "Cho công cụ quyết định biết mỗi mô hình hoạt động tốt như thế nào. Để trống một hàng để sử dụng văn bản mẫu đã tạo được hiển thị trong trường.",
     "decisionRemoveDescription": "Di dời",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Không có gói đăng ký khớp",
         "CORE_CONFIG_NOT_GENERATED": "Cấu hình lõi cục bộ chưa được tạo; tệp đã áp dụng không thay đổi. Hãy kiểm tra đường dẫn rồi làm mới.",
         "CORE_CONFIG_NOT_APPLIED": "Cấu hình lõi được tạo ra không thể thay thế tệp đã chấp nhận; bản sao bên cạnh đã được giữ lại.",
-        "CORE_RELOAD_UNDECLARED": "Chưa khai báo kênh tải lại cho cấu hình lõi đã được thay thế. Hãy khai báo một trong các cách: URL điều khiển trên lõi tương thích, biến CALO_PROXY_CORE_RELOAD_COMMAND dưới dạng mảng đối số JSON, hoặc giá trị external cho bên quan sát bên ngoài.",
+        "CORE_RELOAD_UNDECLARED": "Chưa khai báo kênh tải lại cho cấu hình lõi đã được thay thế. Hãy khai báo một trong các cách: URL điều khiển trên lõi tương thích, biến OMNIROUTE_PROXY_CORE_RELOAD_COMMAND dưới dạng mảng đối số JSON, hoặc giá trị external cho bên quan sát bên ngoài.",
         "CORE_RELOAD_FAILED": "Không thể tải lại lõi proxy; tệp cấu hình mới vẫn được giữ nguyên. Hãy kiểm tra lệnh tải lại rồi làm mới.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Một số mục đã bị bỏ qua trong quá trình tạo. Xem nhật ký máy chủ."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Mỗi mã cho phép đăng nhập một lần nếu bạn mất quyền truy cập vào ứng dụng xác thực. Các mã sẽ không được hiển thị lại.",
     "mfaBackupCodesRemaining": "Số mã khôi phục còn lại: {count}",
     "mfaDisableDesc": "Nhập mật khẩu và một mã hiện tại (hoặc mã khôi phục) để tắt xác thực hai yếu tố.",
-    "mfaRecoveryHint": "Khôi phục khi mất thiết bị: khởi động máy chủ với CALO_DISABLE_MFA=true và đăng nhập từ chính máy chủ đó.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA đang được đặt: các lần đăng nhập từ máy chủ này bỏ qua yếu tố thứ hai. Hãy bỏ đặt sau khi bạn truy cập lại được.",
+    "mfaRecoveryHint": "Khôi phục khi mất thiết bị: khởi động máy chủ với OMNIROUTE_DISABLE_MFA=true và đăng nhập từ chính máy chủ đó.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA đang được đặt: các lần đăng nhập từ máy chủ này bỏ qua yếu tố thứ hai. Hãy bỏ đặt sau khi bạn truy cập lại được.",
     "piiMasking": {
       "title": "Che giấu dữ liệu cá nhân",
       "description": "Chọn loại dữ liệu cá nhân nào sẽ được che giấu và thêm mẫu của riêng bạn. Việc che giấu vẫn tắt cho đến khi bạn bật các cờ tính năng hiển thị bên dưới.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Chủ động rút gọn kết quả công cụ dài",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Khi kết nối chưa được gán proxy, tự động chọn proxy hoạt động đầu tiên trong danh sách. Mặc định tắt vì nếu bật, một proxy trong danh sách có thể trở thành đường dự phòng toàn cục cho mọi lưu lượng (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Cho phép luồng OAuth và xác thực nhà cung cấp bỏ qua proxy đã ghim khi kiểm tra khả năng kết nối proxy thất bại. Mặc định tắt vì có thể làm thay đổi IP đầu ra của tài khoản."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Tắt xác minh chứng chỉ TLS cho proxy MITM."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Cho phép URL nhà cung cấp trỏ đến mạng riêng tư hoặc nội bộ."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Cho phép thêm và xác thực nhà cung cấp trên localhost, LAN và các dải IP riêng. Tính năng này cần cho mô hình tương thích OpenAI chạy cục bộ và được bật mặc định. Các endpoint metadata đám mây như 169.254.169.254 vẫn luôn bị chặn."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Loại các mục đầu ra thuộc giai đoạn commentary nội bộ khỏi luồng chuyển tiếp Responses API trước khi gửi tới ứng dụng khách. Tắt cờ này để nhận nguyên dữ liệu commentary từ thượng nguồn."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Thực thi giới hạn phạm vi khi truy cập công cụ MCP."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Nén mô tả công cụ MCP để giảm lượng token sử dụng."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Bật xử lý tác vụ nền trong runtime."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Tắt mọi dịch vụ nền, bao gồm làm mới hạn ngạch và đồng bộ hóa."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Tin cậy các bộ lọc RTK cấp dự án mà không cần xác thực."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Khởi chạy máy chủ WebSocket thời gian thực của bảng điều khiển trên cổng loopback 20132 khi import. Đặt cờ thành 0 hoặc false để tắt. Muốn mở trong LAN còn phải đặt LIVE_WS_HOST=0.0.0.0 và LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Cho phép Codex dùng giao thức Responses qua WebSocket. Khi tắt, Codex sẽ dự phòng bằng HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Định tuyến yêu cầu đã cạn ngân sách đến nhà cung cấp và mô hình miễn phí dự phòng khẩn cấp."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Tự động đồng bộ dữ liệu giá. Biến môi trường PRICING_SYNC_ENABLED cũng phải được đặt thành true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Sau khi đồng bộ mô hình nhà cung cấp, tạo lại các hồ sơ ~/.codex/*.config.toml từ danh mục trực tiếp. Không bao giờ thay đổi cấu hình Codex đang hoạt động hoặc cấu hình mặc định. Tính năng này mặc định tắt."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Sau khi đồng bộ mô hình nhà cung cấp, tạo lại các hồ sơ Claude Code tại ~/.claude/profiles/'<name>'/settings.json từ danh mục trực tiếp. Không bao giờ thay đổi cấu hình Claude đang hoạt động hoặc cấu hình mặc định. Tính năng này mặc định tắt."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Tắt endpoint kiểm tra tình trạng của phiên bản cục bộ."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Tắt kiểm tra tình trạng xác thực token."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Truy cập ID tài khoản",
         "description": "Đưa tiền tố tài khoản vào dòng nhật ký AUTH (ví dụ: \"Đang sử dụng tài khoản '<provider>': abc12345...\"). Mặc định bị vô hiệu hóa để che giấu định danh tài khoản khỏi các nhật ký quy trình chia sẻ/đa thuê bao. Độc lập với Chế độ Gỡ lỗi; bật tắt Chế độ Gỡ lỗi sẽ không hiển thị thông tin này."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Vô hiệu hóa Đăng nhập Mật khẩu Với OIDC",
         "description": "Khi OIDC được bật, vô hiệu hóa đăng nhập bằng mật khẩu để người dùng chỉ xác thực qua OIDC Single Sign-On. Khi vô hiệu hóa (mặc định), cả đăng nhập bằng mật khẩu và OIDC đều khả dụng."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "Khóa IP ra OpenCode Zen",
-        "description": "Thêm OpenCode Zen (opencode-zen) vào nhóm khóa IP ra mặc định, để một mã lỗi 429 trên một kết nối Zen cũng làm mát mọi kết nối Zen anh em khác chia sẻ cùng IP ra. Tắt mặc định: Zen được định danh và mỗi kết nối làm mát độc lập, y hệt như trước. Giá trị CALO_EGRESS_IP_LOCK_PROVIDERS rõ ràng luôn thắng hơn cờ này."
+        "description": "Thêm OpenCode Zen (opencode-zen) vào nhóm khóa IP ra mặc định, để một mã lỗi 429 trên một kết nối Zen cũng làm mát mọi kết nối Zen anh em khác chia sẻ cùng IP ra. Tắt mặc định: Zen được định danh và mỗi kết nối làm mát độc lập, y hệt như trước. Giá trị OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS rõ ràng luôn thắng hơn cờ này."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "Quy tắc lỗi văn bản đầy đủ OpenCode",
@@ -15702,7 +15702,7 @@
         "label": "Phát lại suy luận",
         "description": "Lưu trữ và phát lại quá trình suy luận của model xuyên suốt các hội thoại nhiều lượt. Tắt để dừng việc lưu trữ và tiêm lại quá trình suy luận."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Truyền thông App-Server của Codex",
         "description": "Cho phép Codex sử dụng phương thức truyền thông WebSocket JSON-RPC app-server cục bộ (codexTransport=app-server). Khi tắt, các kết nối được đặt trước cho app-server sẽ quay lại phương thức truyền thông khác của Codex."
       },
@@ -15714,13 +15714,13 @@
         "label": "Biệt danh Mô hình Không Suy nghĩ",
         "description": "Công tắc chính cho các alias cổng no-think/'<provider>'/'<model>'. Bật (mặc định): /v1/models tuyên bố một biến thể không suy nghĩ cho mọi mô hình Claude đủ điều kiện có khả năng suy nghĩ, và một id no-think/ được gửi trong yêu cầu sẽ được giải ngược lại thành mô hình thực với suy luận bị suppressing. Tắt: không có biến thể nào được tuyên bố và một id no-think/ được xử lý như bất kỳ id mô hình không rõ nào khác. Opt-in/opt-out cho từng mô hình qua ModelSpec.noThinkingAlias vẫn áp dụng trong khi công tắc này đang bật."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Vô hiệu hóa các Biến thể Mức độ Suy nghĩ",
         "description": "Vô hiệu hóa quá trình tạo các biến thể mức độ suy nghĩ (ví dụ: -low, -medium, -high) trong danh mục /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Làn đường Tiếp nhận Ảo Tự thích ứng",
-        "description": "Bật các làn đường tiếp nhận ảo tự thích ứng cho từng tenant để điều phối provider (#9654): một xung lực của tenant này không còn gây ra lỗi 503 cho tenant khác. Biến môi trường CALO_CHAT_VIRTUAL_LANES có ưu tiên hơn cấu hình ghi đè trên dashboard này; các thay đổi có hiệu lực khi khởi động lại máy chủ."
+        "description": "Bật các làn đường tiếp nhận ảo tự thích ứng cho từng tenant để điều phối provider (#9654): một xung lực của tenant này không còn gây ra lỗi 503 cho tenant khác. Biến môi trường OMNIROUTE_CHAT_VIRTUAL_LANES có ưu tiên hơn cấu hình ghi đè trên dashboard này; các thay đổi có hiệu lực khi khởi động lại máy chủ."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Bản sao Cổng mạng hoạt động",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Dọn Dự Batch & File Tự Động",
-        "description": "Cho phép vòng dọn dẹp tự động xóa các công việc Batch API đã kết thúc (hoàn tất/lỗi/hủy/hết hạn) cũ hơn CALO_BATCH_RETENTION_DAYS, cùng với các checkpoint từng dòng của chúng, và xóa nội dung BLOB của các tệp đã tải lên sau khi hết hạn expires_at của riêng chúng. Mặc định tắt: mọi cài đặt hiện có sẽ giữ nguyên dữ liệu này như trước đó cho đến khi người vận hành bật tính năng này. Route DELETE /api/v1/batches/delete-completed được kích hoạt bởi người vận hành không bị ảnh hưởng dưới bất kỳ trường hợp nào -- đó là một hợp đồng API công khai riêng biệt, không điều kiện."
+        "description": "Cho phép vòng dọn dẹp tự động xóa các công việc Batch API đã kết thúc (hoàn tất/lỗi/hủy/hết hạn) cũ hơn OMNIROUTE_BATCH_RETENTION_DAYS, cùng với các checkpoint từng dòng của chúng, và xóa nội dung BLOB của các tệp đã tải lên sau khi hết hạn expires_at của riêng chúng. Mặc định tắt: mọi cài đặt hiện có sẽ giữ nguyên dữ liệu này như trước đó cho đến khi người vận hành bật tính năng này. Route DELETE /api/v1/batches/delete-completed được kích hoạt bởi người vận hành không bị ảnh hưởng dưới bất kỳ trường hợp nào -- đó là một hợp đồng API công khai riêng biệt, không điều kiện."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Lease Tài khoản Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth Tóm Tắt Suy Nghĩ",
-        "description": "Cho phép một yêu cầu Claude OAuth đòi hỏi suy nghĩ có thể đọc được (thinking.display \"summarized\") bỏ qua beta Anthropic redact-thinking-2026-02-12, thứ mà nếu không sẽ khiến Anthropic trả về các khối suy nghĩ trống, chỉ có chữ ký. Mặc định tắt: beta đó là một phần của dấu vết wire OAuth Claude Code, vì vậy các yêu cầu OAuth sẽ giữ nguyên không thay đổi. Các yêu cầu Claude dùng API-key đã tôn trọng suy nghĩ tóm tắt mà không cần cờ này; CALO_REDACT_THINKING=false cũng chỉ đạt được OAuth khi cờ này được bật."
+        "description": "Cho phép một yêu cầu Claude OAuth đòi hỏi suy nghĩ có thể đọc được (thinking.display \"summarized\") bỏ qua beta Anthropic redact-thinking-2026-02-12, thứ mà nếu không sẽ khiến Anthropic trả về các khối suy nghĩ trống, chỉ có chữ ký. Mặc định tắt: beta đó là một phần của dấu vết wire OAuth Claude Code, vì vậy các yêu cầu OAuth sẽ giữ nguyên không thay đổi. Các yêu cầu Claude dùng API-key đã tôn trọng suy nghĩ tóm tắt mà không cần cờ này; OMNIROUTE_REDACT_THINKING=false cũng chỉ đạt được OAuth khi cờ này được bật."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Sửa chữa Gọi Công Cụ Kiro",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Nhà cung cấp không hỗ trợ đầu ra có cấu trúc",
     "contextWindowMismatch": "Yêu cầu vượt quá cửa sổ ngữ cảnh của nhà cung cấp"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Tắt tính năng tạo biến thể cấp độ suy nghĩ (ví dụ: -low, -medium, -high) trong danh mục /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Tắt tính năng tạo biến thể cấp độ suy nghĩ (ví dụ: -low, -medium, -high) trong danh mục /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Ghi lại các lượt hội thoại đơn giản hóa (lời nhắc của người dùng, phản hồi của trợ lý, các công cụ được gọi) cho các phiên tác nhân mã hóa và hiển thị chúng thông qua GET /v1/me/sessions/{id}/messages cho chủ sở hữu phiên. Tắt theo mặc định: lượt không được ghi trừ khi cờ này được bật. Không bao giờ được ghi lại cho các phím noLog API.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Khi luồng Hoàn thành trò chuyện một lựa chọn đã gửi văn bản kết thúc bằng độ dài finish_reason ngược dòng, hãy giữ thiết bị đầu cuối đó và thực hiện yêu cầu bổ sung ONE tới cùng một kết nối nhà cung cấp, điền trước văn bản đã gửi để câu trả lời có thể tiếp tục. Yêu cầu bổ sung bị giới hạn: tối đa 2048 mã thông báo đầu ra bổ sung, 30 giây và 64 KiB khung được giữ. Máy khách vẫn nhận được một thiết bị đầu cuối duy nhất và một [DONE] duy nhất, đồng thời mức sử dụng mà nó nhận được sẽ cộng cả hai lần thực thi (cái bổ sung sẽ tính phí cho toàn bộ lời nhắc). Giới hạn mà khách hàng tự đặt ra (max_tokens, max_completion_tokens, max_output_tokens) không bao giờ được gia hạn: khi nó được sử dụng hoặc không xác định được phần còn lại của nó thì không có yêu cầu bổ sung. Các lượt gọi công cụ, từ chối, một số lựa chọn, âm thanh hoặc phiên được liên kết sẽ không bao giờ được tiếp tục. Nếu tiện ích mở rộng không thành công, bị đình trệ hoặc không lặp lại phần cuối của văn bản được gửi, thì thiết bị đầu cuối có độ dài ban đầu sẽ được phân phối không thay đổi. Tắt theo mặc định: khi tắt cờ, các khung luồng không thay đổi từng byte và không có yêu cầu bổ sung nào được thực hiện.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Hãy để một tổ hợp tuần tự giữ lại lý do của mục tiêu Hoàn thành cuộc trò chuyện đang phát trực tuyến cho đến khi mã thông báo câu trả lời đầu tiên xuất hiện, thay vì cam kết luồng ngay khi lý do bắt đầu. Chỉ các combo chọn tham gia `retainReasoningBeforeAnswer: true` trong cấu hình riêng của chúng mới bị ảnh hưởng; mặc định kết hợp toàn cầu không bao giờ cấp nó. Trong khi giữ, tối đa 64 KiB được giữ và ngân sách đầu ra đầu tiên còn lại của mục tiêu vẫn được áp dụng. Nếu mục tiêu bị cắt hoặc hết thời gian trong quá trình suy luận, combo sẽ chuyển sang mục tiêu tiếp theo. Văn bản lý do được giữ lại được chuyển tiếp đến mục tiêu đó, được trích dẫn dưới dạng dữ liệu không đáng tin cậy trong thông báo hệ thống hàng đầu, chỉ khi nhà cung cấp của mục tiêu được liệt kê trong `reasoningCheckpointProviders` của tổ hợp; nếu không mục tiêu tiếp theo sẽ nhận được yêu cầu ban đầu. Lý do đã được ký, mã hóa hoặc ẩn không bao giờ được chuyển tiếp. Yêu cầu một lựa chọn không có công cụ, lịch sử công cụ hoặc chỉ có phiên ràng buộc. Tắt theo mặc định: khi tắt cờ hoặc không có tùy chọn tham gia kết hợp, lý do sẽ đến với khách hàng ngay khi nó đến.",

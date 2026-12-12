@@ -1219,20 +1219,20 @@
     "pageSummary": "صفحه {page} {pageCount}"
   },
   "disabled": "غیرفعال",
-  "featureFlagCaloEmergencyFallbackDescription": "درخواستهایی را که بودجهشان تمام شده است به ارائهدهنده/مدل جایگزین رایگان اضطراری هدایت کنید.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "درخواستهایی را که بودجهشان تمام شده است به ارائهدهنده/مدل جایگزین رایگان اضطراری هدایت کنید.",
   "featureFlagArenaEloSyncEnabledDescription": "همگامسازی دورهای ELO جدول امتیازات Arena AI را برای رتبهبندی هوشمندی مدلها فعال کنید.",
   "featureFlagUniversalContextHandoffEnabledDescription": "هنگامی که مسیریابی ترکیبی مدلها را تغییر میدهد، خلاصههای مکالمه را ایجاد و تزریق کنید. برای مستقل در نظر گرفتن تغییر مدلها و جلوگیری از درخواستهای تحویل پسزمینه برای همه ترکیبهای فعلی و آینده، این گزینه را غیرفعال کنید.",
   "featureFlagReasoningReplayEnabledDescription": "استدلال مدل را در گفتگوهای چندنوبتی ذخیره و بازپخش کنید. برای توقف ذخیره و تزریق مجدد استدلال، غیرفعال کنید.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "آگهی شناسه‌های آینه claude/&lt;provider&gt;/&lt;model&gt; را در /v1/models به‌گونه‌ای تنظیم کنید که لیست کشف مدل‌های دروازه کد Claude شامل مدل‌های غیر Claude باشد. هشدار: در صورت فعال‌سازی جهانی، ورودی‌های کاتالوگ را برای تمام مشتریان دو برابر می‌کند.",
   "featureFlagNoThinkingAliasEnabledDescription": "کلید اصلی برای نامهای مستعار درگاه no-think/&lt;provider&gt;/&lt;model&gt;. روشن (پیشفرض): /v1/models برای هر مدل واجد شرایط Claude که قابلیت تفکر دارد، یک گونه بدون تفکر معرفی میکند و شناسه no-think/ ارسالشده در یک درخواست، با غیرفعالسازی استدلال به مدل واقعی نگاشت میشود. خاموش: هیچ گونهای معرفی نمیشود و شناسه no-think/ مانند هر شناسه مدل ناشناخته دیگری در نظر گرفته میشود. تا زمانی که این گزینه روشن است، انتخاب فعالسازی/غیرفعالسازی مختص هر مدل در ModelSpec.noThinkingAlias همچنان اعمال میشود.",
-  "featureFlagChatVirtualLanesEnabledDescription": "خط‌های پذیرش مجازی تطبیقی به‌ازای هر مستاجر (tenant) را برای ارسال به ارائه‌دهندگان فعال کنید (#9654): افزایش ناگهانی بار یک مستاجر دیگر خطای 503 را برای مستاجر دیگر ایجاد نمی‌کند. متغیر محیطی CALO_CHAT_VIRTUAL_LANES بر این تنظیم داشبورد اولویت دارد؛ تغییرات پس از راه‌اندازی مجدد سرور اعمال می‌شوند.",
+  "featureFlagChatVirtualLanesEnabledDescription": "خط‌های پذیرش مجازی تطبیقی به‌ازای هر مستاجر (tenant) را برای ارسال به ارائه‌دهندگان فعال کنید (#9654): افزایش ناگهانی بار یک مستاجر دیگر خطای 503 را برای مستاجر دیگر ایجاد نمی‌کند. متغیر محیطی OMNIROUTE_CHAT_VIRTUAL_LANES بر این تنظیم داشبورد اولویت دارد؛ تغییرات پس از راه‌اندازی مجدد سرور اعمال می‌شوند.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "صفحههای ارائهدهندگان در داشبورد: نشان «رایگان» را فقط برای سیگنالهایی نمایش دهید که ارائهدهنده آنها را معتبر میداند — روش اکتشافی نام نمایشی، فیلدهای رایگانِ غیربولین و پسوندهای :free برای ارائهدهندگان ثبتشدهای که سطح رایگان مستندی ندارند، کنار گذاشته میشوند. در حالت خاموش، قاعده تاریخی نشان حفظ میشود.",
   "featureFlagProxySkipRecentlyFailedDescription": "مخزنهای پراکسی و چرخش بهازای هر حساب در opencode، پراکسیای را که بهتازگی ناموفق بوده است (کاوش TCP را رد کرده یا از طریق آن پاسخ 429 دریافت شده است)، برای مدتی مختص هر فرایند دوباره به کار نمیگیرند؛ این مدت با هر تکرار دو برابر میشود تا به سقف تعیینشده برسد. هیچ وضعیتی برای پراکسی ثبت نمیشود؛ اگر همه گزینهها کنار گذاشته شوند، انتخاب بدون تغییر میماند. به‌طور پیش‌فرض فعال است؛ `false` انتخاب ساده را بازمی‌گرداند.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "برای ارائه‌دهندگانی که سهمیه‌شان بر اساس نشانی خروجی (egress) تقسیم می‌شود، عضوی از pool را که نشانی egress مشاهده‌شدهٔ یک عضو اخیراً ردشده را به اشتراک دارد، درست پایین‌تر از اعضای سالم قرار می‌دهد. فقط ترتیب، هرگز حذف نمی‌شود. به PROXY_SKIP_RECENTLY_FAILED نیاز دارد که سیگنال ردی را که می‌خواند تولید می‌کند. به‌طور پیش‌فرض خاموش: ترتیب انتخاب دقیقاً همان چرخش ساده است.",
   "featureFlagProxyPoolEgressObservationDescription": "در داشبورد، زیر هر مخزن پراکسی نشان دهید که طی ۲۴ ساعت گذشته چه تعداد IP خروجی مشاهدهشده به اعضای آن سرویس دادهاند، چه تعداد اتصال از آنها استفاده کردهاند و بیشترین تعداد اتصال مشاهدهشده پشت یک IP چقدر بوده است. این اطلاعات فقط خواندنی است، از گزارش پراکسی محاسبه میشود و هرگز برای مسیریابی استفاده نمیشود. بهطور پیشفرض غیرفعال است: ویرایشگر مخزن بدون تغییر میماند و مسیر مشاهده مقدار null را برمیگرداند.",
   "featureFlagProxyOperatorEgressDescription": "آدرس‌های مشاهده شده دارای تاریخ که توسط اپراتور برای هر عضو استخر ارسال شده‌اند را بپذیرید و آن‌ها را با داده‌های خوانده شده از ژورنال برای نمایش و ترتیب استخر ادغام کنید. به طور پیش‌فرض غیرفعال است: مسیر ارسال داده پاسخ 404 می‌دهد و خواندن‌های استخر دقیقاً مانند قبل رفتار می‌کنند.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "در پیمایش سلامت پراکسی، اجازه دهید کاوشی که هدف آن را رد کرده است (401/403/429: پراکسی درخواست را عبور داده، اما مقصد این IP خروجی را رد کرده است)، مانند یک کاوش پاسخدادهشده، شمارنده شکستهای متوالی پراکسی را بازنشانی کند. بهطور پیشفرض غیرفعال است: رد شدن همچنان خنثی باقی میماند و شمارنده را حفظ میکند. پاسخ 5xx در هر دو حالت نامشخص باقی میماند و رد شدن هرگز باعث حذف، غیرفعالسازی یا فعالسازی مجدد پراکسی نمیشود.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "به فرایند پاکسازی خودکار اجازه دهید کارهای نهاییشده Batch API (تکمیلشده/ناموفق/لغوشده/منقضیشده) را که بیش از CALO_BATCH_RETENTION_DAYS از عمرشان گذشته است، بههمراه نقاط بررسی هر خط آنها حذف کند و محتوای BLOB فایلهای بارگذاریشدهای را که از expires_at خود گذشتهاند پاک کند. بهطور پیشفرض خاموش است: تا زمانی که اپراتور آن را فعال نکند، هر نصب موجود این دادهها را دقیقاً مانند قبل نگه میدارد. مسیر DELETE /api/v1/batches/delete-completed که توسط اپراتور فعال میشود، در هر دو حالت بدون تغییر باقی میماند — این مسیر یک قرارداد API عمومی، مستقل و بدون شرط است.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "به فرایند پاکسازی خودکار اجازه دهید کارهای نهاییشده Batch API (تکمیلشده/ناموفق/لغوشده/منقضیشده) را که بیش از OMNIROUTE_BATCH_RETENTION_DAYS از عمرشان گذشته است، بههمراه نقاط بررسی هر خط آنها حذف کند و محتوای BLOB فایلهای بارگذاریشدهای را که از expires_at خود گذشتهاند پاک کند. بهطور پیشفرض خاموش است: تا زمانی که اپراتور آن را فعال نکند، هر نصب موجود این دادهها را دقیقاً مانند قبل نگه میدارد. مسیر DELETE /api/v1/batches/delete-completed که توسط اپراتور فعال میشود، در هر دو حالت بدون تغییر باقی میماند — این مسیر یک قرارداد API عمومی، مستقل و بدون شرط است.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "برای اتصالهای xai-oauth، بهجای داده اولیه ایستای منجمدشده، کاتالوگ زنده مدلهای xAI را با استفاده از توکن حامل OAuth از https://api.x.ai/v1/models دریافت کنید. بهطور پیشفرض خاموش است: xai-oauth همچنان همان داده اولیه ایستا را بدون تغییر ارائه میکند. در صورت بروز هرگونه خطا در حل، فرایند کشف به داده اولیه بازمیگردد.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "بررسی یکپارچگی/سلامت پایگاه داده هنگام راهاندازی را پس از آن اجرا کنید که سرور پذیرش درخواستها را آغاز کرده است، نه اینکه راهاندازی تا تکمیل بررسی مسدود بماند. بهطور پیشفرض خاموش است: راهاندازی دقیقاً مانند پیش از این تغییر تا پایان بررسی مسدود میماند؛ بنابراین پایگاه داده خراب همچنان پیش از پاسخگویی به نخستین درخواست شناسایی میشود.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "آینههای کشف claude/ و functional-gateway را در /v1/models بهبود دهید. در حالت خاموش که پیشفرض است: هر دو مرحلهٔ آینهسازی دقیقاً مانند قبل عمل میکنند. در حالت روشن: آینههای کشف claude/ گونههای فهرستشدهٔ سطح تلاش استدلالی (-low/-medium/-high/-xhigh) را نیز پوشش میدهند، شناسههای داخلی auto/* را که مسیر درخواست قادر به ایجادشان نیست نادیده میگیرند و از نام مستعاری که قبلاً فهرست شده است عبور میکنند؛ آینههای functional-gateway ترکیبها و شناسههای ساختهشده توسط Calo‏ (claude/، no-think/) را نادیده میگیرند، مالک را از owned_by میگیرند، هرگز از خود مالک بهعنوان دروازهٔ خودش استفاده نمیکنند، دروازههای غیرفعالشده در blockedProviders و مدلهای خارج از کاتالوگ زنده و معتبر هر دروازه را نادیده میگیرند.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "فایل ~/.codex/omniroute-models.json را از کاتالوگ مدل خودِ Codex نصب‌شده می‌نویسد (حدود 60 KB برای هر مدل). پس از ارتقای Codex دوباره اعمال کنید.",
     "codexCatalogWarning": "انتخابگر ‎/model در Codex به‌روزرسانی نشد: Calo نتوانست کاتالوگ مدل Codex نصب‌شده را بخواند.",
     "codexDesktopRegister": "به دسکتاپ Codex اضافه کنید",
-    "codexDesktopHint": "CALO_API_KEY در محیط دسکتاپ Codex تنظیم کنید. افزودن ارائه دهنده، ارائه دهنده فعلی و سابقه چت شما را حفظ می کند.",
+    "codexDesktopHint": "OMNIROUTE_API_KEY در محیط دسکتاپ Codex تنظیم کنید. افزودن ارائه دهنده، ارائه دهنده فعلی و سابقه چت شما را حفظ می کند.",
     "codexDesktopRegistered": "Codex Desktop را مجددا راه اندازی کنید، سپس Calo در Model Providers انتخاب کنید و یک مدل را انتخاب کنید. برای ازسرگیری آن، به ارائهدهنده اصلی چت بروید.",
     "codexContextWindow": "پنجره زمینه",
     "codexContextWindowDefault": "مدل پیش فرض",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "مهلت زمانی (میلیثانیه)",
     "decisionMinConfidenceLabel": "حداقل اعتماد به نفس",
     "decisionComboModelHint": "تصمیم در فرآیند Calo با استفاده از یکی از مدلهای ارائهدهنده شما (provider/model) اجرا میشود. نام گروه های مسیریابی پذیرفته نمی شود.",
-    "decisionCredentialHint": "اگر این اتصال توسط کلید API مجاز باشد، یا از متغیر محیط CALO_DECISION_API_KEY کلید از اتصال ذخیره شده شناسایی شده توسط این ID گرفته می شود. گروه مسیریابی هیچ کلیدی را ذخیره نمی کند.",
+    "decisionCredentialHint": "اگر این اتصال توسط کلید API مجاز باشد، یا از متغیر محیط OMNIROUTE_DECISION_API_KEY کلید از اتصال ذخیره شده شناسایی شده توسط این ID گرفته می شود. گروه مسیریابی هیچ کلیدی را ذخیره نمی کند.",
     "decisionDescriptionsLabel": "توضیحات مدل",
     "decisionDescriptionsHint": "به موتور تصمیم گیری بگویید که هر مدل چه کاری را به خوبی انجام می دهد. یک ردیف را خالی بگذارید تا از متن نمونه تولید شده نشان داده شده در فیلد استفاده کنید.",
     "decisionRemoveDescription": "حذف کنید",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "اشتراک منطبقی وجود ندارد",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "پیکربندی هسته تولیدشده نتوانست فایل پذیرفته‌شده را جایگزین کند؛ به‌جای آن نسخهٔ کناری نگه داشته شد.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "برخی ورودی‌ها هنگام تولید نادیده گرفته شدند. لاگ سرور را ببینید."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "اگر دسترسی به برنامهٔ احراز هویت را از دست بدهید، هر کد یک بار شما را وارد می‌کند. دوباره نمایش داده نمی‌شوند.",
     "mfaBackupCodesRemaining": "کدهای بازیابی باقی‌مانده: {count}",
     "mfaDisableDesc": "برای خاموش کردن احراز هویت دومرحله‌ای، گذرواژه و یک کد فعلی (یا کد بازیابی) را وارد کنید.",
-    "mfaRecoveryHint": "بازیابی دستگاه گم‌شده: سرور را با CALO_DISABLE_MFA=true اجرا کنید و از خود میزبان وارد شوید.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA تنظیم شده است: ورودها از این میزبان مرحلهٔ دوم را رد می‌کنند. پس از بازگشت دسترسی آن را حذف کنید.",
+    "mfaRecoveryHint": "بازیابی دستگاه گم‌شده: سرور را با OMNIROUTE_DISABLE_MFA=true اجرا کنید و از خود میزبان وارد شوید.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA تنظیم شده است: ورودها از این میزبان مرحلهٔ دوم را رد می‌کنند. پس از بازگشت دسترسی آن را حذف کنید.",
     "piiMasking": {
       "title": "پنهان‌سازی داده‌های شخصی",
       "description": "انتخاب کنید کدام نوع داده‌های شخصی پنهان شوند و الگوهای خود را اضافه کنید. پنهان‌سازی تا زمانی که پرچم‌های ویژگی نمایش‌داده‌شده در زیر را روشن نکنید خاموش می‌ماند.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "به‌طور پیش‌گیرانه نتایج طولانی ابزار را کوتاه کنید",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "هنگامی که هیچ پروکسی به یک اتصال اختصاص داده نشده است، به طور خودکار اولین پروکسی رجیستری فعال را انتخاب کنید. به طور پیش‌فرض غیرفعال (Off) است زیرا در غیر این صورت یک پروکسی رجیستری به یک جایگزین سراسری برای تمام ترافیک تبدیل می‌شود (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "اجازه دادن به جریان‌های OAuth و اعتبارسنجی ارائه‌دهنده برای دور زدن یک پروکسی پین‌شده در صورت شکست بررسی‌های دسترسی‌پذیری پروکسی. به طور پیش‌فرض غیرفعال (Off) است زیرا این کار می‌تواند IP خروجی حساب را تغییر دهد."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "غیرفعال کردن تأیید گواهی TLS برای پروکسی MITM."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "اجازه دادن به URLهای ارائه‌دهنده که به شبکه‌های خصوصی یا داخلی اشاره می‌کنند."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "اجازه دادن به ارائه‌دهندگان در localhost، LAN و محدوده‌های IP خصوصی. این برای مدل‌های محلی سازگار با OpenAI لازم است و به طور پیش‌فرض فعال است. نقاط پایانی متادیتای ابری مانند 169.254.169.254 مسدود باقی می‌مانند."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "حذف موارد خروجی فاز تفسیر داخلی از جریان‌های عبوری Responses API قبل از ارسال آن‌ها به کلاینت‌ها. این پرچم را غیرفعال کنید تا تفسیر خام بالادستی را دریافت کنید."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "اعمال محدودیت‌های محدوده برای دسترسی به ابزار MCP."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "فشرده‌سازی توضیحات ابزار MCP برای کاهش مصرف توکن."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "فعال‌سازی پردازش وظایف پس‌زمینه در زمان اجرا."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "غیرفعال کردن تمام خدمات پس‌زمینه، از جمله به‌روزرسانی سهمیه و همگام‌سازی."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "اعتماد به فیلترهای RTK در سطح پروژه بدون اعتبارسنجی."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "راه‌اندازی سرور WebSocket داشبورد بلادرنگ هنگام ایمپورت در پورت لوپ‌بک 20132. پرچم را روی 0 یا false تنظیم کنید تا غیرفعال شود. قرارگیری در معرض LAN همچنین به LIVE_WS_HOST=0.0.0.0 و LIVE_WS_ALLOWED_ORIGINS نیاز دارد."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "اجازه دادن به Codex برای استفاده از Responses روی WebSocket. در صورت غیرفعال بودن، Codex به HTTP Responses بازمی‌گردد."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "هدایت درخواست‌های با بودجه تمام‌شده به ارائه‌دهنده و مدل جایگزین رایگان اضطراری."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "همگام‌سازی خودکار داده‌های قیمت‌گذاری. متغیر محیطی PRICING_SYNC_ENABLED نیز باید true باشد."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "پس از همگام‌سازی ارائه‌دهنده-مدل، پروفایل‌های ~/.codex/*.config.toml را از کاتالوگ زنده بازسازی کنید. این کار هرگز پیکربندی فعال یا پیش‌فرض Codex را تغییر نمی‌دهد و به طور پیش‌فرض غیرفعال است."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "پس از همگام‌سازی ارائه‌دهنده-مدل، پروفایل‌های ~/.claude/profiles/'<name>'/settings.json را از کاتالوگ زنده بازسازی کنید. این کار هرگز پیکربندی فعال یا پیش‌فرض Claude را تغییر نمی‌دهد و به طور پیش‌فرض غیرفعال است."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "غیرفعال کردن نقطه پایانی بررسی سلامت نمونه محلی."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "غیرفعال کردن بررسی سلامت اعتبارسنجی توکن."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "شناسه‌های حساب",
         "description": "شامل پیشوند حساب در خطوط LOG AUTH (مثال: \"استفاده از حساب '<provider>': abc12345...\"). به صورت پیش‌فرض غیرفعال است تا شناسه‌های حساب از لاگ‌های فرآیند مشترک/چند کاربری پنهان شوند. مستقل از حالت دیباگ؛ تغییر حالت دیباگ این گزینه را نمایش نمی‌دهد."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "غیرفعال‌سازی ورود با رمز عبور در صورت استفاده از OIDC",
         "description": "هنگام فعال بودن OIDC، ورود با رمز عبور را غیرفعال کنید تا کاربران فقط بتوانند از طریق احراز هویت یکپارچه (Single Sign-On) با OIDC وارد شوند. در صورت غیرفعال بودن (پیش‌فرض)، هم ورود با رمز عبور و هم OIDC در دسترس هستند."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "قفل IP خروجی OpenCode Zen",
-        "description": "افزودن OpenCode Zen (opencode-zen) به دسته پیش‌فرض مسدودسازی IP خروجی (egress-IP lockout)، به طوری که خطای 429 روی یک اتصال Zen باعث ورود تمام اتصال‌های هم‌خانواده Zen با IP خروجی مشترک به دوره خنک‌سازی (cool down) شود. به‌طور پیش‌فرض غیرفعال است: Zen کلیدگذاری شده و هر اتصال دقیقا مانند قبل به تنهایی دوره خنک‌سازی را سپری می‌کند. مقدار صریح CALO_EGRESS_IP_LOCK_PROVIDERS همواره نسبت به این پرچم اولویت دارد."
+        "description": "افزودن OpenCode Zen (opencode-zen) به دسته پیش‌فرض مسدودسازی IP خروجی (egress-IP lockout)، به طوری که خطای 429 روی یک اتصال Zen باعث ورود تمام اتصال‌های هم‌خانواده Zen با IP خروجی مشترک به دوره خنک‌سازی (cool down) شود. به‌طور پیش‌فرض غیرفعال است: Zen کلیدگذاری شده و هر اتصال دقیقا مانند قبل به تنهایی دوره خنک‌سازی را سپری می‌کند. مقدار صریح OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS همواره نسبت به این پرچم اولویت دارد."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "قوانین خطای تمام‌متنی OpenCode",
@@ -15702,7 +15702,7 @@
         "label": "بازپخش استدلال",
         "description": "ذخیره در حافظه پنهان و بازپخش استدلال مدل در گفتگوهای چندمرحله‌ای. برای توقف ذخیره‌سازی و تزریق مجدد استدلال، غیرفعال کنید."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "ترابری App-Server در Codex",
         "description": "به Codex اجازه می‌دهد از ترابری محلی WebSocket JSON-RPC مربوط به app-server استفاده کند (codexTransport=app-server). در صورت خاموش بودن، اتصالاتی که app-server را انتخاب کرده‌اند به سایر ترابری‌های Codex بازمی‌گردند."
       },
@@ -15714,13 +15714,13 @@
         "label": "برچسب‌های متناوب مدل‌های بدون تفکر",
         "description": "کلید اصلی برای برچسب‌های متناوب no-think/'<provider>'/'<model>' گیت‌وی. روشن (پیش‌فرض): /v1/models متغیر بدون تفکر را برای هر مدل Claude واجد شرایط با قابلیت تفکر تبلیغ می‌کند، و شناسه no-think/ ارسال‌شده در یک درخواست به مدل واقعی با سرکوب استدلال بازمی‌گردد. خاموش: هیچ متغیری تبلیغ نمی‌شود و شناسه no-think/ مانند هر شناسه مدل ناشناخته دیگر در نظر گرفته می‌شود. گزینه اختصاص/غیرفعال‌سازی ModelSpec.noThinkingAlias برای هر مدل هنوز در حالی که این گزینه روشن است، اعمال می‌شود."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "غیرفعال‌سازی نسخه‌های سطح تفکر",
         "description": "تولید نسخه‌های مختلف سطح تفکر (مانند -low، -medium، -high) را در کاتالوگ /v1/models غیرفعال می‌کند."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "خطوط پذیرش مجازی تطبیقی",
-        "description": "فعال‌سازی خطوط پذیرش مجازی تطبیقی به ازای هر مستاجر برای ارسال به ارائه‌دهنده (#9654): هجوم ترافیک یک مستاجر دیگر باعث خطای 503 برای مستاجر دیگر نمی‌شود. متغیر محیطی CALO_CHAT_VIRTUAL_LANES بر این تنظیم داشبورد اولویت دارد؛ تغییرات پس از راه‌اندازی مجدد سرور اعمال می‌شوند."
+        "description": "فعال‌سازی خطوط پذیرش مجازی تطبیقی به ازای هر مستاجر برای ارسال به ارائه‌دهنده (#9654): هجوم ترافیک یک مستاجر دیگر باعث خطای 503 برای مستاجر دیگر نمی‌شود. متغیر محیطی OMNIROUTE_CHAT_VIRTUAL_LANES بر این تنظیم داشبورد اولویت دارد؛ تغییرات پس از راه‌اندازی مجدد سرور اعمال می‌شوند."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "آینه‌های گیت‌وی کاربردی",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "پاک‌سازی خودکار Batch و فایل",
-        "description": "به فرایند پاک‌سازی خودکار اجازه می‌دهد کارهای نهایی‌شده‌ی Batch API (تکمیل‌شده/ناموفق/لغوشده/منقضی‌شده) که قدیمی‌تر از CALO_BATCH_RETENTION_DAYS هستند را به همراه چک‌پوینت‌های خط‌به‌خط آن‌ها حذف کرده و محتوای BLOB فایل‌های آپلودشده‌ای که از تاریخ expires_at آن‌ها گذشته است را پاک کند. به‌طور پیش‌فرض غیرفعال است: تمام نصب‌های موجود این داده‌ها را دقیقاً مانند گذشته حفظ می‌کنند مگر اینکه اپراتور آن را فعال کند. مسیر DELETE /api/v1/batches/delete-completed که توسط اپراتور فراخوانی می‌شود در هر دو حالت بدون تغییر باقی می‌ماند — این یک قرارداد API عمومی، مستقل و بدون قیدوشرط است."
+        "description": "به فرایند پاک‌سازی خودکار اجازه می‌دهد کارهای نهایی‌شده‌ی Batch API (تکمیل‌شده/ناموفق/لغوشده/منقضی‌شده) که قدیمی‌تر از OMNIROUTE_BATCH_RETENTION_DAYS هستند را به همراه چک‌پوینت‌های خط‌به‌خط آن‌ها حذف کرده و محتوای BLOB فایل‌های آپلودشده‌ای که از تاریخ expires_at آن‌ها گذشته است را پاک کند. به‌طور پیش‌فرض غیرفعال است: تمام نصب‌های موجود این داده‌ها را دقیقاً مانند گذشته حفظ می‌کنند مگر اینکه اپراتور آن را فعال کند. مسیر DELETE /api/v1/batches/delete-completed که توسط اپراتور فراخوانی می‌شود در هر دو حالت بدون تغییر باقی می‌ماند — این یک قرارداد API عمومی، مستقل و بدون قیدوشرط است."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "اجاره حساب Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "تفکر خلاصه‌شده Claude OAuth",
-        "description": "به درخواست Claude OAuth که خواستار تفکر قابل خواندن است (thinking.display \"summarized\") اجازه می‌دهد بتای redact-thinking-2026-02-12 متعلق به Anthropic را حذف کند؛ قابلیتی که در غیر این صورت باعث بازگرداندن بلوک‌های تفکر خالی و فقط حاوی امضا توسط Anthropic می‌شود. به‌طور پیش‌فرض غیرفعال است: این بتا بخشی از اثر انگشت ارتباطی (wire fingerprint) در Claude Code OAuth است، بنابراین درخواست‌های OAuth آن را بدون تغییر حفظ می‌کنند. درخواست‌های Claude با API-key در حال حاضر نیز بدون این پرچم از تفکر خلاصه‌شده پشتیبانی می‌کنند؛ مقدار CALO_REDACT_THINKING=false نیز تنها زمانی به OAuth اعمال می‌شود که این پرچم روشن باشد."
+        "description": "به درخواست Claude OAuth که خواستار تفکر قابل خواندن است (thinking.display \"summarized\") اجازه می‌دهد بتای redact-thinking-2026-02-12 متعلق به Anthropic را حذف کند؛ قابلیتی که در غیر این صورت باعث بازگرداندن بلوک‌های تفکر خالی و فقط حاوی امضا توسط Anthropic می‌شود. به‌طور پیش‌فرض غیرفعال است: این بتا بخشی از اثر انگشت ارتباطی (wire fingerprint) در Claude Code OAuth است، بنابراین درخواست‌های OAuth آن را بدون تغییر حفظ می‌کنند. درخواست‌های Claude با API-key در حال حاضر نیز بدون این پرچم از تفکر خلاصه‌شده پشتیبانی می‌کنند؛ مقدار OMNIROUTE_REDACT_THINKING=false نیز تنها زمانی به OAuth اعمال می‌شود که این پرچم روشن باشد."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "ترمیم فراخوانی ابزار Kiro",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "ارائه‌دهنده خروجی ساختاریافته را پشتیبانی نمی‌کند",
     "contextWindowMismatch": "درخواست از حد مجاز پنجره زمینه ارائه‌دهنده فراتر می‌رود"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "تولید گونههای سطح تفکر (برای مثال -low، -medium و -high) را در کاتالوگ /v1/models غیرفعال کنید.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "تولید گونههای سطح تفکر (برای مثال -low، -medium و -high) را در کاتالوگ /v1/models غیرفعال کنید.",
   "featureFlagAgentSessionMessagesEnabledDescription": "نوبتهای مکالمه سادهشده (اعلان کاربر، پاسخ دستیار، به نام ابزار) را برای جلسات عامل کدنویسی ضبط کنید و آنها را از طریق GET /v1/me/sessions/{id}/پیامها به صاحب جلسه نشان دهید. خاموش به طور پیشفرض: چرخشها ثبت نمیشوند مگر اینکه این پرچم فعال باشد. هرگز برای کلیدهای noLog API گرفته نشده است.",
   "featureFlagStreamLengthContinuationEnabledDescription": "هنگامی که یک جریان تکمیلهای گپ تکگزینهای که نوشتار از قبل تحویل داده شده با طول بالادست پایان_دلیل به پایان میرسد، آن پایانه را نگه دارید و ONE درخواست اضافی را به همان اتصال ارائهدهنده، که با متن تحویلشده از قبل پر شده است، ارسال کنید، بنابراین پاسخ میتواند ادامه یابد. درخواست اضافی محدود است: حداکثر 2048 توکن خروجی اضافی، 30 ثانیه و 64 KiB فریم نگه داشته شده. کلاینت همچنان یک ترمینال و یک [DONE] واحد دریافت میکند، و استفادهای که دریافت میکند هر دو اجرا را جمعآوری میکند (یکی اضافی دوباره یک دستور کامل هزینه دارد). محدودیتی که مشتری برای خود تعیین می کند (max_tokens، max_completion_tokens، max_output_tokens) هرگز تمدید نمی شود: زمانی که مصرف شد، یا باقیمانده آن ناشناخته بود، درخواست اضافی وجود ندارد. نوبت با تماس ابزار، امتناع، چندین انتخاب، صدا یا یک جلسه پیوندی هرگز ادامه نمی یابد. اگر برنامه افزودنی از کار بیفتد، متوقف شود، یا انتهای متن تحویل داده شده تکرار نشود، پایانه طول اصلی بدون تغییر تحویل داده می شود. به طور پیشفرض خاموش: با پرچم خاموش، فریمهای جریان بایت به بایت بدون تغییر هستند و درخواست اضافی انجام نمیشود.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "اجازه دهید یک ترکیب متوالی به جای اجرای جریان در لحظه شروع استدلال، استدلال هدف تکمیل گپ جریانی را تا رسیدن اولین نشانه پاسخ آن نگه دارد. فقط ترکیبهایی که با `retainReasoningBeforeAnswer: true` در پیکربندی خود انتخاب میکنند تحت تأثیر قرار میگیرند. پیشفرضهای جهانی ترکیبی هرگز آن را نمیدهند. در حین نگهداری، حداکثر 64 KiB حفظ می شود و بودجه اول خروجی باقی مانده هدف همچنان اعمال می شود. اگر هدف در طول استدلال قطع شود یا زمان آن تمام شود، ترکیب به هدف بعدی خود حرکت می کند. متن استدلال نگهداشتهشده تنها زمانی به آن هدف فرستاده میشود که بهعنوان دادههای غیرقابل اعتماد در یک پیام سیستمی پیشرو ذکر شده است، تنها زمانی که ارائهدهنده هدف در `reasoningCheckpointProviders` ترکیبی فهرست شده باشد. در غیر این صورت هدف بعدی درخواست اصلی را دریافت می کند. استدلال امضا شده، رمزگذاری شده یا پنهان هرگز ارسال نمی شود. درخواست های تک گزینه ای بدون ابزار، سابقه ابزار یا فقط یک جلسه محدود. به طور پیشفرض خاموش: با پرچم خاموش یا بدون انتخاب ترکیبی، استدلال در لحظه ورود به مشتری میرسد.",

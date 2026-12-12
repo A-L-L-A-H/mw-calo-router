@@ -1219,20 +1219,20 @@
     "pageSummary": "Leathanach {page} de {pageCount}"
   },
   "disabled": "Díchumasaithe",
-  "featureFlagCaloEmergencyFallbackDescription": "Seol iarratais a bhfuil a mbuiséad ídithe chuig an soláthraí/samhail chúltaca éigeandála saor in aisce.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Seol iarratais a bhfuil a mbuiséad ídithe chuig an soláthraí/samhail chúltaca éigeandála saor in aisce.",
   "featureFlagArenaEloSyncEnabledDescription": "Cumasaigh sioncronú tréimhsiúil ELO chlár ceannaireachta AI Arena le haghaidh rangú faisnéise samhlacha.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Gin agus insteall achoimrí comhrá nuair a athraíonn ródú comhcheangail ó shamhail go samhail. Díchumasaigh é chun déileáil le hathruithe samhla go neamhspleách agus chun iarratais aistrithe sa chúlra a chosc do gach comhcheangal reatha agus amach anseo.",
   "featureFlagReasoningReplayEnabledDescription": "Cache and replay model reasoning across multi-turn conversations. Disable to stop storing and re-injecting reasoning.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Fógraigh aitheantais scátháin claude/&lt;provider&gt;/&lt;model&gt; ar /v1/models ionas go liostóidh fionnachtain samhlacha gheata Claude Code samhlacha neamh-Claude. Rabhadh: déantar líon na n-iontrálacha catalóige a dhúbailt do gach cliant nuair a chumasaítear é go domhanda.",
   "featureFlagNoThinkingAliasEnabledDescription": "Príomh-lasc d’ailiasanna geata no-think/&lt;provider&gt;/&lt;model&gt;. Ar siúl (réamhshocrú): fógraíonn /v1/models leagan gan smaoineamh de gach samhail Claude incháilithe atá in ann smaoineamh, agus réitítear aitheantas no-think/ a sheoltar in iarratas ar ais go dtí an fhíorshamhail agus an réasúnaíocht faoi chois. As: ní fhógraítear aon leaganacha agus caitear le haitheantas no-think/ mar a chaitear le haon aitheantas samhla anaithnid eile. Tá rogha isteach/rogha amach ModelSpec.noThinkingAlias in aghaidh na samhla fós i bhfeidhm fad atá sé seo ar siúl.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Cumasaigh lánaí iontrála oiriúnaitheacha fíorúla in aghaidh an tionónta le haghaidh seolta soláthraí (#9654): ní chruthaíonn pléascadh tionónta amháin 503 do thionónta eile a thuilleadh. Tá an athróg timpeallachta CALO_CHAT_VIRTUAL_LANES níos cumhachtaí ná an sárú deais seo; tagann athruithe i bhfeidhm ag atosú freastalaí.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Cumasaigh lánaí iontrála oiriúnaitheacha fíorúla in aghaidh an tionónta le haghaidh seolta soláthraí (#9654): ní chruthaíonn pléascadh tionónta amháin 503 do thionónta eile a thuilleadh. Tá an athróg timpeallachta OMNIROUTE_CHAT_VIRTUAL_LANES níos cumhachtaí ná an sárú deais seo; tagann athruithe i bhfeidhm ag atosú freastalaí.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Leathanaigh soláthraithe na deaise: ná taispeáin an suaitheantas Saor in aisce ach amháin i gcás comharthaí a n-aithníonn an soláthraí iad — fágtar ar lár heorastach an ainm taispeána, réimsí free nach réimsí Boole iad agus iarmhíreanna :free ar sholáthraithe cláraithe nach bhfuil sraith shaor in aisce dhoiciméadaithe acu. Nuair atá sé múchta, coinnítear riail stairiúil an tsuaitheantais.",
   "featureFlagProxySkipRecentlyFailedDescription": "Cuireann linnte seachfhreastalaí agus rothlú opencode in aghaidh an chuntais cosc ar sheachfhreastalaí ar theip air díreach (diúltaíodh don tóireadóir TCP, nó fuarthas 429 tríd) a sheirbheáil arís ar feadh tréimhse in aghaidh an phróisis a dhúblaíonn le gach teip eile, suas le huasteorainn. Ní scríobhtar aon stádas seachfhreastalaí; má chuirtear gach iarrthóir ar leataobh, fanann an rogha gan athrú. Ar siúl de réir réamhshocraithe; athbhunaíonn `false` an gnáthroghnú.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Do sholáthraithe a roinntear a gcuóta de réir seoladh egress, rangaíonn sé ball den pool a roinneann an seoladh egress breathnaithe atá ag ball a diúltaíodh le déanaí díreach faoi bhun na mball sláintiúil. Ord amháin, ní eisiatar riamh. Teastaíonn PROXY_SKIP_RECENTLY_FAILED, a tháirgeann an comhartha diúltaithe a léann sé. As de réir réamhshocraithe: is é an t-ord roghnúcháin go díreach an gnáth-rothlú.",
   "featureFlagProxyPoolEgressObservationDescription": "Taispeáin, faoi linn seachfhreastalaí sa deais, cé mhéad seoladh IP amach a breathnaíodh a d’fhreastail ar a bhaill le 24 h anuas, cé mhéad nasc a d’úsáid iad agus an líon is mó a chonacthas taobh thiar d’aon IP amháin. Inléite amháin, ríofa ón loga seachfhreastalaí, agus ní úsáidtear riamh é le haghaidh ródúcháin. As de réir réamhshocraithe: fanann eagarthóir na linne gan athrú agus freagraíonn bealach na breathnóireachta le null.",
   "featureFlagProxyOperatorEgressDescription": "Ceadaigh ábhar a tháinig ó oibritheoir le dátú agus a bhuailfidh i gcumaisc leis an leabharlann léithe agus an ordú púil. Dífholta de réir réamhshocraithe: téighidh an fáthúr oibritheoir chuig 404 agus cuirfidh púil léithe ar a chéile mar a bhí sé ina dhiaidh.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "I scuabadh sláinte an tseachfhreastalaí, lig do thóraíocht ar dhiúltaigh an sprioc di (401/403/429: rinne an seachfhreastalaí athsheoladh, ach dhiúltaigh an ceann scríbe don seoladh IP amach seo) stríoc teipeanna comhleanúnacha an tseachfhreastalaí a athshocrú, amhail tóraíocht a seirbheáladh. As de réir réamhshocraithe: fanann diúltú neodrach agus coinníonn sé an stríoc. Fanann 5xx neamhchinntitheach sa dá chás, agus ní bhaineann diúltú seachfhreastalaí choíche, ní dhíchumasaíonn sé é ná ní athghníomhachtaíonn sé é.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Lig don ghlanadh uathoibríoch jabanna teirminéil (críochnaithe/teipthe/curtha ar ceal/éagtha) Batch API atá níos sine ná CALO_BATCH_RETENTION_DAYS a scriosadh, mar aon lena seicphointí in aghaidh na líne, agus inneachar BLOB na gcomhad uaslódáilte atá thar a expires_at féin a ghlanadh. Díchumasaithe de réir réamhshocraithe: coimeádann gach suiteáil atá ann cheana na sonraí seo díreach mar a rinneadh roimhe seo go dtí go roghnaíonn oibreoir é seo a chumasú. Ní dhéantar aon difear don bhealach DELETE /api/v1/batches/delete-completed a spreagann oibreoir i gceachtar cás — is conradh API poiblí ar leith agus neamhchoinníollach é.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Lig don ghlanadh uathoibríoch jabanna teirminéil (críochnaithe/teipthe/curtha ar ceal/éagtha) Batch API atá níos sine ná OMNIROUTE_BATCH_RETENTION_DAYS a scriosadh, mar aon lena seicphointí in aghaidh na líne, agus inneachar BLOB na gcomhad uaslódáilte atá thar a expires_at féin a ghlanadh. Díchumasaithe de réir réamhshocraithe: coimeádann gach suiteáil atá ann cheana na sonraí seo díreach mar a rinneadh roimhe seo go dtí go roghnaíonn oibreoir é seo a chumasú. Ní dhéantar aon difear don bhealach DELETE /api/v1/batches/delete-completed a spreagann oibreoir i gceachtar cás — is conradh API poiblí ar leith agus neamhchoinníollach é.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Faigh catalóg bheo samhlacha xAI do naisc xai-oauth ó https://api.x.ai/v1/models ag úsáid an chomhartha iompróra OAuth, in ionad an tsíl stataigh reoite. Díchumasaithe de réir réamhshocraithe: leanann xai-oauth den síol statach a sholáthar gan athrú. Má tharlaíonn aon earráid réitigh, téann an aimsiú siar chuig an síol.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Rith seiceáil sláine/sláinte an bhunachair sonraí ag am tosaithe tar éis don fhreastalaí tosú ag glacadh le hiarratais, in ionad bac a chur ar an tosú go dtí go mbeidh sí críochnaithe. Díchumasaithe de réir réamhshocraithe: cuireann an tseiceáil bac ar an tosú díreach mar a rinne sí roimh an athrú seo, mar sin aimsítear bunachar sonraí truaillithe fós sula bhfreastalaítear ar an gcéad iarratas.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Déan scátháin aimsithe claude/ agus functional-gateway ar /v1/models a mhionchoigeartú. Díchumasaithe de réir réamhshocraithe: iompraíonn an dá phas scáthánaithe díreach mar a d’iompair siad roimhe seo. Cumasaithe: clúdaíonn scátháin aimsithe claude/ na malairtí liostaithe d’iarracht réasúnaithe (-low/-medium/-high/-xhigh) freisin, fágann siad ar lár aitheantais ionsuite auto/* nach féidir le conair na hiarrata iad a chruthú agus ailias atá liostaithe cheana féin; fágann scátháin functional-gateway teaglamaí agus aitheantais arna sintéisiú ag Calo (claude/, no-think/) ar lár, tógann siad an t-úinéir ó owned_by, ní úsáideann siad an t-úinéir mar a gheata féin riamh, agus fágann siad ar lár geataí atá díchumasaithe in blockedProviders agus samhlacha nach bhfuil i gcatalóg bheo údarásach geata.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Scríobhann sé ~/.codex/omniroute-models.json ó chatalóg samhlacha an Codex suiteáilte féin (thart ar 60 KB in aghaidh na samhla). Cuir i bhfeidhm arís tar éis Codex a uasghrádú.",
     "codexCatalogWarning": "Níor nuashonraíodh roghnóir /model Codex: níorbh fhéidir le Calo catalóg samhlacha an Codex suiteáilte a léamh.",
     "codexDesktopRegister": "Cuir le Codex Desktop",
-    "codexDesktopHint": "Socraigh CALO_API_KEY sa timpeallacht Deisce Codex. Má chuirtear an soláthraí leis, coinnítear do sholáthraí reatha agus stair chomhrá.",
+    "codexDesktopHint": "Socraigh OMNIROUTE_API_KEY sa timpeallacht Deisce Codex. Má chuirtear an soláthraí leis, coinnítear do sholáthraí reatha agus stair chomhrá.",
     "codexDesktopRegistered": "Atosaigh Codex Desktop, ansin roghnaigh Calo i Soláthraithe Múnla agus roghnaigh múnla. Athraigh chuig soláthraí bunaidh an chomhrá chun é a atosú.",
     "codexContextWindow": "Fuinneog comhthéacs",
     "codexContextWindowDefault": "Réamhshocrú múnla",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Teorainn Ama (ms)",
     "decisionMinConfidenceLabel": "Muinín íosta",
     "decisionComboModelHint": "Ritheann an cinneadh sa phróiseas Calo ag baint úsáide as múnla amháin de do sholáthraí (provider/model). Ní ghlactar le hainmneacha grúpaí ródaithe.",
-    "decisionCredentialHint": "Tógtar an eochair ón nasc stóráilte a shainaithníonn an ID seo , má cheadaítear an nasc sin leis an eochair API, nó ón athróg timpeallachta CALO_DECISION_API_KEY. Ní stórálann an grúpa ródaithe aon eochair.",
+    "decisionCredentialHint": "Tógtar an eochair ón nasc stóráilte a shainaithníonn an ID seo , má cheadaítear an nasc sin leis an eochair API, nó ón athróg timpeallachta OMNIROUTE_DECISION_API_KEY. Ní stórálann an grúpa ródaithe aon eochair.",
     "decisionDescriptionsLabel": "Cur síos ar mhúnlaí",
     "decisionDescriptionsHint": "Inis don inneall cinnte cad a dhéanann gach múnla go maith. Fág as a chéile folamh chun an téacs samplach ginte a thaispeántar sa réimse a úsáid.",
     "decisionRemoveDescription": "Bain",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Níl aon síntiús comhoiriúnach",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "Níorbh in an príomhchumraíocht ghintithe an comhad ghlactaithe a athsholáthar; coinníodh an cóip atá ina dhiaidh ina áit.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Gearradh roinnt iontrálacha le linn na giniúna. Féach ar log an fhreastalaí."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Síneoidh gach cód isteach thú uair amháin má chailleann tú rochtain ar d'fhíordheimhnitheoir. Ní thaispeánfar arís iad.",
     "mfaBackupCodesRemaining": "Cóid aisghabhála fágtha: {count}",
     "mfaDisableDesc": "Cuir isteach do phasfhocal agus cód reatha (nó cód aisghabhála) chun fíordheimhniú dhá fhachtóir a mhúchadh.",
-    "mfaRecoveryHint": "Aisghabháil gléis caillte: tosaigh an freastalaí le CALO_DISABLE_MFA=true agus sínigh isteach ón óstach féin.",
-    "mfaRecoverySwitchActive": "Tá CALO_DISABLE_MFA socraithe: ní iarrtar an dara fachtóir ar shínithe isteach ón óstach seo. Bain é nuair a bheidh tú istigh arís.",
+    "mfaRecoveryHint": "Aisghabháil gléis caillte: tosaigh an freastalaí le OMNIROUTE_DISABLE_MFA=true agus sínigh isteach ón óstach féin.",
+    "mfaRecoverySwitchActive": "Tá OMNIROUTE_DISABLE_MFA socraithe: ní iarrtar an dara fachtóir ar shínithe isteach ón óstach seo. Bain é nuair a bheidh tú istigh arís.",
     "piiMasking": {
       "title": "Folú sonraí pearsanta",
       "description": "Roghnaigh na cineálacha sonraí pearsanta a fholófar agus cuir do phatrúin féin leis. Fanann an folú múchta go dtí go gcasann tú air na bratacha gné a thaispeántar thíos.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Bearr torthaí fada uirlisí go réamhghníomhach",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Nuair nach bhfuil seachfhreastalaí sannta do nasc, roghnaigh go huathoibríoch an chéad seachfhreastalaí clárlainne atá ag obair. Bíonn sé as de réir réamhshocraithe mar, murach sin, d’éireodh seachfhreastalaí clárlainne amháin ina chúltaca domhanda don trácht ar fad (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Ceadaigh do shreafaí OAuth agus bailíochtaithe soláthraí seachfhreastalaí seasta a sheachbhóthar nuair a theipeann ar sheiceálacha insroichteachta an tseachfhreastalaí. Bíonn sé as de réir réamhshocraithe mar gur féidir leis seo seoladh IP amach an chuntais a athrú."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Díchumasaigh fíorú deimhnithe TLS don seachfhreastalaí MITM."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Ceadaigh URLanna soláthraí a dhíríonn ar líonraí príobháideacha nó inmheánacha."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Ceadaigh soláthraithe ar localhost, LAN agus raonta IP príobháideacha. Tá sé seo riachtanach do mhúnlaí áitiúla atá comhoiriúnach le OpenAI agus bíonn sé cumasaithe de réir réamhshocraithe. Fanann críochphointí meiteashonraí néil ar nós 169.254.169.254 blocáilte."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Bain míreanna aschuir inmheánacha ó chéim na tráchtaireachta as sruthanna pas-trí Responses API sula gcuirtear ar aghaidh chuig cliaint iad. Díchumasaigh an bhratach seo chun tráchtaireacht amh ón bhfoinse réamhtheachtach a fháil."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Cuir srianta raoin feidhme i bhfeidhm maidir le rochtain ar uirlisí MCP."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Comhbhrúigh tuairiscí uirlisí MCP chun úsáid tóicín a laghdú."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Cumasaigh próiseáil tascanna cúlra ag am rite."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Díchumasaigh gach seirbhís chúlra, lena n-áirítear athnuachan cuóta agus sioncrónú."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Cuir muinín i scagairí RTK ar leibhéal an tionscadail gan iad a bhailíochtú."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Tosaigh freastalaí WebSocket fíor-ama na deaise tráth an allmhairithe ar phort lúb-ais 20132. Socraigh an bhratach go 0 nó false chun é a dhíchumasú. Chun é a nochtadh ar LAN, teastaíonn LIVE_WS_HOST=0.0.0.0 agus LIVE_WS_ALLOWED_ORIGINS freisin."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Ceadaigh do Codex Responses a úsáid thar WebSocket. Nuair atá sé díchumasaithe, téann Codex ar ais chuig HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Seol iarratais a bhfuil buiséad ídithe acu chuig an soláthraí agus múnla cúltaca éigeandála saor in aisce."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Sioncrónaigh sonraí praghsála go huathoibríoch. Ní mór don athróg timpeallachta PRICING_SYNC_ENABLED a bheith true freisin."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Tar éis sioncrónú soláthraithe agus múnlaí, athghin próifílí ~/.codex/*.config.toml ón gcatalóg bheo. Ní athraíonn sé seo cumraíocht ghníomhach ná réamhshocraithe Codex riamh agus tá sé as de réir réamhshocraithe."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Tar éis sioncrónú soláthraithe agus múnlaí, athghin próifílí ~/.claude/profiles/'<name>'/settings.json ón gcatalóg bheo. Ní athraíonn sé seo cumraíocht ghníomhach ná réamhshocraithe Claude riamh agus tá sé as de réir réamhshocraithe."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Díchumasaigh críochphointe seiceála sláinte na háisce logánta."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Díchumasaigh an tseiceáil sláinte um bhailíochtú tócan."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Logáil ID áicse",
         "description": "Áirítear réamhghluaiste áicse i línte loga AUTH (m.sh. \"Á úsáid áicse '<provider>' áicse: abc12345...\"). Díchumaithe go réamhshocraithe chun náisiúntais áicse a chomhaireachtáil ó chomhtharláithíocht / iad logaíochtaí próisis il-tennant. Neamhspleách ó Mhódúgh Dúille; ní féidir é seo a léiriú trí Mhódúgh Dúille a chaitheamh."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Díchumasaigh Logáil Isteach le Pasfhocal le OIDC",
         "description": "Nuair a bhíonn OIDC cumasaithe, díchumasaigh logáil isteach le pasfhocal ionas nach mbeidh úsáideoirí in ann fíordheimhniú a dhéanamh ach trí Shíniú Isteach Aonair OIDC. Nuair atá sé díchumasaithe (réamhshocrú), tá logáil isteach le pasfhocal agus OIDC araon ar fáil."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "Frithdhúnadh Egress-IP OpenCode Zen",
-        "description": "Cuir OpenCode Zen (opencode-zen) le teaghlach frithdhúnta réamhshocraithe egress-IP, ionas go gcuirfidh 429 ar cheangal Zen amháin fuarú ar gach comhcheangal Zen a roinneann a egress IP chomh maith. Múchta de réir réamhshocraithe: tá Zen eochraithe agus fuaraíonn gach ceangal as féin, díreach mar a bhí roimhe seo. Bíonn tosaíocht i gcónaí ag luach sainráite CALO_EGRESS_IP_LOCK_PROVIDERS ar an mbratach seo."
+        "description": "Cuir OpenCode Zen (opencode-zen) le teaghlach frithdhúnta réamhshocraithe egress-IP, ionas go gcuirfidh 429 ar cheangal Zen amháin fuarú ar gach comhcheangal Zen a roinneann a egress IP chomh maith. Múchta de réir réamhshocraithe: tá Zen eochraithe agus fuaraíonn gach ceangal as féin, díreach mar a bhí roimhe seo. Bíonn tosaíocht i gcónaí ag luach sainráite OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS ar an mbratach seo."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "Rialacha Earráide Lántéacs OpenCode",
@@ -15702,7 +15702,7 @@
         "label": "Athsheinm Réasúnaíochta",
         "description": "Cuir réasúnaíocht samhla i dtaisce agus athsheinn í thar chomhráite ilbhabhta. Díchumasaigh chun stop a chur le stóráil agus athinstealladh réasúnaíochta."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Iompar App-Server Codex",
         "description": "Lig do Codex an t-iompar áitiúil app-server WebSocket JSON-RPC a úsáid (codexTransport=app-server). Nuair atá sé múchta, filleann naisc a roghnaigh app-server ar iompair eile Codex."
       },
@@ -15714,13 +15714,13 @@
         "label": "Ailiyacha Modailíochtaí Díchumaithe",
         "description": "Master switch for the no-think/'<provider>'/'<model>' gateway aliases. On (default): /v1/models advertises a no-thinking variant for every eligible thinking-capable Claude model, and a no-think/ id sent on a request resolves back to the real model with reasoning suppressed. Off: no variants are advertised and a no-think/ id is treated like any other unknown model id. The per-model ModelSpec.noThinkingAlias opt-in/opt-out still applies while this is on."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Díchumasaigh Leaganacha Leibhéal Machnaimh",
         "description": "Díchumasaigh giniúint leaganacha leibhéal machnaimh (m.sh. -low, -medium, -high) i gcatalóg /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Lánaí Iontrála Fíorúla Oiriúnaitheacha",
-        "description": "Cumasaigh lánaí iontrála fíorúla oiriúnaitheacha de réir tionónta le haghaidh seolta soláthraithe (#9654): ní chuireann borradh ó thionónta amháin earráid 503 ar thionónta eile a thuilleadh. Bíonn tosaíocht ag an athróg thimpeallachta CALO_CHAT_VIRTUAL_LANES ar an sárú deais seo; téann na hathruithe i bhfeidhm nuair a atosófar an freastalaí."
+        "description": "Cumasaigh lánaí iontrála fíorúla oiriúnaitheacha de réir tionónta le haghaidh seolta soláthraithe (#9654): ní chuireann borradh ó thionónta amháin earráid 503 ar thionónta eile a thuilleadh. Bíonn tosaíocht ag an athróg thimpeallachta OMNIROUTE_CHAT_VIRTUAL_LANES ar an sárú deais seo; téann na hathruithe i bhfeidhm nuair a atosófar an freastalaí."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Miorbhairí Cloch Fheidhmíochta",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Uathghlanadh Baisceanna & Comhad",
-        "description": "Lig don scanadh glanta uathoibríoch poist theirminéil (críochnaithe/teipthe/cealaithe/imithe in éag) de chuid Batch API atá níos sine ná CALO_BATCH_RETENTION_DAYS a scriosadh, mar aon lena seicphointí in aghaidh na líne, agus ábhar BLOB na gcomhad uaslódáilte atá thar a expires_at féin a ghlanadh. Díchumasaithe de réir réamhshocraithe: coinníonn gach suiteáil atá ann cheana na sonraí seo díreach mar a bhí roimhe seo go dtí go roghnaíonn oibreoir é. Ní dhéantar difear don bhealach DELETE /api/v1/batches/delete-completed a thionscnaíonn an t-oibreoir ar cheachtar bealach -- is conradh API poiblí ar leith, neamhchoinníollach é."
+        "description": "Lig don scanadh glanta uathoibríoch poist theirminéil (críochnaithe/teipthe/cealaithe/imithe in éag) de chuid Batch API atá níos sine ná OMNIROUTE_BATCH_RETENTION_DAYS a scriosadh, mar aon lena seicphointí in aghaidh na líne, agus ábhar BLOB na gcomhad uaslódáilte atá thar a expires_at féin a ghlanadh. Díchumasaithe de réir réamhshocraithe: coinníonn gach suiteáil atá ann cheana na sonraí seo díreach mar a bhí roimhe seo go dtí go roghnaíonn oibreoir é. Ní dhéantar difear don bhealach DELETE /api/v1/batches/delete-completed a thionscnaíonn an t-oibreoir ar cheachtar bealach -- is conradh API poiblí ar leith, neamhchoinníollach é."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Léas Cuntais Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Smaointeoireacht Achoimrithe Claude OAuth",
-        "description": "Lig d'iarratas Claude OAuth a iarrann smaointeoireacht inléite (thinking.display \"summarized\") an béite Anthropic redact-thinking-2026-02-12 a fhágáil ar lár, rud a fhágann murach sin go seolann Anthropic bloic smaointeoireachta fholmha le síniú amháin ar ais. Díchumasaithe de réir réamhshocraithe: tá an béite sin mar chuid de mhéarlorg sreinge Claude Code OAuth, agus mar sin coimeádann iarratais OAuth gan athrú é. Glacann iarratais Claude a úsáideann eochair API le smaointeoireacht achoimrithe cheana féin gan an bhratach seo; ní shroicheann CALO_REDACT_THINKING=false OAuth ach amháin nuair atá an bhratach seo ar siúl."
+        "description": "Lig d'iarratas Claude OAuth a iarrann smaointeoireacht inléite (thinking.display \"summarized\") an béite Anthropic redact-thinking-2026-02-12 a fhágáil ar lár, rud a fhágann murach sin go seolann Anthropic bloic smaointeoireachta fholmha le síniú amháin ar ais. Díchumasaithe de réir réamhshocraithe: tá an béite sin mar chuid de mhéarlorg sreinge Claude Code OAuth, agus mar sin coimeádann iarratais OAuth gan athrú é. Glacann iarratais Claude a úsáideann eochair API le smaointeoireacht achoimrithe cheana féin gan an bhratach seo; ní shroicheann OMNIROUTE_REDACT_THINKING=false OAuth ach amháin nuair atá an bhratach seo ar siúl."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Deisiú Glao Uirlise Kiro",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Ní thacaíonn an soláthraí le haschur struchtúrtha",
     "contextWindowMismatch": "Sáraíonn an t-iarratas fuinneog chomhthéacs an tsoláthraí"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Díchumasaigh giniúint leaganacha leibhéil smaointeoireachta (m.sh. -low, -medium, -high) i gcatalóg /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Díchumasaigh giniúint leaganacha leibhéil smaointeoireachta (m.sh. -low, -medium, -high) i gcatalóg /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Gabh casadh comhrá simplithe (leid úsáideora, freagra cúnta, uirlisí ar a dtugtar) le haghaidh seisiúin gníomhaire-códaithe agus nochtaigh iad trí GET /v1/me/sessions/{id}/messages d'úinéir an tseisiúin. Múchta de réir réamhshocraithe: ní ghlactar casadh mura bhfuil an bhratach seo cumasaithe. Níor gabhadh riamh le haghaidh eochracha noLog API.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Nuair a chríochnaíonn sruth Críochnaithe Comhrá aonrogha a sheachadtar téacs cheana féin le bailchríoch in aghaidh an tsrutha_reason faid, coinnigh an teirminéal sin agus déan ONE iarratas breise chuig an nasc soláthraí céanna, réamhlíonta leis an téacs seachadta, ionas gur féidir leis an bhfreagra leanúint ar aghaidh. Tá teorainn leis an iarratas breise: ar a mhéad 2048 comhartha aschuir bhreise, 30 soicind agus 64 KiB de fhrámaí coinnithe. Faigheann an cliant críochfort amháin agus críochfort singil [DONE] fós, agus cuireann an úsáid a fhaigheann sé an dá fhorghníomhú suas (cosnaíonn an ceann breise leid iomlán arís). Ní shíntear teorainn a leag an cliant air féin (max_tokens, max_completion_tokens, max_output_tokens) riamh leis: nuair a ídíodh é, nó nuair nach fios a chuid eile, níl aon iarratas breise ann. Ní leantar ar aghaidh riamh le glaonna uirlisí, diúltuithe, roinnt roghanna, fuaime nó seisiún nasctha. Má theipeann ar an síneadh, má stopann sé, nó mura macalla é deireadh an téacs seachadta, seachadtar an teirminéal fad bunaidh gan athrú. Múchadh de réir réamhshocraithe: agus an bhratach bainte as na frámaí srutha níl aon athrú ar bheart an bheart agus ní dhéantar aon iarratas breise.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Lig do teaglama seicheamhach réasúnaíocht sprioc sruthú Comhlánaithe Comhrá a choinneáil siar go dtí go dtiocfaidh a chéad chomhartha freagartha, in ionad an sruth a ghealladh a thosaíonn an réasúnaíocht faoi láthair. Ní dhéantar difear ach do combos a roghnaíonn `retainReasoningBeforeAnswer: true` ina config féin; ní dheonaíonn na mainneachtainí teaglama domhanda é riamh. Le linn dó a bheith i seilbh, coinnítear 64 KiB ar a mhéad agus tá an buiséad céad-aschuir atá fágtha i bhfeidhm fós. Má ghearrtar an sprioc nó má chuirtear deireadh leis le linn réasúnaíochta, bogann an teaglama go dtí an chéad sprioc eile. Ní chuirtear an téacs réasúnaíochta coinnithe ar aghaidh chuig an sprioc sin, arna lua mar shonraí neamhiontaofa i bpríomhtheachtaireacht chórais, ach amháin nuair atá soláthraí an sprice liostaithe i `reasoningCheckpointProviders` an teaglama ; seachas sin gheobhaidh an chéad sprioc eile an t-iarratas bunaidh. Ní chuirtear réasúnaíocht sínithe, criptithe nó ceilte ar aghaidh choíche. Iarratais aonrogha gan uirlisí, stair uirlisí nó seisiún faoi cheangal amháin. Amach de réir réamhshocraithe: agus an bhratach múchta, nó gan an rogha rogha an diúltaithe teaglama, sroicheann an réasúnaíocht an cliant an nóiméad a thagann sé.",

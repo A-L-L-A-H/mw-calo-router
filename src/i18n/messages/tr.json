@@ -1219,20 +1219,20 @@
     "pageSummary": "{pageCount}{page} sayfası"
   },
   "disabled": "Devre dışı",
-  "featureFlagCaloEmergencyFallbackDescription": "Bütçesi tükenmiş istekleri acil durum ücretsiz yedek sağlayıcıya/modele yönlendirin.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Bütçesi tükenmiş istekleri acil durum ücretsiz yedek sağlayıcıya/modele yönlendirin.",
   "featureFlagArenaEloSyncEnabledDescription": "Model zekası sıralamaları için periyodik Arena AI liderlik tablosu ELO senkronizasyonunu etkinleştirin.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Kombinasyon yönlendirmesi model değiştirdiğinde konuşma özetleri oluşturup ekleyin. Model değişikliklerini birbirinden bağımsız ele almak ve mevcut ve gelecekteki tüm kombinasyonlar için arka plandaki devir isteklerini önlemek üzere devre dışı bırakın.",
   "featureFlagReasoningReplayEnabledDescription": "Çok turlu konuşmalarda model muhakemesini önbelleğe alın ve yeniden oynatın. Muhakemeyi saklamayı ve yeniden enjekte etmeyi durdurmak için devre dışı bırakın.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "/v1/models üzerinde claude/&lt;provider&gt;/&lt;model&gt; ayna kimliklerini tanıtın, böylece Claude Code geçidi model keşfi, Claude olmayan modelleri listeler. Uyarı: Küresel olarak etkinleştirildiğinde tüm istemciler için katalog girişlerini iki katına çıkarır.",
   "featureFlagNoThinkingAliasEnabledDescription": "no-think/&lt;provider&gt;/&lt;model&gt; ağ geçidi takma adları için ana anahtar. Açık (varsayılan): /v1/models, uygun olan ve düşünme yeteneğine sahip her Claude modeli için düşünmeyen bir varyant sunar ve istekte gönderilen bir no-think/ kimliği, muhakeme devre dışı bırakılarak gerçek modele çözümlenir. Kapalı: hiçbir varyant sunulmaz ve bir no-think/ kimliği, diğer bilinmeyen model kimlikleri gibi değerlendirilir. Bu seçenek açıkken model bazındaki ModelSpec.noThinkingAlias katılım/ayrılma ayarı geçerliliğini korur.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Sağlayıcı gönderimi için kiracı başına uyarlanabilir sanal kabul şeritlerini etkinleştirin (#9654): bir kiracının ani yükü artık diğerinde 503 hatasına neden olmaz. CALO_CHAT_VIRTUAL_LANES ortam değişkeni bu panel ayarına göre önceliklidir; değişiklikler sunucu yeniden başlatıldığında geçerli olur.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Sağlayıcı gönderimi için kiracı başına uyarlanabilir sanal kabul şeritlerini etkinleştirin (#9654): bir kiracının ani yükü artık diğerinde 503 hatasına neden olmaz. OMNIROUTE_CHAT_VIRTUAL_LANES ortam değişkeni bu panel ayarına göre önceliklidir; değişiklikler sunucu yeniden başlatıldığında geçerli olur.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Kontrol paneli sağlayıcı sayfaları: Ücretsiz rozetini yalnızca sağlayıcının dikkate aldığı sinyallere göre gösterir — belgelenmiş bir ücretsiz katmanı olmayan kayıtlı sağlayıcılarda görünen ad sezgisini, Boole türünde olmayan ücretsiz alanlarını ve :free son eklerini kullanmaz. Kapalı olduğunda geçmiş rozet kuralını korur.",
   "featureFlagProxySkipRecentlyFailedDescription": "Proxy havuzları ve opencode'un hesap başına rotasyonu, henüz başarısız olmuş bir proxy'nin (reddedilen TCP yoklaması veya proxy üzerinden alınan 429 yanıtı) süreç başına belirlenen ve her tekrarda üst sınıra kadar iki katına çıkan bir süre boyunca yeniden kullanılmasını engeller. Proxy durumuna hiçbir şey yazılmaz; tüm adaylar kenara ayrıldığında seçim değişmeden kalır. Varsayılan olarak açıktır; `false` normal seçimi geri getirir.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Kotası egress adresine göre bölünen sağlayıcılar için, yakın zamanda reddedilmiş bir üyenin gözlemlenen egress adresini paylaşan pool üyesini sağlıklı üyelerin hemen altına yerleştirir. Yalnızca sıralama, asla hariç tutulmaz. Okuduğu ret sinyalini üreten PROXY_SKIP_RECENTLY_FAILED gerekir. Varsayılan olarak kapalı: seçim sırası tam olarak düz rotasyondur.",
   "featureFlagProxyPoolEgressObservationDescription": "Kontrol panelinde bir proxy havuzunun altında, son 24 saatte üyelerine kaç farklı gözlemlenen çıkış IP'sinin hizmet verdiğini, bunları kaç bağlantının kullandığını ve tek bir IP'nin arkasında en fazla kaç bağlantı görüldüğünü gösterir. Salt okunurdur, proxy günlüğünden hesaplanır ve yönlendirme için asla kullanılmaz. Varsayılan olarak kapalıdır: havuz düzenleyicisi değişmeden kalır ve gözlem rotası null yanıtını verir.",
   "featureFlagProxyOperatorEgressDescription": "Operatör tarafından gönderilen, her havuz üyesi için tarihli gözlenen adresleri kabul edin ve bunları görüntüleme ve havuz sıralaması için günlük okuması ile birleştirin. Varsayılan olarak kapalıdır: gönderme rotası 404 yanıtı verir ve havuz okumaları tamamen eskisi gibi davranır.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Proxy sağlık taramasında, hedefin reddettiği bir yoklamanın (401/403/429: proxy isteği iletti, hedef bu çıkış IP'sini reddetti) proxy'nin ardışık başarısızlık serisini, başarıyla iletilen bir yoklamada olduğu gibi sıfırlamasını sağlar. Varsayılan olarak kapalıdır: bir ret nötr kalır ve seriyi korur. 5xx her iki durumda da sonuçsuz kalır ve bir ret hiçbir zaman proxy'yi kaldırmaz, devre dışı bırakmaz veya yeniden etkinleştirmez.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Otomatik temizleme işleminin, CALO_BATCH_RETENTION_DAYS değerinden daha eski olan ve son duruma ulaşmış (tamamlanmış/başarısız/iptal edilmiş/süresi dolmuş) Batch API işlerini satır bazındaki kontrol noktalarıyla birlikte silmesine ve kendi expires_at sürelerini aşmış yüklenen dosyaların BLOB içeriğini temizlemesine izin verin. Varsayılan olarak kapalıdır: operatör etkinleştirene kadar mevcut tüm kurulumlar bu verileri aynen eskisi gibi saklar. Operatör tarafından tetiklenen DELETE /api/v1/batches/delete-completed rotası her iki durumda da etkilenmez; bu, ayrı ve koşulsuz bir genel API sözleşmesidir.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Otomatik temizleme işleminin, OMNIROUTE_BATCH_RETENTION_DAYS değerinden daha eski olan ve son duruma ulaşmış (tamamlanmış/başarısız/iptal edilmiş/süresi dolmuş) Batch API işlerini satır bazındaki kontrol noktalarıyla birlikte silmesine ve kendi expires_at sürelerini aşmış yüklenen dosyaların BLOB içeriğini temizlemesine izin verin. Varsayılan olarak kapalıdır: operatör etkinleştirene kadar mevcut tüm kurulumlar bu verileri aynen eskisi gibi saklar. Operatör tarafından tetiklenen DELETE /api/v1/batches/delete-completed rotası her iki durumda da etkilenmez; bu, ayrı ve koşulsuz bir genel API sözleşmesidir.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "xai-oauth bağlantıları için canlı xAI model kataloğunu, sabit statik başlangıç verisi yerine OAuth bearer belirtecini kullanarak https://api.x.ai/v1/models adresinden alın. Varsayılan olarak kapalıdır: xai-oauth, statik başlangıç verisini değişmeden sunmaya devam eder. Herhangi bir çözümleme hatasında keşif işlemi başlangıç verisine geri döner.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Başlangıç veritabanı bütünlük/sağlık denetimini, tamamlanana kadar başlangıcı engellemek yerine sunucu istekleri kabul etmeye başladıktan sonra çalıştırın. Varsayılan olarak kapalıdır: başlangıç, bu değişiklikten önce olduğu gibi denetim tamamlanana kadar engellenir; böylece bozuk bir veritabanı ilk istek sunulmadan önce yine tespit edilir.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "/v1/models üzerindeki claude/ keşfini ve functional-gateway yansımalarını iyileştirin. Varsayılan olarak kapalıdır: her iki yansıtma geçişi de tam olarak eskisi gibi davranır. Açıkken: claude/ keşif yansımaları, listelenen akıl yürütme çabası varyantlarını (-low/-medium/-high/-xhigh) da kapsar; istek yolunun oluşturamadığı yerleşik auto/* kimliklerini ve zaten listelenmiş bir diğer adı atlar. functional-gateway yansımaları ise kombinasyonları ve Calo tarafından oluşturulan kimlikleri (claude/, no-think/) atlar, sahibi owned_by alanından alır, sahibini hiçbir zaman kendi ağ geçidi olarak kullanmaz, blockedProviders içinde devre dışı bırakılan ağ geçitlerini ve bir ağ geçidinin yetkili canlı kataloğunda bulunmayan modelleri atlar.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Yüklü Codex'in kendi model kataloğundan ~/.codex/omniroute-models.json dosyasını yazar (model başına yaklaşık 60 KB). Codex'i yükselttikten sonra yeniden uygulayın.",
     "codexCatalogWarning": "Codex'in /model seçicisi güncellenmedi: Calo yüklü Codex model kataloğunu okuyamadı.",
     "codexDesktopRegister": "Codex Masaüstüne Ekle",
-    "codexDesktopHint": "CALO_API_KEY Codex Masaüstü ortamında ayarlayın. Sağlayıcıyı eklediğinizde mevcut sağlayıcınız ve sohbet geçmişiniz korunur.",
+    "codexDesktopHint": "OMNIROUTE_API_KEY Codex Masaüstü ortamında ayarlayın. Sağlayıcıyı eklediğinizde mevcut sağlayıcınız ve sohbet geçmişiniz korunur.",
     "codexDesktopRegistered": "Codex Desktop'ı yeniden başlatın, ardından Model Sağlayıcılarda Calo seçin ve bir model seçin. Devam ettirmek için sohbetin orijinal sağlayıcısına geçin.",
     "codexContextWindow": "Bağlam penceresi",
     "codexContextWindowDefault": "Model varsayılanı",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Zaman aşımı (ms)",
     "decisionMinConfidenceLabel": "Minimum güven",
     "decisionComboModelHint": "Karar, sağlayıcı modellerinizden birini (provider/model) kullanarak Calo sürecinde yürütülür. Yönlendirme gruplarının adları kabul edilmez.",
-    "decisionCredentialHint": "Anahtar, API anahtarı tarafından bu bağlantıya izin veriliyorsa, bu ID tarafından tanımlanan depolanan bağlantıdan veya CALO_DECISION_API_KEY ortam değişkeninden alınır. Yönlendirme grubu hiçbir anahtarı saklamaz.",
+    "decisionCredentialHint": "Anahtar, API anahtarı tarafından bu bağlantıya izin veriliyorsa, bu ID tarafından tanımlanan depolanan bağlantıdan veya OMNIROUTE_DECISION_API_KEY ortam değişkeninden alınır. Yönlendirme grubu hiçbir anahtarı saklamaz.",
     "decisionDescriptionsLabel": "Model açıklamaları",
     "decisionDescriptionsHint": "Karar motoruna her modelin neyi iyi yaptığını söyleyin. Alanda gösterilen oluşturulan örnek metni kullanmak için bir satırı boş bırakın.",
     "decisionRemoveDescription": "Kaldırmak",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Eşleşen abonelik yok",
         "CORE_CONFIG_NOT_GENERATED": "Yerel çekirdek yapılandırması oluşturulmadı; uygulanan dosya değişmedi. Yolu kontrol edip yenileyin.",
         "CORE_CONFIG_NOT_APPLIED": "Oluşturulan çekirdek yapılandırma, benimsenmiş dosyayı değiştiremedi; bunun yerine yanındaki kopya tutuldu.",
-        "CORE_RELOAD_UNDECLARED": "Değiştirilen çekirdek yapılandırması için bir yeniden yükleme kanalı bildirilmemiş. Birini bildirin: uyumlu bir çekirdekte bir denetim URL'si, JSON bağımsız değişken dizisi olarak CALO_PROXY_CORE_RELOAD_COMMAND değişkeni veya dışarıdaki bir gözlemci için external değeri.",
+        "CORE_RELOAD_UNDECLARED": "Değiştirilen çekirdek yapılandırması için bir yeniden yükleme kanalı bildirilmemiş. Birini bildirin: uyumlu bir çekirdekte bir denetim URL'si, JSON bağımsız değişken dizisi olarak OMNIROUTE_PROXY_CORE_RELOAD_COMMAND değişkeni veya dışarıdaki bir gözlemci için external değeri.",
         "CORE_RELOAD_FAILED": "Proxy çekirdeği yeniden yüklenemedi; yeni yapılandırma dosyası olduğu yerde kalır. Yeniden yükleme komutunu kontrol edip yenileyin.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Üretim sırasında bazı girdiler atlandı. Sunucu günlüğüne bakın."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Kimlik doğrulama uygulamanıza erişiminizi kaybederseniz her kod bir kez giriş yapmanızı sağlar. Bir daha gösterilmeyecekler.",
     "mfaBackupCodesRemaining": "Kalan kurtarma kodları: {count}",
     "mfaDisableDesc": "İki faktörlü kimlik doğrulamayı kapatmak için parolanızı ve geçerli bir kodu (veya bir kurtarma kodunu) girin.",
-    "mfaRecoveryHint": "Kayıp cihaz kurtarma: sunucuyu CALO_DISABLE_MFA=true ile başlatın ve doğrudan ana makineden giriş yapın.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA ayarlı: bu ana makineden yapılan girişler ikinci faktörü atlar. Erişimi geri kazandığınızda kaldırın.",
+    "mfaRecoveryHint": "Kayıp cihaz kurtarma: sunucuyu OMNIROUTE_DISABLE_MFA=true ile başlatın ve doğrudan ana makineden giriş yapın.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA ayarlı: bu ana makineden yapılan girişler ikinci faktörü atlar. Erişimi geri kazandığınızda kaldırın.",
     "piiMasking": {
       "title": "Kişisel veri maskeleme",
       "description": "Hangi kişisel veri türlerinin maskeleneceğini seçin ve kendi desenlerinizi ekleyin. Aşağıda gösterilen özellik bayraklarını açana kadar maskeleme kapalı kalır.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Uzun araç sonuçlarını proaktif olarak kısaltın",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Bir bağlantıya proxy atanmadığında, çalışan ilk kayıt defteri proxy'sini otomatik olarak seçin. Varsayılan olarak kapalıdır, aksi takdirde bir kayıt defteri proxy'si tüm trafik için genel bir yedek haline gelir (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Proxy erişilebilirlik kontrolleri başarısız olduğunda, OAuth ve sağlayıcı doğrulama akışlarının sabitlenmiş bir proxy'yi atlamasına izin verin. Bu işlem hesabın çıkış IP'sini değiştirebileceğinden varsayılan olarak kapalıdır."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "MITM proxy'si için TLS sertifikası doğrulamasını devre dışı bırakın."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Özel veya dahili ağları işaret eden sağlayıcı URL'lerine izin verin."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "localhost, LAN ve özel IP aralıklarındaki sağlayıcılara izin verin. Bu, yerel OpenAI uyumlu modeller için gereklidir ve varsayılan olarak etkindir. 169.254.169.254 gibi bulut meta veri uç noktaları engellenmeye devam eder."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "İstemcilere iletmeden önce Responses API doğrudan geçiş akışlarından dahili yorum aşaması çıktı öğelerini kaldırın. Ham kaynak yorumlarını almak için bu bayrağı devre dışı bırakın."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "MCP aracı erişimi için kapsam kısıtlamalarını uygulayın."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Token kullanımını azaltmak için MCP aracı açıklamalarını sıkıştırın."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Çalışma zamanında arka plan görevi işlemeyi etkinleştirin."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Kota yenileme ve senkronizasyon dahil tüm arka plan hizmetlerini devre dışı bırakın."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Proje düzeyindeki RTK filtrelerine doğrulama yapmadan güvenin."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "İçe aktarma sırasında gerçek zamanlı panel WebSocket sunucusunu 20132 numaralı geri döngü (loopback) bağlantı noktasında başlatın. Devre dışı bırakmak için bayrağı 0 veya false olarak ayarlayın. LAN erişimi için ayrıca LIVE_WS_HOST=0.0.0.0 ve LIVE_WS_ALLOWED_ORIGINS gerekir."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Codex'in WebSocket üzerinden Responses kullanmasına izin verin. Devre dışı bırakıldığında, Codex HTTP Responses'a geri döner."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Bütçesi tükenmiş istekleri acil durum ücretsiz yedek sağlayıcısına ve modeline yönlendirin."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Fiyatlandırma verilerini otomatik olarak senkronize edin. PRICING_SYNC_ENABLED ortam değişkeni de true olmalıdır."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Sağlayıcı-model senkronizasyonundan sonra, canlı katalogdan ~/.codex/*.config.toml profillerini yeniden oluşturun. Bu işlem aktif veya varsayılan Codex yapılandırmasını asla değiştirmez ve varsayılan olarak kapalıdır."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Sağlayıcı-model senkronizasyonundan sonra, canlı katalogdan ~/.claude/profiles/'<name>'/settings.json profillerini yeniden oluşturun. Bu işlem aktif veya varsayılan Claude yapılandırmasını asla değiştirmez ve varsayılan olarak kapalıdır."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Yerel örnek sağlık kontrolü (health-check) uç noktasını devre dışı bırakın."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Token doğrulama sağlık kontrolünü devre dışı bırakın."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Hesap Kimliklerini Kaydet",
         "description": "AUTH log satırlarında hesap önekinin dahil edilmesine izin ver (ör. \"'<provider>' hesabı kullanılıyor: abc12345...\"). Paylaşılan/çok kiracılı süreç loglarından hesap tanımlayıcılarının kısaltılması için varsayılan olarak devre dışıdır. Hata Ayıklama Modundan bağımsızdır; Hata Ayıklama Modunun değiştirilmesi bu ayarı açığa çıkarmaz."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "OIDC ile Şifre Girişini Devre Dışı Bırak",
         "description": "OIDC etkinleştirildiğinde, kullanıcıların yalnızca OIDC Tek Kimlik Doğrulaması ile kimlik doğrulaması yapabilmesi için şifre girişini devre dışı bırakır. Devre dışı olduğunda (varsayılan), hem şifre girişi hem de OIDC kullanılabilir."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen Çıkış-IP Kilitlenmesi",
-        "description": "OpenCode Zen (opencode-zen) varsayılan çıkış-IP kilitlenme ailesine eklenir, böylece bir Zen bağlantısında 429 verilmesi, aynı çıkış IP'sini paylaşan tüm diğer Zen bağlantılarını da serinletir. Varsayılan olarak kapalıdır: Zen anahtarlanır ve her bağlantı tam olarak daha önce olduğu gibi kendi kendine serinletir. Açıkça belirtilen bir CALO_EGRESS_IP_LOCK_PROVIDERS değeri bu bayrağa her zaman önceliklidir."
+        "description": "OpenCode Zen (opencode-zen) varsayılan çıkış-IP kilitlenme ailesine eklenir, böylece bir Zen bağlantısında 429 verilmesi, aynı çıkış IP'sini paylaşan tüm diğer Zen bağlantılarını da serinletir. Varsayılan olarak kapalıdır: Zen anahtarlanır ve her bağlantı tam olarak daha önce olduğu gibi kendi kendine serinletir. Açıkça belirtilen bir OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS değeri bu bayrağa her zaman önceliklidir."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode Tam Metin Hata Kuralları",
@@ -15702,7 +15702,7 @@
         "label": "Düşünme Tekrarı",
         "description": "Model düşünme süreçlerini çoklu tur sohbetler arasında önbelleğe alın ve tekrarlayın. Saklamayı ve yeniden enjekte etmeyi durdurmak için devre dışı bırakın."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex Uygulama Sunucusu Taşıma Sistemi",
         "description": "Codex'in yerel uygulama sunucusu WebSocket JSON-RPC taşıma sistemini (codexTransport=app-server) kullanmasına izin verin. Kapalıyken, uygulama sunucusuna ayrılan bağlantılar, Codex'in diğer taşıma sistemlerine geri döner."
       },
@@ -15714,13 +15714,13 @@
         "label": "Düşünme-İstemeyen Model Takma Adları",
         "description": "no-think/'<provider>'/'<model>' geçit takma adlarının ana anahtarı. Açık (varsayılan): /v1/models, uygun her düşünme yetenekli Claude modeli için bir düşünme-istemeyen varyantı duyurur ve bir istekte gönderilen no-think/ kimliği, akıl yürütme bastırılmış gerçek modele geri çözümlenir. Kapalı: hiçbir varyant duyurulmaz ve no-think/ kimliği, diğer herhangi bir bilinmeyen model kimliği gibi davranır. Bu açıkken model başına ModelSpec.noThinkingAlias seçim yapma/vazgeçme özelliği yine de geçerlidir."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Düşünme Seviyesi Varyantlarını Devre Dışı Bırak",
         "description": "/v1/models kataloğunda düşünme seviyesi varyantlarının (ör. -low, -medium, -high) oluşturulmasını devre dışı bırakır."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Uyarlama Sanal Kabul Yolları",
-        "description": "Sağlayıcı dağıtımı için kiracı başına uyarlama sanal kabul yollarını etkinleştir (#9654): Bir kiracının ani yük artışı artık diğerini 503 yapmaz. CALO_CHAT_VIRTUAL_LANES çevre değişkeni bu gösterge panosu geçersiz kılma üzerinden önceliklidir; değişiklikler sunucu yeniden başlatıldığında etkinleşir."
+        "description": "Sağlayıcı dağıtımı için kiracı başına uyarlama sanal kabul yollarını etkinleştir (#9654): Bir kiracının ani yük artışı artık diğerini 503 yapmaz. OMNIROUTE_CHAT_VIRTUAL_LANES çevre değişkeni bu gösterge panosu geçersiz kılma üzerinden önceliklidir; değişiklikler sunucu yeniden başlatıldığında etkinleşir."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Fonksiyonel Geçit Aynaları",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Toplu İş ve Dosya Otomatik Temizlemesi",
-        "description": "Otomatik temizlik taramasının, CALO_BATCH_RETENTION_DAYS gününden eski uç durumlu (tamamlanmış/hata/iptal/sona ermiş) Toplu API işlerini, satır bazlı denetim noktalarını ve yüklü dosyaların BLOB içeriğinin kendi expires_at sürelerini aşanlarını silmesine izin verir. Varsayılan olarak kapalıdır: her mevcut kurulum, bir operatör dahil olmadıkça bu veriyi öncekiyle birebir aynı şekilde korur. Operatör tetikli DELETE /api/v1/batches/delete-completed rotası etkilenmez; bu ayrı, koşulsuz bir genel API sözleşmesidir."
+        "description": "Otomatik temizlik taramasının, OMNIROUTE_BATCH_RETENTION_DAYS gününden eski uç durumlu (tamamlanmış/hata/iptal/sona ermiş) Toplu API işlerini, satır bazlı denetim noktalarını ve yüklü dosyaların BLOB içeriğinin kendi expires_at sürelerini aşanlarını silmesine izin verir. Varsayılan olarak kapalıdır: her mevcut kurulum, bir operatör dahil olmadıkça bu veriyi öncekiyle birebir aynı şekilde korur. Operatör tetikli DELETE /api/v1/batches/delete-completed rotası etkilenmez; bu ayrı, koşulsuz bir genel API sözleşmesidir."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravity Hesap Kiralama",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth Özetlenmiş Düşünme",
-        "description": "Okunabilir düşünme (thinking.display \"summarized\") isteyen bir Claude OAuth isteğinin, Anthropic'in boş, yalnızca imzalı düşünme blokları dönmesine neden olan redact-thinking-2026-02-12 Anthropic beta'sını bırakmasına izin verir. Varsayılan olarak kapalıdır: bu beta, Claude Code OAuth kablosu parmak izininin bir parçasıdır, bu nedenle OAuth istekleri değiştirilmeksizin korunur. API anahtarlı Claude istekleri bu bayrağı olmadan özetlenmiş düşünmeyi zaten onurlandırır; CALO_REDACT_THINKING=false yalnızca bu bayrak açıkken OAuth'a ulaşır."
+        "description": "Okunabilir düşünme (thinking.display \"summarized\") isteyen bir Claude OAuth isteğinin, Anthropic'in boş, yalnızca imzalı düşünme blokları dönmesine neden olan redact-thinking-2026-02-12 Anthropic beta'sını bırakmasına izin verir. Varsayılan olarak kapalıdır: bu beta, Claude Code OAuth kablosu parmak izininin bir parçasıdır, bu nedenle OAuth istekleri değiştirilmeksizin korunur. API anahtarlı Claude istekleri bu bayrağı olmadan özetlenmiş düşünmeyi zaten onurlandırır; OMNIROUTE_REDACT_THINKING=false yalnızca bu bayrak açıkken OAuth'a ulaşır."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro Araç Çağrısı Onarımı",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Sağlayıcı yapılandırılmış çıktıyı desteklemiyor",
     "contextWindowMismatch": "Talep sağlayıcı bağlam penceresini aşıyor"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "/v1/models kataloğunda düşünme düzeyi varyantlarının (ör. -low, -medium, -high) oluşturulmasını devre dışı bırakın.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "/v1/models kataloğunda düşünme düzeyi varyantlarının (ör. -low, -medium, -high) oluşturulmasını devre dışı bırakın.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Kodlama aracısı oturumları için basitleştirilmiş konuşma dönüşlerini (kullanıcı istemi, asistan yanıtı, çağrılan araçlar) yakalayın ve bunları GET /v1/me/sessions/{id}/messages aracılığıyla oturum sahibine gösterin. Varsayılan olarak kapalı: Bu bayrak etkinleştirilmediği sürece dönüşler yakalanmaz. noLog API anahtarları için hiçbir zaman yakalanmadı.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Halihazırda metin teslim eden tek seçenekli bir Sohbet Tamamlama akışı, yukarı akış bitiş_sebebi uzunluğuyla sona erdiğinde, bu terminali tutun ve aynı sağlayıcı bağlantısına, iletilen metinle önceden doldurulmuş ONE ekstra istekte bulunun, böylece yanıt devam edebilir. Ekstra istek sınırlıdır: en fazla 2048 ekstra çıkış jetonu, 30 saniye ve 64 KiB tutulan çerçeve. İstemci yine de tek bir terminal ve tek bir [DONE] alır ve aldığı kullanım her iki yürütmeyi de toplar (ekstra olanın maliyeti yine tam istemdir). İstemcinin kendisi tarafından belirlenen limit (max_tokens, max_completion_tokens, max_output_tokens) hiçbir zaman genişletilmez: tüketildiğinde veya geri kalanı bilinmediğinde ekstra istek yapılmaz. Araç çağrıları, retler, çeşitli seçenekler, sesli veya bağlantılı oturum içeren dönüşler hiçbir zaman sürdürülmez. Uzantı arızalanırsa, durursa veya iletilen metnin sonu yankılanmazsa, orijinal uzunluktaki terminal değişmeden teslim edilir. Varsayılan olarak kapalı: bayrak kapalıyken akış çerçeveleri bayt bazında değişmez ve ekstra bir istek yapılmaz.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Sıralı bir kombonun, akıl yürütme başladığı anda akışı işlemek yerine, akışlı Sohbet Tamamlamaları hedefinin gerekçesini, ilk yanıt jetonu gelene kadar geride tutmasına izin verin. Yalnızca kendi yapılandırmalarında `retainReasoningBeforeAnswer: true` seçen kombinasyonlar etkilenir; küresel birleşik varsayılanlar bunu asla vermez. Tutarken en fazla 64 KiB tutulur ve hedefin kalan ilk çıktı bütçesi hala geçerlidir. Hedef kesilirse veya muhakeme sırasında zaman aşımına uğrarsa kombo bir sonraki hedefe geçer. Tutulan muhakeme metni, yalnızca hedefin sağlayıcısı kombinasyonun `reasoningCheckpointProviders` listelendiğinde, önde gelen bir sistem mesajında güvenilmeyen veri olarak aktarılarak bu hedefe iletilir; aksi takdirde bir sonraki hedef orijinal isteği alır. İmzalı, şifreli veya gizli gerekçeler asla iletilmez. Araçlar, araç geçmişi veya yalnızca bağlı oturum olmadan tek seçenekli istekler. Varsayılan olarak kapalı: İşaret kapalıyken veya birleşik katılım olmadan, muhakeme, müşteriye geldiği anda ulaşır.",

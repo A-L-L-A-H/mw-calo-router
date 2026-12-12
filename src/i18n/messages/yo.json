@@ -1219,20 +1219,20 @@
     "pageSummary": "Oju-iwe {page} ti {pageCount}"
   },
   "disabled": "Ti pa",
-  "featureFlagCaloEmergencyFallbackDescription": "Darí àwọn ìbéèrè tí wọ́n ti lo gbogbo ààlà ìnáwó wọn sí olùpèsè/àwòṣe ìrànlọ́wọ́ pàjáwìrì ọ̀fẹ́.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Darí àwọn ìbéèrè tí wọ́n ti lo gbogbo ààlà ìnáwó wọn sí olùpèsè/àwòṣe ìrànlọ́wọ́ pàjáwìrì ọ̀fẹ́.",
   "featureFlagArenaEloSyncEnabledDescription": "Mú ìmúdójúìwọ̀n ELO ti àtòjọ ipò Arena AI lẹ́ẹ̀kọ̀ọ̀kan ṣiṣẹ́ fún àwọn ipò òye àwòṣe.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Ṣẹ̀dá kí o sì fi àwọn àkótán ìjíròrò sínú ìbéèrè nígbà tí combo routing bá yí àwòṣe padà. Pa á láti ṣe ìtọ́jú àwọn ìyípadà àwòṣe lọ́tọ̀ọ̀tọ̀ àti láti dènà àwọn ìbéèrè ìfàṣẹ́ránṣẹ́ abẹ́lẹ̀ fún gbogbo combos tó wà àti ti ọjọ́ iwájú.",
   "featureFlagReasoningReplayEnabledDescription": "Cache and replay model reasoning across multi-turn conversations. Disable to stop storing and re-injecting reasoning.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Ṣàfihàn àwọn mirror ids claude/&lt;provider&gt;/&lt;model&gt; lórí /v1/models kí ìṣàwárí àwòṣe gateway Claude Code lè ṣàtòjọ àwọn àwòṣe tí kì í ṣe ti Claude. Ìkìlọ̀: èyí máa sọ iye àwọn àkọsílẹ̀ katalọ́ọ̀gù di ìlọ́po méjì fún gbogbo clients nígbà tí a bá mú un ṣiṣẹ́ kárí ayé.",
   "featureFlagNoThinkingAliasEnabledDescription": "Àkóso àkọ́kọ́ fún àwọn gateway aliases no-think/&lt;provider&gt;/&lt;model&gt;. Títàn (àìyípadà): /v1/models máa ń ṣàfihàn ẹ̀dà tí kò ronú fún gbogbo àwòṣe Claude tó lè ronú tí ó sì yẹ, no-think/ id tí a bá sì fi ránṣẹ́ pẹ̀lú ìbéèrè máa yanjú padà sí àwòṣe gidi pẹ̀lú reasoning tí a tẹ̀ mọ́lẹ̀. Pípa: a kì yóò ṣàfihàn àwọn ẹ̀dà kankan, a ó sì ṣe no-think/ id bí model id àìmọ̀ mìíràn. Àṣàyàn láti tan tàbí pa ModelSpec.noThinkingAlias fún àwòṣe kọ̀ọ̀kan ṣì wúlò nígbà tí èyí bá tàn.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Mú àwọn ọ̀nà ìgbàwọlé aláfojúṣe tí ń mú ara wọn bá ipò mu fún tenant kọ̀ọ̀kan ṣiṣẹ́ fún provider dispatch (#9654): ìrujáde tenant kan kò ní fa 503 fún tenant mìíràn mọ́. env var CALO_CHAT_VIRTUAL_LANES ni ó ṣáájú àtúnṣe dashboard yìí; àwọn ìyípadà yóò bẹ̀rẹ̀ sí í ṣiṣẹ́ nígbà tí server bá tún bẹ̀rẹ̀.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Mú àwọn ọ̀nà ìgbàwọlé aláfojúṣe tí ń mú ara wọn bá ipò mu fún tenant kọ̀ọ̀kan ṣiṣẹ́ fún provider dispatch (#9654): ìrujáde tenant kan kò ní fa 503 fún tenant mìíràn mọ́. env var OMNIROUTE_CHAT_VIRTUAL_LANES ni ó ṣáájú àtúnṣe dashboard yìí; àwọn ìyípadà yóò bẹ̀rẹ̀ sí í ṣiṣẹ́ nígbà tí server bá tún bẹ̀rẹ̀.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Àwọn ojú-ìwé olùpèsè lórí Dashboard: fi báàjì Ọ̀fẹ́ hàn lórí àwọn àmì tí olùpèsè náà fọwọ́ sí nìkan — èyí yọ ọ̀nà ìfojúrí orúkọ ìfihàn, àwọn ààyè ọ̀fẹ́ tí kì í ṣe Boolean àti àwọn ìparí :free kúrò lórí àwọn olùpèsè tí a forúkọsílẹ̀ tí kò ní ipele ọ̀fẹ́ tí a ṣàkọsílẹ̀. Pípa rẹ̀ yóò pa òfin báàjì ìṣáájú mọ́.",
   "featureFlagProxySkipRecentlyFailedDescription": "Àwọn àkójọpọ̀ proxy àti yíyí opencode fún àkọọ́lẹ̀ kọ̀ọ̀kan máa ń dáwọ́ lílo proxy kan tí ó ṣẹ̀ṣẹ̀ kùnà dúró (ìdánwò TCP tí a kọ̀, tàbí 429 tí a gbà nípasẹ̀ rẹ̀) fún àkókò kan nínú process kọ̀ọ̀kan, èyí tí yóò di ìlọ́po méjì ní gbogbo ìgbà tí ó tún ṣẹlẹ̀, títí dé òpin tí a yàn. A kì í kọ ipò proxy sílẹ̀; bí a bá fi gbogbo olùdíje sí ẹ̀gbẹ́ kan, yíyan náà kì í yí padà. Ó wà ní títàn ní àkọ́kọ́; `false` máa ń dá yíyan lasán padà.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Fún àwọn olùpèsè tí a pín ìpín wọn gẹ́gẹ́ bí àdírẹ́sì egress, ó máa ń fi ọmọ ẹgbẹ́ pool tí ó pín àdírẹ́sì egress tí a ṣàkíyèsí ti ọmọ ẹgbẹ́ tí a kọ̀ láìpẹ́ yìí sí ìsàlẹ̀ àwọn ọmọ ẹgbẹ́ tí ó ní ìlera ní tààràtà. Ètò nìkan, a kì í yọ ọ́ kúrò láé. Ó nílò PROXY_SKIP_RECENTLY_FAILED, èyí tí ó ń ṣe àmì ìkọ̀sílẹ̀ tí ó ń kà. Ó wà ní pípa ní àìyípadà: ètò yíyàn jẹ́ yíyípo lásán gan-an.",
   "featureFlagProxyPoolEgressObservationDescription": "Ṣàfihàn, lábẹ́ àkójọpọ̀ proxy kan nínú dashboard, iye àwọn IP egress tí a ṣàkíyèsí tí ó ṣiṣẹ́ fún àwọn ọmọ ẹgbẹ́ rẹ̀ láàárín wákàtí 24 tó kọjá, iye àwọn ìsopọ̀ tí ó lò wọ́n àti iye tó pọ̀ jù tí a rí lẹ́yìn IP kan. Fún kíkà nìkan, a ṣírò rẹ̀ láti inú àkọsílẹ̀ proxy, a kò sì lò ó fún routing láé. Ó wà ní pípa ní àkọ́kọ́: olóòtú àkójọpọ̀ náà kò yí padà, ipa-ọ̀nà àkíyèsí sì ń dá null padà.",
   "featureFlagProxyOperatorEgressDescription": "Gbọ́rọ̀ ẹ̀kọ̀ ẹ̀dà ẹ̀kọ̀ ọ̀rọ̀ ẹ̀kọ̀ ọ̀rọ̀ ní ẹ̀kọ̀ ẹ̀dà ẹ̀kọ̀ ọ̀rọ̀ kí wọ́n sì kọwọ̀ ní ẹ̀kọ̀ ẹ̀dà ẹ̀kọ̀ ọ̀rọ̀ lori ẹ̀kọ̀ ẹ̀dà ẹ̀kọ̀ ọ̀rọ̀. Kò ní ẹ̀kọ̀ ẹ̀dà ọ̀rọ̀: ẹ̀kọ̀ ẹ̀dà ọ̀rọ̀ kò yà 404 kí wọ́n sì kọwọ̀ ní ẹ̀kọ̀ ẹ̀dà ẹ̀kọ̀ ọ̀rọ̀ lori ẹ̀kọ̀ ẹ̀dà ẹ̀kọ̀ ọ̀rọ̀.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Nínú àyẹ̀wò ìlera proxy, jẹ́ kí ìdánwò kan tí ibi àfojúsùn kọ̀ (401/403/429: proxy náà gbé e dé, ibi àfojúsùn sì kọ IP egress yìí) tún iye àwọn ìkùnà tẹ̀léra ti proxy náà bẹ̀rẹ̀, bí ìdánwò tí a dáhùn sí. Ó wà ní pípa ní àkọ́kọ́: ìkọ̀ kan ṣì jẹ́ aláìdásí, ó sì ń pa iye tẹ̀léra náà mọ́. 5xx ṣì jẹ́ aláìdánilójú lọ́nà méjèèjì, ìkọ̀ kò sì lè yọ proxy kan kúrò, mú un má ṣiṣẹ́, tàbí tún mú un ṣiṣẹ́ láé.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Jẹ́ kí ìfọ̀mọ́ aládàáṣe pa àwọn iṣẹ́ Batch API tó ti dé òpin (tó parí/tó kùnà/tí a fagilé/tó kọjá àkókò) tí ọjọ́ orí wọn ti ju CALO_BATCH_RETENTION_DAYS lọ, pẹ̀lú àwọn ibi ìṣàyẹ̀wò wọn fún ìlà kọ̀ọ̀kan, kí ó sì pa àkóónú BLOB àwọn fáìlì tí a ti rù sókè tí wọ́n ti kọjá expires_at tiwọn. A pa á ní àkọ́kọ́: gbogbo ìfìdásílẹ̀ tó wà tẹ́lẹ̀ yóò pa dátà yìí mọ́ gẹ́gẹ́ bí ó ti rí tẹ́lẹ̀ títí olùṣàkóso yóò fi yàn láti tan án. Ọ̀nà DELETE /api/v1/batches/delete-completed tí olùṣàkóso ń ṣiṣẹ́ kò ní ipa lọ́nàkọnà — ó jẹ́ àdéhùn API gbogbogbò tó yàtọ̀, tí kò gbára lé ipò kankan.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Jẹ́ kí ìfọ̀mọ́ aládàáṣe pa àwọn iṣẹ́ Batch API tó ti dé òpin (tó parí/tó kùnà/tí a fagilé/tó kọjá àkókò) tí ọjọ́ orí wọn ti ju OMNIROUTE_BATCH_RETENTION_DAYS lọ, pẹ̀lú àwọn ibi ìṣàyẹ̀wò wọn fún ìlà kọ̀ọ̀kan, kí ó sì pa àkóónú BLOB àwọn fáìlì tí a ti rù sókè tí wọ́n ti kọjá expires_at tiwọn. A pa á ní àkọ́kọ́: gbogbo ìfìdásílẹ̀ tó wà tẹ́lẹ̀ yóò pa dátà yìí mọ́ gẹ́gẹ́ bí ó ti rí tẹ́lẹ̀ títí olùṣàkóso yóò fi yàn láti tan án. Ọ̀nà DELETE /api/v1/batches/delete-completed tí olùṣàkóso ń ṣiṣẹ́ kò ní ipa lọ́nàkọnà — ó jẹ́ àdéhùn API gbogbogbò tó yàtọ̀, tí kò gbára lé ipò kankan.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Gba àkójọ awoṣe xAI tó wà láàyè fún àwọn ìsopọ̀ xai-oauth láti https://api.x.ai/v1/models nípa lílo àmì OAuth bearer, dípò irúgbìn aimi tí a dì mú. A pa á ní àkọ́kọ́: xai-oauth yóò máa lo irúgbìn aimi náà láìyípadà. Bí àṣìṣe èyíkéyìí bá ṣẹlẹ̀ nígbà ìyanjú, ìṣàwárí yóò padà sí irúgbìn náà.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Ṣe àyẹ̀wò ìdúróṣinṣin/ìlera ibi ìpamọ́ dátà ní ìbẹ̀rẹ̀ lẹ́yìn tí olupín ti bẹ̀rẹ̀ sí í gba àwọn ìbéèrè, dípò dídènà ìbẹ̀rẹ̀ títí àyẹ̀wò náà yóò fi parí. A pa á ní àkọ́kọ́: ìbẹ̀rẹ̀ yóò dúró de àyẹ̀wò náà gẹ́gẹ́ bí ó ti rí ṣáájú ìyípadà yìí, nítorí náà a ó ṣì rí ibi ìpamọ́ dátà tó bàjẹ́ kí a tó ṣe ìtọ́jú ìbéèrè àkọ́kọ́.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Ṣe àtúnṣe sí ìṣàwárí claude/ àti àwọn àwòrán functional-gateway lórí /v1/models. Nípa àìrídìmú, ó wà ní pípa: àwọn ìgbésẹ̀ àwòrán méjèèjì ń ṣiṣẹ́ gẹ́gẹ́ bí wọ́n ti ń ṣiṣẹ́ tẹ́lẹ̀. Nígbà tí ó bá wà ní títàn: àwọn àwòrán ìṣàwárí claude/ tún máa ń bo àwọn ẹ̀yà reasoning-effort tí a tò sí àtòjọ (-low/-medium/-high/-xhigh), wọ́n máa fo àwọn id auto/* tí a kọ́ sínú ètò tí ipa-ọ̀nà ìbéèrè kò lè dá sílẹ̀, wọ́n sì máa fo alias tí ó ti wà nínú àtòjọ tẹ́lẹ̀; àwọn àwòrán functional-gateway máa fo combos àti àwọn id tí Calo ṣe àkójọpọ̀ wọn (claude/, no-think/), wọ́n máa gba owner láti inú owned_by, wọn kò ní lo owner gẹ́gẹ́ bí gateway tirẹ̀, wọ́n máa fo gateways tí a ti pa nínú blockedProviders àti àwọn models tí kò sí nínú authoritative live catalog ti gateway kan.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Ó ń kọ ~/.codex/omniroute-models.json láti inú àkójọ àwòṣe ti Codex tí a fi sórí ẹ̀rọ (nǹkan bí 60 KB fún àwòṣe kọ̀ọ̀kan). Tún un lò lẹ́yìn tí o bá ṣe àtúnṣe Codex.",
     "codexCatalogWarning": "A kò ṣe àtúnṣe olùyàn /model ti Codex: Calo kò lè ka àkójọ àwòṣe ti Codex tí a fi sórí ẹ̀rọ.",
     "codexDesktopRegister": "Fi si Codex Ojú-iṣẹ",
-    "codexDesktopHint": "Ṣeto CALO_API_KEY ni agbegbe Ojú-iṣẹ Codex. Ṣafikun olupese n tọju olupese rẹ lọwọlọwọ ati itan iwiregbe.",
+    "codexDesktopHint": "Ṣeto OMNIROUTE_API_KEY ni agbegbe Ojú-iṣẹ Codex. Ṣafikun olupese n tọju olupese rẹ lọwọlọwọ ati itan iwiregbe.",
     "codexDesktopRegistered": "Tun Codex Ojú-iṣẹ bẹrẹ, lẹhinna yan Calo ni Awọn Olupese Awoṣe ki o yan awoṣe kan. Yipada si olupese atilẹba iwiregbe lati tun bẹrẹ.",
     "codexContextWindow": "Ferese ọrọ ọrọ",
     "codexContextWindowDefault": "Aiyipada awoṣe",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Ipari (ms)",
     "decisionMinConfidenceLabel": "Igbẹkẹle ti o kere julọ",
     "decisionComboModelHint": "Ipinnu naa nṣiṣẹ ni ilana Calo nipa lilo ọkan ninu awọn awoṣe olupese rẹ (provider/model). Awọn orukọ ti awọn ẹgbẹ ipa ọna ko gba.",
-    "decisionCredentialHint": "Bọtini naa ni a mu lati asopọ ti o fipamọ mọ nipasẹ ID yii, ti asopọ yẹn ba gba laaye nipasẹ bọtini API, tabi lati oniyipada agbegbe CALO_DECISION_API_KEY. Ẹgbẹ afisona tọjú ko si bọtini.",
+    "decisionCredentialHint": "Bọtini naa ni a mu lati asopọ ti o fipamọ mọ nipasẹ ID yii, ti asopọ yẹn ba gba laaye nipasẹ bọtini API, tabi lati oniyipada agbegbe OMNIROUTE_DECISION_API_KEY. Ẹgbẹ afisona tọjú ko si bọtini.",
     "decisionDescriptionsLabel": "Awọn apejuwe awoṣe",
     "decisionDescriptionsHint": "Sọ fun engine ipinnu kini awoṣe kọọkan ṣe daradara. Fi kana sofo lati lo awọn ti ipilẹṣẹ ọrọ apẹẹrẹ han ninu awọn aaye.",
     "decisionRemoveDescription": "Yọ kuro",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Kò sí ìforúkọsílẹ̀ tó bá mu",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "Aṣẹ-ọ̀pọ̀ ti ṣe ko le yí iwe wọ́le tó ti hàn padà; àwọn lẹ́yìn rẹ̀ la fi páyà.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Àwọn ẹ̀kún míì ṣíṣẹ̀ kò sí nínú ìdádúró. Wo àkójọ síọ́njú."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Koodu kọ̀ọ̀kan yóò mú ọ wọlé lẹ́ẹ̀kan tí o bá pàdánù ìwọlé sí ohun elo ìfìdímúlẹ̀ rẹ. A kò ní fi wọ́n hàn mọ́.",
     "mfaBackupCodesRemaining": "Àwọn koodu ìmúpadà tó kù: {count}",
     "mfaDisableDesc": "Tẹ ọ̀rọ̀ aṣínà rẹ àti koodu lọ́wọ́lọ́wọ́ (tàbí koodu ìmúpadà) láti pa ìfìdímúlẹ̀ oní-ìpele méjì.",
-    "mfaRecoveryHint": "Ìmúpadà ẹ̀rọ tó sọnù: bẹ̀rẹ̀ olùpèsè pẹ̀lú CALO_DISABLE_MFA=true kí o sì wọlé láti orí agbàlejò fúnra rẹ̀.",
-    "mfaRecoverySwitchActive": "A ti ṣètò CALO_DISABLE_MFA: ìwọlé láti orí agbàlejò yìí ń fo ìpele kejì. Yọ ọ́ kúrò ní kété tí o bá tún wọlé.",
+    "mfaRecoveryHint": "Ìmúpadà ẹ̀rọ tó sọnù: bẹ̀rẹ̀ olùpèsè pẹ̀lú OMNIROUTE_DISABLE_MFA=true kí o sì wọlé láti orí agbàlejò fúnra rẹ̀.",
+    "mfaRecoverySwitchActive": "A ti ṣètò OMNIROUTE_DISABLE_MFA: ìwọlé láti orí agbàlejò yìí ń fo ìpele kejì. Yọ ọ́ kúrò ní kété tí o bá tún wọlé.",
     "piiMasking": {
       "title": "Bíbo dátà ti ara ẹni",
       "description": "Yan irú dátà ti ara ẹni tí a ó bò, kí o sì ṣàfikún àwọn àpẹẹrẹ tìrẹ. Bíbò yóò wà ní pípa títí tí o fi tan àwọn àsíá ẹ̀yà tí a fihàn ní ìsàlẹ̀.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Gé àwọn àbájáde irinṣẹ́ gígùn kúrú ṣáájú",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Nígbà tí a kò bá fi proxy kankan sí ìsopọ̀ kan, yan proxy àkọ́kọ́ tó ń ṣiṣẹ́ láti inú registry láìfọwọ́ṣe. Ó wà ní pípà nípa àkọ́kọ́ nítorí bí bẹ́ẹ̀ kọ́ proxy registry kan yóò di àfirọ́pò àgbáyé fún gbogbo traffic (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Gba àwọn ìṣàn OAuth àti ìfọwọ́sí olùpèsè láàyè láti kọjá proxy tí a ti so mọ́ nígbà tí àyẹ̀wò bóyá a lè dé ọ̀dọ̀ proxy bá kùnà. Ó wà ní pípà nípa àkọ́kọ́ nítorí èyí lè yí IP ìjáde àkọọ́lẹ̀ padà."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Pa ìfìdí ìjẹ́rìísí TLS múlẹ̀ fún proxy MITM."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Gba àwọn URL olùpèsè tó tọ́ka sí nẹ́tíwọ́ọ̀kì aládani tàbí ti inú láàyè."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Gba àwọn olùpèsè lórí localhost, LAN, àti àwọn àgbègbè IP aládani láàyè. Èyí pọndandan fún àwọn àwòṣe abẹ́lé tó bá OpenAI mu, ó sì ṣiṣẹ́ nípa àkọ́kọ́. Àwọn endpoint metadata awọsánmà bíi 169.254.169.254 ṣì jẹ́ dídènà."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Yọ àwọn ohun àbájáde ìpele àsọyé inú kúrò nínú àwọn stream passthrough Responses API kí a tó fi wọ́n ránṣẹ́ sí àwọn client. Pa àsìá yìí láti gba àsọyé upstream gẹ́gẹ́ bí ó ṣe rí."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Fi àwọn ìdènà scope múlò fún ìwọlé sí irinṣẹ́ MCP."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Fún àwọn àpèjúwe irinṣẹ́ MCP pọ̀ láti dín lílo token kù."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Mú ìṣiṣẹ́ àwọn iṣẹ́ abẹ́lẹ̀ ṣiṣẹ́ ní runtime."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Pa gbogbo àwọn iṣẹ́ abẹ́lẹ̀, pẹ̀lú ìsọdọ̀tun quota àti ìṣiṣẹ́pọ̀."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Gbẹ́kẹ̀ lé àwọn àlẹ̀mọ́ RTK ti ipele project láìsí ìfọwọ́sí."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Bẹ̀rẹ̀ server WebSocket dashboard àkókò-gidi nígbà import lórí loopback port 20132. Ṣètò àsìá náà sí 0 tàbí false láti pa á. Ìṣípayá LAN tún nílò LIVE_WS_HOST=0.0.0.0 àti LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Gba Codex láàyè láti lo Responses lórí WebSocket. Nígbà tí a bá pa á, Codex máa ń padà sí HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Darí àwọn ìbéèrè tí budget wọn ti tán sí olùpèsè àfirọ́pò ọ̀fẹ́ pajawiri àti àwòṣe rẹ̀."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Mú dátà iye owó ṣiṣẹ́pọ̀ laifọwọyi. Àyípadà àyíká PRICING_SYNC_ENABLED gbọdọ̀ jẹ́ true pẹ̀lú."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Lẹ́yìn ìṣiṣẹ́pọ̀ olùpèsè-àwòṣe, tún àwọn prófáìlì ~/.codex/*.config.toml ṣe láti inú àkójọ tó ń ṣiṣẹ́ lọ́wọ́lọ́wọ́. Èyí kì í yí ìṣètò Codex tó ń ṣiṣẹ́ tàbí ti àiyipada padà láé, a sì pa á ní àiyipada."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Lẹ́yìn ìṣiṣẹ́pọ̀ olùpèsè-àwòṣe, tún àwọn prófáìlì ~/.claude/profiles/'<name>'/settings.json ṣe láti inú àkójọ tó ń ṣiṣẹ́ lọ́wọ́lọ́wọ́. Èyí kì í yí ìṣètò Claude tó ń ṣiṣẹ́ tàbí ti àiyipada padà láé, a sì pa á ní àiyipada."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Pa ibi ìwọlé ìṣàyẹ̀wò ìlera ẹ̀dà agbègbè."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Pa ìṣàyẹ̀wò ìlera ìfọwọ́sí tókẹnì."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Ṣàkàn Ẹ̀kọ́ àwọn ID iṣẹ́",
         "description": "Àfikún àwọn prefix iṣẹ́ nínpo àwọn ohun-ọrọ̀ log AUTH (ọ. d. \"Nílò iṣẹ́ '<provider>': abc12345...\"). Ó wà ní pípa ní àkọ́kọ́ láti yọ àwọn idénà iṣẹ́ kúrò nínpo àwọn log ọ̀rẹ́/àwọn olùtẹ́jọ ẹ̀yà méjì. Ó dúró sí oríṣiṣe; lílo Debug Mode kò fi e dá wọ́le."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Dí Ẹ̀wọ̀n Tún Sí Wọlé Pẹ̀lú OIDC",
         "description": "Nígbà tí OIDC bá wà ní títàn, dí ẹ̀wọ̀n tún sí wọlé kí àwọn olùtẹ́jọ wọle nìkan nípasí OIDC Single Sign-On. Nígbà tí ó wà ní pípa (àkọ́kọ́), ẹ̀wọ̀n tún sí wọlé àti OIDC jẹ́ àṣàyàn méjèèjì."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "Ṣiṣẹ-ọna e-siyi OpenCode Zen Egress-IP",
-        "description": "Fi OpenCode Zen (opencode-zen) kun pẹlu aarin ọna e-siyi e-siyi ọna kọọkan, nitorinaa 429 lori ọna Zen kọọkan yoo ṣe aṣeyọri gbogbo awọn ọna Zen aṣiwaju ti o ba wa nipa aarin ọna e-siyi kan. Ó wà ní pípa ní àkọ́kọ́: Zen ni o kọsi aarin ọna kọọkan maa n ṣe aṣeyọri funra rẹ, daadaa bi o ti jẹ tẹlẹ. Iye CALO_EGRESS_IP_LOCK_PROVIDERS kan pato yoo daadaa ju ami yìí lọ nitori aarin ọna kọọkan."
+        "description": "Fi OpenCode Zen (opencode-zen) kun pẹlu aarin ọna e-siyi e-siyi ọna kọọkan, nitorinaa 429 lori ọna Zen kọọkan yoo ṣe aṣeyọri gbogbo awọn ọna Zen aṣiwaju ti o ba wa nipa aarin ọna e-siyi kan. Ó wà ní pípa ní àkọ́kọ́: Zen ni o kọsi aarin ọna kọọkan maa n ṣe aṣeyọri funra rẹ, daadaa bi o ti jẹ tẹlẹ. Iye OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS kan pato yoo daadaa ju ami yìí lọ nitori aarin ọna kọọkan."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "Awọn Ìlànà Aṣiṣe OpenCode Taara",
@@ -15702,7 +15702,7 @@
         "label": "Ṣe ìṣirò pada",
         "description": "Gbigbe ati sọ itumọ alaye iṣedede nla pọ lori awọn iforukọsọ awọn ọna pupọ. Wa afipamọ ati ṣẹda alaye iṣedede nla lẹẹkansi."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Iṣẹ́ Látà Codex App-Server",
         "description": "Ṣe afúnfun Codex láti lo ìdìwòlẹ̀ JSON-RPC WebSocket app-server agbọ́nna (codexTransport=app-server). Nígbà tí ó wà níra, àwọn ìso ìdáhùn tí ó yàn fún app-server padà sọ́rí àwọn ìdìwòlẹ̀ miiran Codex."
       },
@@ -15714,13 +15714,13 @@
         "label": "Àwọn Orúkọ Àkójìpúpọ̀ Alajìṣẹ́-Ìròyìn",
         "description": "Látà olókùnkún fún àwọn orúkọ gateway no-think/'<provider>'/'<model>'. Nígbà tí ó wà ní títàn (àkọ́kọ́): /v1/models sún àwọn oní àkójìpúpọ̀ alajìṣẹ́-ìròyìn fún gbogbo àkójìpúpọ̀ Claude tó ní agbára ìròyìn, àti pe àkójìpúpọ̀ no-think/ tí a fi lọsí ìbéèrè padà sọ́rí àkójìpúpọ̀ títín ní ìròyìn tí a ti da. Nígbà tí ó wà ní pípa: kò sí oní àkójìpúpọ̀ tí a sún, àti pe àkójìpúpọ̀ no-think/ fi bẹ́ẹ̀ ní bi àwọn àkójìpúpọ̀ míì tí a mọ̀ rá. Àfèéwò ModelSpec.noThinkingAlias fun ẹ́yà kọ̀ọ̀kan ṣe lójúṣe yígbà tí ó ṣi."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Yí àwọn Oríṣi Ìpe Ìròyìn",
         "description": "Yí ìṣẹ̀dá àwọn oríṣi ìpe ìròyìn (bíi -low, -medium, -high) nínú catálogos /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Àwọn Ìkà Àyẹ́yẹ́ Oríṣi Agbára",
-        "description": "Lorí àwọn ìkà àyẹyẹyẹ oríṣi agbára fún olùlo kọ̀ọ̀kan fún ìṣẹ̀da provider (#9654): ìdúró ìkan kò mú 503 fún omiiran. Okùn yípadà CALO_CHAT_VIRTUAL_LANES dún lórí ìyípadà dashboard yìí; àwọn ìyípadà ṣi nígbà tí a tún server padà."
+        "description": "Lorí àwọn ìkà àyẹyẹyẹ oríṣi agbára fún olùlo kọ̀ọ̀kan fún ìṣẹ̀da provider (#9654): ìdúró ìkan kò mú 503 fún omiiran. Okùn yípadà OMNIROUTE_CHAT_VIRTUAL_LANES dún lórí ìyípadà dashboard yìí; àwọn ìyípadà ṣi nígbà tí a tún server padà."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Àwòṣe Iṣọ́rìn tó Ṣiṣẹ́",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Ìṣakojọpọmọ ọna asoju ati Idinku Atilobooṣe",
-        "description": "Ìdinku asoju yóò gba ẹ́ káa ṣe ìṣíṣẹ́ Batch API tí ó gbíyẹ́ (parẹ́/didùn/ṣíṣi/fagile) tí ó tógbò níwọ̀n CALO_BATCH_RETENTION_DAYS, pẹ̀lu checkpoint kọ́ọ̀kọ́ ìṣẹ̀ náà, àti mú BLOB content awọn faịlì tí a gbọ́ ìparẹ́ wọn. Ó wà ní pípa ní àkọ́kọ́: gbogbo ìṣirò àtijọ́ ní àṣàtún títí oṣiṣẹ́ ṣe afihán. Ikilú tí oṣiṣẹ́ ṣe DELETE /api/v1/batches/delete-completed kò ni ipa, ìjọṣe kán ni ìṣẹ́ asoju tí ó ní àgbèkú."
+        "description": "Ìdinku asoju yóò gba ẹ́ káa ṣe ìṣíṣẹ́ Batch API tí ó gbíyẹ́ (parẹ́/didùn/ṣíṣi/fagile) tí ó tógbò níwọ̀n OMNIROUTE_BATCH_RETENTION_DAYS, pẹ̀lu checkpoint kọ́ọ̀kọ́ ìṣẹ̀ náà, àti mú BLOB content awọn faịlì tí a gbọ́ ìparẹ́ wọn. Ó wà ní pípa ní àkọ́kọ́: gbogbo ìṣirò àtijọ́ ní àṣàtún títí oṣiṣẹ́ ṣe afihán. Ikilú tí oṣiṣẹ́ ṣe DELETE /api/v1/batches/delete-completed kò ni ipa, ìjọṣe kán ni ìṣẹ́ asoju tí ó ní àgbèkú."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Ìrèéde Àkọṣu Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth Gbogbo Ìmọ̀",
-        "description": "Gbé Claude OAuth àyè tí ó ń gba ìmọ̀ tí a lè kà (thinking.display \"summarized\") padá Anthropic beta redact-thinking-2026-02-12, tí ní ìparí tí Anthropic yóò padá kòkù tí kò ránsìn, signature nìkan. Ó wà ní pípa ní àkọ́kọ́: beta yìí jẹ́ ẹyẹkún àmì Claude Code OAuth, nítorí náà OAuth àyè máa ń gbé kó. Claude àyè tí ó lè kọ lẹ́yìn nìkan ní àṣàtún àyàdí kọ́ọ̀kọ́; CALO_REDACT_THINKING=false tún sọ asiko OAuth ní ọ̀nà yìí."
+        "description": "Gbé Claude OAuth àyè tí ó ń gba ìmọ̀ tí a lè kà (thinking.display \"summarized\") padá Anthropic beta redact-thinking-2026-02-12, tí ní ìparí tí Anthropic yóò padá kòkù tí kò ránsìn, signature nìkan. Ó wà ní pípa ní àkọ́kọ́: beta yìí jẹ́ ẹyẹkún àmì Claude Code OAuth, nítorí náà OAuth àyè máa ń gbé kó. Claude àyè tí ó lè kọ lẹ́yìn nìkan ní àṣàtún àyàdí kọ́ọ̀kọ́; OMNIROUTE_REDACT_THINKING=false tún sọ asiko OAuth ní ọ̀nà yìí."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Ìtẹsíwájú Ìyẹwà Kiro",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Olùpèsè kò ṣe àtìlẹ́yìn fún àbájáde tó ní ìṣètò",
     "contextWindowMismatch": "Ìbéèrè kọjá fèrèsé àkóónú olùpèsè"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Pa ṣíṣẹ̀dá àwọn ẹ̀yà ìpele ìrònú (fún àpẹẹrẹ -low, -medium, -high) nínú àkójọ /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Pa ṣíṣẹ̀dá àwọn ẹ̀yà ìpele ìrònú (fún àpẹẹrẹ -low, -medium, -high) nínú àkójọ /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Yaworan awọn iyipada ibaraẹnisọrọ ni irọrun (itọsọna olumulo, idahun oluranlọwọ, awọn irinṣẹ ti a pe) fun awọn akoko aṣoju ifaminsi ati fi wọn han nipasẹ GET /v1/me/sessions/{id}/awọn ifiranṣẹ si oniwun igba. Paa nipasẹ aiyipada: awọn iyipada ko ni igbasilẹ ayafi ti asia yii ba ṣiṣẹ. Maṣe gba silẹ fun awọn bọtini noLog API.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Nigbati ṣiṣan Iwiregbe Ipari yiyan-ọkan ti o ti fi ọrọ ranṣẹ tẹlẹ pari pẹlu ipari ipari_reason ti gigun, di ebute yẹn mu ki o ṣe ibeere afikun ONE si asopọ olupese kanna, ti o ṣaju pẹlu ọrọ ti a firanṣẹ, nitorinaa idahun le tẹsiwaju. Ibeere afikun naa jẹ opin: ni pupọ julọ awọn ami itẹjade afikun 2048, awọn aaya 30 ati 64 KiB ti awọn fireemu ti o waye. Onibara tun gba ebute ẹyọkan ati ẹyọkan [DONE], ati lilo ti o gba ṣe afikun awọn ipaniyan mejeeji (afikun naa jẹ idiyele ni kikun lẹẹkansi). A iye to awọn ose ṣeto ara (max_tokens, max_completion_tokens, max_output_tokens) ti wa ni ko tesiwaju: nigba ti o ti run, tabi awọn iyokù ti a ko mọ, nibẹ ni ko si afikun ìbéèrè. Yipada pẹlu awọn ipe irinṣẹ, awọn ijusile, awọn yiyan pupọ, ohun afetigbọ tabi igba ti o sopọ mọ ko tẹsiwaju rara. Ti itẹsiwaju ba kuna, duro, tabi ko ṣe iwoyi opin ọrọ ti a fi jiṣẹ, ebute ipari atilẹba ti wa ni jiṣẹ ko yipada. Paa nipasẹ aiyipada: pẹlu asia kuro awọn fireemu ṣiṣan jẹ baiti-fun-baiti ko yipada ko si si ibeere afikun ti a ṣe.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Jẹ ki konbo ọkọọkan di ṣiṣalaye Wiregbe Ipari Ipari ibi-afẹde ibi-afẹde pada titi ami ami idahun akọkọ rẹ yoo fi de, dipo ṣiṣe ṣiṣan ni akoko ti ironu yoo bẹrẹ. Awọn akojọpọ nikan ti o wọle pẹlu `retainReasoningBeforeAnswer: true` ni atunto tiwọn ni o kan; awọn aseku konbo agbaye ko funni ni. Lakoko ti o dani, ni pupọ julọ 64 KiB ti wa ni ipamọ ati pe iṣuna-jade akọkọ ti o ku ti ibi-afẹde si tun kan. Ti a ba ge ibi-afẹde tabi awọn akoko jade lakoko ero, konbo naa yoo lọ si ibi-afẹde atẹle rẹ. Ọrọ ero ti o waye ni a firanṣẹ siwaju si ibi-afẹde yẹn, ti a sọ bi data ti ko ni igbẹkẹle ninu ifiranṣẹ eto eto, nikan nigbati olupese ti ibi-afẹde ti wa ni atokọ ni konbo's `reasoningCheckpointProviders`; bibẹẹkọ ibi-afẹde atẹle gba ibeere atilẹba naa. Ti fowo si, fifi ẹnọ kọ nkan tabi ero ti o farapamọ ko ni dariji rara. Awọn ibeere yiyan ẹyọkan laisi awọn irinṣẹ, itan irinṣẹ tabi igba idi kan nikan. Paa nipasẹ aiyipada: pẹlu asia ni pipa, tabi laisi ijade konbo, ero yoo de ọdọ alabara ni akoko ti o de.",

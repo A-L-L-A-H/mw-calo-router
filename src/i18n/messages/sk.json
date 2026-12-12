@@ -1219,20 +1219,20 @@
     "pageSummary": "Strana {page} zo {pageCount}"
   },
   "disabled": "Zakázané",
-  "featureFlagCaloEmergencyFallbackDescription": "Smerovať požiadavky s vyčerpaným rozpočtom na núdzového bezplatného záložného poskytovateľa/model.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "Smerovať požiadavky s vyčerpaným rozpočtom na núdzového bezplatného záložného poskytovateľa/model.",
   "featureFlagArenaEloSyncEnabledDescription": "Povoliť pravidelnú synchronizáciu ELO z rebríčka Arena AI pre hodnotenie inteligencie modelov.",
   "featureFlagUniversalContextHandoffEnabledDescription": "Generovať a vkladať súhrny konverzácií, keď kombinované smerovanie prepína modely. Vypnutím sa prepnutia modelov budú spracúvať nezávisle a zabránite požiadavkám na odovzdanie na pozadí pre všetky existujúce aj budúce kombinácie.",
   "featureFlagReasoningReplayEnabledDescription": "Ukladajte do vyrovnávacej pamäte a prehrávajte uvažovanie modelu v konverzáciách s viacerými ťahmi. Vypnutím zastavíte ukladanie a opätovné vkladanie uvažovania.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "Inzerujte claude/&lt;provider&gt;/&lt;model&gt; zrkadlové ID na /v1/models, aby zoznam objavovania modelov Claude Code obsahoval aj modely, ktoré nie sú Claude. Upozornenie: pri globálnom povolení zdvojuje záznamy v katalógu pre všetkých klientov.",
   "featureFlagNoThinkingAliasEnabledDescription": "Hlavný prepínač aliasov brány no-think/&lt;provider&gt;/&lt;model&gt;. Zapnuté (predvolené): /v1/models uvádza variant bez uvažovania pre každý vyhovujúci model Claude schopný uvažovania a identifikátor no-think/ odoslaný v požiadavke sa preloží späť na skutočný model s potlačeným uvažovaním. Vypnuté: neuvádzajú sa žiadne varianty a s identifikátorom no-think/ sa zaobchádza ako s akýmkoľvek iným neznámym identifikátorom modelu. Povolenie alebo zakázanie pre jednotlivé modely pomocou ModelSpec.noThinkingAlias sa naďalej uplatňuje, keď je táto možnosť zapnutá.",
-  "featureFlagChatVirtualLanesEnabledDescription": "Povoľte adaptívne virtuálne vstupné pruhy pre každého nájomcu (tenant) pri odosielaní poskytovateľom (#9654): špička jedného nájomcu už nespôsobí 503 u iného. Premenná prostredia CALO_CHAT_VIRTUAL_LANES má prednosť pred týmto nastavením v riadiacom paneli; zmeny sa prejavia po reštarte servera.",
+  "featureFlagChatVirtualLanesEnabledDescription": "Povoľte adaptívne virtuálne vstupné pruhy pre každého nájomcu (tenant) pri odosielaní poskytovateľom (#9654): špička jedného nájomcu už nespôsobí 503 u iného. Premenná prostredia OMNIROUTE_CHAT_VIRTUAL_LANES má prednosť pred týmto nastavením v riadiacom paneli; zmeny sa prejavia po reštarte servera.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "Stránky poskytovateľov na ovládacom paneli: zobrazovať odznak Bezplatné iba na základe signálov, ktoré poskytovateľ uznáva — nepoužíva sa heuristika zobrazovaného názvu, polia bez booleovskej hodnoty označujúce bezplatnosť ani prípony :free pri registrovaných poskytovateľoch bez zdokumentovanej bezplatnej úrovne. Vypnutie zachová pôvodné pravidlo zobrazovania odznaku.",
   "featureFlagProxySkipRecentlyFailedDescription": "Fondy proxy serverov a rotácia opencode pre jednotlivé účty prestanú počas obdobia platného pre daný proces opätovne používať proxy server, ktorý práve zlyhal (odmietnutá sonda TCP alebo odpoveď 429 prijatá cez tento proxy server). Toto obdobie sa pri každom opakovaní zdvojnásobí až po stanovený limit. Stav proxy servera sa nezapisuje; ak sú všetci kandidáti odložení bokom, výber zostáva nezmenený. Predvolene zapnuté; `false` obnoví bežný výber.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "Pri poskytovateľoch, ktorých kvóta sa rozdeľuje podľa výstupnej (egress) adresy, zaradí člena poolu, ktorý zdieľa pozorovanú egress adresu nedávno odmietnutého člena, tesne pod zdravých členov. Iba poradie, nikdy nevylučuje. Vyžaduje PROXY_SKIP_RECENTLY_FAILED, ktorý vytvára signál odmietnutia, ktorý číta. Predvolene vypnuté: poradie výberu je presne obyčajná rotácia.",
   "featureFlagProxyPoolEgressObservationDescription": "V ovládacom paneli zobraziť pod fondom proxy serverov, cez koľko pozorovaných výstupných IP adries komunikovali jeho členovia za posledných 24 h, koľko pripojení ich použilo a aký najvyšší počet pripojení bol zaznamenaný za jednou IP adresou. Iba na čítanie, vypočítané z denníka proxy servera a nikdy nepoužívané na smerovanie. Predvolene vypnuté: editor fondu zostáva nezmenený a trasa pozorovania vracia null.",
   "featureFlagProxyOperatorEgressDescription": "Prijať pushnuté operátorom dátumové pozorované adresy pre každého člena zásobníka a zlúčiť ich s čítaním denníka na zobrazenie a poradie zásobníka. Vypnuté predvolene: push cesta vráti 404 a čítanie zásobníka sa správa presne ako predtým.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Pri kontrole stavu proxy serverov umožniť, aby sonda odmietnutá cieľom (401/403/429: proxy server ju preniesol, ale cieľ odmietol túto výstupnú IP adresu) vynulovala sériu po sebe nasledujúcich zlyhaní proxy servera rovnako ako obslúžená sonda. Predvolene vypnuté: odmietnutie zostáva neutrálne a zachováva sériu. Odpoveď 5xx zostáva v oboch prípadoch nejednoznačná a odmietnutie nikdy neodstráni, nezakáže ani znovu neaktivuje proxy server.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Povoliť automatickému čisteniu odstraňovať ukončené (dokončené/neúspešné/zrušené/expirované) úlohy Batch API staršie než CALO_BATCH_RETENTION_DAYS spolu s ich kontrolnými bodmi pre jednotlivé riadky a vymazať obsah BLOB nahraných súborov po uplynutí ich vlastného expires_at. Predvolene vypnuté: každá existujúca inštalácia uchováva tieto údaje presne ako doteraz, kým operátor túto funkciu nezapne. Trasa DELETE /api/v1/batches/delete-completed spúšťaná operátorom zostáva v oboch prípadoch nedotknutá – ide o samostatný, bezpodmienečný verejný kontrakt API.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "Povoliť automatickému čisteniu odstraňovať ukončené (dokončené/neúspešné/zrušené/expirované) úlohy Batch API staršie než OMNIROUTE_BATCH_RETENTION_DAYS spolu s ich kontrolnými bodmi pre jednotlivé riadky a vymazať obsah BLOB nahraných súborov po uplynutí ich vlastného expires_at. Predvolene vypnuté: každá existujúca inštalácia uchováva tieto údaje presne ako doteraz, kým operátor túto funkciu nezapne. Trasa DELETE /api/v1/batches/delete-completed spúšťaná operátorom zostáva v oboch prípadoch nedotknutá – ide o samostatný, bezpodmienečný verejný kontrakt API.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "Načítať aktuálny katalóg modelov xAI pre pripojenia xai-oauth z https://api.x.ai/v1/models pomocou nosného tokenu OAuth namiesto nemennej statickej počiatočnej množiny. Predvolene vypnuté: xai-oauth naďalej bez zmien poskytuje statickú počiatočnú množinu. Pri akejkoľvek chybe zisťovania sa použije počiatočná množina.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "Spustiť kontrolu integrity/stavu databázy pri štarte až po tom, čo server začne prijímať požiadavky, namiesto blokovania spustenia, kým sa kontrola nedokončí. Predvolene vypnuté: spustenie je kontrolou blokované presne ako pred touto zmenou, takže poškodená databáza sa naďalej odhalí ešte pred spracovaním prvej požiadavky.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "Spresňuje zrkadlenie vyhľadávania claude/ a zrkadlá funkčných brán v /v1/models. Vypnuté (predvolene): oba priechody zrkadlenia sa správajú presne ako doteraz. Zapnuté: zrkadlá vyhľadávania claude/ zahŕňajú aj uvedené varianty intenzity uvažovania (-low/-medium/-high/-xhigh), preskakujú vstavané ID auto/*, ktoré cesta požiadavky nedokáže vytvoriť, a tiež už uvedené aliasy; zrkadlá funkčných brán preskakujú kombinácie a ID syntetizované službou Calo (claude/, no-think/), získavajú vlastníka z owned_by, nikdy nepoužívajú vlastníka ako jeho vlastnú bránu a preskakujú brány zakázané v blockedProviders aj modely mimo autoritatívneho živého katalógu danej brány.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "Zapíše ~/.codex/omniroute-models.json z vlastného katalógu modelov nainštalovaného Codexu (asi 60 KB na model). Po aktualizácii Codexu použite znova.",
     "codexCatalogWarning": "Výber /model v Codexe nebol aktualizovaný: Calo nedokázal prečítať katalóg modelov nainštalovaného Codexu.",
     "codexDesktopRegister": "Pridať na plochu Codex",
-    "codexDesktopHint": "Nastavte CALO_API_KEY v prostredí Codex Desktop. Pridaním poskytovateľa sa zachová váš aktuálny poskytovateľ a história rozhovorov.",
+    "codexDesktopHint": "Nastavte OMNIROUTE_API_KEY v prostredí Codex Desktop. Pridaním poskytovateľa sa zachová váš aktuálny poskytovateľ a história rozhovorov.",
     "codexDesktopRegistered": "Reštartujte Codex Desktop, potom v ponuke Model Providers vyberte Calo a vyberte model. Ak chcete chat obnoviť, prepnite na pôvodného poskytovateľa chatu.",
     "codexContextWindow": "Kontextové okno",
     "codexContextWindowDefault": "Predvolené nastavenie modelu",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "Časový limit (ms)",
     "decisionMinConfidenceLabel": "Minimálna dôvera",
     "decisionComboModelHint": "Rozhodnutie prebieha v procese Calo pomocou jedného z modelov vášho poskytovateľa (provider/model). Názvy skupín smerovania nie sú akceptované.",
-    "decisionCredentialHint": "Kľúč je prevzatý z uloženého pripojenia identifikovaného týmto ID, ak je toto pripojenie povolené kľúčom API, alebo z premennej prostredia CALO_DECISION_API_KEY. Skupina smerovania neukladá žiadny kľúč.",
+    "decisionCredentialHint": "Kľúč je prevzatý z uloženého pripojenia identifikovaného týmto ID, ak je toto pripojenie povolené kľúčom API, alebo z premennej prostredia OMNIROUTE_DECISION_API_KEY. Skupina smerovania neukladá žiadny kľúč.",
     "decisionDescriptionsLabel": "Popisy modelov",
     "decisionDescriptionsHint": "Povedzte rozhodovaciemu mechanizmu, čo každý model robí dobre. Ak chcete použiť vygenerovaný vzorový text zobrazený v poli, nechajte riadok prázdny.",
     "decisionRemoveDescription": "Odstrániť",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "Žiadne zodpovedajúce predplatné",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "Vygenerovanú základnú konfiguráciu sa nepodahrilo nahradiť prevzatý súbor; namiesto toho bola zachovaná kópia vedľa neho.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "Niektoré položky boli počas generovania preskočené. Pozri serverový log."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "Každý kód vás raz prihlási, ak stratíte prístup k overovacej aplikácii. Znova sa nezobrazia.",
     "mfaBackupCodesRemaining": "Zostávajúce kódy na obnovenie: {count}",
     "mfaDisableDesc": "Zadajte heslo a aktuálny kód (alebo kód na obnovenie) na vypnutie dvojfaktorového overenia.",
-    "mfaRecoveryHint": "Obnovenie strateného zariadenia: spustite server s CALO_DISABLE_MFA=true a prihláste sa priamo z hostiteľa.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA je nastavené: prihlásenia z tohto hostiteľa preskakujú druhý faktor. Po obnovení prístupu ho zrušte.",
+    "mfaRecoveryHint": "Obnovenie strateného zariadenia: spustite server s OMNIROUTE_DISABLE_MFA=true a prihláste sa priamo z hostiteľa.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA je nastavené: prihlásenia z tohto hostiteľa preskakujú druhý faktor. Po obnovení prístupu ho zrušte.",
     "piiMasking": {
       "title": "Maskovanie osobných údajov",
       "description": "Vyberte, ktoré druhy osobných údajov sa maskujú, a pridajte vlastné vzory. Maskovanie zostáva vypnuté, kým nezapnete príznaky funkcií zobrazené nižšie.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "Proaktívne skrátiť dlhé výsledky nástroja",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "Ak pripojeniu nie je priradený žiadny proxy server, automaticky vybrať prvý funkčný proxy server z registra. Predvolene vypnuté, pretože inak sa jeden proxy server z registra stane globálnou záložnou voľbou pre všetku prevádzku (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "Umožniť tokom OAuth a overovania poskytovateľa obísť pripnutý proxy server, keď kontroly dostupnosti proxy servera zlyhajú. Predvolene vypnuté, pretože to môže zmeniť výstupnú IP adresu účtu."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "Zakázať overovanie TLS certifikátov pre MITM proxy."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "Povoliť adresy URL poskytovateľov, ktoré smerujú do súkromných alebo interných sietí."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "Povoliť poskytovateľov na localhoste, LAN a v rozsahoch súkromných IP adries. Toto je vyžadované pre lokálne modely kompatibilné s OpenAI a predvolene povolené. Koncové body cloudových metadát, ako napríklad 169.254.169.254, zostávajú blokované."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "Odstrániť interné výstupné položky fázy komentárov z prechodových streamov Responses API pred ich preposlaním klientom. Zakážte tento príznak, ak chcete prijímať nespracované komentáre z upstreamu."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "Vynútiť obmedzenia rozsahu pre prístup k nástrojom MCP."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "Komprimovať popisy nástrojov MCP na zníženie spotreby tokenov."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "Povoliť spracovanie úloh na pozadí počas behu."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "Zakázať všetky služby na pozadí vrátane obnovovania kvót a synchronizácie."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "Dôverovať filtrom RTK na úrovni projektu bez overenia."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "Spustiť WebSocket server pre dashboard v reálnom čase pri importe na loopback porte 20132. Nastavte príznak na 0 alebo false, ak ho chcete zakázať. Sprístupnenie v sieti LAN vyžaduje aj LIVE_WS_HOST=0.0.0.0 a LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "Povoliť nástroju Codex používať Responses cez WebSocket. Ak je zakázané, Codex prejde na HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "Smerovať požiadavky s vyčerpaným rozpočtom na núdzového bezplatného záložného poskytovateľa a model."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "Automaticky synchronizovať údaje o cenách. Premenná prostredia PRICING_SYNC_ENABLED musí byť tiež nastavená na true."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "Po synchronizácii modelov poskytovateľov pregenerovať profily ~/.codex/*.config.toml zo živého katalógu. Toto nikdy nezmení aktívnu ani predvolenú konfiguráciu Codexu a je to predvolene vypnuté."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "Po synchronizácii modelov poskytovateľov pregenerovať profily ~/.claude/profiles/'<name>'/settings.json zo živého katalógu. Toto nikdy nezmení aktívnu ani predvolenú konfiguráciu Claude a je to predvolene vypnuté."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Zakázať koncový bod kontroly stavu lokálnej inštancie."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "Zakázať kontrolu stavu validácie tokenov."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "Logovať ID účtov",
         "description": "Zahrnúť predponu účtu v riadkoch AUTH logu (napr. \"Používam účet '<provider>': abc12345...\"). Predvolene vypnuté, aby sa identifikátory účtov maskovali v zdieľaných / multi-tenant procesových logoch. Nezávislé od režimu ladenia; prepnutie režimu ladenia to nezodpoveda."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "Zakázať prihlásenie heslom s OIDC",
         "description": "Ak je OIDC povolené, zakázať prihlásenie heslom, aby sa používatelia mohli overiť iba prostredníctvom jedného prihlásenia OIDC. Keď je vypnuté (predvolené), je k dispozícii prihlásenie heslom aj OIDC."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "Blokova OpenCode Zen Egress-IP",
-        "description": "Pridať OpenCode Zen (opencode-zen) do predvolenej rodiny blokov egress-IP, takže 429 na jednom pripojení Zen tiež ochladí všetky súrodne pripojenia Zen, ktoré zdieľajú ten istý egress IP. Predvolene vypnuté; Zen je kľúčované a každé pripojenie sa ochladzuje samo, ako predtým. Jasná hodnota CALO_EGRESS_IP_LOCK_PROVIDERS vždy prevláda nad touto vlajkou."
+        "description": "Pridať OpenCode Zen (opencode-zen) do predvolenej rodiny blokov egress-IP, takže 429 na jednom pripojení Zen tiež ochladí všetky súrodne pripojenia Zen, ktoré zdieľajú ten istý egress IP. Predvolene vypnuté; Zen je kľúčované a každé pripojenie sa ochladzuje samo, ako predtým. Jasná hodnota OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS vždy prevláda nad touto vlajkou."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "Pravidlá pre chyby OpenCode s plným textom",
@@ -15702,7 +15702,7 @@
         "label": "Prehranie úsudku",
         "description": "Ukladanie do medziskeje a prehrávanie úsudku modelu pri viacohovorových konverzáciách. Vypnutím sa zastaví ukladanie a opätovné vkládanie úsudku."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex App-Server Transport",
         "description": "Povoliť Codexu použitie lokálneho transportu app-server WebSocket JSON-RPC (codexTransport=app-server). Ak je vypnuté, pripojenia, ktoré si vybrali app-server, sa vrátia k iným transportom Codexu."
       },
@@ -15714,13 +15714,13 @@
         "label": "Aliasi modelov bez uvažovania",
         "description": "Hlavný prepínač pre aliasy brány no-think/'<provider>'/'<model>'. Zapnuté (predvolené): /v1/models oznamuje variant bez uvažovania pre každý kvalifikovaný model Claude schopný uvažovania a identifikátor no-think/ zaslaný v požiadavke sa rieši späť na skutočný model s potlačeným uvažovaním. Vypnuté: varianty sa neoznamujú a identifikátor no-think/ sa považuje za neznámy identifikátor modelu. Voľba podľa modelu ModelSpec.noThinkingAlias pre zapnutie/vypnutie stále platí, keď je toto zapnuté."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "Vypnúť varianty úrovne uvažovania",
         "description": "Vypnúť generovanie variantov úrovne uvažovania (napr. -low, -medium, -high) v katalógu /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "Adaptívne virtuálne príjmové pruhy",
-        "description": "Zapnúť adaptívne virtuálne príjmové pruhy pre jednotlivých nájomcov na distribúciu poskytovateľov (#9654): špička jedného nájomcu už viac nepôsobí chybu 503 u iného. Premenná prostredia CALO_CHAT_VIRTUAL_LANES má prednosť pred týmto prekrytím z príslušenstva; zmeny sa prejavia pri reštarte servera."
+        "description": "Zapnúť adaptívne virtuálne príjmové pruhy pre jednotlivých nájomcov na distribúciu poskytovateľov (#9654): špička jedného nájomcu už viac nepôsobí chybu 503 u iného. Premenná prostredia OMNIROUTE_CHAT_VIRTUAL_LANES má prednosť pred týmto prekrytím z príslušenstva; zmeny sa prejavia pri reštarte servera."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "Mirrormania funkčných brán",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "Automatické čistenie dávok a súborov",
-        "description": "Nechá automatickú údržbu mazávku vymazať konečné (dokončené/nespevané/zrušené/expirované) úlohy Batch API staršie ako CALO_BATCH_RETENTION_DAYS, vrátane ich bodových kontrol pre jednotlivé riadky a vypustiť BLOB obsah nahraných súborov, ktoré prešli svojím expires_at. Štandardne vypnuté: každá existujúca inštalácia si tieto údaje drží presne tak, ako boli, kým operátor nepriberie opt-in. Operátorsky spustená DELETE /api/v1/batches/delete-completed trasa zostáva v každom prípade neovplyvnená – ide o samostatný nepodmienený verejný API kontrakt."
+        "description": "Nechá automatickú údržbu mazávku vymazať konečné (dokončené/nespevané/zrušené/expirované) úlohy Batch API staršie ako OMNIROUTE_BATCH_RETENTION_DAYS, vrátane ich bodových kontrol pre jednotlivé riadky a vypustiť BLOB obsah nahraných súborov, ktoré prešli svojím expires_at. Štandardne vypnuté: každá existujúca inštalácia si tieto údaje drží presne tak, ako boli, kým operátor nepriberie opt-in. Operátorsky spustená DELETE /api/v1/batches/delete-completed trasa zostáva v každom prípade neovplyvnená – ide o samostatný nepodmienený verejný API kontrakt."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Leasing účtu Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth zhrnuté uvažovanie",
-        "description": "Nechá Claude OAuth požiadavku, ktorá požiada o čitateľné uvažovanie (thinking.display \"summarized\"), vypustiť Anthropic beta redact-thinking-2026-02-12, ktorá inak prinúti Anthropic vráťatí prázdne, iba s podpisom uvažovacie bloky. Štandardne vypnuté: táto beta je súčasťou Claude Code OAuth wire otisku, takže OAuth požiadavky ju udržiavajú nezmenenú. Claude požiadavky s API kľúčom už respektujú zhrnuté uvažovanie bez tejto vlajky; CALO_REDACT_THINKING=false dosiahne OAuth len ak je táto vlajka zapnutá."
+        "description": "Nechá Claude OAuth požiadavku, ktorá požiada o čitateľné uvažovanie (thinking.display \"summarized\"), vypustiť Anthropic beta redact-thinking-2026-02-12, ktorá inak prinúti Anthropic vráťatí prázdne, iba s podpisom uvažovacie bloky. Štandardne vypnuté: táto beta je súčasťou Claude Code OAuth wire otisku, takže OAuth požiadavky ju udržiavajú nezmenenú. Claude požiadavky s API kľúčom už respektujú zhrnuté uvažovanie bez tejto vlajky; OMNIROUTE_REDACT_THINKING=false dosiahne OAuth len ak je táto vlajka zapnutá."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro Oprava volania nástroja",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "Poskytovateľ nepodporuje štruktúrovaný výstup",
     "contextWindowMismatch": "Žiadosť presahuje kontextové okno poskytovateľa"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "Zakázať generovanie variantov úrovne uvažovania (napr. -low, -medium, -high) v katalógu /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "Zakázať generovanie variantov úrovne uvažovania (napr. -low, -medium, -high) v katalógu /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "Zachyťte zjednodušené obraty konverzácie (výzva používateľa, odpoveď asistenta, volané nástroje) pre relácie kódovacieho agenta a odhaľte ich prostredníctvom GET /v1/me/sessions/{id}/správy vlastníkovi relácie. Predvolene vypnuté: odbočky sa nezachytia, pokiaľ nie je povolený tento príznak. Nikdy nezachytené pre kľúče noLog API.",
   "featureFlagStreamLengthContinuationEnabledDescription": "Keď sa tok dokončenia rozhovoru s jednou voľbou, ktorý už doručil text, skončí predradeným finish_reason dĺžky, podržte tento terminál a vytvorte dodatočnú požiadavku ONE na rovnaké pripojenie poskytovateľa, vopred vyplnenú doručeným textom, aby mohla odpoveď pokračovať. Dodatočná požiadavka je ohraničená: najviac 2048 extra výstupných tokenov, 30 sekúnd a 64 KiB podržaných snímok. Klient stále dostáva jeden terminál a jeden [DONE] a využitie, ktoré dostane, spočítava obe spustenia (ten navyše stojí opäť plnú výzvu). Limit, ktorý si klient sám nastavil (max_tokens, max_completion_tokens, max_output_tokens), sa nikdy nepredĺži: keď bol spotrebovaný alebo jeho zvyšok nie je známy, nevzniká žiadna dodatočná požiadavka. Obraty s volaniami nástrojov, odmietnutiami, niekoľkými voľbami, zvukom alebo prepojenou reláciou nikdy nepokračujú. Ak predĺženie zlyhá, zasekne sa alebo neodznie koniec dodaného textu, je dodaný pôvodný terminál v nezmenenej podobe. Štandardne vypnuté: ak je príznak vypnutý, rámce streamu sa bajt po bajte nezmenia a nevykonáva sa žiadna dodatočná požiadavka.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "Nechajte sekvenčné kombo podržať zdôvodnenie cieľa dokončenia chatu v streame, kým nepríde jeho prvý token odpovede, namiesto potvrdenia streamu v momente, keď sa začne uvažovanie. Ovplyvnené sú iba kombá, ktoré sa prihlásia so `retainReasoningBeforeAnswer: true` vo svojej vlastnej konfigurácii; globálne predvolené hodnoty komba to nikdy neposkytnú. Počas držania sa udrží maximálne 64 KiB a stále platí cieľový rozpočet na prvý výstup. Ak je cieľ počas uvažovania prerušený alebo vyprší časový limit, kombo sa presunie na ďalší cieľ. Zadržaný text zdôvodnenia je preposlaný tomuto cieľu, citovaný ako nedôveryhodné údaje v hlavnej systémovej správe, iba ak je poskytovateľ cieľa uvedený v `reasoningCheckpointProviders` komba; inak ďalší cieľ dostane pôvodnú požiadavku. Podpísané, šifrované alebo skryté zdôvodnenie sa nikdy neposiela ďalej. Požiadavky s jednou voľbou bez nástrojov, histórie nástrojov alebo viazanej relácie. Predvolene vypnuté: s vypnutým príznakom alebo bez kombinovanej voľby sa zdôvodnenie dostane ku klientovi v momente, keď príde.",

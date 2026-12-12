@@ -1219,20 +1219,20 @@
     "pageSummary": "صفحة {page} من {pageCount}"
   },
   "disabled": "معطل",
-  "featureFlagCaloEmergencyFallbackDescription": "توجيه الطلبات التي استنفدت الميزانية إلى موفر/نموذج الاحتياط المجاني للطوارئ.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "توجيه الطلبات التي استنفدت الميزانية إلى موفر/نموذج الاحتياط المجاني للطوارئ.",
   "featureFlagArenaEloSyncEnabledDescription": "تمكين المزامنة الدورية لتصنيف ELO للوحة صدارة Arena AI لتصنيفات ذكاء النماذج.",
   "featureFlagUniversalContextHandoffEnabledDescription": "إنشاء ملخصات للمحادثات وإدراجها عند تبديل النماذج بواسطة التوجيه المركّب. عطّل هذا الخيار للتعامل مع عمليات تبديل النماذج بشكل مستقل ومنع طلبات التسليم في الخلفية لجميع التركيبات الحالية والمستقبلية.",
   "featureFlagReasoningReplayEnabledDescription": "تخزين منطق استدلال النموذج وإعادة تشغيله عبر المحادثات متعددة الجولات. عطّل الخيار لإيقاف تخزين الاستدلال وإعادة حقنه.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "اعلن عن معرفات مرآة claude/&lt;provider&gt;/&lt;model&gt; على /v1/models حتى تظهر قائمة اكتشاف نماذج بوابة Claude Code نماذج غير Claude. تحذير: يؤدي إلى تكرار إدخالات الكتالوج لجميع العملاء عند تفعيله عالميًا.",
   "featureFlagNoThinkingAliasEnabledDescription": "المفتاح الرئيسي للأسماء المستعارة لبوابة no-think/&lt;provider&gt;/&lt;model&gt;. عند التشغيل (افتراضيًا): يعرض /v1/models إصدارًا بلا تفكير لكل نموذج Claude مؤهل يدعم التفكير، ويُحل معرّف no-think/ المُرسل في الطلب إلى النموذج الحقيقي مع تعطيل الاستدلال. عند الإيقاف: لا تُعرض أي إصدارات، ويُعامل معرّف no-think/ مثل أي معرّف نموذج آخر غير معروف. يظل الاشتراك أو إلغاء الاشتراك لكل نموذج عبر ModelSpec.noThinkingAlias ساريًا أثناء تشغيل هذا الخيار.",
-  "featureFlagChatVirtualLanesEnabledDescription": "فعّل مسارات القبول الافتراضية التكيفية لكل مستأجر (tenant) لتوزيع المزودين (#9654): لم يعد انفجار حركة أحد المستأجرين يسبب خطأ 503 لمستأجر آخر. متغير البيئة CALO_CHAT_VIRTUAL_LANES له الأولوية على هذا الإعداد في لوحة التحكم؛ تصبح التغييرات سارية بعد إعادة تشغيل الخادم.",
+  "featureFlagChatVirtualLanesEnabledDescription": "فعّل مسارات القبول الافتراضية التكيفية لكل مستأجر (tenant) لتوزيع المزودين (#9654): لم يعد انفجار حركة أحد المستأجرين يسبب خطأ 503 لمستأجر آخر. متغير البيئة OMNIROUTE_CHAT_VIRTUAL_LANES له الأولوية على هذا الإعداد في لوحة التحكم؛ تصبح التغييرات سارية بعد إعادة تشغيل الخادم.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "صفحات مزوّدي لوحة المعلومات: اعرض شارة «مجاني» فقط استنادًا إلى الإشارات التي يعتمدها المزوّد — مع إلغاء أسلوب الاستدلال المستند إلى اسم العرض، وحقول المجانية غير المنطقية، واللواحق :free لدى المزوّدين المسجّلين الذين ليست لديهم فئة مجانية موثّقة. عند التعطيل، تُستخدم قاعدة الشارة السابقة.",
   "featureFlagProxySkipRecentlyFailedDescription": "تمنع مجموعات الوكلاء والتناوب لكل حساب في opencode إعادة استخدام وكيل فشل للتو (رفض فحص TCP، أو تم تلقي 429 من خلاله) لمدة خاصة بكل عملية تتضاعف مع كل تكرار، حتى حد أقصى. لا تُكتب أي حالة للوكيل؛ وعند استبعاد جميع المرشحين، يظل الاختيار دون تغيير. مفعّل افتراضيًا؛ تعيد القيمة `false` الاختيار العادي.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "بالنسبة للمزوّدين الذين تُحتسب حصتهم حسب عنوان الخروج (egress)، يضع عضو الـ pool الذي يشارك عنوان الخروج المرصود لعضو رُفض مؤخرًا مباشرةً أسفل الأعضاء السليمين. يغيّر الترتيب فقط، ولا يستبعد أبدًا. يتطلب PROXY_SKIP_RECENTLY_FAILED، الذي يُنتج إشارة الرفض التي يقرؤها. معطّل افتراضيًا: يكون ترتيب الاختيار مطابقًا تمامًا للتدوير العادي.",
   "featureFlagProxyPoolEgressObservationDescription": "اعرض، أسفل مجموعة وكلاء في لوحة المعلومات، عدد عناوين IP الصادرة المرصودة التي خدمت أعضاءها خلال آخر 24 ساعة، وعدد الاتصالات التي استخدمتها، وأكبر عدد شوهد خلف عنوان IP واحد. للقراءة فقط، ويُحتسب من سجل الوكيل، ولا يُستخدم مطلقًا للتوجيه. معطّل افتراضيًا: يظل محرر المجموعة دون تغيير ويُرجع مسار الرصد null.",
   "featureFlagProxyOperatorEgressDescription": "قبول عناوين الملاحظات المؤرخة المُرصَدة التي يدفعها المشغل لكل عضو في مجموعة التجمع، ودمجها مع بيانات قراءة السجل للعرض وترتيب مجموعة التجمع. معطل افتراضياً: يرد مسار الدفع برمز 404، وتتصرف عمليات قراءة مجموعة التجمع تماماً كما كانت من قبل.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "في فحص سلامة الوكلاء، اسمح للفحص الذي رفضه الهدف (401/403/429: قام الوكيل بالترحيل، لكن الوجهة رفضت عنوان IP الصادر هذا) بإعادة تعيين سلسلة حالات الفشل المتتالية للوكيل، كما لو كان فحصًا تمت خدمته. معطّل افتراضيًا: يظل الرفض محايدًا ويحافظ على السلسلة. تظل استجابة 5xx غير حاسمة في كلتا الحالتين، ولا يؤدي الرفض مطلقًا إلى إزالة وكيل أو تعطيله أو إعادة تنشيطه.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "اسمح لعملية التنظيف التلقائي بحذف مهام Batch API النهائية (المكتملة/الفاشلة/الملغاة/منتهية الصلاحية) الأقدم من CALO_BATCH_RETENTION_DAYS، إلى جانب نقاط التحقق الخاصة بكل سطر، ومسح محتوى BLOB للملفات المرفوعة التي تجاوزت قيمة expires_at الخاصة بها. معطّل افتراضيًا: يحتفظ كل تثبيت حالي بهذه البيانات كما كان تمامًا إلى أن يفعّله أحد المشغّلين. لا يتأثر المسار DELETE /api/v1/batches/delete-completed الذي يشغّله المشغّل في كلتا الحالتين — فهو عقد API عام منفصل وغير مشروط.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "اسمح لعملية التنظيف التلقائي بحذف مهام Batch API النهائية (المكتملة/الفاشلة/الملغاة/منتهية الصلاحية) الأقدم من OMNIROUTE_BATCH_RETENTION_DAYS، إلى جانب نقاط التحقق الخاصة بكل سطر، ومسح محتوى BLOB للملفات المرفوعة التي تجاوزت قيمة expires_at الخاصة بها. معطّل افتراضيًا: يحتفظ كل تثبيت حالي بهذه البيانات كما كان تمامًا إلى أن يفعّله أحد المشغّلين. لا يتأثر المسار DELETE /api/v1/batches/delete-completed الذي يشغّله المشغّل في كلتا الحالتين — فهو عقد API عام منفصل وغير مشروط.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "اجلب كتالوج نماذج xAI المباشر لاتصالات xai-oauth من https://api.x.ai/v1/models باستخدام رمز OAuth المميز من نوع bearer، بدلًا من البيانات الأولية الثابتة. معطّل افتراضيًا: يواصل xai-oauth تقديم البيانات الأولية الثابتة دون تغيير. عند حدوث أي خطأ في تحديد النماذج، يعود الاكتشاف إلى البيانات الأولية.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "شغّل فحص سلامة/صحة قاعدة البيانات عند بدء التشغيل بعد أن يبدأ الخادم في قبول الطلبات، بدلًا من حظر بدء التشغيل حتى يكتمل الفحص. معطّل افتراضيًا: يظل بدء التشغيل محظورًا بانتظار الفحص تمامًا كما كان قبل هذا التغيير، لذا يظل اكتشاف قاعدة البيانات التالفة ممكنًا قبل تقديم أول طلب.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "حسّن اكتشاف claude/ ومرايا البوابة الوظيفية على /v1/models. عند التعطيل افتراضيًا: تتصرف مرحلتا النسخ المتطابق تمامًا كما كانتا من قبل. عند التفعيل: تغطي مرايا اكتشاف claude/ أيضًا متغيرات جهد الاستدلال المدرجة (-low/-medium/-high/-xhigh)، وتتخطى معرّفات auto/* المضمّنة التي لا يستطيع مسار الطلب إنشاءها، كما تتخطى أي اسم مستعار مُدرج مسبقًا؛ وتتخطى مرايا البوابة الوظيفية التركيبات والمعرّفات التي أنشأها Calo (claude/ وno-think/)، وتأخذ المالك من owned_by، ولا تستخدم المالك مطلقًا كبوابة لنفسه، وتتخطى البوابات المعطّلة في blockedProviders والنماذج غير الموجودة في الكتالوج المباشر والموثوق للبوابة.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "يكتب ~/.codex/omniroute-models.json انطلاقًا من كتالوج النماذج الخاص بـ Codex المثبت (نحو 60 KB لكل نموذج). أعد التطبيق بعد ترقية Codex.",
     "codexCatalogWarning": "لم يتم تحديث منتقي ‎/model في Codex: تعذّر على Calo قراءة كتالوج نماذج Codex المثبت.",
     "codexDesktopRegister": "أضف إلى Codex سطح المكتب",
-    "codexDesktopHint": "قم بتعيين CALO_API_KEY في بيئة سطح المكتب Codex. تؤدي إضافة الموفر إلى الاحتفاظ بمزودك الحالي وسجل الدردشة.",
+    "codexDesktopHint": "قم بتعيين OMNIROUTE_API_KEY في بيئة سطح المكتب Codex. تؤدي إضافة الموفر إلى الاحتفاظ بمزودك الحالي وسجل الدردشة.",
     "codexDesktopRegistered": "أعد تشغيل Codex Desktop، ثم اختر Calo في \"موفري النماذج\" وحدد نموذجًا. قم بالتبديل إلى الموفر الأصلي للدردشة لاستئنافها.",
     "codexContextWindow": "نافذة السياق",
     "codexContextWindowDefault": "النموذج الافتراضي",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "المهلة (مللي ثانية)",
     "decisionMinConfidenceLabel": "الحد الأدنى من الثقة",
     "decisionComboModelHint": "يتم تنفيذ القرار في عملية Calo باستخدام أحد نماذج المزود الخاص بك (provider/model). لا يتم قبول أسماء مجموعات التوجيه.",
-    "decisionCredentialHint": "يتم أخذ المفتاح من الاتصال المخزن المحدد بواسطة ID، إذا كان هذا الاتصال مسموحًا به بواسطة مفتاح API ، أو من متغير البيئة CALO_DECISION_API_KEY. لا تقوم مجموعة التوجيه بتخزين أي مفتاح.",
+    "decisionCredentialHint": "يتم أخذ المفتاح من الاتصال المخزن المحدد بواسطة ID، إذا كان هذا الاتصال مسموحًا به بواسطة مفتاح API ، أو من متغير البيئة OMNIROUTE_DECISION_API_KEY. لا تقوم مجموعة التوجيه بتخزين أي مفتاح.",
     "decisionDescriptionsLabel": "أوصاف النموذج",
     "decisionDescriptionsHint": "أخبر محرك القرار بما يفعله كل نموذج بشكل جيد. اترك صفًا فارغًا لاستخدام نص المثال الذي تم إنشاؤه والذي يظهر في الحقل.",
     "decisionRemoveDescription": "يزيل",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "لا يوجد اشتراك مطابق",
         "CORE_CONFIG_NOT_GENERATED": "لم يتم إنشاء إعدادات النواة المحلية؛ الملف المعتمد لم يتغيّر. تحقق من المسار ثم حدّث.",
         "CORE_CONFIG_NOT_APPLIED": "تعذر على الإعداد الأساسي المولَّد استبدال الملف المعتمد؛ تم الاحتفاظ بالنسخة المجاورة بدلاً منه.",
-        "CORE_RELOAD_UNDECLARED": "لم يتم الإعلان عن قناة إعادة تحميل لإعدادات النواة المستبدلة. أعلن عن واحدة: عنوان URL للتحكم على نواة متوافقة، أو المتغير CALO_PROXY_CORE_RELOAD_COMMAND كمصفوفة وسائط JSON، أو القيمة external لمراقب خارجي.",
+        "CORE_RELOAD_UNDECLARED": "لم يتم الإعلان عن قناة إعادة تحميل لإعدادات النواة المستبدلة. أعلن عن واحدة: عنوان URL للتحكم على نواة متوافقة، أو المتغير OMNIROUTE_PROXY_CORE_RELOAD_COMMAND كمصفوفة وسائط JSON، أو القيمة external لمراقب خارجي.",
         "CORE_RELOAD_FAILED": "فشلت إعادة تحميل نواة الوكيل؛ يبقى ملف الإعدادات الجديد في مكانه. تحقق من أمر إعادة التحميل ثم حدّث.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "تم تخطي بعض الإدخالات أثناء الإنشاء. راجع سجل الخادم."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "كل رمز يتيح لك تسجيل الدخول مرة واحدة إذا فقدت الوصول إلى تطبيق المصادقة. لن تُعرض مرة أخرى.",
     "mfaBackupCodesRemaining": "رموز الاسترداد المتبقية: {count}",
     "mfaDisableDesc": "أدخل كلمة المرور ورمزًا حاليًا (أو رمز استرداد) لإيقاف المصادقة الثنائية.",
-    "mfaRecoveryHint": "استرداد الجهاز المفقود: شغّل الخادم مع CALO_DISABLE_MFA=true وسجّل الدخول من المضيف نفسه.",
-    "mfaRecoverySwitchActive": "تم تعيين CALO_DISABLE_MFA: عمليات تسجيل الدخول من هذا المضيف تتخطى العامل الثاني. ألغِ تعيينه بعد استعادة الوصول.",
+    "mfaRecoveryHint": "استرداد الجهاز المفقود: شغّل الخادم مع OMNIROUTE_DISABLE_MFA=true وسجّل الدخول من المضيف نفسه.",
+    "mfaRecoverySwitchActive": "تم تعيين OMNIROUTE_DISABLE_MFA: عمليات تسجيل الدخول من هذا المضيف تتخطى العامل الثاني. ألغِ تعيينه بعد استعادة الوصول.",
     "piiMasking": {
       "title": "إخفاء البيانات الشخصية",
       "description": "اختر أنواع البيانات الشخصية التي يتم إخفاؤها وأضف أنماطك الخاصة. يبقى الإخفاء متوقفًا حتى تفعّل علامات الميزات الظاهرة أدناه.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "قم بقطع نتائج الأدوات الطويلة بشكل استباقي",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "عند عدم تعيين بروكسي لاتصال ما، يتم تلقائيًا تحديد أول بروكسي سجل يعمل. معطل افتراضيًا لأنه بخلاف ذلك يصبح بروكسي سجل واحد بديلاً عامًا لجميع حركات المرور (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "السماح لتدفقات OAuth والتحقق من المزود بتجاوز البروكسي المثبت عند فشل عمليات التحقق من إمكانية الوصول إلى البروكسي. معطل افتراضيًا لأن هذا قد يغير عنوان IP الصادر للحساب."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "تعطيل التحقق من شهادة TLS لبروكسي MITM."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "السماح بعناوين URL للمزود التي تشير إلى شبكات خاصة أو داخلية."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "السماح بالمزودين على localhost والشبكة المحلية (LAN) ونطاقات IP الخاصة. هذا مطلوب للنماذج المحلية المتوافقة مع OpenAI وممكّن افتراضيًا. تظل نقاط نهاية بيانات التعريف السحابية مثل 169.254.169.254 محظورة."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "إزالة عناصر مخرجات مرحلة التعليقات الداخلية من تدفقات التمرير الخاصة بـ Responses API قبل إعادة توجيهها إلى العملاء. عطل هذه العلامة لتلقي تعليقات المصدر الأولية."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "فرض قيود النطاق للوصول إلى أدوات MCP."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "ضغط أوصاف أدوات MCP لتقليل استهلاك الرموز."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "تمكين معالجة المهام في الخلفية أثناء وقت التشغيل."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "تعطيل جميع خدمات الخلفية، بما في ذلك تحديث الحصة والمزامنة."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "الوثوق بمرشحات RTK على مستوى المشروع دون التحقق من صحتها."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "بدء تشغيل خادم WebSocket للوحة التحكم في الوقت الفعلي عند الاستيراد على منفذ الاسترجاع 20132. اضبط العلامة على 0 أو false لتعطيله. يتطلب التعريض لشبكة LAN أيضاً LIVE_WS_HOST=0.0.0.0 و LIVE_WS_ALLOWED_ORIGINS."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "السماح لـ Codex باستخدام Responses عبر WebSocket. عند التعطيل، يعود Codex إلى HTTP Responses."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "توجيه الطلبات التي استنفدت الميزانية إلى المزود والنموذج الاحتياطيين المجانيين لحالات الطوارئ."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "مزامنة بيانات التسعير تلقائياً. يجب أن يكون متغير البيئة PRICING_SYNC_ENABLED مضبوطاً على true أيضاً."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "بعد مزامنة المزود والنموذج، أعد إنشاء ملفات التعريف ~/.codex/*.config.toml من الكتالوج المباشر. لا يغير هذا أبداً تكوين Codex النشط أو الافتراضي ويكون معطلاً بشكل افتراضي."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "بعد مزامنة المزود والنموذج، أعد إنشاء ملفات التعريف ~/.claude/profiles/'<name>'/settings.json من الكتالوج المباشر. لا يغير هذا أبداً تكوين Claude النشط أو الافتراضي ويكون معطلاً بشكل افتراضي."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "تعطيل نقطة نهاية فحص صحة المثيل المحلي."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "تعطيل فحص صحة التحقق من الرموز."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "تسجيل معرفات الحسابات",
         "description": "تضمين بادئة الحساب في أسطر سجلات المصادقة (AUTH) (مثالاً: \"استخدام حساب '<provider>': abc12345...\"). معطَّل افتراضياً لضمان حجب معرِّفات الحساب من سجلات العمليات المشتركة/متعددة المستأجرين. مستقل عن وضع الاستكشاف (Debug Mode)؛ تفعيل وضع الاستكشاف لا يُظهر هذا الإعداد."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "تعطيل تسجيل الدخول بكلمة المرور عند استخدام OIDC",
         "description": "عند تمكين OIDC، يتم تعطيل تسجيل الدخول بكلمة المرور بحيث لا يمكن للمستخدمين المصادقة إلا عبر تسجيل الدخول الأحادي (Single Sign-On) لـ OIDC. عند التعطيل (الافتراضي)، يتوفر كل من تسجيل الدخول بكلمة المرور وOIDC."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "قفل IP الصادر لـ OpenCode Zen",
-        "description": "إضافة OpenCode Zen (opencode-zen) إلى عائلة قفل عنوان IP الصادر الافتراضية، بحيث يؤدي تلقي 429 في أحد اتصالات Zen إلى تهدئة كل اتصال Zen شقيق يشاركه عنوان IP الصادر أيضاً. معطّل افتراضيًا: يتم تمييز Zen بمفتاح ويدخل كل اتصال في فترة تهدئة بمفرده، تماماً كما كان من قبل. تكون لأي قيمة صريحة لـ CALO_EGRESS_IP_LOCK_PROVIDERS الأولوية دائمًا على هذا الخيار."
+        "description": "إضافة OpenCode Zen (opencode-zen) إلى عائلة قفل عنوان IP الصادر الافتراضية، بحيث يؤدي تلقي 429 في أحد اتصالات Zen إلى تهدئة كل اتصال Zen شقيق يشاركه عنوان IP الصادر أيضاً. معطّل افتراضيًا: يتم تمييز Zen بمفتاح ويدخل كل اتصال في فترة تهدئة بمفرده، تماماً كما كان من قبل. تكون لأي قيمة صريحة لـ OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS الأولوية دائمًا على هذا الخيار."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "قواعد أخطاء النص الكامل لـ OpenCode",
@@ -15702,7 +15702,7 @@
         "label": "إعادة تشغيل الاستدلال",
         "description": "تخزين استدلال النموذج مؤقتًا وإعادة تشغيله عبر المحادثات متعددة الجولات. عطل الخيار لإيقاف تخزين الاستدلال وإعادة حقنه."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "وسيلة نقل Codex App-Server",
         "description": "السماح لـ Codex باستخدام وسيلة نقل خادم التطبيق المحلي عبر WebSocket JSON-RPC ‏(codexTransport=app-server). عند التعطيل، ستتراجع الاتصالات التي اختارت app-server إلى وسائل النقل الأخرى الخاصة بـ Codex."
       },
@@ -15714,13 +15714,13 @@
         "label": "أسماء مستعالية للنماذج غير العارفة (No-Thinking)",
         "description": "المفتاح الرئيسي لأسماء no-think/'<provider>'/'<model>' المستعالية للبوابة. مفعّل (افتراضياً): يُعلن /v1/models عن نسخة \"لا تفكير\" لكل نموذج Claude قادر على التفكير، ويُعاد المعرَّف المُرسَل بنسخة no-think/ إلى النموذج الفعلي مع قمع الاستدلال. معطّل: لا يُعلن عن نسخ، ويُعامل المعرَّف no-think/ كمعرَّف نموذج مجهول آخر. لا يزال خيار التفعيل/العتّال لنسخة no-thinking الخاصة بكل نموذج (ModelSpec.noThinkingAlias) مطبقاً أثناء تفعيل هذا الإعداد."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "تعطيل إصدارات مستويات التفكير",
         "description": "تعطيل توليد إصدارات مستويات التفكير (مثل -low و-medium و-high) في كتالوج /v1/models."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "مسارات القبول الافتراضية التكيفية",
-        "description": "تفعيل مسارات القبول الافتراضية التكيفية لكل مستأجر لإرسال المزود (#9654): لن يتسبب التدفق المفاجئ لطلبات أحد المستأجرين في أخطاء 503 لمستأجر آخر بعد الآن. يتمتع متغير البيئة CALO_CHAT_VIRTUAL_LANES بالأولوية على هذا التجاوز من لوحة التحكم؛ وتسري التغييرات عند إعادة تشغيل الخادم."
+        "description": "تفعيل مسارات القبول الافتراضية التكيفية لكل مستأجر لإرسال المزود (#9654): لن يتسبب التدفق المفاجئ لطلبات أحد المستأجرين في أخطاء 503 لمستأجر آخر بعد الآن. يتمتع متغير البيئة OMNIROUTE_CHAT_VIRTUAL_LANES بالأولوية على هذا التجاوز من لوحة التحكم؛ وتسري التغييرات عند إعادة تشغيل الخادم."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "مرآيات البوابة الوظيفية",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "التنظيف التلقائي للدفعات والملفات",
-        "description": "السماح لعملية التنظيف التلقائي بحذف مهام Batch API ذات الحالات النهائية (المكتملة/الفاشلة/الملغاة/منتهية الصلاحية) الأقدم من CALO_BATCH_RETENTION_DAYS، إلى جانب نقاط الفحص الخاصة بكل سطر، ومسح محتوى BLOB للملفات المرفوعة التي تجاوزت expires_at الخاص بها. معطل افتراضياً: يحتفظ كل تثبيت حالي بهذه البيانات تماماً كما كانت سابقاً إلى أن يقوم المشغّل بتفعيل الخيار. لا يتأثر المسار DELETE /api/v1/batches/delete-completed الذي يُشغله المشغّل في كلتا الحالتين -- فهو عقد منفصل وغير مشروط لواجهة برمجة تطبيقات عامة."
+        "description": "السماح لعملية التنظيف التلقائي بحذف مهام Batch API ذات الحالات النهائية (المكتملة/الفاشلة/الملغاة/منتهية الصلاحية) الأقدم من OMNIROUTE_BATCH_RETENTION_DAYS، إلى جانب نقاط الفحص الخاصة بكل سطر، ومسح محتوى BLOB للملفات المرفوعة التي تجاوزت expires_at الخاص بها. معطل افتراضياً: يحتفظ كل تثبيت حالي بهذه البيانات تماماً كما كانت سابقاً إلى أن يقوم المشغّل بتفعيل الخيار. لا يتأثر المسار DELETE /api/v1/batches/delete-completed الذي يُشغله المشغّل في كلتا الحالتين -- فهو عقد منفصل وغير مشروط لواجهة برمجة تطبيقات عامة."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "حجز حساب Antigravity",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "التفكير المُلخَّص لـ Claude OAuth",
-        "description": "السماح لطلب Claude OAuth الذي يطلب تفكيرًا مقروءًا (thinking.display \"summarized\") بإسقاط بيتا redact-thinking-2026-02-12 من Anthropic، والتي تجعل Anthropic بخلاف ذلك يعيد كتل تفكير فارغة تحتوي على التوقيع فقط. مُعطّل افتراضيًا: تعد هذه البيتا جزءًا من بصمة Claude Code OAuth السلكية (wire fingerprint)، لذا تحافظ طلبات OAuth عليها دون تغيير. تدعم طلبات Claude عبر API-key التفكير المُلخَّص بالفعل دون هذا الخيار؛ كما أن CALO_REDACT_THINKING=false لا يصل إلى OAuth إلا عند تفعيل هذا الخيار."
+        "description": "السماح لطلب Claude OAuth الذي يطلب تفكيرًا مقروءًا (thinking.display \"summarized\") بإسقاط بيتا redact-thinking-2026-02-12 من Anthropic، والتي تجعل Anthropic بخلاف ذلك يعيد كتل تفكير فارغة تحتوي على التوقيع فقط. مُعطّل افتراضيًا: تعد هذه البيتا جزءًا من بصمة Claude Code OAuth السلكية (wire fingerprint)، لذا تحافظ طلبات OAuth عليها دون تغيير. تدعم طلبات Claude عبر API-key التفكير المُلخَّص بالفعل دون هذا الخيار؛ كما أن OMNIROUTE_REDACT_THINKING=false لا يصل إلى OAuth إلا عند تفعيل هذا الخيار."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "إصلاح استدعاء أدوات Kiro",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "المزود لا يدعم الإخراج المنظم",
     "contextWindowMismatch": "تجاوز الطلب نافذة سياق المزود"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "تعطيل إنشاء متغيرات مستوى التفكير (مثل -low و-medium و-high) في كتالوج /v1/models.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "تعطيل إنشاء متغيرات مستوى التفكير (مثل -low و-medium و-high) في كتالوج /v1/models.",
   "featureFlagAgentSessionMessagesEnabledDescription": "التقط دورات محادثة مبسطة (موجه المستخدم، استجابة المساعد، تسمى الأدوات) لجلسات وكيل التشفير واعرضها من خلال GET /v1/me/sessions/{id}/messages لمالك الجلسة. متوقف بشكل افتراضي: لا يتم التقاط المنعطفات ما لم يتم تمكين هذه العلامة. لم يتم التقاطها مطلقًا لمفاتيح noLog API.",
   "featureFlagStreamLengthContinuationEnabledDescription": "عندما ينتهي دفق إكمال الدردشة ذو الاختيار الواحد والذي تم تسليم النص بالفعل بمدة إنهاء أولية، اضغط مع الاستمرار على تلك الوحدة الطرفية وقم بتقديم طلب ONE إضافي إلى نفس اتصال الموفر، معبأ مسبقًا بالنص الذي تم تسليمه، حتى تتمكن الإجابة من الاستمرار. الطلب الإضافي محدود: بحد أقصى 2048 رمزًا إضافيًا للإخراج، و30 ثانية، و64 KiB من الإطارات المعلقة. لا يزال العميل يتلقى محطة طرفية واحدة و[DONE] واحدة، والاستخدام الذي يتلقاه يضيف كلا عمليتي التنفيذ (الإجراء الإضافي يكلف مطالبة كاملة مرة أخرى). لا يتم أبدًا تمديد الحد الذي وضعه العميل نفسه (max_tokens، max_completion_tokens، max_output_tokens): عندما يتم استهلاكه، أو يكون الباقي غير معروف، لا يوجد طلب إضافي. لا تستمر أبدًا عمليات المنعطفات مع استدعاءات الأداة أو الرفض أو الاختيارات المتعددة أو الصوت أو الجلسة المرتبطة. إذا فشل الامتداد، أو توقف، أو لم يردد صدى نهاية النص الذي تم تسليمه، فسيتم تسليم محطة الطول الأصلية دون تغيير. متوقف بشكل افتراضي: مع إيقاف تشغيل العلامة، تظل إطارات الدفق دون تغيير بايت مقابل بايت ولا يتم إجراء أي طلب إضافي.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "اسمح للتحرير والسرد المتسلسل بإيقاف التفكير المنطقي لهدف إكمال الدردشة المتدفقة حتى وصول أول رمز مميز للإجابة، بدلاً من الالتزام بالتدفق في اللحظة التي يبدأ فيها التفكير المنطقي. تتأثر فقط المجموعات التي تختار استخدام `retainReasoningBeforeAnswer: true` في التكوين الخاص بها؛ الإعدادات الافتراضية للتحرير والسرد العمومية لا تمنحها أبدًا. أثناء الاحتفاظ، يتم الاحتفاظ بـ 64 KiB على الأكثر وتظل ميزانية المخرجات الأولى المتبقية للهدف سارية. إذا تم قطع الهدف أو انتهاء المهلة أثناء التفكير، ينتقل التحرير والسرد إلى هدفه التالي. تتم إعادة توجيه نص الاستدلال المعلق إلى ذلك الهدف، ويتم اقتباسه كبيانات غير موثوق بها في رسالة نظام رائدة، فقط عندما يتم إدراج موفر الهدف في `reasoningCheckpointProviders` الخاص بالتحرير والسرد؛ وإلا فإن الهدف التالي يتلقى الطلب الأصلي. لا يتم إعادة توجيه الاستدلال الموقع أو المشفر أو المخفي أبدًا. طلبات الاختيار الواحد بدون أدوات أو سجل أدوات أو جلسة مقيدة فقط. مع إيقاف التشغيل بشكل افتراضي: مع إيقاف تشغيل العلامة، أو بدون الاشتراك في التحرير والسرد، يصل المنطق إلى العميل لحظة وصوله.",

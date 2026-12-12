@@ -1219,20 +1219,20 @@
     "pageSummary": "{pageCount} యొక్క పేజీ {page}"
   },
   "disabled": "నిలిపివేయబడింది",
-  "featureFlagCaloEmergencyFallbackDescription": "బడ్జెట్ ముగిసిపోయిన అభ్యర్థనలను అత్యవసర ఉచిత ఫాల్‌బ్యాక్ ప్రొవైడర్/మోడల్‌కు రూట్ చేయండి.",
+  "featureFlagOmnirouteEmergencyFallbackDescription": "బడ్జెట్ ముగిసిపోయిన అభ్యర్థనలను అత్యవసర ఉచిత ఫాల్‌బ్యాక్ ప్రొవైడర్/మోడల్‌కు రూట్ చేయండి.",
   "featureFlagArenaEloSyncEnabledDescription": "మోడల్ ఇంటెలిజెన్స్ ర్యాంకింగ్‌ల కోసం క్రమానుగత Arena AI లీడర్‌బోర్డ్ ELO సమకాలీకరణను ప్రారంభించండి.",
   "featureFlagUniversalContextHandoffEnabledDescription": "కాంబో రూటింగ్ మోడళ్ల మధ్య మారినప్పుడు సంభాషణ సారాంశాలను రూపొందించి, చొప్పిస్తుంది. మోడల్ మార్పులను స్వతంత్రంగా పరిగణించడానికి మరియు ప్రస్తుతం ఉన్న, భవిష్యత్తులో సృష్టించబడే అన్ని కాంబోల కోసం బ్యాక్గ్రౌండ్ హ్యాండ్ఆఫ్ అభ్యర్థనలను నిరోధించడానికి దీన్ని నిలిపివేయండి.",
   "featureFlagReasoningReplayEnabledDescription": "బహుళ-వంతుల సంభాషణల్లో మోడల్ తర్కాన్ని కాష్ చేసి మళ్లీ ప్లే చేయండి. తర్కాన్ని నిల్వ చేయడం మరియు మళ్లీ చొప్పించడం ఆపేందుకు నిలిపివేయండి.",
   "featureFlagExposeCcDiscoveryAliasesDescription": "/v1/models లో claude/&lt;provider&gt;/&lt;model&gt; మిర్రర్ ఐడీలను ప్రచారం చేయండి కాబట్టి Claude Code గేట్వే మోడల్ డిస్కవరీ non-Claude మోడళ్లను జాబితా చేస్తుంది. హెచ్చరిక: ఇది ప్రపంచవ్యాప్తంగా ప్రారంభించినప్పుడు అన్ని క్లయింట్ల కోసం కాటలాగ్ ఎంట్రీలను డబుల్ చేస్తుంది.",
   "featureFlagNoThinkingAliasEnabledDescription": "no-think/&lt;provider&gt;/&lt;model&gt; గేట్వే అలియాస్ల కోసం ప్రధాన స్విచ్. ఆన్ (డిఫాల్ట్): అర్హత కలిగిన ప్రతి థింకింగ్ సామర్థ్యం గల Claude మోడల్కు /v1/models నో-థింకింగ్ వేరియంట్ను చూపిస్తుంది, అలాగే అభ్యర్థనలో పంపిన no-think/ id రీజనింగ్ను అణచివేస్తూ అసలు మోడల్గా పరిష్కరించబడుతుంది. ఆఫ్: ఏ వేరియంట్లూ చూపించబడవు మరియు no-think/ id ఇతర తెలియని మోడల్ id లాగానే పరిగణించబడుతుంది. ఇది ఆన్లో ఉన్నప్పుడు ఒక్కో మోడల్కు సంబంధించిన ModelSpec.noThinkingAlias ఆప్ట్-ఇన్/ఆప్ట్-అవుట్ ఇప్పటికీ వర్తిస్తుంది.",
-  "featureFlagChatVirtualLanesEnabledDescription": "ప్రొవైడర్ డిస్పాచ్ కోసం ప్రతి-టెనెంట్ అడాప్టివ్ వర్చువల్ అడ్మిషన్ లేన్లను ప్రారంభించండి (#9654): ఒక టెనెంట్ బర్స్ట్ ఇకపై మరొక టెనెంట్కు 503 ఇవ్వదు. CALO_CHAT_VIRTUAL_LANES ఎన్విరాన్మెంట్ వేరియబుల్ ఈ డాష్బోర్డ్ సెట్టింగ్ కంటే ప్రాధాన్యత పొందుతుంది; మార్పులు సర్వర్ పునఃప్రారంభంలో ప్రభావం చూపుతాయి.",
+  "featureFlagChatVirtualLanesEnabledDescription": "ప్రొవైడర్ డిస్పాచ్ కోసం ప్రతి-టెనెంట్ అడాప్టివ్ వర్చువల్ అడ్మిషన్ లేన్లను ప్రారంభించండి (#9654): ఒక టెనెంట్ బర్స్ట్ ఇకపై మరొక టెనెంట్కు 503 ఇవ్వదు. OMNIROUTE_CHAT_VIRTUAL_LANES ఎన్విరాన్మెంట్ వేరియబుల్ ఈ డాష్బోర్డ్ సెట్టింగ్ కంటే ప్రాధాన్యత పొందుతుంది; మార్పులు సర్వర్ పునఃప్రారంభంలో ప్రభావం చూపుతాయి.",
   "featureFlagFreeBadgeRequiresProviderFreeTierDescription": "డ్యాష్బోర్డ్ ప్రొవైడర్ పేజీలు: ప్రొవైడర్ గుర్తించే సంకేతాలపైనే ఉచిత బ్యాడ్జ్ను చూపించండి — డాక్యుమెంట్ చేయబడిన ఉచిత టైర్ లేని నమోదిత ప్రొవైడర్లలో డిస్ప్లే-పేరు హ్యూరిస్టిక్, బూలియన్ కాని ఉచిత ఫీల్డ్లు మరియు :free ప్రత్యయాలను విస్మరిస్తుంది. ఆఫ్ చేస్తే మునుపటి బ్యాడ్జ్ నియమాన్ని కొనసాగిస్తుంది.",
   "featureFlagProxySkipRecentlyFailedDescription": "Proxy పూల్లు మరియు opencode యొక్క ఒక్కో ఖాతా రొటేషన్లో, అప్పుడే విఫలమైన Proxyని (TCP ప్రోబ్ తిరస్కరించబడటం లేదా దాని ద్వారా 429 అందుకోవడం) ప్రతి పునరావృతంతో రెట్టింపయ్యే, గరిష్ఠ పరిమితి వరకు ఉండే ఒక్కో ప్రాసెస్ వ్యవధిలో మళ్లీ అందించకుండా ఆపుతుంది. Proxy స్థితి ఏదీ వ్రాయబడదు; ప్రతి అభ్యర్థినీ పక్కన పెడితే ఎంపికలో మార్పు ఉండదు. డిఫాల్ట్‌గా ఆన్‌లో ఉంటుంది; `false` సాధారణ ఎంపికను పునరుద్ధరిస్తుంది.",
   "featureFlagProxyPoolSharedEgressOrderDescription": "egress చిరునామా ప్రకారం కోటా విభజించబడే ప్రొవైడర్ల కోసం, ఇటీవల తిరస్కరించబడిన సభ్యుని గమనించిన egress చిరునామాను పంచుకునే pool సభ్యుడిని ఆరోగ్యకరమైన సభ్యుల కంటే వెంటనే కింద ఉంచుతుంది. క్రమం మాత్రమే, ఎప్పుడూ మినహాయించదు. ఇది చదివే తిరస్కరణ సంకేతాన్ని ఉత్పత్తి చేసే PROXY_SKIP_RECENTLY_FAILED అవసరం. డిఫాల్ట్‌గా ఆఫ్: ఎంపిక క్రమం సరిగ్గా సాధారణ రొటేషనే.",
   "featureFlagProxyPoolEgressObservationDescription": "డ్యాష్బోర్డ్లోని Proxy పూల్ కింద, గత 24 గంటల్లో దాని సభ్యులకు సేవలందించిన గమనించిన ఎగ్రెస్ IPల సంఖ్య, వాటిని ఉపయోగించిన కనెక్షన్ల సంఖ్య మరియు ఒకే IP వెనుక అత్యధికంగా కనిపించిన సంఖ్యను చూపండి. ఇది చదవడానికి మాత్రమే, Proxy లాగ్ నుండి గణించబడుతుంది, రూటింగ్ కోసం ఎప్పుడూ ఉపయోగించబడదు. డిఫాల్ట్గా ఆఫ్లో ఉంటుంది: పూల్ ఎడిటర్ మారదు మరియు పరిశీలన రూట్ null అని సమాధానమిస్తుంది.",
   "featureFlagProxyOperatorEgressDescription": "ప్రతి పూల్ మెంబర్ కు ఓపరేటర్ పుష్ చేసిన తేదీ పూర్వక పరిశీలించిన విధంగా అనుమతించండి మరియు ప్రదర్శన కోసం జర్నల్ చదివే విధంగా మరియు పూల్ ఆర్డర్ కోసం వాటిని కలపండి. డిఫాల్ట్ గా ఆఫ్: పుష్ రూట్ 404 కు సమాధానం ఇస్తుంది మరియు పూల్ చదివే విధంగా ముందు వలె ప్రవర్తిస్తుంది.",
   "featureFlagProxyHealthBlockedResetsStreakDescription": "Proxy ఆరోగ్య స్వీప్లో, లక్ష్యం తిరస్కరించిన ప్రోబ్ (401/403/429: Proxy ప్రసారం చేసింది, గమ్యస్థానం ఈ ఎగ్రెస్ IPని తిరస్కరించింది) విజయవంతంగా సేవలందించిన ప్రోబ్లాగే Proxy యొక్క వరుస వైఫల్యాల పరంపరను రీసెట్ చేయనివ్వండి. డిఫాల్ట్గా ఆఫ్లో ఉంటుంది: తిరస్కరణ తటస్థంగానే ఉండి పరంపరను అలాగే ఉంచుతుంది. ఏ విధంగానైనా 5xx అనిశ్చితంగానే ఉంటుంది, అలాగే తిరస్కరణ ఎప్పుడూ Proxyని తొలగించదు, నిలిపివేయదు లేదా మళ్లీ సక్రియం చేయదు.",
-  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "CALO_BATCH_RETENTION_DAYS కంటే పాతవైన టెర్మినల్ (పూర్తయిన/విఫలమైన/రద్దయిన/గడువు ముగిసిన) Batch API జాబ్లను, వాటి ప్రతి-లైన్ చెక్పాయింట్లతో సహా ఆటోమేటిక్ క్లీనప్ స్వీప్ తొలగించేలా చేయండి; అలాగే వాటి స్వంత expires_at దాటిన అప్లోడ్ చేసిన ఫైల్ల BLOB కంటెంట్ను క్లియర్ చేయండి. డిఫాల్ట్గా ఆఫ్లో ఉంటుంది: ఆపరేటర్ దీన్ని ఎంచుకునే వరకు ప్రతి ప్రస్తుత ఇన్స్టాలేషన్ ఈ డేటాను మునుపటిలాగే ఉంచుతుంది. ఆపరేటర్ ప్రారంభించే DELETE /api/v1/batches/delete-completed రూట్పై ఏ విధంగానూ ప్రభావం ఉండదు — అది ప్రత్యేకమైన, షరతులు లేని పబ్లిక్ API ఒప్పందం.",
+  "featureFlagBatchAndFileAutoCleanupEnabledDescription": "OMNIROUTE_BATCH_RETENTION_DAYS కంటే పాతవైన టెర్మినల్ (పూర్తయిన/విఫలమైన/రద్దయిన/గడువు ముగిసిన) Batch API జాబ్లను, వాటి ప్రతి-లైన్ చెక్పాయింట్లతో సహా ఆటోమేటిక్ క్లీనప్ స్వీప్ తొలగించేలా చేయండి; అలాగే వాటి స్వంత expires_at దాటిన అప్లోడ్ చేసిన ఫైల్ల BLOB కంటెంట్ను క్లియర్ చేయండి. డిఫాల్ట్గా ఆఫ్లో ఉంటుంది: ఆపరేటర్ దీన్ని ఎంచుకునే వరకు ప్రతి ప్రస్తుత ఇన్స్టాలేషన్ ఈ డేటాను మునుపటిలాగే ఉంచుతుంది. ఆపరేటర్ ప్రారంభించే DELETE /api/v1/batches/delete-completed రూట్పై ఏ విధంగానూ ప్రభావం ఉండదు — అది ప్రత్యేకమైన, షరతులు లేని పబ్లిక్ API ఒప్పందం.",
   "featureFlagXaiOauthLiveModelDiscoveryDescription": "స్థిరమైన స్టాటిక్ సీడ్కు బదులుగా, OAuth బేరర్ టోకెన్ను ఉపయోగించి https://api.x.ai/v1/models నుండి xai-oauth కనెక్షన్ల కోసం లైవ్ xAI మోడల్ కేటలాగ్ను పొందండి. డిఫాల్ట్గా ఆఫ్లో ఉంటుంది: xai-oauth మార్పులేమీ లేకుండా స్టాటిక్ సీడ్నే అందిస్తుంది. ఏదైనా రిజల్యూషన్ లోపం సంభవిస్తే, డిస్కవరీ తిరిగి సీడ్ను ఉపయోగిస్తుంది.",
   "featureFlagDbHealthcheckStartupDeferredEnabledDescription": "సర్వర్ అభ్యర్థనలను స్వీకరించడం ప్రారంభించిన తర్వాత స్టార్టప్ డేటాబేస్ సమగ్రత/ఆరోగ్య తనిఖీని అమలు చేయండి; అది పూర్తయ్యే వరకు స్టార్టప్ను నిరోధించవద్దు. డిఫాల్ట్గా ఆఫ్లో ఉంటుంది: ఈ మార్పుకు ముందు మాదిరిగానే స్టార్టప్ తనిఖీ పూర్తయ్యే వరకు నిరోధించబడుతుంది, కాబట్టి దెబ్బతిన్న డేటాబేస్ మొదటి అభ్యర్థనను అందించడానికి ముందే గుర్తించబడుతుంది.",
   "featureFlagCatalogMirrorRefinementsEnabledDescription": "/v1/modelsలో claude/ డిస్కవరీ మరియు ఫంక్షనల్-గేట్వే మిర్రర్లను మెరుగుపరచండి. డిఫాల్ట్గా ఆఫ్లో ఉంటుంది: రెండు మిర్రర్ పాస్లూ మునుపటిలాగే ప్రవర్తిస్తాయి. ఆన్లో ఉంటే: claude/ డిస్కవరీ మిర్రర్లు జాబితా చేసిన రీజనింగ్-ఎఫర్ట్ వేరియంట్లను (-low/-medium/-high/-xhigh) కూడా కవర్ చేస్తాయి, రిక్వెస్ట్ పాత్ రూపొందించలేని అంతర్నిర్మిత auto/* ఐడీలను దాటవేస్తాయి మరియు ఇప్పటికే జాబితా చేసిన అలియాస్ను దాటవేస్తాయి; ఫంక్షనల్-గేట్వే మిర్రర్లు కాంబోలను మరియు Calo రూపొందించిన ఐడీలను (claude/, no-think/) దాటవేస్తాయి, ఓనర్ను owned_by నుంచి తీసుకుంటాయి, ఓనర్నే దాని స్వంత గేట్వేగా ఎప్పుడూ ఉపయోగించవు, blockedProvidersలో నిలిపివేసిన గేట్వేలను మరియు గేట్వే యొక్క అధికారిక లైవ్ కేటలాగ్లో లేని మోడళ్లను దాటవేస్తాయి.",
@@ -3792,7 +3792,7 @@
     "codexModelCatalogHint": "ఇన్‌స్టాల్ చేసిన Codex స్వంత మోడల్ కేటలాగ్ నుండి ~/.codex/omniroute-models.json ను రాస్తుంది (ఒక్కో మోడల్‌కు సుమారు 60 KB). Codex ను అప్‌గ్రేడ్ చేసిన తర్వాత మళ్లీ వర్తింపజేయండి.",
     "codexCatalogWarning": "Codex యొక్క /model పికర్ అప్‌డేట్ కాలేదు: ఇన్‌స్టాల్ చేసిన Codex మోడల్ కేటలాగ్‌ను Calo చదవలేకపోయింది.",
     "codexDesktopRegister": "Codex డెస్క్టాప్కు జోడించండి",
-    "codexDesktopHint": "Codex డెస్క్టాప్ వాతావరణంలో CALO_API_KEY సెట్ చేయండి. ప్రొవైడర్ను జోడించడం వలన మీ ప్రస్తుత ప్రొవైడర్ మరియు చాట్ చరిత్ర ఉంచబడుతుంది.",
+    "codexDesktopHint": "Codex డెస్క్టాప్ వాతావరణంలో OMNIROUTE_API_KEY సెట్ చేయండి. ప్రొవైడర్ను జోడించడం వలన మీ ప్రస్తుత ప్రొవైడర్ మరియు చాట్ చరిత్ర ఉంచబడుతుంది.",
     "codexDesktopRegistered": "Codex డెస్క్టాప్ని పునఃప్రారంభించి, ఆపై మోడల్ ప్రొవైడర్లలో Calo ఎంచుకుని, మోడల్ను ఎంచుకోండి. చాట్ని మళ్లీ ప్రారంభించడానికి దాని ఒరిజినల్ ప్రొవైడర్కి మారండి.",
     "codexContextWindow": "సందర్భ విండో",
     "codexContextWindowDefault": "మోడల్ డిఫాల్ట్",
@@ -4728,7 +4728,7 @@
     "decisionTimeoutLabel": "గడువు ముగిసింది (మిసె)",
     "decisionMinConfidenceLabel": "కనీస విశ్వాసం",
     "decisionComboModelHint": "నిర్ణయం మీ ప్రొవైడర్ మోడల్లలో ఒకదానిని (provider/model) ఉపయోగించి Calo ప్రక్రియలో నడుస్తుంది. రూటింగ్ సమూహాల పేర్లు ఆమోదించబడవు.",
-    "decisionCredentialHint": "API కీ ద్వారా లేదా CALO_DECISION_API_KEY ఎన్విరాన్మెంట్ వేరియబుల్ ద్వారా ఆ కనెక్షన్ అనుమతించబడితే, ఈ ID ద్వారా గుర్తించబడిన నిల్వ చేయబడిన కనెక్షన్ నుండి కీ తీసుకోబడుతుంది. రూటింగ్ సమూహం ఎటువంటి కీని నిల్వ చేయదు.",
+    "decisionCredentialHint": "API కీ ద్వారా లేదా OMNIROUTE_DECISION_API_KEY ఎన్విరాన్మెంట్ వేరియబుల్ ద్వారా ఆ కనెక్షన్ అనుమతించబడితే, ఈ ID ద్వారా గుర్తించబడిన నిల్వ చేయబడిన కనెక్షన్ నుండి కీ తీసుకోబడుతుంది. రూటింగ్ సమూహం ఎటువంటి కీని నిల్వ చేయదు.",
     "decisionDescriptionsLabel": "మోడల్ వివరణలు",
     "decisionDescriptionsHint": "ప్రతి మోడల్ బాగా ఏమి చేస్తుందో నిర్ణయ ఇంజిన్కు చెప్పండి. ఫీల్డ్లో చూపిన ఉత్పాదక ఉదాహరణ వచనాన్ని ఉపయోగించడానికి అడ్డు వరుసను ఖాళీగా ఉంచండి.",
     "decisionRemoveDescription": "తొలగించు",
@@ -8304,7 +8304,7 @@
         "SELECTOR_EARLY_UNMAPPED": "సరిపోలే సభ్యత్వం లేదు",
         "CORE_CONFIG_NOT_GENERATED": "The local-core config was not generated; the adopted file is unchanged. Check the path and refresh.",
         "CORE_CONFIG_NOT_APPLIED": "ఉత్పత్తి చేయబడిన కోర్ కాన్ఫిగరేషన్ స్వీకరించిన ఫైల్‌ను భర్తీ చేయలేకపోయింది; బదులుగా పక్కన ఉన్న కాపీని ఉంచింది.",
-        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the CALO_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
+        "CORE_RELOAD_UNDECLARED": "No reload channel is declared for the replaced core config. Declare one: a control URL on a compatible core, the OMNIROUTE_PROXY_CORE_RELOAD_COMMAND variable as a JSON argument array, or the value external for an outside observer.",
         "CORE_RELOAD_FAILED": "The proxy core reload failed; the new config file stays in place. Check the reload command, then refresh.",
         "CORE_CONFIG_ENTRIES_SKIPPED": "సృష్టి సమయంలో కొన్ని ఎంట్రీలు దాటవేయబడ్డాయి. సర్వర్ లాగ్ చూడండి."
       },
@@ -10192,8 +10192,8 @@
     "mfaBackupCodesDesc": "ప్రామాణీకరణ యాప్‌కు యాక్సెస్ కోల్పోతే ప్రతి కోడ్ మిమ్మల్ని ఒకసారి సైన్ ఇన్ చేయిస్తుంది. అవి మళ్లీ చూపబడవు.",
     "mfaBackupCodesRemaining": "మిగిలిన రికవరీ కోడ్‌లు: {count}",
     "mfaDisableDesc": "రెండు-దశల ప్రామాణీకరణను ఆఫ్ చేయడానికి మీ పాస్‌వర్డ్ మరియు ప్రస్తుత కోడ్ (లేదా రికవరీ కోడ్) నమోదు చేయండి.",
-    "mfaRecoveryHint": "పోయిన పరికరం రికవరీ: సర్వర్‌ను CALO_DISABLE_MFA=trueతో ప్రారంభించి, హోస్ట్ నుండే సైన్ ఇన్ చేయండి.",
-    "mfaRecoverySwitchActive": "CALO_DISABLE_MFA సెట్ చేయబడింది: ఈ హోస్ట్ నుండి సైన్-ఇన్‌లు రెండవ దశను దాటవేస్తాయి. మళ్లీ యాక్సెస్ పొందిన తర్వాత దాన్ని తీసివేయండి.",
+    "mfaRecoveryHint": "పోయిన పరికరం రికవరీ: సర్వర్‌ను OMNIROUTE_DISABLE_MFA=trueతో ప్రారంభించి, హోస్ట్ నుండే సైన్ ఇన్ చేయండి.",
+    "mfaRecoverySwitchActive": "OMNIROUTE_DISABLE_MFA సెట్ చేయబడింది: ఈ హోస్ట్ నుండి సైన్-ఇన్‌లు రెండవ దశను దాటవేస్తాయి. మళ్లీ యాక్సెస్ పొందిన తర్వాత దాన్ని తీసివేయండి.",
     "piiMasking": {
       "title": "వ్యక్తిగత డేటా మాస్కింగ్",
       "description": "ఏ రకమైన వ్యక్తిగత డేటాను మాస్క్ చేయాలో ఎంచుకుని, మీ స్వంత ప్యాటర్న్‌లను జోడించండి. క్రింద చూపిన ఫీచర్ ఫ్లాగ్‌లను ఆన్ చేసే వరకు మాస్కింగ్ ఆఫ్‌లోనే ఉంటుంది.",
@@ -10462,11 +10462,11 @@
       },
       "compressToolResults": {
         "label": "సక్రియంగా పొడవైన సాధన ఫలితాలను కత్తిరించండి",
-        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or CALO_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
+        "description": "Truncates long tool results during Lite compression. The Maximum tool-result length field (or OMNIROUTE_LITE_MAX_TOOL_LENGTH when that field is unset) sets the cap. Emergency overflow protection may still trim content when the context exceeds the model budget."
       },
       "maxToolLength": {
         "label": "Maximum tool-result length",
-        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with CALO_LITE_MAX_TOOL_LENGTH when this field is unset."
+        "description": "Character cap for proactive tool-result truncation. Default 2000. Override with OMNIROUTE_LITE_MAX_TOOL_LENGTH when this field is unset."
       }
     },
     "engineFields": {
@@ -15458,16 +15458,16 @@
       "PROXY_AUTO_SELECT_ENABLED": {
         "description": "కనెక్షన్‌కు ఎటువంటి ప్రాక్సీ కేటాయించబడనప్పుడు, మొదటి పని చేసే రిజిస్ట్రీ ప్రాక్సీని స్వయంచాలకంగా ఎంచుకోండి. డిఫాల్ట్‌గా ఆఫ్‌లో ఉంటుంది ఎందుకంటే లేకపోతే ఒక రిజిస్ట్రీ ప్రాక్సీ అన్ని ట్రాఫిక్‌లకు గ్లోబల్ ఫాల్‌బ్యాక్‌గా మారుతుంది (#3332)."
       },
-      "CALO_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
+      "OMNIROUTE_CONTROL_PLANE_PROXY_DIRECT_FALLBACK": {
         "description": "ప్రాక్సీ రీచబిలిటీ తనిఖీలు విఫలమైనప్పుడు పిన్ చేయబడిన ప్రాక్సీని బైపాస్ చేయడానికి OAuth మరియు ప్రొవైడర్-ధృవీకరణ ఫ్లోలను అనుమతించండి. ఇది ఖాతా అవుట్‌గోయింగ్ (egress) IPని మార్చగలదు కాబట్టి డిఫాల్ట్‌గా ఆఫ్‌లో ఉంటుంది."
       },
       "MITM_DISABLE_TLS_VERIFY": {
         "description": "MITM ప్రాక్సీ కోసం TLS సర్టిఫికేట్ ధృవీకరణను నిలిపివేయండి."
       },
-      "CALO_ALLOW_PRIVATE_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_PRIVATE_PROVIDER_URLS": {
         "description": "ప్రైవేట్ లేదా అంతర్గత నెట్‌వర్క్‌లను సూచించే ప్రొవైడర్ URLలను అనుమతించండి."
       },
-      "CALO_ALLOW_LOCAL_PROVIDER_URLS": {
+      "OMNIROUTE_ALLOW_LOCAL_PROVIDER_URLS": {
         "description": "localhost, LAN మరియు ప్రైవేట్ IP పరిధులలో ప్రొవైడర్లను అనుమతించండి. స్థానిక OpenAI-అనుకూల మోడళ్లకు ఇది అవసరం మరియు డిఫాల్ట్‌గా ప్రారంభించబడుతుంది. 169.254.169.254 వంటి క్లౌడ్-మెటాడేటా ఎండ్‌పాయింట్లు బ్లాక్ చేయబడే ఉంటాయి."
       },
       "ENABLE_CC_COMPATIBLE_PROVIDER": {
@@ -15489,28 +15489,28 @@
       "RESPONSES_PASSTHROUGH_DROP_COMMENTARY": {
         "description": "క్లయింట్‌లకు ఫార్వార్డ్ చేయడానికి ముందు Responses API పాస్‌త్రూ స్ట్రీమ్‌ల నుండి అంతర్గత వ్యాఖ్యాన-దశ (commentary-phase) అవుట్‌పుట్ అంశాలను తీసివేయండి. ముడి అప్‌స్ట్రీమ్ వ్యాఖ్యానాన్ని స్వీకరించడానికి ఈ ఫ్లాగ్‌ను నిలిపివేయండి."
       },
-      "CALO_MCP_ENFORCE_SCOPES": {
+      "OMNIROUTE_MCP_ENFORCE_SCOPES": {
         "description": "MCP టూల్ యాక్సెస్ కోసం స్కోప్ పరిమితులను అమలు చేయండి."
       },
-      "CALO_MCP_COMPRESS_DESCRIPTIONS": {
+      "OMNIROUTE_MCP_COMPRESS_DESCRIPTIONS": {
         "description": "టోకెన్ వినియోగాన్ని తగ్గించడానికి MCP టూల్ వివరణలను కుదించండి."
       },
-      "CALO_ENABLE_RUNTIME_BACKGROUND_TASKS": {
+      "OMNIROUTE_ENABLE_RUNTIME_BACKGROUND_TASKS": {
         "description": "రన్‌టైమ్‌లో బ్యాక్‌గ్రౌండ్-టాస్క్ ప్రాసెసింగ్‌ను ప్రారంభించండి."
       },
-      "CALO_DISABLE_BACKGROUND_SERVICES": {
+      "OMNIROUTE_DISABLE_BACKGROUND_SERVICES": {
         "description": "కోటా రిఫ్రెష్ మరియు సింక్రొనైజేషన్‌తో సహా అన్ని బ్యాక్‌గ్రౌండ్ సేవలను నిలిపివేయండి."
       },
-      "CALO_RTK_TRUST_PROJECT_FILTERS": {
+      "OMNIROUTE_RTK_TRUST_PROJECT_FILTERS": {
         "description": "ధృవీకరణ లేకుండా ప్రాజెక్ట్-స్థాయి RTK ఫిల్టర్‌లను విశ్వసించండి."
       },
-      "CALO_ENABLE_LIVE_WS": {
+      "OMNIROUTE_ENABLE_LIVE_WS": {
         "description": "లూప్‌బ్యాక్ పోర్ట్ 20132 వద్ద ఇంపోర్ట్ చేసినప్పుడు రియల్-టైమ్ డ్యాష్‌బోర్డ్ WebSocket సర్వర్‌ను ప్రారంభించండి. దీనిని నిలిపివేయడానికి ఫ్లాగ్‌ను 0 లేదా false కి సెట్ చేయండి. LAN ఎక్స్‌పోజర్‌కు LIVE_WS_HOST=0.0.0.0 మరియు LIVE_WS_ALLOWED_ORIGINS కూడా అవసరం."
       },
-      "CALO_CODEX_WS_ENABLED": {
+      "OMNIROUTE_CODEX_WS_ENABLED": {
         "description": "WebSocket ద్వారా Responses ని ఉపయోగించడానికి Codex ని అనుమతించండి. నిలిపివేసినప్పుడు, Codex తిరిగి HTTP Responses కి మారుతుంది."
       },
-      "CALO_EMERGENCY_FALLBACK": {
+      "OMNIROUTE_EMERGENCY_FALLBACK": {
         "description": "బడ్జెట్ ముగిసిపోయిన అభ్యర్థనలను అత్యవసర ఉచిత ఫాల్‌బ్యాక్ ప్రొవైడర్ మరియు మోడల్‌కు రూట్ చేయండి."
       },
       "STREAM_RECOVERY_ENABLED": {
@@ -15543,16 +15543,16 @@
       "PRICING_SYNC_ENABLED": {
         "description": "ధరల డేటాను స్వయంచాలకంగా సమకాలీకరించండి. PRICING_SYNC_ENABLED ఎన్విరాన్‌మెంట్ వేరియబుల్ కూడా true అయి ఉండాలి."
       },
-      "CALO_AUTO_SYNC_CODEX_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CODEX_PROFILES": {
         "description": "ప్రొవైడర్-మోడల్ సమకాలీకరణ తర్వాత, లైవ్ కేటలాగ్ నుండి ~/.codex/*.config.toml ప్రొఫైల్‌లను తిరిగి సృష్టించండి. ఇది సక్రియ లేదా డిఫాల్ట్ Codex కాన్గ్రిగేషన్‌ను ఎప్పటికీ మార్చదు మరియు డిఫాల్ట్‌గా ఆఫ్‌లో ఉంటుంది."
       },
-      "CALO_AUTO_SYNC_CLAUDE_PROFILES": {
+      "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
         "description": "ప్రొవైడర్-మోడల్ సమకాలీకరణ తర్వాత, లైవ్ కేటలాగ్ నుండి ~/.claude/profiles/'<name>'/settings.json ప్రొఫైల్‌లను తిరిగి సృష్టించండి. ఇది సక్రియ లేదా డిఫాల్ట్ Claude కాన్ఫిగరేషన్‌ను ఎప్పటికీ మార్చదు మరియు డిఫాల్ట్‌గా ఆఫ్‌లో ఉంటుంది."
       },
-      "CALO_DISABLE_LOCAL_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "స్థానిక ఇన్‌స్టాన్స్ హెల్త్-చెక్ ఎండ్‌పాయింట్‌ను నిలిపివేయండి."
       },
-      "CALO_DISABLE_TOKEN_HEALTHCHECK": {
+      "OMNIROUTE_DISABLE_TOKEN_HEALTHCHECK": {
         "description": "టోకెన్-ధృవీకరణ హెల్త్ చెక్‌ను నిలిపివేయండి."
       },
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
@@ -15574,7 +15574,7 @@
         "label": "ఖాతా IDలను లాగ్ చేయండి",
         "description": "AUTH లాగ్ పంక్తులలో ఖాతా ప్రిఫిక్స్‌ను చేర్చండి (ఉదా. \"Using '<provider>' account: abc12345...\"). షేర్డ్/మల్టీ-టెనెంట్ ప్రాసెస్ లాగ్‌లలో ఖాతా ఐడెంటిఫైయర్‌లు దాచబడేలా ఇది డిఫాల్ట్‌గా నిలిపివేయబడింది. డీబగ్ మోడ్‌తో సంబంధం లేదు; డీబగ్ మోడ్‌ను మార్చినా ఇది బహిర్గతం కాదు."
       },
-      "CALO_OIDC_DISABLE_PASSWORD_LOGIN": {
+      "OMNIROUTE_OIDC_DISABLE_PASSWORD_LOGIN": {
         "label": "OIDC ఉన్నప్పుడు పాస్‌వర్డ్ లాగిన్‌ను నిలిపివేయండి",
         "description": "OIDC ప్రారంభించబడినప్పుడు, వినియోగదారులు OIDC సింగిల్ సైన్-ఆన్ ద్వారా మాత్రమే ప్రామాణీకరించగలిగేలా పాస్‌వర్డ్ లాగిన్‌ను నిలిపివేయండి. ఇది ఆఫ్‌లో ఉన్నప్పుడు (డిఫాల్ట్), పాస్‌వర్డ్ లాగిన్ మరియు OIDC రెండూ అందుబాటులో ఉంటాయి."
       },
@@ -15668,7 +15668,7 @@
       },
       "OPENCODE_ZEN_EGRESS_IP_LOCK_ENABLED": {
         "label": "OpenCode Zen ఎగ్రెస్-IP లాకౌట్",
-        "description": "OpenCode Zen‌ను (opencode-zen) డిఫాల్ట్ ఎగ్రెస్-IP లాకౌట్ కుటుంబంలో చేర్చండి, తద్వారా ఒక Zen కనెక్షన్‌పై వచ్చిన 429 అదే ఎగ్రెస్ IPను పంచుకునే ప్రతి సోదర Zen కనెక్షన్‌ను కూడా కూల్‌డౌన్ చేస్తుంది. డిఫాల్ట్‌గా ఆఫ్: Zen కీ ఆధారితం, మునుపటిలాగే ప్రతి కనెక్షన్ తనంతట తానే కూల్‌డౌన్ అవుతుంది. స్పష్టంగా ఇచ్చిన CALO_EGRESS_IP_LOCK_PROVIDERS విలువకు ఈ ఫ్లాగ్ కంటే ఎల్లప్పుడూ ప్రాధాన్యత ఉంటుంది."
+        "description": "OpenCode Zen‌ను (opencode-zen) డిఫాల్ట్ ఎగ్రెస్-IP లాకౌట్ కుటుంబంలో చేర్చండి, తద్వారా ఒక Zen కనెక్షన్‌పై వచ్చిన 429 అదే ఎగ్రెస్ IPను పంచుకునే ప్రతి సోదర Zen కనెక్షన్‌ను కూడా కూల్‌డౌన్ చేస్తుంది. డిఫాల్ట్‌గా ఆఫ్: Zen కీ ఆధారితం, మునుపటిలాగే ప్రతి కనెక్షన్ తనంతట తానే కూల్‌డౌన్ అవుతుంది. స్పష్టంగా ఇచ్చిన OMNIROUTE_EGRESS_IP_LOCK_PROVIDERS విలువకు ఈ ఫ్లాగ్ కంటే ఎల్లప్పుడూ ప్రాధాన్యత ఉంటుంది."
       },
       "OPENCODE_FULL_TEXT_ERROR_RULES_ENABLED": {
         "label": "OpenCode పూర్తి-టెక్స్ట్ లోప నియమాలు",
@@ -15702,7 +15702,7 @@
         "label": "రీజనింగ్ రీప్లే",
         "description": "బహుళ-టర్న్ సంభాషణలలో మోడల్ రీజనింగ్‌ను క్యాష్ చేసి మళ్లీ పంపండి. రీజనింగ్‌ను నిల్వ చేయడం మరియు మళ్లీ చేర్చడం ఆపడానికి దీనిని నిలిపివేయండి."
       },
-      "CALO_CODEX_APP_SERVER_ENABLED": {
+      "OMNIROUTE_CODEX_APP_SERVER_ENABLED": {
         "label": "Codex యాప్-సర్వర్ ట్రాన్స్‌పోర్ట్",
         "description": "స్థానిక app-server WebSocket JSON-RPC ట్రాన్స్‌పోర్ట్‌ను ఉపయోగించడానికి Codex‌ను అనుమతించండి (codexTransport=app-server). ఇది ఆఫ్‌లో ఉన్నప్పుడు, app-server ఎంచుకున్న కనెక్షన్‌లు Codex యొక్క ఇతర ట్రాన్స్‌పోర్ట్‌లకు మారుతాయి."
       },
@@ -15714,13 +15714,13 @@
         "label": "నో-థింకింగ్ మోడల్ అలియాస్‌లు",
         "description": "no-think/'<provider>'/'<model>' గేట్‌వే అలియాస్‌ల ప్రధాన స్విచ్. ఆన్ (డిఫాల్ట్): థింకింగ్ సామర్థ్యం గల ప్రతి అర్హత గల Claude మోడల్‌కు /v1/models ఒక నో-థింకింగ్ వేరియంట్‌ను ప్రకటిస్తుంది, మరియు అభ్యర్థనలో పంపిన no-think/ id reasoning నిలిపివేయబడిన అసలు మోడల్‌కు తిరిగి మళ్లించబడుతుంది. ఆఫ్: ఏ వేరియంట్‌లూ ప్రకటించబడవు, no-think/ id ఇతర తెలియని మోడల్ id లాగే పరిగణించబడుతుంది. ఇది ఆన్‌లో ఉన్నప్పుడు మోడల్-వారీ ModelSpec.noThinkingAlias opt-in/opt-out ఇప్పటికీ వర్తిస్తుంది."
       },
-      "CALO_DISABLE_THINKING_LEVEL_VARIANTS": {
+      "OMNIROUTE_DISABLE_THINKING_LEVEL_VARIANTS": {
         "label": "థింకింగ్ స్థాయి వేరియంట్‌లను నిలిపివేయండి",
         "description": "/v1/models కేటలాగ్‌లో థింకింగ్ స్థాయి వేరియంట్‌ల (ఉదా. -low, -medium, -high) రూపకల్పనను నిలిపివేయండి."
       },
-      "CALO_CHAT_VIRTUAL_LANES": {
+      "OMNIROUTE_CHAT_VIRTUAL_LANES": {
         "label": "అడాప్టివ్ వర్చువల్ అడ్మిషన్ లేన్‌లు",
-        "description": "ప్రొవైడర్ డిస్పాచ్ కోసం టెనెంట్-వారీ అడాప్టివ్ వర్చువల్ అడ్మిషన్ లేన్‌లను ప్రారంభించండి (#9654): ఒక టెనెంట్ ఆకస్మిక భారం ఇకపై మరో టెనెంట్‌కు 503 కలిగించదు. ఈ డాష్‌బోర్డ్ ఓవర్‌రైడ్ కంటే CALO_CHAT_VIRTUAL_LANES env వేరియబుల్‌కే ప్రాధాన్యత; మార్పులు సర్వర్ పునఃప్రారంభం తర్వాత అమలులోకి వస్తాయి."
+        "description": "ప్రొవైడర్ డిస్పాచ్ కోసం టెనెంట్-వారీ అడాప్టివ్ వర్చువల్ అడ్మిషన్ లేన్‌లను ప్రారంభించండి (#9654): ఒక టెనెంట్ ఆకస్మిక భారం ఇకపై మరో టెనెంట్‌కు 503 కలిగించదు. ఈ డాష్‌బోర్డ్ ఓవర్‌రైడ్ కంటే OMNIROUTE_CHAT_VIRTUAL_LANES env వేరియబుల్‌కే ప్రాధాన్యత; మార్పులు సర్వర్ పునఃప్రారంభం తర్వాత అమలులోకి వస్తాయి."
       },
       "EXPOSE_FUNCTIONAL_GATEWAY_MIRRORS": {
         "label": "ఫంక్షనల్ గేట్‌వే మిర్రర్‌లు",
@@ -15748,7 +15748,7 @@
       },
       "BATCH_AND_FILE_AUTO_CLEANUP_ENABLED": {
         "label": "బ్యాచ్ & ఫైల్ ఆటో-క్లీనప్",
-        "description": "CALO_BATCH_RETENTION_DAYS కంటే పాతవైన, ముగిసిన స్థితిలోని (completed/failed/cancelled/expired) Batch API జాబ్‌లను వాటి పంక్తి-వారీ చెక్‌పాయింట్‌లతో సహా తొలగించడానికి, మరియు తమ expires_at దాటిన అప్‌లోడ్ చేసిన ఫైళ్ల BLOB కంటెంట్‌ను ఖాళీ చేయడానికి ఆటోమేటిక్ క్లీనప్‌ను అనుమతించండి. డిఫాల్ట్‌గా ఆఫ్: ఆపరేటర్ ఎంచుకునే వరకు ఇప్పటికే ఉన్న ప్రతి ఇన్‌స్టాల్ ఈ డేటాను మునుపటిలాగే ఉంచుతుంది. ఆపరేటర్ ప్రారంభించే DELETE /api/v1/batches/delete-completed రూట్‌పై ఏ విధంగానూ ప్రభావం ఉండదు -- అది విడిగా ఉన్న, షరతులు లేని పబ్లిక్ API ఒప్పందం."
+        "description": "OMNIROUTE_BATCH_RETENTION_DAYS కంటే పాతవైన, ముగిసిన స్థితిలోని (completed/failed/cancelled/expired) Batch API జాబ్‌లను వాటి పంక్తి-వారీ చెక్‌పాయింట్‌లతో సహా తొలగించడానికి, మరియు తమ expires_at దాటిన అప్‌లోడ్ చేసిన ఫైళ్ల BLOB కంటెంట్‌ను ఖాళీ చేయడానికి ఆటోమేటిక్ క్లీనప్‌ను అనుమతించండి. డిఫాల్ట్‌గా ఆఫ్: ఆపరేటర్ ఎంచుకునే వరకు ఇప్పటికే ఉన్న ప్రతి ఇన్‌స్టాల్ ఈ డేటాను మునుపటిలాగే ఉంచుతుంది. ఆపరేటర్ ప్రారంభించే DELETE /api/v1/batches/delete-completed రూట్‌పై ఏ విధంగానూ ప్రభావం ఉండదు -- అది విడిగా ఉన్న, షరతులు లేని పబ్లిక్ API ఒప్పందం."
       },
       "ANTIGRAVITY_ACCOUNT_LEASE_ENABLED": {
         "label": "Antigravity ఖాతా లీజ్",
@@ -15760,7 +15760,7 @@
       },
       "CLAUDE_OAUTH_SUMMARIZED_THINKING_UNREDACTED": {
         "label": "Claude OAuth సంక్షిప్త థింకింగ్",
-        "description": "చదవగలిగే థింకింగ్‌ను (thinking.display \"summarized\") అడిగే Claude OAuth అభ్యర్థన redact-thinking-2026-02-12 Anthropic beta‌ను తొలగించేలా అనుమతించండి; లేకపోతే ఆ beta వల్ల Anthropic signature మాత్రమే ఉన్న ఖాళీ థింకింగ్ బ్లాక్‌లను తిరిగి ఇస్తుంది. డిఫాల్ట్‌గా ఆఫ్: ఆ beta Claude Code OAuth wire ఫింగర్‌ప్రింట్‌లో భాగం, కాబట్టి OAuth అభ్యర్థనలు దానిని మారకుండా ఉంచుతాయి. API-కీ Claude అభ్యర్థనలు ఈ ఫ్లాగ్ లేకుండానే సంక్షిప్త థింకింగ్‌ను పాటిస్తాయి; CALO_REDACT_THINKING=false కూడా ఈ ఫ్లాగ్ ఆన్‌లో ఉన్నప్పుడు మాత్రమే OAuth‌కు వర్తిస్తుంది."
+        "description": "చదవగలిగే థింకింగ్‌ను (thinking.display \"summarized\") అడిగే Claude OAuth అభ్యర్థన redact-thinking-2026-02-12 Anthropic beta‌ను తొలగించేలా అనుమతించండి; లేకపోతే ఆ beta వల్ల Anthropic signature మాత్రమే ఉన్న ఖాళీ థింకింగ్ బ్లాక్‌లను తిరిగి ఇస్తుంది. డిఫాల్ట్‌గా ఆఫ్: ఆ beta Claude Code OAuth wire ఫింగర్‌ప్రింట్‌లో భాగం, కాబట్టి OAuth అభ్యర్థనలు దానిని మారకుండా ఉంచుతాయి. API-కీ Claude అభ్యర్థనలు ఈ ఫ్లాగ్ లేకుండానే సంక్షిప్త థింకింగ్‌ను పాటిస్తాయి; OMNIROUTE_REDACT_THINKING=false కూడా ఈ ఫ్లాగ్ ఆన్‌లో ఉన్నప్పుడు మాత్రమే OAuth‌కు వర్తిస్తుంది."
       },
       "KIRO_TOOL_CALL_REPAIR_ENABLED": {
         "label": "Kiro టూల్ కాల్ మరమ్మతు",
@@ -17352,7 +17352,7 @@
     "structuredOutputMismatch": "ప్రొవైడర్ నిర్మిత అవుట్‌పుట్‌ను మద్దతు ఇవ్వదు",
     "contextWindowMismatch": "అనువర్తన ప్రదాత యొక్క సందర్భం కిటికీని మించు కోరింపు"
   },
-  "featureFlagCaloDisableThinkingLevelVariantsDescription": "/v1/models కేటలాగ్లో ఆలోచనా స్థాయి వేరియంట్ల (ఉదా. -low, -medium, -high) సృష్టిని నిలిపివేయండి.",
+  "featureFlagOmnirouteDisableThinkingLevelVariantsDescription": "/v1/models కేటలాగ్లో ఆలోచనా స్థాయి వేరియంట్ల (ఉదా. -low, -medium, -high) సృష్టిని నిలిపివేయండి.",
   "featureFlagAgentSessionMessagesEnabledDescription": "కోడింగ్-ఏజెంట్ సెషన్ల కోసం సరళీకృత సంభాషణ మలుపులను (యూజర్ ప్రాంప్ట్, అసిస్టెంట్ రెస్పాన్స్, టూల్స్ అని పిలుస్తారు) క్యాప్చర్ చేయండి మరియు సెషన్ యజమానికి GET /v1/me/sessions/{id}/messages ద్వారా వాటిని బహిర్గతం చేయండి. డిఫాల్ట్గా ఆఫ్: ఈ ఫ్లాగ్ ప్రారంభించబడితే తప్ప మలుపులు క్యాప్చర్ చేయబడవు. noLog API కీల కోసం ఎప్పుడూ సంగ్రహించబడలేదు.",
   "featureFlagStreamLengthContinuationEnabledDescription": "ఇప్పటికే డెలివరీ చేయబడిన ఒకే-ఎంపిక చాట్ కంప్లీషన్ల స్ట్రీమ్ అప్స్ట్రీమ్ ముగింపు_కారణం పొడవుతో ముగిసినప్పుడు, ఆ టెర్మినల్ను పట్టుకుని, డెలివరీ చేయబడిన టెక్స్ట్తో ముందే పూరించబడిన అదే ప్రొవైడర్ కనెక్షన్కి ONE అదనపు అభ్యర్థన చేయండి, తద్వారా సమాధానం కొనసాగుతుంది. అదనపు అభ్యర్థన పరిమితం చేయబడింది: గరిష్టంగా 2048 అదనపు అవుట్పుట్ టోకెన్లు, 30 సెకన్లు మరియు 64 KiB హోల్డ్ ఫ్రేమ్లు. క్లయింట్ ఇప్పటికీ ఒకే టెర్మినల్ మరియు సింగిల్ [DONE]ని అందుకుంటుంది మరియు అది స్వీకరించే వినియోగం రెండు అమలులను జోడిస్తుంది (అదనపు ధర మళ్లీ పూర్తి ప్రాంప్ట్ ఖర్చు అవుతుంది). క్లయింట్ స్వయంగా సెట్ చేసిన పరిమితి (max_tokens, max_completion_tokens, max_output_tokens) ఎప్పటికీ పొడిగించబడదు: ఇది ఎప్పుడు వినియోగించబడిందో లేదా మిగిలినది తెలియకపోతే, అదనపు అభ్యర్థన లేదు. టూల్ కాల్లు, తిరస్కరణలు, అనేక ఎంపికలు, ఆడియో లేదా లింక్ చేయబడిన సెషన్తో మలుపులు ఎప్పుడూ కొనసాగించబడవు. పొడిగింపు విఫలమైతే, స్టాల్లు లేదా డెలివరీ చేయబడిన టెక్స్ట్ యొక్క ముగింపును ప్రతిధ్వనించకపోతే, అసలు పొడవు టెర్మినల్ మారదు. డిఫాల్ట్గా ఆఫ్: ఫ్లాగ్ ఆఫ్తో స్ట్రీమ్ ఫ్రేమ్లు బైట్ కోసం బైట్ మారవు మరియు అదనపు అభ్యర్థన చేయబడలేదు.",
   "featureFlagComboReasoningHoldbackEnabledDescription": "సీక్వెన్షియల్ కాంబో స్ట్రీమింగ్ చాట్ కంప్లీషన్స్ టార్గెట్ యొక్క రీజనింగ్ను దాని మొదటి ఆన్సర్ టోకెన్ వచ్చే వరకు తిరిగి పట్టుకోనివ్వండి, దానికి బదులుగా తార్కికం ప్రారంభమైన క్షణంలో స్ట్రీమ్ను కొనసాగించండి. వారి స్వంత కాన్ఫిగరేషన్లో `retainReasoningBeforeAnswer: true` తో ఎంపిక చేసుకునే కాంబోలు మాత్రమే ప్రభావితమవుతాయి; గ్లోబల్ కాంబో డిఫాల్ట్లు దానిని ఎప్పటికీ మంజూరు చేయవు. హోల్డింగ్ చేస్తున్నప్పుడు, గరిష్టంగా 64 KiB ఉంచబడుతుంది మరియు లక్ష్యం యొక్క మిగిలిన మొదటి అవుట్పుట్ బడ్జెట్ ఇప్పటికీ వర్తిస్తుంది. తార్కికం సమయంలో లక్ష్యం కత్తిరించబడితే లేదా సమయం ముగిసినట్లయితే, కాంబో దాని తదుపరి లక్ష్యానికి వెళుతుంది. హోల్డ్ రీజనింగ్ టెక్స్ట్ ఆ లక్ష్యానికి ఫార్వార్డ్ చేయబడుతుంది, ఒక ప్రముఖ సిస్టమ్ మెసేజ్లో అవిశ్వసనీయ డేటాగా కోట్ చేయబడింది, టార్గెట్ ప్రొవైడర్ కాంబో యొక్క `reasoningCheckpointProviders` లో జాబితా చేయబడినప్పుడు మాత్రమే; లేకుంటే తదుపరి లక్ష్యం అసలు అభ్యర్థనను అందుకుంటుంది. సంతకం చేయబడిన, గుప్తీకరించిన లేదా దాచిన తార్కికం ఎప్పుడూ ఫార్వార్డ్ చేయబడదు. టూల్స్, టూల్ హిస్టరీ లేదా బౌండ్ సెషన్ మాత్రమే లేకుండా ఒకే ఎంపిక అభ్యర్థనలు. డిఫాల్ట్గా ఆఫ్: ఫ్లాగ్ ఆఫ్తో లేదా కాంబో ఆప్ట్-ఇన్ లేకుండా, క్లయింట్ వచ్చిన క్షణంలో తార్కికం చేరుతుంది.",
